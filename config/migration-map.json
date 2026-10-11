@@ -3071,11 +3071,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3101,11 +3103,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3131,11 +3135,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3161,11 +3167,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3191,11 +3199,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3221,11 +3231,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3251,11 +3263,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3281,11 +3295,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3311,11 +3327,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3341,11 +3359,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3371,11 +3391,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3401,11 +3423,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3431,11 +3455,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3461,11 +3487,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3491,11 +3519,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3521,11 +3551,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3551,11 +3583,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3581,11 +3615,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3612,11 +3648,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3643,11 +3681,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3674,11 +3714,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3705,11 +3747,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3736,11 +3780,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3767,11 +3813,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3798,11 +3846,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3829,11 +3879,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3860,11 +3912,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3891,11 +3945,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3922,11 +3978,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3953,11 +4011,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -3984,11 +4044,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4015,11 +4077,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4046,11 +4110,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4077,11 +4143,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4108,11 +4176,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4139,11 +4209,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4170,11 +4242,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4201,11 +4275,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4232,11 +4308,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4263,11 +4341,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4294,11 +4374,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4325,11 +4407,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4356,11 +4440,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4387,11 +4473,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4418,11 +4506,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4449,11 +4539,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4480,11 +4572,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   },
   {
@@ -4511,11 +4605,277 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "misc scene/joint/mesh cleanup",
-      "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "joint.scale_positions",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:scale_joint_positions",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "joint.inspect_custom",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:inspect_joint_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "joint.clear_custom",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:clear_joint_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "scene.inspect_unknown",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:inspect_unknown_nodes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "scene.remove_unknown",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:remove_unknown_nodes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "mesh.inspect_preparation",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:inspect_mesh_preparation",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "mesh.prepare",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:prepare_meshes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "scene.clean_unused_materials",
+    "entrypoint": "ubik_maya_tools.features.scene_preparation:clean_unused_materials",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-preparation.json",
+    "ui_validation_report": "reports/validation/ui015-preparation.json",
+    "additional_validation_report": "reports/validation/batch015-preparation-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-scene-preparation.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent joint position, safe custom attribute, unknown-node, native mesh preparation and unused material graph workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
+      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
     ]
   }
 ]

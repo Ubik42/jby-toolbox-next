@@ -8,7 +8,7 @@ from ubik_maya_tools.features.animation_capture import deformer_sequence,bake_an
 from ubik_maya_tools.features.pose_clipboard import *
 report=dict(status='running',passed=[],legacy_executed=False)
 def equal(a,b,tol=1e-5):assert len(a)==len(b) and all(abs(x-y)<tol for x,y in zip(a,b)),(a,b)
-def ids():return set(cmds.ls(uuid=True))
+def ids():return set(cmds.ls(cmds.ls(long=True),uuid=True))
 def points(mesh):return cmds.xform(mesh+'.vtx[*]',q=True,ws=True,t=True)
 def at(mesh,time):
  before=cmds.currentTime(q=True);state=cmds.undoInfo(q=True,state=True);cmds.undoInfo(stateWithoutFlush=False)

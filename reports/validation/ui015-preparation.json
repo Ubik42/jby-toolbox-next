@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all172-native-form-parameter-help-source-registration",
+    "native-joint-position-factor-custom-attribute-inspection-deletion-and-undo-controls",
+    "native-scene-unknown-node-inspection-deletion-result-and-undo",
+    "native-mesh-inspection-preserve-and-remove-history-controls-result-and-undo-redo",
+    "native-unused-material-cleanup-result-undo-invalid-selection-feedback-and-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

@@ -246,4 +246,14 @@ def builtin_registry():
         ('pose.save','保存姿态文件','pose_clipboard','save_pose'),
         ('pose.load','载入姿态文件','pose_clipboard','load_pose'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
+    for tool_id,label,function in (
+        ('joint.scale_positions','缩放骨骼本地位置','scale_joint_positions'),
+        ('joint.inspect_custom','检查骨骼自定义属性','inspect_joint_attributes'),
+        ('joint.clear_custom','清理骨骼自定义属性','clear_joint_attributes'),
+        ('scene.inspect_unknown','检查场景未知节点','inspect_unknown_nodes'),
+        ('scene.remove_unknown','删除场景未知节点','remove_unknown_nodes'),
+        ('mesh.inspect_preparation','检查模型整理条件','inspect_mesh_preparation'),
+        ('mesh.prepare','整理模型法线与历史','prepare_meshes'),
+        ('scene.clean_unused_materials','清理未使用材质网络','clean_unused_materials'),
+    ):registry.register(ToolSpec(tool_id,label,'场景','ubik_maya_tools.features.scene_preparation:'+function,('47347b6fa191',),status='ready'))
     return registry

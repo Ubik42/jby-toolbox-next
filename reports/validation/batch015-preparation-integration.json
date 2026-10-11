@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "resolved_tools": 172,
+  "forms": 172,
+  "new_actions": 8,
+  "batch_actions": 56,
+  "mapping_rows": 185,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 14,
+  "gui_scene_groups": 2,
+  "gui_groups": 5,
+  "batch_scene_groups": 178,
+  "batch_gui_groups": 57,
+  "uuid_rerun_scene_groups": 29,
+  "uuid_rerun_reports": {
+    "reports/validation/batch015-seams.json": 13,
+    "reports/validation/batch015-animation.json": 16
+  },
+  "gui_attempt_process_ids": [
+    15896
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Implement skinMagic renaming options and complete whole-mesh/component copy plus original DQ Undo; inspect legacy VertexWeight and missing spring modules; integrate LoD/Gore optional cleanup and workbench shelf"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-gui-skin-non-deformer-history-real-world-geometry-weight-and-uuid-undo-redo",
+    "native-gui-unknown-connected-network-retention-and-original-uuid-lock-connection-undo-redo"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "passed": [
+    "local-joint-position-multiplier-negative-zero-scale-retention-and-undo-redo",
+    "joint-locked-connected-and-non-finite-position-preflight",
+    "custom-double-string-compound-array-lock-connection-inspection-delete-and-full-undo-redo",
+    "unknown-node-scene-query-delete-locked-node-and-connected-undo-redo",
+    "mesh-history-freeze-world-geometry-original-channel-lock-and-undo-redo",
+    "non-deformer-history-cleanup-retains-skin-actual-deformation-weights-undo-redo",
+    "post-deformer-modeling-history-native-bake-and-weight-parity",
+    "input-driven-skinned-transform-retained-while-normals-history-cleaned",
+    "explicit-remove-all-history-skin-snapshot-world-shape-and-complete-undo-redo",
+    "multiple-uv-and-non-mesh-skip-with-selected-mesh-only-cleanup",
+    "later-target-history-lock-preflight-retains-all-earlier-meshes",
+    "second-real-history-write-failure-rolls-back-entire-batch",
+    "unused-material-texture-shading-group-graph-deletion-assigned-shared-default-locked-retention-undo-redo",
+    "render-utility-used-by-non-shading-node-and-caller-namespace-retention"
+  ],
+  "legacy_executed": false
+}

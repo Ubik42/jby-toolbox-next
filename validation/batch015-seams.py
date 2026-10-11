@@ -9,7 +9,7 @@ from ubik_maya_tools.features.skin_rebinding import hold_rebind_joints,rebind_se
 from ubik_maya_tools.features.weight_selection import _node
 report=dict(status='running',passed=[],legacy_executed=False)
 def equal(a,b,tol=1e-8):assert len(a)==len(b) and all(abs(x-y)<tol for x,y in zip(a,b)),max(abs(x-y) for x,y in zip(a,b)) if a and len(a)==len(b) else (a,b)
-def ids():return set(cmds.ls(long=True,uuid=True))
+def ids():return set(cmds.ls(cmds.ls(long=True),uuid=True))
 def read(k,s):
  fn,path,comp,j,weights=skin_data(k,s);return j,weights,list(fn.getBlendWeights(path,comp))
 def scene(missing=False):
