@@ -68,7 +68,11 @@ def inspect_weights(nodes=None):
 
 
 def _edit(label,transform,nodes=None):
-    cmds=commands(); plans=_rows(nodes)
+    return _apply_plans(label,_rows(nodes),lambda row,joints,locks,shape,vertex:transform(row,joints,locks))
+
+
+def _apply_plans(label,plans,transform):
+    cmds=commands()
     for shape,vertices,skin,fn,joints,rows in plans:
         parent=cmds.listRelatives(shape,parent=True,fullPath=True)[0]
         if any(node_edit_reason(n) for n in (shape,parent,skin)):
@@ -79,7 +83,7 @@ def _edit(label,transform,nodes=None):
             raise ValueError('工具不支持实例模型的权重写入。')
         locks=_locked(joints)
         for i,row in enumerate(rows):
-            updated=transform(list(row),joints,locks)
+            updated=transform(list(row),joints,locks,shape,vertices[i])
             if len(updated)!=len(row): raise ValueError('权重列数不匹配。')
             if any(not math.isfinite(v) or v<0 for v in updated): raise ValueError('权重含有负数或无效数值。')
             for column,(before,after) in enumerate(zip(row,updated)):

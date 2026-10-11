@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "passed": [
+    "all132-native-forms-parameters-help-and-source-registration",
+    "native-save-path-button-dialog-route-json-export-full-precision-and-overwrite-error",
+    "native-open-path-button-file-model-index-and-full-precision-tree-without-selection",
+    "native-indexed-file-import-missing-row-feedback-normalize-option-undo-and-invalid-record",
+    "native-held-source-two-spaces-live-nearest-copy-clear-toggle-and-single-undo",
+    "native-clear-record-undo-and-nearest-distance-limit-feedback-no-write",
+    "grow-shrink-wave-reset-four-native-mode-choices-selection-history-and-undo",
+    "native-element-ring-and-registered-positive-influence-selection-buttons",
+    "file-picker-form-narrow-layout-and-final-native-numeric-result-render"
+  ],
+  "source_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

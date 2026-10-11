@@ -267,7 +267,11 @@ class ToolWindow(QtWidgets.QMainWindow):
                     widget.setPlaceholderText(extra[0])
                     widget.setToolTip(extra[0])
                 widget.textChanged.connect(self.invalidate_preview)
-                if kind in {'source','nodes'}:
+                if kind in {'file_open','file_save'}:
+                    row=QtWidgets.QHBoxLayout();row.addWidget(widget,1);load=QtWidgets.QPushButton('选择文件')
+                    load.clicked.connect(lambda _checked=False,w=widget,save=(kind=='file_save'):self.choose_weight_file(w,save))
+                    row.addWidget(load);self.source_loaders[name]=load;form.addRow(label,row)
+                elif kind in {'source','nodes'}:
                     row = QtWidgets.QHBoxLayout()
                     row.addWidget(widget,1)
                     load = QtWidgets.QPushButton('载入选择')
@@ -357,6 +361,11 @@ class ToolWindow(QtWidgets.QMainWindow):
             self._selection=selection
         names = '、'.join(n.rsplit('|',1)[-1] for n in selection[:3])
         self.selection_label.setText(f'当前选择 · {len(selection)} 个对象' + ('\n'+names if names else '\n请在 Maya 中选择要处理的对象。'))
+
+    def choose_weight_file(self,widget,save=False):
+        method=QtWidgets.QFileDialog.getSaveFileName if save else QtWidgets.QFileDialog.getOpenFileName
+        path,_=method(self,'保存权重文件' if save else '打开权重文件',widget.text(),'统一权重文件 (*.json);;所有文件 (*)')
+        if path:widget.setText(path)
 
     def load_source(self,widget,attribute=False,multiple=False):
         from maya import cmds
@@ -452,7 +461,7 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def display_weight_rows(self,weights):
         for vertex,data in weights.items():
-            item=QtWidgets.QTreeWidgetItem([vertex.rsplit('|',1)[-1],f"总和 {data['total']:.12g} · {data['count']} 个非零影响骨骼"])
+            item=QtWidgets.QTreeWidgetItem([data.get('label',vertex.rsplit('|',1)[-1]),f"总和 {data['total']:.12g} · {data['count']} 个非零影响骨骼"])
             item.setToolTip(0,vertex)
             for joint,value in data['influences'].items():
                 child=QtWidgets.QTreeWidgetItem([joint.rsplit('|',1)[-1],format(value,'.17g')+(' · 已锁定' if joint in data['locked'] else '')])

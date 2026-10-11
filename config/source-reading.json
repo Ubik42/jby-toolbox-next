@@ -207,11 +207,9 @@
     "remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -475,6 +473,9 @@
         ],
         "unresolved_callback_names": []
       }
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-files-and-selection.md"
     ]
   },
   {

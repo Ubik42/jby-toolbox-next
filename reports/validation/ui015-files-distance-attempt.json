@@ -1,0 +1,13 @@
+{
+  "status": "failed",
+  "passed": [
+    "all132-native-forms-parameters-help-and-source-registration",
+    "native-save-path-button-dialog-route-json-export-full-precision-and-overwrite-error",
+    "native-open-path-button-file-model-index-and-full-precision-tree-without-selection",
+    "native-indexed-file-import-missing-row-feedback-normalize-option-undo-and-invalid-record",
+    "native-held-source-two-spaces-live-nearest-copy-clear-toggle-and-single-undo"
+  ],
+  "source_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-files.py\", line 54, in run\n    tool('weight.clear_sources');click();assert not cmds.objExists('ubikHeldWeightSources');window.undo();assert cmds.objExists('ubikHeldWeightSources');cmds.select(target+'.vtx[4]');tool('weight.nearest');window.widgets['max_distance'][1].setValue(.0001);before=skin_data(tk,ts,[4])[-1];click();assert '跳过 1' in window.status.text();equal(skin_data(tk,ts,[4])[-1],before)\n                                                                                                                                                                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "resolved_tools": 132,
+  "forms": 132,
+  "new_actions": 8,
+  "batch_actions": 16,
+  "mapping_rows": 145,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 19,
+  "gui_groups": 9,
+  "weight_edit_regression_groups": 18,
+  "batch_scene_groups": 37,
+  "batch_gui_groups": 17,
+  "gui_attempt_process_ids": [
+    11064,
+    45964,
+    36324
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "legacy_pickle_compatibility_complete": false,
+  "next_step": "Continue skinMagic native paint-context smoothing and bind-space partial mirror, then reSkin, color proxy and LoD workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code"
+}

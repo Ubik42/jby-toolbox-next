@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "all132-native-forms-parameters-help-and-source-registration",
+    "native-save-path-button-dialog-route-json-export-full-precision-and-overwrite-error"
+  ],
+  "source_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-files.py\", line 46, in run\n    click();assert window.result.topLevelItemCount()==3 and '记录 0' in window.result.topLevelItem(0).text(0);assert window.result.topLevelItem(0).child(0).text(1)==format(.123456789123,'.17g')\n                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

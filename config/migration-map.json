@@ -3072,11 +3072,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3111,11 +3109,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3150,11 +3146,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3189,11 +3183,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3228,11 +3220,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3267,11 +3257,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3306,11 +3294,9 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -3345,11 +3331,305 @@
     "source_remaining_workflows": [
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
-      "vertex weight file export/import",
+      "legacy PyMEL pickle VertexWeight file compatibility",
       "partial world-plane skin mirror",
-      "closest source vertex weight transfer",
       "owned vertex-color weight proxy",
-      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.export",
+    "entrypoint": "ubik_maya_tools.features.weight_files:export_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.import",
+    "entrypoint": "ubik_maya_tools.features.weight_files:import_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.file_info",
+    "entrypoint": "ubik_maya_tools.features.weight_files:inspect_weight_file",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.hold_sources",
+    "entrypoint": "ubik_maya_tools.features.weight_selection:hold_weight_sources",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.nearest",
+    "entrypoint": "ubik_maya_tools.features.weight_selection:copy_nearest_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.clear_sources",
+    "entrypoint": "ubik_maya_tools.features.weight_selection:clear_weight_sources",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.select_vertices",
+    "entrypoint": "ubik_maya_tools.features.weight_selection:select_weight_vertices",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.select_influences",
+    "entrypoint": "ubik_maya_tools.features.weight_selection:select_skin_influences",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-files.json",
+    "ui_validation_report": "reports/validation/ui015-files.json",
+    "logic_record": "docs/batches/015-skinmagic-files-and-selection.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independently implemented scene/data algorithms; new JSON format keeps full precision; legacy pickle compatibility remains pending"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "partial world-plane skin mirror",
+      "owned vertex-color weight proxy",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",

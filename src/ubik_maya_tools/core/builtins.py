@@ -193,4 +193,15 @@ def builtin_registry():
         ('weight.check_count','检查顶点影响骨骼数','check_influence_count'),
     ):
         registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.skin_editing:'+function,('47347b6fa191',),status='ready'))
+    for tool_id,label,module,function in (
+        ('weight.export','保存完整顶点权重文件','weight_files','export_weights'),
+        ('weight.import','按顶点编号导入权重文件','weight_files','import_weights'),
+        ('weight.file_info','查看权重文件中的模型和数值','weight_files','inspect_weight_file'),
+        ('weight.hold_sources','记录最近复制的来源顶点','weight_selection','hold_weight_sources'),
+        ('weight.nearest','复制最近来源顶点的权重','weight_selection','copy_nearest_weights'),
+        ('weight.clear_sources','清除最近复制的来源记录','weight_selection','clear_weight_sources'),
+        ('weight.select_vertices','扩展收缩与波纹顶点选择','weight_selection','select_weight_vertices'),
+        ('weight.select_influences','选择蒙皮影响骨骼','weight_selection','select_skin_influences'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
     return registry
