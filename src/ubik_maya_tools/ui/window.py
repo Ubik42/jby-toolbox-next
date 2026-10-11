@@ -280,7 +280,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             widget.setAccessibleName(label)
             self.widgets[name] = (kind,widget)
         if not FORMS[spec.id]:
-            empty = QtWidgets.QLabel('此工具无需额外参数。请选择根控制器，再点击执行。')
+            empty = QtWidgets.QLabel('此工具无需额外参数。用户可以按上方说明选择场景对象，再点击执行。')
             empty.setWordWrap(True)
             form.addRow(empty)
         if spec.id=='rig.ikfk_match':
@@ -438,7 +438,9 @@ class ToolWindow(QtWidgets.QMainWindow):
                 self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             for node,reason in result.skipped.items():
                 self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
+            self.display_weight_rows(getattr(result,'weights',{}))
             self.status.setText(f'执行完成 · {len(result.changed)} 项已处理，{len(result.skipped)} 项已跳过。')
+            if getattr(result,'message',''):self.status.setText(result.message)
             try:
                 self._save_log(result)
             except OSError as exc:
@@ -447,6 +449,16 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.refresh_selection()
         except Exception as exc:
             self.show_error(str(exc))
+
+    def display_weight_rows(self,weights):
+        for vertex,data in weights.items():
+            item=QtWidgets.QTreeWidgetItem([vertex.rsplit('|',1)[-1],f"总和 {data['total']:.12g} · {data['count']} 个非零影响骨骼"])
+            item.setToolTip(0,vertex)
+            for joint,value in data['influences'].items():
+                child=QtWidgets.QTreeWidgetItem([joint.rsplit('|',1)[-1],format(value,'.17g')+(' · 已锁定' if joint in data['locked'] else '')])
+                child.setToolTip(0,joint);item.addChild(child)
+            self.result.addTopLevelItem(item)
+            if len(weights)<=12:item.setExpanded(True)
 
     def show_error(self,message):
         self.stop_weights()
@@ -485,6 +497,11 @@ class ToolWindow(QtWidgets.QMainWindow):
                 self.status.setText('当前没有可撤销的操作。')
                 return
             cmds.undo()
+            if self.current_tool_id and self.current_tool_id.startswith('weight.'):
+                from ..features.skin_editing import inspect_weights
+                self.result.clear()
+                try:self.display_weight_rows(inspect_weights().weights)
+                except (ValueError,RuntimeError):pass
             self.status.setText('Maya 已撤销上一个操作。')
             self.refresh_selection()
             self.invalidate_preview()

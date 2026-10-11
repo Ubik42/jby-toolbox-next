@@ -6,8 +6,8 @@ def maya_useNewAPI(): pass
 class SetSkinWeights(om.MPxCommand):
     def doIt(self,args):
         from ubik_maya_tools.host.skin_weights import take_request,skin_data
-        skin,shape,values=take_request(args.asString(0))
-        self.fn,self.path,self.component,influences,old=skin_data(skin,shape)
+        skin,shape,values,self.vertices=take_request(args.asString(0))
+        self.fn,self.path,self.component,influences,old=skin_data(skin,shape,self.vertices)
         if len(old)!=len(values): raise ValueError('权重数组与当前模型不匹配。')
         self.indices=om.MIntArray(range(len(influences))); self.old=om.MDoubleArray(old); self.new=om.MDoubleArray(values)
         try: self.redoIt()
@@ -20,6 +20,12 @@ class SetSkinWeights(om.MPxCommand):
         painted=cmds.ls(cmds.listConnections(self.fn.name()+'.paintTrans',source=True,destination=False) or [],long=True) or []
         if len(painted)==1 and painted[0] in joints:
             index=joints.index(painted[0]); weights=[values[i] for i in range(index,len(values),len(joints))]
+            if self.vertices is not None:
+                from ubik_maya_tools.host.skin_weights import skin_data
+                full=skin_data(self.fn.name(),self.path.fullPathName())[-1]
+                column=[full[i] for i in range(index,len(full),len(joints))]
+                for vertex,value in zip(self.vertices,weights): column[vertex]=value
+                weights=column
             data=om.MFnDoubleArrayData().create(weights)
             self.fn.findPlug('paintWeights',False).setMObject(data)
         self.fn.setWeights(self.path,self.component,self.indices,values,False)

@@ -534,3 +534,24 @@ HELP.update({
     'mz.unlock': '工具解锁并显示所选变换对象或关节的九个平移、旋转和缩放通道。工具保留可见性通道的设置。输入连接会阻止执行。',
 })
 SOURCES.update({key: 'Mingquan Zhou · mz_ctrlCreator 1.0.0（2012）；参考 kk_controllers 1.7；原文件没有明确的开源许可；场景操作独立实现，原始数字数据仅从本机读取' for key in FORMS if key.startswith('mz.')})
+FORMS.update({
+    'weight.inspect':[],
+    'weight.set':[('joint','影响骨骼','source','','用户载入骨骼后，再选择目标顶点。'),('mode','写入方式','choice','set',[('设置指定值','set'),('增加权重','add'),('减少权重','subtract')]),('value','指定值或增减量','float',.35,0.,1.)],
+    'weight.normalize':[],
+    'weight.prune':[('threshold','小权重裁剪阈值','float',.04,0.,1.)],
+    'weight.swap':[('first','第一个影响骨骼','source','',''),('second','第二个影响骨骼','source','',''),('normalized','交换后归一化','bool',True)],
+    'weight.copy_vertex':[],
+    'weight.paste_vertex':[('normalized','粘贴后归一化','bool',False)],
+    'weight.check_count':[('maximum','最大影响骨骼数','int',4,1,10000)],
+})
+HELP.update({
+    'weight.inspect':'用户选择蒙皮模型或顶点。结果表显示每个顶点的全部影响骨骼、完整数值、权重总和、非零影响数和锁定状态。',
+    'weight.set':'用户载入一个影响骨骼，再选择目标顶点。工具设置、增加或减少该骨骼的权重。增减结果限制在 0 到 1 之间。工具保留其他骨骼的权重，写入后保留原权重总和变化。用户可以另行执行归一化。',
+    'weight.normalize':'工具把所选顶点的权重总和调整为 1。工具保留锁定骨骼的原值，并按比例分配未锁定骨骼的剩余权重。可编辑权重全部为零时，工具提示用户先设置权重。',
+    'weight.prune':'工具清除低于阈值的未锁定骨骼权重，再归一化剩余权重。锁定骨骼保持原值。阈值等于当前权重时，该权重会保留。',
+    'weight.swap':'工具交换两个影响骨骼在所选顶点上的权重。用户可以选择交换后归一化。目标骨骼的权重锁定会阻止交换。',
+    'weight.copy_vertex':'用户只选择一个蒙皮顶点。工具把全部权重和骨骼身份保存到当前场景中的专属剪贴板。用户保存场景后可以保留剪贴板，撤销操作可以恢复复制前的数据。',
+    'weight.paste_vertex':'用户选择一个或多个目标顶点。工具按骨骼身份粘贴当前场景剪贴板中的完整权重。目标缺少非零影响骨骼，或粘贴会改变锁定权重时，工具停止操作。用户可以选择粘贴后归一化。',
+    'weight.check_count':'工具检查所选模型或顶点的非零影响骨骼数，并把超过限制的顶点保存到一个新选择集。结果表显示各顶点的实际影响数。',
+})
+SOURCES.update({key:'Yanbin Bai · skinMagic 30700（2017）；原文件没有明确的开源许可；当前权重工作流程独立实现，完整来源仍有待迁移功能' for key in FORMS if key.startswith('weight.')})

@@ -3047,5 +3047,317 @@
     ],
     "source_implementation_complete": true,
     "source_remaining_workflows": []
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.inspect",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:inspect_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.set",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:set_weight",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.normalize",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:normalize_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.prune",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:prune_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.swap",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:swap_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.copy_vertex",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:copy_vertex_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.paste_vertex",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:paste_vertex_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.check_count",
+    "entrypoint": "ubik_maya_tools.features.skin_editing:check_influence_count",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-weights.json",
+    "ui_validation_report": "reports/validation/ui015-weights.json",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ]
   }
 ]

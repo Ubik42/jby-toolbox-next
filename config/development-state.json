@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 57,
-  "source_entry_read": 0,
-  "implemented_actions": 116,
-  "verified_actions": 116,
+  "source_logic_read_full": 58,
+  "source_entry_read": 1,
+  "implemented_actions": 124,
+  "verified_actions": 124,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Fully read skinMagic 4438 lines and trace skinningTool actual implementation, then migrate complete Maya2025 skinning and weight-edit workflows; retain local KK/mz numeric data configuration for installation",
+  "next_step": "Continue skinMagic native brush smoothing, safe weight export/import, partial mirror and closest-vertex workflows; read actual SkinningTools v4 package and fixed v5 upstream, compare reusable Maya2025/PySide6 implementations and licenses before integration",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -279,37 +279,70 @@
     },
     {
       "id": "015-skinning-workflows",
-      "status": "prepared",
-      "actions": 0,
-      "mapped_sources": 0,
-      "fully_read_sources": 0,
+      "status": "in-progress-partially-scene-and-gui-validated",
+      "actions": 8,
+      "mapped_sources": 1,
+      "fully_read_sources": 1,
       "source_ids": [
         "47347b6fa191",
         "23a4beee929d"
       ],
-      "reports": [],
-      "ui_reports": []
+      "reports": [
+        "reports/validation/batch015-weights.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui015-weights.json"
+      ],
+      "source_lines": 4438,
+      "entry_only_sources": 1,
+      "scene_checks": 18,
+      "ui_check_groups": 8,
+      "regression_checks": 12,
+      "regression_reports": [
+        "reports/validation/batch007.json"
+      ],
+      "reading_report": "reports/source-audit/skinmagic-structure.json",
+      "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+      "partially_mapped_sources": 1
     }
   ],
-  "remaining_unmapped_sources": 168,
-  "ui_integrated_actions": 116,
+  "remaining_unmapped_sources": 167,
+  "ui_integrated_actions": 124,
   "current_batch_progress": {
     "id": "015-skinning-workflows",
-    "status": "prepared",
-    "fully_read_sources": 0,
-    "source_lines": 0,
-    "ready_actions_added": 0,
+    "status": "in-progress-partially-scene-and-gui-validated",
+    "fully_read_sources": 1,
+    "source_lines": 4438,
+    "entry_only_sources": 1,
+    "ready_actions_added": 8,
     "source_coverage_added": 0,
     "source_ids": [
       "47347b6fa191",
       "23a4beee929d"
     ],
     "validated_source_ids": [],
-    "read_unimplemented_source_ids": [],
-    "partially_implemented_source_ids": [],
+    "partially_implemented_source_ids": [
+      "47347b6fa191"
+    ],
     "remaining": [
-      "Fully read skinMagic 4438 lines and trace skinningTool actual implementation, then migrate complete Maya2025 skinning and weight-edit workflows; retain local KK/mz numeric data configuration for installation"
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "Continue skinMagic native brush smoothing, safe weight export/import, partial mirror and closest-vertex workflows; read actual SkinningTools v4 package and fixed v5 upstream, compare reusable Maya2025/PySide6 implementations and licenses before integration"
     ]
   },
-  "partially_covered_sources": 0
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168
 }

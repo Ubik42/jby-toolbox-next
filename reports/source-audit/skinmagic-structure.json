@@ -1,0 +1,1128 @@
+{
+  "source_id": "47347b6fa191",
+  "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+  "sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+  "lines": 4438,
+  "fully_read": true,
+  "read_ranges": [
+    [
+      1,
+      4438
+    ]
+  ],
+  "functions": [
+    {
+      "name": "showSpam",
+      "line": 252
+    },
+    {
+      "name": "removeUnknowNodeButtonCmd",
+      "line": 256
+    },
+    {
+      "name": "meshCleanUpButtonCmd",
+      "line": 259
+    },
+    {
+      "name": "bindSkinPlusButtonCmd",
+      "line": 262
+    },
+    {
+      "name": "scaleJointButtonCmd",
+      "line": 265
+    },
+    {
+      "name": "cleanAttrButtonCmd",
+      "line": 268
+    },
+    {
+      "name": "shrinkSelectionCmd",
+      "line": 271
+    },
+    {
+      "name": "growSelectionCmd",
+      "line": 274
+    },
+    {
+      "name": "elementSelectionCmd",
+      "line": 277
+    },
+    {
+      "name": "waveSelectionCmd",
+      "line": 280
+    },
+    {
+      "name": "ringSelectionCmd",
+      "line": 283
+    },
+    {
+      "name": "loopSelectionCmd",
+      "line": 286
+    },
+    {
+      "name": "setWeight0Cmd",
+      "line": 289
+    },
+    {
+      "name": "setWeight01Cmd",
+      "line": 292
+    },
+    {
+      "name": "setWeight025Cmd",
+      "line": 295
+    },
+    {
+      "name": "setWeight05Cmd",
+      "line": 298
+    },
+    {
+      "name": "setWeight075Cmd",
+      "line": 301
+    },
+    {
+      "name": "setWeight09Cmd",
+      "line": 304
+    },
+    {
+      "name": "setWeight1Cmd",
+      "line": 307
+    },
+    {
+      "name": "setWeightFromValueCmd",
+      "line": 310
+    },
+    {
+      "name": "plusWeightCmd",
+      "line": 313
+    },
+    {
+      "name": "minusWeightCmd",
+      "line": 316
+    },
+    {
+      "name": "copyWeightCmd",
+      "line": 319
+    },
+    {
+      "name": "pasteWeightCmd",
+      "line": 322
+    },
+    {
+      "name": "relaxWeightCmd",
+      "line": 325
+    },
+    {
+      "name": "weightToolOnCmd",
+      "line": 328
+    },
+    {
+      "name": "weightToolOffCmd",
+      "line": 331
+    },
+    {
+      "name": "addBoneCmd",
+      "line": 334
+    },
+    {
+      "name": "removeBoneCmd",
+      "line": 337
+    },
+    {
+      "name": "boneListSelectedCmd",
+      "line": 340
+    },
+    {
+      "name": "vertexSizeCmd",
+      "line": 343
+    },
+    {
+      "name": "pruneWeightCmd",
+      "line": 346
+    },
+    {
+      "name": "mirrorWeightCmd",
+      "line": 349
+    },
+    {
+      "name": "swapWeightCmd",
+      "line": 352
+    },
+    {
+      "name": "swapLoadBoneACmd",
+      "line": 355
+    },
+    {
+      "name": "swapLoadBoneBCmd",
+      "line": 358
+    },
+    {
+      "name": "transferWeightCmd",
+      "line": 361
+    },
+    {
+      "name": "mirrorXSelectedCmd",
+      "line": 364
+    },
+    {
+      "name": "mirrorYSelectedCmd",
+      "line": 367
+    },
+    {
+      "name": "mirrorZSelectedCmd",
+      "line": 370
+    },
+    {
+      "name": "paintVertexOnCmd",
+      "line": 373
+    },
+    {
+      "name": "paintVertexOffCmd",
+      "line": 376
+    },
+    {
+      "name": "setVertexSizeCmd",
+      "line": 379
+    },
+    {
+      "name": "normalizeWeightCmd",
+      "line": 382
+    },
+    {
+      "name": "exportVtxWeightCmd",
+      "line": 385
+    },
+    {
+      "name": "importVtxWeightCmd",
+      "line": 388
+    },
+    {
+      "name": "lodSourceMeshButtonCmd",
+      "line": 391
+    },
+    {
+      "name": "lodTargetMeshButtonCmd",
+      "line": 394
+    },
+    {
+      "name": "lodAddButtonCmd",
+      "line": 397
+    },
+    {
+      "name": "lodRemoveButtonCmd",
+      "line": 400
+    },
+    {
+      "name": "lodRefreshButtonCmd",
+      "line": 403
+    },
+    {
+      "name": "lodClearButtonCmd",
+      "line": 406
+    },
+    {
+      "name": "lodSaveButtonCmd",
+      "line": 409
+    },
+    {
+      "name": "lodLoadButtonCmd",
+      "line": 412
+    },
+    {
+      "name": "lodResetButtonCmd",
+      "line": 415
+    },
+    {
+      "name": "lodMakeButtonCmd",
+      "line": 418
+    },
+    {
+      "name": "lodBoneListSelectedCmd",
+      "line": 421
+    },
+    {
+      "name": "goreGetBaseMeshButtonCmd",
+      "line": 424
+    },
+    {
+      "name": "goreAddButtonCmd",
+      "line": 427
+    },
+    {
+      "name": "goreRemoveButtonCmd",
+      "line": 430
+    },
+    {
+      "name": "goreClearButtonCmd",
+      "line": 433
+    },
+    {
+      "name": "goreMakeButtonCmd",
+      "line": 436
+    },
+    {
+      "name": "checkInfluenceCmd",
+      "line": 439
+    },
+    {
+      "name": "linkinCmd",
+      "line": 442
+    },
+    {
+      "name": "renameMakeCmd",
+      "line": 448
+    },
+    {
+      "name": "renameStartChangeCmd",
+      "line": 451
+    },
+    {
+      "name": "renameUpdatePreviewCmd",
+      "line": 471
+    },
+    {
+      "name": "deformerOKCmd",
+      "line": 475
+    },
+    {
+      "name": "deformerWebCmd",
+      "line": 478
+    },
+    {
+      "name": "springPasteCmd",
+      "line": 485
+    },
+    {
+      "name": "springSetCmd",
+      "line": 488
+    },
+    {
+      "name": "springStraightCmd",
+      "line": 491
+    },
+    {
+      "name": "springApplyCmd",
+      "line": 494
+    },
+    {
+      "name": "springCopyCmd",
+      "line": 497
+    },
+    {
+      "name": "springPasteCmd",
+      "line": 500
+    },
+    {
+      "name": "springWebCmd",
+      "line": 503
+    },
+    {
+      "name": "springTwistChangeCmd",
+      "line": 509
+    },
+    {
+      "name": "springChangeCmd",
+      "line": 512
+    },
+    {
+      "name": "springTensionChangeCmd",
+      "line": 515
+    },
+    {
+      "name": "springSubDivChangeCmd",
+      "line": 518
+    },
+    {
+      "name": "springAddWindCmd",
+      "line": 522
+    },
+    {
+      "name": "springAddBodyCmd",
+      "line": 525
+    },
+    {
+      "name": "springRemoveBodyCmd",
+      "line": 528
+    },
+    {
+      "name": "springClearBodyCmd",
+      "line": 531
+    },
+    {
+      "name": "springBindControllerCmd",
+      "line": 534
+    },
+    {
+      "name": "springClearBindCmd",
+      "line": 537
+    },
+    {
+      "name": "goShelfCmd",
+      "line": 540
+    },
+    {
+      "name": "languageCmd",
+      "line": 543
+    },
+    {
+      "name": "languageSelectedCmd",
+      "line": 549
+    },
+    {
+      "name": "reSkinPickBoneCmd",
+      "line": 553
+    },
+    {
+      "name": "reSkinCmd",
+      "line": 556
+    },
+    {
+      "name": "bilibiliCmd",
+      "line": 559
+    },
+    {
+      "name": "youtubeCmd",
+      "line": 567
+    },
+    {
+      "name": "vimeoCmd",
+      "line": 574
+    },
+    {
+      "name": "donatePayPal_buttonCmd",
+      "line": 583
+    },
+    {
+      "name": "dockScriptEditorCmd",
+      "line": 591
+    },
+    {
+      "name": "updatePageCmd",
+      "line": 605
+    },
+    {
+      "name": "applyLanguage",
+      "line": 615
+    },
+    {
+      "name": "detectMayaLanguage",
+      "line": 629
+    },
+    {
+      "name": "meshCleanWeightlessBoneCmd",
+      "line": 644
+    },
+    {
+      "name": "selectWeightedBoneCmd",
+      "line": 647
+    },
+    {
+      "name": "loadSourceVtxCmd",
+      "line": 652
+    },
+    {
+      "name": "copyClosestVtxCmd",
+      "line": 667
+    },
+    {
+      "name": "renameUpdatePreview",
+      "line": 682
+    },
+    {
+      "name": "renameBuildString",
+      "line": 722
+    },
+    {
+      "name": "replaceString",
+      "line": 750
+    },
+    {
+      "name": "addString",
+      "line": 757
+    },
+    {
+      "name": "templateString",
+      "line": 766
+    },
+    {
+      "name": "renameSetOrderLetter",
+      "line": 789
+    },
+    {
+      "name": "renameMake",
+      "line": 798
+    },
+    {
+      "name": "renameResetUI",
+      "line": 830
+    },
+    {
+      "name": "printTextEdit",
+      "line": 862
+    },
+    {
+      "name": "printTextLable",
+      "line": 874
+    },
+    {
+      "name": "runProgressBar",
+      "line": 883
+    },
+    {
+      "name": "setProgressBar",
+      "line": 893
+    },
+    {
+      "name": "resetUI",
+      "line": 1056
+    },
+    {
+      "name": "closeUI",
+      "line": 1071
+    },
+    {
+      "name": "find_between",
+      "line": 1092
+    },
+    {
+      "name": "checkUpdate",
+      "line": 1100
+    },
+    {
+      "name": "changeVertPriority",
+      "line": 1150
+    },
+    {
+      "name": "reSkinPickBone",
+      "line": 1188
+    },
+    {
+      "name": "reSkin",
+      "line": 1194
+    },
+    {
+      "name": "vertexSize",
+      "line": 1264
+    },
+    {
+      "name": "updateWeightUI",
+      "line": 1267
+    },
+    {
+      "name": "getRelativedJoint",
+      "line": 1372
+    },
+    {
+      "name": "updateBoneListUI",
+      "line": 1392
+    },
+    {
+      "name": "updateValueListUI",
+      "line": 1426
+    },
+    {
+      "name": "boneListSelected",
+      "line": 1431
+    },
+    {
+      "name": "updateVertexColor",
+      "line": 1457
+    },
+    {
+      "name": "paintVertexOn",
+      "line": 1476
+    },
+    {
+      "name": "paintVertexOff",
+      "line": 1558
+    },
+    {
+      "name": "paintWeightedVertex",
+      "line": 1595
+    },
+    {
+      "name": "shrinkSelection",
+      "line": 1715
+    },
+    {
+      "name": "growSelection",
+      "line": 1721
+    },
+    {
+      "name": "elementSelection",
+      "line": 1728
+    },
+    {
+      "name": "ringSelection",
+      "line": 1738
+    },
+    {
+      "name": "waveSelection",
+      "line": 1746
+    },
+    {
+      "name": "setWeightFromBotton",
+      "line": 1754
+    },
+    {
+      "name": "checkInfluence",
+      "line": 1757
+    },
+    {
+      "name": "setWeightFromValue",
+      "line": 1781
+    },
+    {
+      "name": "setVertexWeight",
+      "line": 1805
+    },
+    {
+      "name": "plusWeight",
+      "line": 2008
+    },
+    {
+      "name": "minusWeight",
+      "line": 2019
+    },
+    {
+      "name": "copyWeight",
+      "line": 2032
+    },
+    {
+      "name": "getSelectedVertexInfo",
+      "line": 2066
+    },
+    {
+      "name": "pasteWeight",
+      "line": 2111
+    },
+    {
+      "name": "setVertexSize",
+      "line": 2192
+    },
+    {
+      "name": "normalizeWeight",
+      "line": 2197
+    },
+    {
+      "name": "weightToolOff",
+      "line": 2222
+    },
+    {
+      "name": "resetWeightUI",
+      "line": 2237
+    },
+    {
+      "name": "addBone",
+      "line": 2245
+    },
+    {
+      "name": "addBoneGetSelectBone",
+      "line": 2279
+    },
+    {
+      "name": "addBoneUpdateJointList",
+      "line": 2287
+    },
+    {
+      "name": "addBoneUI",
+      "line": 2311
+    },
+    {
+      "name": "removeBone",
+      "line": 2372
+    },
+    {
+      "name": "pruneWeight",
+      "line": 2385
+    },
+    {
+      "name": "mirrorXSelected",
+      "line": 2453
+    },
+    {
+      "name": "mirrorYSelected",
+      "line": 2456
+    },
+    {
+      "name": "mirrorZSelected",
+      "line": 2459
+    },
+    {
+      "name": "mirrorWeight",
+      "line": 2463
+    },
+    {
+      "name": "transferWeight",
+      "line": 2466
+    },
+    {
+      "name": "exchangeSkinWeight",
+      "line": 2563
+    },
+    {
+      "name": "swapWeight",
+      "line": 2607
+    },
+    {
+      "name": "swapLoadBoneA",
+      "line": 2615
+    },
+    {
+      "name": "swapLoadBoneB",
+      "line": 2625
+    },
+    {
+      "name": "exportVtxWeight",
+      "line": 2634
+    },
+    {
+      "name": "prepareExprotVertexData",
+      "line": 2676
+    },
+    {
+      "name": "importVtxWeight",
+      "line": 2720
+    },
+    {
+      "name": "applyVertexData",
+      "line": 2757
+    },
+    {
+      "name": "relaxWeight",
+      "line": 2808
+    },
+    {
+      "name": "relaxWeight_2",
+      "line": 2894
+    },
+    {
+      "name": "lodGetMesh",
+      "line": 2996
+    },
+    {
+      "name": "lodAdd",
+      "line": 3050
+    },
+    {
+      "name": "makeBoneDict",
+      "line": 3076
+    },
+    {
+      "name": "getWeightReceiver",
+      "line": 3132
+    },
+    {
+      "name": "lodUpdateBoneListUI",
+      "line": 3140
+    },
+    {
+      "name": "lodGetSelectBones",
+      "line": 3175
+    },
+    {
+      "name": "lodRemove",
+      "line": 3203
+    },
+    {
+      "name": "lodUpdateReceiver",
+      "line": 3227
+    },
+    {
+      "name": "lodClear",
+      "line": 3269
+    },
+    {
+      "name": "lodSave",
+      "line": 3276
+    },
+    {
+      "name": "toJoint",
+      "line": 3308
+    },
+    {
+      "name": "lodLoad",
+      "line": 3314
+    },
+    {
+      "name": "lodReset",
+      "line": 3351
+    },
+    {
+      "name": "lodVerifyReceiveBoneList",
+      "line": 3373
+    },
+    {
+      "name": "lodMake",
+      "line": 3395
+    },
+    {
+      "name": "updateSkinClusterCache",
+      "line": 3638
+    },
+    {
+      "name": "findChildrenBone",
+      "line": 3644
+    },
+    {
+      "name": "mergeSkinWeight",
+      "line": 3652
+    },
+    {
+      "name": "lodBoneListSelected",
+      "line": 3734
+    },
+    {
+      "name": "goreGetBaseMesh",
+      "line": 3765
+    },
+    {
+      "name": "goreAdd",
+      "line": 3796
+    },
+    {
+      "name": "goreRemove",
+      "line": 3813
+    },
+    {
+      "name": "goreClear",
+      "line": 3845
+    },
+    {
+      "name": "goreMake",
+      "line": 3854
+    },
+    {
+      "name": "forceDeleteHistory",
+      "line": 3903
+    },
+    {
+      "name": "goShelf",
+      "line": 3934
+    },
+    {
+      "name": "scaleJoint",
+      "line": 3942
+    },
+    {
+      "name": "cleanAttr",
+      "line": 3953
+    },
+    {
+      "name": "removeUnknowNode",
+      "line": 3966
+    },
+    {
+      "name": "meshCleanUp",
+      "line": 3979
+    },
+    {
+      "name": "bindSkinPlus",
+      "line": 4028
+    },
+    {
+      "name": "deformerOK",
+      "line": 4198
+    },
+    {
+      "name": "meshCleanWeightlessBone",
+      "line": 4273
+    },
+    {
+      "name": "selectWeightBone",
+      "line": 4276
+    },
+    {
+      "name": "copyVertexWeight",
+      "line": 4293
+    },
+    {
+      "name": "m_getClosestVtx",
+      "line": 4299
+    },
+    {
+      "name": "copyClosestVtx",
+      "line": 4315
+    },
+    {
+      "name": "bakeAnim",
+      "line": 4357
+    },
+    {
+      "name": "limitTextEditValue",
+      "line": 4372
+    },
+    {
+      "name": "copyBonePose",
+      "line": 4387
+    },
+    {
+      "name": "pasteBonePose",
+      "line": 4392
+    },
+    {
+      "name": "selectionChanged",
+      "line": 4406
+    },
+    {
+      "name": "printPerformanceTime",
+      "line": 4411
+    }
+  ],
+  "ui": {
+    "path": "MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\MST_DATA\\scripts\\skinMagic.ui",
+    "sha256": "aa0b8916a5f2792fe7dd7d738174ee320cc4195a11897a32c7f9a35a5c3ba7bd",
+    "lines": 4728,
+    "xml_parsed_complete": true,
+    "callbacks": [
+      {
+        "widget": "donatePayPal_button",
+        "callback": "donatePayPal_buttonCmd"
+      },
+      {
+        "widget": "w1_button",
+        "callback": "setWeight1Cmd"
+      },
+      {
+        "widget": "copyWeight_button",
+        "callback": "copyWeightCmd"
+      },
+      {
+        "widget": "plusWeight_button",
+        "callback": "plusWeightCmd"
+      },
+      {
+        "widget": "setWeight_button",
+        "callback": "setWeightFromValueCmd"
+      },
+      {
+        "widget": "w025_button",
+        "callback": "setWeight025Cmd"
+      },
+      {
+        "widget": "shrink_button",
+        "callback": "shrinkSelectionCmd"
+      },
+      {
+        "widget": "grow_button",
+        "callback": "growSelectionCmd"
+      },
+      {
+        "widget": "pasteWeight_button",
+        "callback": "pasteWeightCmd"
+      },
+      {
+        "widget": "w01_button",
+        "callback": "setWeight01Cmd"
+      },
+      {
+        "widget": "w05_button",
+        "callback": "setWeight05Cmd"
+      },
+      {
+        "widget": "ring_button",
+        "callback": "ringSelectionCmd"
+      },
+      {
+        "widget": "minusWeight_button",
+        "callback": "minusWeightCmd"
+      },
+      {
+        "widget": "w09_button",
+        "callback": "setWeight09Cmd"
+      },
+      {
+        "widget": "w075_button",
+        "callback": "setWeight075Cmd"
+      },
+      {
+        "widget": "w0_button",
+        "callback": "setWeight0Cmd"
+      },
+      {
+        "widget": "removeBone_button",
+        "callback": "removeBoneCmd"
+      },
+      {
+        "widget": "addBone_button",
+        "callback": "addBoneCmd"
+      },
+      {
+        "widget": "element_button",
+        "callback": "elementSelectionCmd"
+      },
+      {
+        "widget": "wave_button",
+        "callback": "waveSelectionCmd"
+      },
+      {
+        "widget": "relax_button",
+        "callback": "relaxWeightCmd"
+      },
+      {
+        "widget": "reSkinLoadBone_button",
+        "callback": "reSkinPickBoneCmd"
+      },
+      {
+        "widget": "reSkinApply_button",
+        "callback": "reSkinCmd"
+      },
+      {
+        "widget": "export_button",
+        "callback": "exportVtxWeightCmd"
+      },
+      {
+        "widget": "import_button",
+        "callback": "importVtxWeightCmd"
+      },
+      {
+        "widget": "Normalize_button",
+        "callback": "normalizeWeightCmd"
+      },
+      {
+        "widget": "mirrorWeight_button",
+        "callback": "mirrorWeightCmd"
+      },
+      {
+        "widget": "swap_button",
+        "callback": "swapWeightCmd"
+      },
+      {
+        "widget": "swapLoadBoneA_pushButton",
+        "callback": "swapLoadBoneACmd"
+      },
+      {
+        "widget": "swapLoadBoneB_pushButton",
+        "callback": "swapLoadBoneBCmd"
+      },
+      {
+        "widget": "pruneWeight_button",
+        "callback": "pruneWeightCmd"
+      },
+      {
+        "widget": "source_Vtx_button",
+        "callback": "loadSourceVtxCmd"
+      },
+      {
+        "widget": "warp_button",
+        "callback": "copyClosestVtxCmd"
+      },
+      {
+        "widget": "checkInflunce_button",
+        "callback": "checkInfluenceCmd"
+      },
+      {
+        "widget": "weightBone_button",
+        "callback": "selectWeightedBoneCmd"
+      },
+      {
+        "widget": "vertexSize_button",
+        "callback": "vertexSizeCmd"
+      },
+      {
+        "widget": "transferWeight_button",
+        "callback": "transferWeightCmd"
+      },
+      {
+        "widget": "renameMake_Button",
+        "callback": "renameMakeCmd"
+      },
+      {
+        "widget": "lodSource_pushButton",
+        "callback": "lodSourceMeshButtonCmd"
+      },
+      {
+        "widget": "lodTarget_pushButton",
+        "callback": "lodTargetMeshButtonCmd"
+      },
+      {
+        "widget": "lodAdd_pushButton",
+        "callback": "lodAddButtonCmd"
+      },
+      {
+        "widget": "lodRemove_pushButton",
+        "callback": "lodRemoveButtonCmd"
+      },
+      {
+        "widget": "lodSave_pushButton",
+        "callback": "lodSaveButtonCmd"
+      },
+      {
+        "widget": "lodLoad_pushButton",
+        "callback": "lodLoadButtonCmd"
+      },
+      {
+        "widget": "lodClear_pushButton",
+        "callback": "lodClearButtonCmd"
+      },
+      {
+        "widget": "lodRefresh_pushButton",
+        "callback": "lodRefreshButtonCmd"
+      },
+      {
+        "widget": "lodMake_Button",
+        "callback": "lodMakeButtonCmd"
+      },
+      {
+        "widget": "misc_runButton",
+        "callback": "removeUnknowNodeButtonCmd"
+      },
+      {
+        "widget": "misc_runButton_3",
+        "callback": "meshCleanUpButtonCmd"
+      },
+      {
+        "widget": "misc_runButton_4",
+        "callback": "bindSkinPlusButtonCmd"
+      },
+      {
+        "widget": "deformerWeb_button",
+        "callback": "deformerWebCmd"
+      },
+      {
+        "widget": "deformerOK_button",
+        "callback": "deformerOKCmd"
+      },
+      {
+        "widget": "pushButton_5",
+        "callback": "goShelfCmd"
+      },
+      {
+        "widget": "misc_runButton_6",
+        "callback": "cleanAttrButtonCmd"
+      },
+      {
+        "widget": "scaleButton",
+        "callback": "scaleJointButtonCmd"
+      },
+      {
+        "widget": "misc_runButton_5",
+        "callback": "meshCleanWeightlessBoneCmd"
+      },
+      {
+        "widget": "link_pushButton",
+        "callback": "linkinCmd"
+      },
+      {
+        "widget": "miscUpdate_pushButton",
+        "callback": "updatePageCmd"
+      },
+      {
+        "widget": "vimeo_pushButton",
+        "callback": "youtubeCmd"
+      },
+      {
+        "widget": "bilibili_pushButton",
+        "callback": "bilibiliCmd"
+      },
+      {
+        "widget": "language_button",
+        "callback": "languageCmd"
+      }
+    ],
+    "unresolved_callback_names": []
+  },
+  "legacy_code_executed": false,
+  "source_author": "Yanbin Bai",
+  "version": "30700",
+  "header_license": "no-explicit-open-source-license"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "resolved",
+  "production_preferences_modified": false,
+  "isolated_test_profile": "local/maya2025-gui-validation",
+  "trusted_location": "src/ubik_maya_tools/host",
+  "cold_profile_change_only": true,
+  "failed_attempts": [
+    {
+      "pid": 20516,
+      "reason": "owned undo plugin trust prompt blocked fixture creation; WM_CLOSE did not finish process; own temporary Maya stopped"
+    },
+    {
+      "pid": 20688,
+      "reason": "owned undo plugin denied; exception recorded; graceful test finish"
+    },
+    {
+      "pid": 34484,
+      "reason": "runtime trust preference change confirmation; dialog close did not finish; own temporary Maya stopped"
+    },
+    {
+      "pid": 41080,
+      "reason": "cold profile edit failed due locale encoding; preflight rejected missing trusted path; graceful test finish"
+    }
+  ],
+  "passed_attempt_pid": 46308,
+  "all_attempts_exited": true
+}

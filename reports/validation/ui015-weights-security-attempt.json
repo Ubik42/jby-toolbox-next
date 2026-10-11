@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "all124-native-forms-parameters-help-and-source-registration"
+  ],
+  "source_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-weights.py\", line 33, in run\n    m=cmds.polyPlane(name='mesh',sx=2,sy=2,ch=False)[0];s=cmds.listRelatives(m,shapes=True,fullPath=True)[0];k=cmds.skinCluster(j,m,toSelectedBones=True,normalizeWeights=0)[0];j=skin_data(k,s)[3];write_weights(k,s,[.1,.2,.3,.4]*9)\n                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\host\\skin_weights.py\", line 33, in write_weights\n    try: cmds.ubikSetSkinWeights(key)\n         ^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: module 'maya.cmds' has no attribute 'ubikSetSkinWeights'\n"
+}

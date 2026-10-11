@@ -128,8 +128,8 @@ b305c24b58c2,KK牌控制器创建工具,MST5_2022_07_29_11_03_06/resource/tools/
 f2b3a349bc73,blendDivider_ver_1.0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py,Maya2025已验证,target.division_guides;target.divide,docs/batches/013-blend-divider.md
 64e2a8805552,mz控制器工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py,Maya2025已验证,mz.create;mz.groups;mz.mirror;mz.color;mz.combine;mz.center_pivot;mz.freeze;mz.unlock,docs/batches/014-mz-controller-workflows.md
 48e879ff1fdb,ngSkinTools,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/ngSkinTools.py,仅入口已读,,
-47347b6fa191,skinMagic,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py,待读取实际逻辑,,
-23a4beee929d,skinningTool,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinningTool.py,待读取实际逻辑,,
+47347b6fa191,skinMagic,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py,Maya2025部分已验证,weight.inspect;weight.set;weight.normalize;weight.prune;weight.swap;weight.copy_vertex;weight.paste_vertex;weight.check_count,docs/batches/015-skinmagic-weight-editing.md
+23a4beee929d,skinningTool,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinningTool.py,入口与实际依赖已追踪,,docs/batches/015-skinmagic-weight-editing.md
 4cedb4101547,skirtRigTool,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skirtRigTool.py,待读取实际逻辑,,
 ca29f265f828,一键拉伸绑定工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/一键拉伸绑定工具.py,仅入口已读,,
 b0cf50ccb9e2,创建Rivet,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/创建Rivet.mel,Maya2025已验证,attachment.rivet,docs/batches/004-attachments-and-drawn-joints.md

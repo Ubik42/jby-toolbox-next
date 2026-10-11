@@ -182,4 +182,15 @@ def builtin_registry():
         ('mz.unlock', '解锁 mz 平移旋转缩放通道', 'unlock_mz_channels'),
     ):
         registry.register(ToolSpec(tool_id, label, '控制器', 'ubik_maya_tools.features.mz_controllers:' + function, ('64e2a8805552',), status='ready'))
+    for tool_id,label,function in (
+        ('weight.inspect','查看逐顶点完整权重','inspect_weights'),
+        ('weight.set','设置或增减单骨骼权重','set_weight'),
+        ('weight.normalize','归一化所选顶点权重','normalize_weights'),
+        ('weight.prune','裁剪所选顶点小权重','prune_weights'),
+        ('weight.swap','交换两个骨骼的顶点权重','swap_weights'),
+        ('weight.copy_vertex','复制一个顶点的权重','copy_vertex_weights'),
+        ('weight.paste_vertex','粘贴场景剪贴板权重','paste_vertex_weights'),
+        ('weight.check_count','检查顶点影响骨骼数','check_influence_count'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.skin_editing:'+function,('47347b6fa191',),status='ready'))
     return registry

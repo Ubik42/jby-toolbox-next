@@ -78,6 +78,35 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "23a4beee929d",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinningTool.py",
+    "sha256": "354d8f80743b414f00137224723288592acb5b7d8b3d25b677e3f3e4ec8dbf6b",
+    "logic_read_full": false,
+    "logic_read_entry": true,
+    "source_lines": 2,
+    "read_ranges": [
+      [
+        1,
+        2
+      ]
+    ],
+    "implementation_status": "actual-package-traced-reading-pending",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "actual_implementation": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool",
+    "package_version": "20200528.4.0.10",
+    "actual_implementation_read_full": false,
+    "source_license_notes": [
+      "Original package headers GPLv3 or later; author upstream v5 has component-specific license records still to inspect"
+    ],
+    "upstream": {
+      "url": "https://github.com/peerke88/SkinningTools",
+      "local_reference": "D:/3D/_tools/_reference/_maya/SkinningTools-upstream",
+      "commit": "2d712f9dd844112d7457324b85e6c351e60f66b1",
+      "static_pyside6_confirmed": true,
+      "runtime_validated": false
+    }
+  },
+  {
     "source_id": "28ce93d905a6",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel",
     "sha256": "1ad8ab113905f6e252e961975d60a89a69453fde115040f8f45a57359723f08c",
@@ -154,6 +183,299 @@
     "logic_read_full": true,
     "source_lines": 246,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "47347b6fa191",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "logic_read_full": true,
+    "source_lines": 4438,
+    "read_ranges": [
+      [
+        1,
+        4438
+      ]
+    ],
+    "reading_method": "complete-static-scene-and-UI-logic-reading; XML callback graph parsed without code execution",
+    "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+    "structure_audit": "reports/source-audit/skinmagic-structure.json",
+    "implementation_status": "partially-mapped",
+    "source_author": "Yanbin Bai",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
+    ],
+    "remaining_workflows": [
+      "native-paint-context-relaxWeight_2 smoothing",
+      "reSkin rebind preserving vertex weights",
+      "vertex weight file export/import",
+      "partial world-plane skin mirror",
+      "closest source vertex weight transfer",
+      "owned vertex-color weight proxy",
+      "topology shrink/grow/ring/element/wave selection",
+      "LoD influence remap and merge",
+      "gore seam meshes",
+      "bindSkinPlus presets",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies"
+    ],
+    "resources": [
+      {
+        "path": "MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\MST_DATA\\scripts\\skinMagic.ui",
+        "sha256": "aa0b8916a5f2792fe7dd7d738174ee320cc4195a11897a32c7f9a35a5c3ba7bd",
+        "lines": 4728,
+        "xml_parsed_complete": true,
+        "callbacks": [
+          {
+            "widget": "donatePayPal_button",
+            "callback": "donatePayPal_buttonCmd"
+          },
+          {
+            "widget": "w1_button",
+            "callback": "setWeight1Cmd"
+          },
+          {
+            "widget": "copyWeight_button",
+            "callback": "copyWeightCmd"
+          },
+          {
+            "widget": "plusWeight_button",
+            "callback": "plusWeightCmd"
+          },
+          {
+            "widget": "setWeight_button",
+            "callback": "setWeightFromValueCmd"
+          },
+          {
+            "widget": "w025_button",
+            "callback": "setWeight025Cmd"
+          },
+          {
+            "widget": "shrink_button",
+            "callback": "shrinkSelectionCmd"
+          },
+          {
+            "widget": "grow_button",
+            "callback": "growSelectionCmd"
+          },
+          {
+            "widget": "pasteWeight_button",
+            "callback": "pasteWeightCmd"
+          },
+          {
+            "widget": "w01_button",
+            "callback": "setWeight01Cmd"
+          },
+          {
+            "widget": "w05_button",
+            "callback": "setWeight05Cmd"
+          },
+          {
+            "widget": "ring_button",
+            "callback": "ringSelectionCmd"
+          },
+          {
+            "widget": "minusWeight_button",
+            "callback": "minusWeightCmd"
+          },
+          {
+            "widget": "w09_button",
+            "callback": "setWeight09Cmd"
+          },
+          {
+            "widget": "w075_button",
+            "callback": "setWeight075Cmd"
+          },
+          {
+            "widget": "w0_button",
+            "callback": "setWeight0Cmd"
+          },
+          {
+            "widget": "removeBone_button",
+            "callback": "removeBoneCmd"
+          },
+          {
+            "widget": "addBone_button",
+            "callback": "addBoneCmd"
+          },
+          {
+            "widget": "element_button",
+            "callback": "elementSelectionCmd"
+          },
+          {
+            "widget": "wave_button",
+            "callback": "waveSelectionCmd"
+          },
+          {
+            "widget": "relax_button",
+            "callback": "relaxWeightCmd"
+          },
+          {
+            "widget": "reSkinLoadBone_button",
+            "callback": "reSkinPickBoneCmd"
+          },
+          {
+            "widget": "reSkinApply_button",
+            "callback": "reSkinCmd"
+          },
+          {
+            "widget": "export_button",
+            "callback": "exportVtxWeightCmd"
+          },
+          {
+            "widget": "import_button",
+            "callback": "importVtxWeightCmd"
+          },
+          {
+            "widget": "Normalize_button",
+            "callback": "normalizeWeightCmd"
+          },
+          {
+            "widget": "mirrorWeight_button",
+            "callback": "mirrorWeightCmd"
+          },
+          {
+            "widget": "swap_button",
+            "callback": "swapWeightCmd"
+          },
+          {
+            "widget": "swapLoadBoneA_pushButton",
+            "callback": "swapLoadBoneACmd"
+          },
+          {
+            "widget": "swapLoadBoneB_pushButton",
+            "callback": "swapLoadBoneBCmd"
+          },
+          {
+            "widget": "pruneWeight_button",
+            "callback": "pruneWeightCmd"
+          },
+          {
+            "widget": "source_Vtx_button",
+            "callback": "loadSourceVtxCmd"
+          },
+          {
+            "widget": "warp_button",
+            "callback": "copyClosestVtxCmd"
+          },
+          {
+            "widget": "checkInflunce_button",
+            "callback": "checkInfluenceCmd"
+          },
+          {
+            "widget": "weightBone_button",
+            "callback": "selectWeightedBoneCmd"
+          },
+          {
+            "widget": "vertexSize_button",
+            "callback": "vertexSizeCmd"
+          },
+          {
+            "widget": "transferWeight_button",
+            "callback": "transferWeightCmd"
+          },
+          {
+            "widget": "renameMake_Button",
+            "callback": "renameMakeCmd"
+          },
+          {
+            "widget": "lodSource_pushButton",
+            "callback": "lodSourceMeshButtonCmd"
+          },
+          {
+            "widget": "lodTarget_pushButton",
+            "callback": "lodTargetMeshButtonCmd"
+          },
+          {
+            "widget": "lodAdd_pushButton",
+            "callback": "lodAddButtonCmd"
+          },
+          {
+            "widget": "lodRemove_pushButton",
+            "callback": "lodRemoveButtonCmd"
+          },
+          {
+            "widget": "lodSave_pushButton",
+            "callback": "lodSaveButtonCmd"
+          },
+          {
+            "widget": "lodLoad_pushButton",
+            "callback": "lodLoadButtonCmd"
+          },
+          {
+            "widget": "lodClear_pushButton",
+            "callback": "lodClearButtonCmd"
+          },
+          {
+            "widget": "lodRefresh_pushButton",
+            "callback": "lodRefreshButtonCmd"
+          },
+          {
+            "widget": "lodMake_Button",
+            "callback": "lodMakeButtonCmd"
+          },
+          {
+            "widget": "misc_runButton",
+            "callback": "removeUnknowNodeButtonCmd"
+          },
+          {
+            "widget": "misc_runButton_3",
+            "callback": "meshCleanUpButtonCmd"
+          },
+          {
+            "widget": "misc_runButton_4",
+            "callback": "bindSkinPlusButtonCmd"
+          },
+          {
+            "widget": "deformerWeb_button",
+            "callback": "deformerWebCmd"
+          },
+          {
+            "widget": "deformerOK_button",
+            "callback": "deformerOKCmd"
+          },
+          {
+            "widget": "pushButton_5",
+            "callback": "goShelfCmd"
+          },
+          {
+            "widget": "misc_runButton_6",
+            "callback": "cleanAttrButtonCmd"
+          },
+          {
+            "widget": "scaleButton",
+            "callback": "scaleJointButtonCmd"
+          },
+          {
+            "widget": "misc_runButton_5",
+            "callback": "meshCleanWeightlessBoneCmd"
+          },
+          {
+            "widget": "link_pushButton",
+            "callback": "linkinCmd"
+          },
+          {
+            "widget": "miscUpdate_pushButton",
+            "callback": "updatePageCmd"
+          },
+          {
+            "widget": "vimeo_pushButton",
+            "callback": "youtubeCmd"
+          },
+          {
+            "widget": "bilibili_pushButton",
+            "callback": "bilibiliCmd"
+          },
+          {
+            "widget": "language_button",
+            "callback": "languageCmd"
+          }
+        ],
+        "unresolved_callback_names": []
+      }
+    ]
   },
   {
     "source_id": "489ec9201e93",

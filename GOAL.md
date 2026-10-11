@@ -1,5 +1,7 @@
 # Maya 2025 统一工具长期开发目标
 
+SkinningTools v5 已有作者重构和 Maya 2025 支持记录。本机固定参考位于 D:/3D/_tools/_reference/_maya/SkinningTools-upstream，提交为 2d712f9dd844112d7457324b85e6c351e60f66b1。请继续读取包内旧工具的真实实现，并核对这个上游的对应模块、组件许可和实际效果。请根据已读取的逻辑选择独立实现或接入作者新版，保留统一中文工作台、撤销和来源覆盖记录。
+
 请持续开发 D:/3D/_tools/_DCC/maya-unified-tools，把劲爆羊工具盒 4.3.18 的绑定与通用工具逻辑迁移为统一 Python 工具。主要支持和验收版本为本机 Maya 2025。工程使用 Maya 自带的 Python 3.11、PySide6 和 shiboken6。未来版本保留扩展空间；Maya 2024 的适配任务已撤销。
 
 请先读取 AGENTS.md、README、config/project.json、docs/MIGRATION_PLAN.md、docs/COMMUNITY_RESEARCH.md 和最新的 config/development-state.json。请复用已展开的原包、来源指纹与 225 项工具清单。请从保存的批次继续，并保留已有代码和验证证据。
