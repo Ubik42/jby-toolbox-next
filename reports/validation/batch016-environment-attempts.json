@@ -1,0 +1,30 @@
+{
+  "status": "passed-final-attempt",
+  "initial_attempts": [
+    {
+      "status": "failed",
+      "passed": [
+        "native-wind-geometry-parameters-owned-uuid-complete-undo-redo",
+        "wind-target-world-matrix-selection-preserved-and-real-animated-parameters"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-environment.py\", line 24, in <module>\n    new();before=ids();c=create_spring_capsules(length=8,radius=2).changed[0];data=inspect_spring_environment().details[c];close(data['endpoints'][0],[-4,0,0]);close(data['endpoints'][1],[4,0,0]);assert data['radius']==2.;cmds.undo();assert ids()==before;cmds.redo();assert len(inspect_spring_environment().details)==1\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_environment.py\", line 110, in create_spring_capsules\n    cmds.connectAttr(root+'.length',multiply+'.input1');cmds.connectAttr(multiply+'.output',sphere+'.translateX');cmds.connectAttr(root+'.radius',hist+'.radius');_display(sphere)\n                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: 找不到目标属性“|springCapsuleEnd.translateX”。\n\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "native-wind-geometry-parameters-owned-uuid-complete-undo-redo",
+        "wind-target-world-matrix-selection-preserved-and-real-animated-parameters"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-environment.py\", line 24, in <module>\n    new();before=ids();c=create_spring_capsules(length=8,radius=2).changed[0];data=inspect_spring_environment().details[c];close(data['endpoints'][0],[-4,0,0]);close(data['endpoints'][1],[4,0,0]);assert data['radius']==2.;cmds.undo();assert ids()==before;cmds.redo();assert len(inspect_spring_environment().details)==1\n                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_environment.py\", line 138, in inspect_spring_environment\n    data,owned=_record(root);kind=data['kind'];detail=dict(kind=kind,owned_nodes=len(owned),matrix=cmds.xform(root,q=True,worldSpace=True,matrix=True))\n               ^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_environment.py\", line 68, in _record\n    if len(found)!=1 or _id(found[0])!=uid:raise ValueError('弹簧环境对象的内部节点已删除或被替换。')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 弹簧环境对象的内部节点已删除或被替换。\n"
+    }
+  ],
+  "fixes": [
+    "Refresh DAG paths after parenting primitive transforms.",
+    "Resolve UUIDs to explicit full paths before querying UUID flags."
+  ],
+  "final_report": "reports/validation/batch016-environment.json"
+}

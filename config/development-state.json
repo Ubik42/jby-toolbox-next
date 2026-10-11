@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 58,
+  "source_logic_read_full": 59,
   "source_entry_read": 1,
-  "implemented_actions": 176,
-  "verified_actions": 176,
+  "implemented_actions": 181,
+  "verified_actions": 181,
   "covered_sources": 57,
-  "active_batch": "015-skinning-workflows",
-  "next_step": "Complete skinMagic source-wide function audit beyond the 91 XML callbacks; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins",
+  "active_batch": "016-springmagic",
+  "next_step": "Implement springMagic bone-chain solver with sampled reference animation, twist, inertia, stretch, wind and capsule/plane collisions; continue controller binding, loop/pose-match and native Script Editor workflows",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -359,7 +359,8 @@
         "docs/batches/015-skinmagic-optional-cleanup.md",
         "docs/batches/015-skinmagic-shelf-and-render-nodes.md",
         "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
-        "docs/batches/015-skinmagic-live-interaction.md"
+        "docs/batches/015-skinmagic-live-interaction.md",
+        "docs/batches/015-skinmagic-function-audit.md"
       ],
       "rerun_scene_checks": 224,
       "additional_regression_scene_checks": 2,
@@ -404,34 +405,60 @@
         "reports/validation/batch015-lod-paint-regression.json",
         "reports/validation/batch015-inspection-gui.json",
         "reports/validation/ui015-inspection.json"
-      ]
+      ],
+      "function_audit_report": "reports/source-audit/skinmagic-function-coverage.json"
+    },
+    {
+      "id": "016-springmagic",
+      "status": "in-progress-partially-scene-and-gui-validated",
+      "actions": 5,
+      "newly_added_actions": 5,
+      "reused_actions": 0,
+      "mapped_sources": 1,
+      "fully_read_sources": 1,
+      "source_ids": [
+        "429adebfd36c"
+      ],
+      "source_lines": 1632,
+      "scene_checks": 19,
+      "ui_check_groups": 8,
+      "reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui016-environment.json"
+      ],
+      "reading_report": "reports/source-audit/springmagic-reading.json",
+      "logic_record": "docs/batches/016-springmagic-environment.md",
+      "partially_mapped_sources": 1
     }
   ],
-  "remaining_unmapped_sources": 167,
-  "ui_integrated_actions": 176,
+  "remaining_unmapped_sources": 166,
+  "ui_integrated_actions": 181,
   "current_batch_progress": {
-    "id": "015-skinning-workflows",
+    "id": "016-springmagic",
     "status": "in-progress-partially-scene-and-gui-validated",
     "fully_read_sources": 1,
-    "source_lines": 4438,
-    "entry_only_sources": 1,
-    "ready_actions_added": 60,
+    "source_lines": 1632,
+    "ready_actions_added": 5,
     "source_coverage_added": 0,
     "source_ids": [
-      "47347b6fa191",
-      "23a4beee929d"
+      "429adebfd36c"
     ],
     "validated_source_ids": [],
     "partially_implemented_source_ids": [
-      "47347b6fa191"
+      "429adebfd36c"
     ],
     "remaining": [
-      "source-wide final function coverage audit beyond the 91 XML callbacks",
-      "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins",
-      "Complete skinMagic source-wide function audit beyond the 91 XML callbacks; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins"
+      "spring solver with capsule/plane collisions, twist, inertia, tension, stretch, wind and loop/pose match",
+      "controller proxy binding and bake/clear",
+      "bind pose and straight pose",
+      "map shared bake/pose workflows and verify spring UI behavior",
+      "shared native Script Editor interface"
     ],
-    "reused_ready_actions": 2
+    "reused_ready_actions": 0
   },
-  "partially_covered_sources": 1,
+  "partially_covered_sources": 2,
   "remaining_not_fully_covered_sources": 168
 }

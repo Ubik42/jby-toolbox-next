@@ -1,0 +1,651 @@
+{
+  "source_id": "429adebfd36c",
+  "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py",
+  "sha256": "79c0b49b69ff7ff89cb8d24ebccd0946512ea3afc48e0cfedb78d27f12db1a59",
+  "source_lines": 1632,
+  "fully_read": true,
+  "read_ranges": [
+    [
+      1,
+      1632
+    ]
+  ],
+  "legacy_executed": false,
+  "functions": [
+    {
+      "name": "SM_showSpam",
+      "line": 178
+    },
+    {
+      "name": "SM_linkinCmd",
+      "line": 184
+    },
+    {
+      "name": "springPasteCmd",
+      "line": 192
+    },
+    {
+      "name": "springSetCmd",
+      "line": 195
+    },
+    {
+      "name": "springStraightCmd",
+      "line": 198
+    },
+    {
+      "name": "springApplyCmd",
+      "line": 201
+    },
+    {
+      "name": "springCopyCmd",
+      "line": 204
+    },
+    {
+      "name": "springPasteCmd",
+      "line": 207
+    },
+    {
+      "name": "springWebCmd",
+      "line": 210
+    },
+    {
+      "name": "springTwistChangeCmd",
+      "line": 216
+    },
+    {
+      "name": "springExtendChangeCmd",
+      "line": 219
+    },
+    {
+      "name": "springInertiaChangeCmd",
+      "line": 222
+    },
+    {
+      "name": "springChangeCmd",
+      "line": 225
+    },
+    {
+      "name": "springTensionChangeCmd",
+      "line": 228
+    },
+    {
+      "name": "springSubDivChangeCmd",
+      "line": 231
+    },
+    {
+      "name": "springAddWindCmd",
+      "line": 235
+    },
+    {
+      "name": "springAddBodyCmd",
+      "line": 238
+    },
+    {
+      "name": "sm_createColPlaneCmd",
+      "line": 241
+    },
+    {
+      "name": "springRemoveBodyCmd",
+      "line": 244
+    },
+    {
+      "name": "springClearBodyCmd",
+      "line": 247
+    },
+    {
+      "name": "springBindControllerCmd",
+      "line": 250
+    },
+    {
+      "name": "springClearBindCmd",
+      "line": 253
+    },
+    {
+      "name": "SM_goShelfCmd",
+      "line": 256
+    },
+    {
+      "name": "SM_languageCmd",
+      "line": 259
+    },
+    {
+      "name": "SM_languageSelectedCmd",
+      "line": 265
+    },
+    {
+      "name": "SM_bilibiliCmd",
+      "line": 270
+    },
+    {
+      "name": "SM_youtubeCmd",
+      "line": 278
+    },
+    {
+      "name": "SM_vimeoCmd",
+      "line": 285
+    },
+    {
+      "name": "SM_donatePayPal_buttonCmd",
+      "line": 294
+    },
+    {
+      "name": "SM_dockScriptEditorCmd",
+      "line": 302
+    },
+    {
+      "name": "SM_updatePageCmd",
+      "line": 316
+    },
+    {
+      "name": "SM_applyLanguage",
+      "line": 326
+    },
+    {
+      "name": "SM_detectMayaLanguage",
+      "line": 340
+    },
+    {
+      "name": "SM_printTextEdit",
+      "line": 371
+    },
+    {
+      "name": "SM_printTextLable",
+      "line": 383
+    },
+    {
+      "name": "SM_runProgressBar",
+      "line": 392
+    },
+    {
+      "name": "SM_setProgressBar",
+      "line": 402
+    },
+    {
+      "name": "SM_resetUI",
+      "line": 487
+    },
+    {
+      "name": "SM_find_between",
+      "line": 507
+    },
+    {
+      "name": "SM_checkUpdate",
+      "line": 515
+    },
+    {
+      "name": "SM_goShelf",
+      "line": 568
+    },
+    {
+      "name": "sigmoid",
+      "line": 582
+    },
+    {
+      "name": "distance",
+      "line": 585
+    },
+    {
+      "name": "lerp_vec",
+      "line": 588
+    },
+    {
+      "name": "dist_to_plane",
+      "line": 591
+    },
+    {
+      "name": "dist_to_line",
+      "line": 594
+    },
+    {
+      "name": "is_same_side_of_plane",
+      "line": 600
+    },
+    {
+      "name": "proj_pt_to_plane",
+      "line": 607
+    },
+    {
+      "name": "pt_in_sphere",
+      "line": 611
+    },
+    {
+      "name": "pt_in_cylinder",
+      "line": 614
+    },
+    {
+      "name": "segment_sphere_isect",
+      "line": 630
+    },
+    {
+      "name": "segment_cylinder_isect",
+      "line": 656
+    },
+    {
+      "name": "pt_in_capsule",
+      "line": 713
+    },
+    {
+      "name": "segment_capsule_isect",
+      "line": 716
+    },
+    {
+      "name": "offsetPosByDirection",
+      "line": 768
+    },
+    {
+      "name": "get_matrix",
+      "line": 774
+    },
+    {
+      "name": "springAddWindObj",
+      "line": 777
+    },
+    {
+      "name": "springBindController",
+      "line": 797
+    },
+    {
+      "name": "springClearBind",
+      "line": 834
+    },
+    {
+      "name": "getCapsule",
+      "line": 855
+    },
+    {
+      "name": "preCheckCollision",
+      "line": 874
+    },
+    {
+      "name": "checkCollision",
+      "line": 890
+    },
+    {
+      "name": "ckeckPointInTri",
+      "line": 933
+    },
+    {
+      "name": "getVertexPositions",
+      "line": 944
+    },
+    {
+      "name": "checkPlaneCollision",
+      "line": 950
+    },
+    {
+      "name": "sm_repeatMoveToPlane",
+      "line": 978
+    },
+    {
+      "name": "setWireShading",
+      "line": 991
+    },
+    {
+      "name": "addCapsuleSphereConstraint",
+      "line": 997
+    },
+    {
+      "name": "createCapsuleGeometry",
+      "line": 1008
+    },
+    {
+      "name": "springAddBody",
+      "line": 1050
+    },
+    {
+      "name": "sm_createColPlane",
+      "line": 1082
+    },
+    {
+      "name": "springRemoveBody",
+      "line": 1100
+    },
+    {
+      "name": "springBindPose",
+      "line": 1109
+    },
+    {
+      "name": "springStraightBonePose",
+      "line": 1112
+    },
+    {
+      "name": "springMutipleChain",
+      "line": 1118
+    },
+    {
+      "name": "get_trans",
+      "line": 1143
+    },
+    {
+      "name": "get_rot",
+      "line": 1146
+    },
+    {
+      "name": "get_node",
+      "line": 1149
+    },
+    {
+      "name": "aim_by_ratio",
+      "line": 1155
+    },
+    {
+      "name": "springPrepare",
+      "line": 1195
+    },
+    {
+      "name": "SpringMagicMaya",
+      "line": 1285
+    },
+    {
+      "name": "bakeAnim",
+      "line": 1582
+    },
+    {
+      "name": "SM_limitTextEditValue",
+      "line": 1597
+    },
+    {
+      "name": "copyBonePose",
+      "line": 1612
+    },
+    {
+      "name": "pasteBonePose",
+      "line": 1617
+    }
+  ],
+  "resources": [
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/springMagic.ui",
+      "sha256": "7b281a3337236d60d7fac14f74d460bd013147d26d7a2b1462f927566bcde3ea",
+      "lines": 2189,
+      "xml_parsed_complete": true,
+      "callbacks": [
+        {
+          "widget": "donatePayPal_button",
+          "property": "+command",
+          "callback": "SM_donatePayPal_buttonCmd",
+          "defined": true
+        },
+        {
+          "widget": "springSpring_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "springXspring_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springTwistChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "springBindPose_button",
+          "property": "+command",
+          "callback": "springSetCmd",
+          "defined": true
+        },
+        {
+          "widget": "springStraight_button",
+          "property": "+command",
+          "callback": "springStraightCmd",
+          "defined": true
+        },
+        {
+          "widget": "springCopy_button",
+          "property": "+command",
+          "callback": "springCopyCmd",
+          "defined": true
+        },
+        {
+          "widget": "springPaste_button",
+          "property": "+command",
+          "callback": "springPasteCmd",
+          "defined": true
+        },
+        {
+          "widget": "springApply_Button",
+          "property": "+command",
+          "callback": "springApplyCmd",
+          "defined": true
+        },
+        {
+          "widget": "springFloor_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springTwistChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "springAddBody_Button",
+          "property": "+command",
+          "callback": "springAddBodyCmd",
+          "defined": true
+        },
+        {
+          "widget": "springRemoveBody_Button",
+          "property": "+command",
+          "callback": "springRemoveBodyCmd",
+          "defined": true
+        },
+        {
+          "widget": "springClearBody_Button",
+          "property": "+command",
+          "callback": "springClearBodyCmd",
+          "defined": true
+        },
+        {
+          "widget": "springAddPlane_Button",
+          "property": "+command",
+          "callback": "sm_createColPlaneCmd",
+          "defined": true
+        },
+        {
+          "widget": "springTension_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springTensionChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "springSubDiv_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springSubDivChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "shelf_button",
+          "property": "+command",
+          "callback": "SM_goShelfCmd",
+          "defined": true
+        },
+        {
+          "widget": "springExtend_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springExtendChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "springBind_Button",
+          "property": "+command",
+          "callback": "springBindControllerCmd",
+          "defined": true
+        },
+        {
+          "widget": "springBake_Button",
+          "property": "+command",
+          "callback": "springClearBindCmd",
+          "defined": true
+        },
+        {
+          "widget": "springWind_Button",
+          "property": "+command",
+          "callback": "springAddWindCmd",
+          "defined": true
+        },
+        {
+          "widget": "springInertia_lineEdit",
+          "property": "+changeCommand",
+          "callback": "springInertiaChangeCmd",
+          "defined": true
+        },
+        {
+          "widget": "link_pushButton",
+          "property": "+command",
+          "callback": "SM_linkinCmd",
+          "defined": true
+        },
+        {
+          "widget": "miscUpdate_pushButton",
+          "property": "+command",
+          "callback": "SM_updatePageCmd",
+          "defined": true
+        },
+        {
+          "widget": "vimeo_pushButton",
+          "property": "+command",
+          "callback": "SM_youtubeCmd",
+          "defined": true
+        },
+        {
+          "widget": "bilibili_pushButton",
+          "property": "+command",
+          "callback": "SM_bilibiliCmd",
+          "defined": true
+        },
+        {
+          "widget": "language_button",
+          "property": "+command",
+          "callback": "SM_languageCmd",
+          "defined": true
+        },
+        {
+          "widget": "spring_language_list",
+          "property": "+selectCommand",
+          "callback": "SM_languageSelectedCmd",
+          "defined": true
+        }
+      ]
+    }
+  ],
+  "implemented_workflows": [
+    {
+      "lines": [
+        777,
+        795
+      ],
+      "new_tools": [
+        "spring.wind"
+      ]
+    },
+    {
+      "lines": [
+        991,
+        1107
+      ],
+      "new_tools": [
+        "spring.capsules",
+        "spring.plane",
+        "spring.environment",
+        "spring.environment_remove"
+      ]
+    }
+  ],
+  "remaining_workflows": [
+    {
+      "lines": [
+        582,
+        776,
+        874,
+        990,
+        1155,
+        1579
+      ],
+      "name": "spring solver with capsule/plane collisions, twist, inertia, tension, stretch, wind and loop/pose match"
+    },
+    {
+      "lines": [
+        797,
+        853
+      ],
+      "name": "controller proxy binding and bake/clear"
+    },
+    {
+      "lines": [
+        1109,
+        1136
+      ],
+      "name": "bind pose and straight pose"
+    },
+    {
+      "lines": [
+        1582,
+        1622
+      ],
+      "name": "map shared bake/pose workflows and verify spring UI behavior"
+    },
+    {
+      "lines": [
+        302,
+        310
+      ],
+      "name": "shared native Script Editor interface"
+    }
+  ],
+  "source_defects": [
+    {
+      "lines": [
+        1399,
+        1399
+      ],
+      "issue": "Wind expression uses undefined i; loop time variable is iii."
+    },
+    {
+      "lines": [
+        1227,
+        1227,
+        1446,
+        1448
+      ],
+      "issue": "A one-item plane list may contain None; plane collision dereferences that entry."
+    },
+    {
+      "lines": [
+        978,
+        989
+      ],
+      "issue": "Plane-follow helper calls get_trans(objTarget) in a commented experiment; active helper only projects once."
+    },
+    {
+      "lines": [
+        1112,
+        1116
+      ],
+      "issue": "Straight pose repeats selected bone reset and also clears jointOrient/rotateAxis, changing rest orientation."
+    },
+    {
+      "lines": [
+        1321,
+        1322,
+        1576,
+        1577
+      ],
+      "issue": "Wildcard cleanup deletes matching scene nodes beyond the invocation ownership."
+    },
+    {
+      "lines": [
+        855,
+        872
+      ],
+      "issue": "Capsules are discovered through substring names rather than explicit node metadata."
+    },
+    {
+      "lines": [
+        591,
+        609
+      ],
+      "issue": "Plane math assumes unit normals but reads a scaled world matrix axis."
+    }
+  ],
+  "author": "Yanbin Bai",
+  "version": 30400,
+  "license_status": "no-explicit-open-source-license-in-header",
+  "source_implementation_complete": false
+}

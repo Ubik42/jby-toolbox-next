@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-wind-geometry-parameters-owned-uuid-complete-undo-redo",
+    "wind-target-world-matrix-selection-preserved-and-real-animated-parameters",
+    "origin-capsule-native-geometry-length-radius-endpoints-and-all-node-undo-redo",
+    "animated-capsule-length-live-endpoint-geometry-and-radius-history-connections",
+    "arbitrary-axis-bone-endpoints-parent-follow-namespace-rename-selection-and-uuid-undo",
+    "detached-capsule-retains-world-placement-after-original-bone-movement",
+    "branched-zero-length-and-locked-parent-preflight-without-scene-or-undo-mutation",
+    "finite-plane-dimension-history-front-face-and-native-creation-undo-redo",
+    "all-environment-readonly-no-dirty-flag-no-undo-entry-and-original-uuids",
+    "all-owned-wind-capsule-plane-and-history-delete-single-undo-redo",
+    "selected-only-removal-retains-unselected-environment-object-and-undo",
+    "foreign-child-and-external-connection-ownership-protection",
+    "locked-or-missing-owned-node-rejects-entire-removal-before-edits",
+    "invalid-dimensions-force-range-frequency-and-nonfinite-input-preflight",
+    "altered-ownership-record-cannot-delete-unowned-foreign-node",
+    "internally-owned-geometry-reparented-outside-root-is-retained",
+    "multi-chain-namespaced-capsules-single-undo-redo-with-original-scene-uuids"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-standalone"
+}

@@ -911,11 +911,17 @@
     }
   ],
   "all_control_audit_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
+  "function_audit_report": "reports/source-audit/skinmagic-function-coverage.json",
   "remaining_workflows": [
     {
-      "name": "source-wide function coverage beyond XML callbacks",
+      "name": "native Script Editor interface",
       "status": "pending",
-      "reason": "All 91 XML controls and listed live workflows are mapped; remaining helper and non-XML functions require a final source-wide audit."
+      "reason": "The full function audit found the dormant dockScriptEditorCmd helper; a stable Maya2025 entry remains to implement."
+    },
+    {
+      "name": "spring solver in separate source 429adebfd36c",
+      "status": "partially-implemented-environment",
+      "reason": "Separate springMagic source is fully read; five environment workflows are verified, and the solver/controller workflows remain pending."
     },
     {
       "name": "renderer-specific materials",

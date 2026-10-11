@@ -205,8 +205,9 @@
       "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
     ],
     "remaining_workflows": [
-      "source-wide final function coverage audit beyond the 91 XML callbacks",
-      "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+      "stable native Maya2025 Script Editor interface",
+      "spring solver/controller workflows in separate source 429adebfd36c",
+      "additional renderer-specific validation requires compatible plugins"
     ],
     "resources": [
       {
@@ -478,16 +479,18 @@
       "docs/batches/015-skinmagic-optional-cleanup.md",
       "docs/batches/015-skinmagic-shelf-and-render-nodes.md",
       "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
-      "docs/batches/015-skinmagic-live-interaction.md"
+      "docs/batches/015-skinmagic-live-interaction.md",
+      "docs/batches/015-skinmagic-function-audit.md"
     ],
     "spring_interface_trace": {
       "report": "reports/source-audit/skinmagic-spring-dependency.json",
       "separate_source_id": "429adebfd36c",
-      "status": "located-not-migrated"
+      "status": "separate-source-fully-read-environment-partially-implemented"
     },
     "callback_coverage_report": "reports/source-audit/skinmagic-callback-coverage.json",
     "all_control_coverage_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
-    "xml_control_callback_count": 91
+    "xml_control_callback_count": 91,
+    "function_coverage_report": "reports/source-audit/skinmagic-function-coverage.json"
   },
   {
     "source_id": "489ec9201e93",
@@ -995,5 +998,205 @@
     "logic_read_full": true,
     "source_lines": 164,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "429adebfd36c",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py",
+    "sha256": "79c0b49b69ff7ff89cb8d24ebccd0946512ea3afc48e0cfedb78d27f12db1a59",
+    "logic_read_full": true,
+    "source_lines": 1632,
+    "read_ranges": [
+      [
+        1,
+        1632
+      ]
+    ],
+    "reading_method": "complete-static-numbered-reading-and-XML-callback-audit",
+    "logic_record": "docs/batches/016-springmagic-environment.md",
+    "structure_audit": "reports/source-audit/springmagic-reading.json",
+    "implementation_status": "partially-mapped",
+    "source_author": "Yanbin Bai",
+    "source_license_notes": [
+      "springMagic 30400; Feb2021; no explicit open source license in header; independent Python implementation"
+    ],
+    "remaining_workflows": [
+      "spring solver with capsule/plane collisions, twist, inertia, tension, stretch, wind and loop/pose match",
+      "controller proxy binding and bake/clear",
+      "bind pose and straight pose",
+      "map shared bake/pose workflows and verify spring UI behavior",
+      "shared native Script Editor interface"
+    ],
+    "resources": [
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/springMagic.ui",
+        "sha256": "7b281a3337236d60d7fac14f74d460bd013147d26d7a2b1462f927566bcde3ea",
+        "lines": 2189,
+        "xml_parsed_complete": true,
+        "callbacks": [
+          {
+            "widget": "donatePayPal_button",
+            "property": "+command",
+            "callback": "SM_donatePayPal_buttonCmd",
+            "defined": true
+          },
+          {
+            "widget": "springSpring_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "springXspring_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springTwistChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "springBindPose_button",
+            "property": "+command",
+            "callback": "springSetCmd",
+            "defined": true
+          },
+          {
+            "widget": "springStraight_button",
+            "property": "+command",
+            "callback": "springStraightCmd",
+            "defined": true
+          },
+          {
+            "widget": "springCopy_button",
+            "property": "+command",
+            "callback": "springCopyCmd",
+            "defined": true
+          },
+          {
+            "widget": "springPaste_button",
+            "property": "+command",
+            "callback": "springPasteCmd",
+            "defined": true
+          },
+          {
+            "widget": "springApply_Button",
+            "property": "+command",
+            "callback": "springApplyCmd",
+            "defined": true
+          },
+          {
+            "widget": "springFloor_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springTwistChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "springAddBody_Button",
+            "property": "+command",
+            "callback": "springAddBodyCmd",
+            "defined": true
+          },
+          {
+            "widget": "springRemoveBody_Button",
+            "property": "+command",
+            "callback": "springRemoveBodyCmd",
+            "defined": true
+          },
+          {
+            "widget": "springClearBody_Button",
+            "property": "+command",
+            "callback": "springClearBodyCmd",
+            "defined": true
+          },
+          {
+            "widget": "springAddPlane_Button",
+            "property": "+command",
+            "callback": "sm_createColPlaneCmd",
+            "defined": true
+          },
+          {
+            "widget": "springTension_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springTensionChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "springSubDiv_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springSubDivChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "shelf_button",
+            "property": "+command",
+            "callback": "SM_goShelfCmd",
+            "defined": true
+          },
+          {
+            "widget": "springExtend_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springExtendChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "springBind_Button",
+            "property": "+command",
+            "callback": "springBindControllerCmd",
+            "defined": true
+          },
+          {
+            "widget": "springBake_Button",
+            "property": "+command",
+            "callback": "springClearBindCmd",
+            "defined": true
+          },
+          {
+            "widget": "springWind_Button",
+            "property": "+command",
+            "callback": "springAddWindCmd",
+            "defined": true
+          },
+          {
+            "widget": "springInertia_lineEdit",
+            "property": "+changeCommand",
+            "callback": "springInertiaChangeCmd",
+            "defined": true
+          },
+          {
+            "widget": "link_pushButton",
+            "property": "+command",
+            "callback": "SM_linkinCmd",
+            "defined": true
+          },
+          {
+            "widget": "miscUpdate_pushButton",
+            "property": "+command",
+            "callback": "SM_updatePageCmd",
+            "defined": true
+          },
+          {
+            "widget": "vimeo_pushButton",
+            "property": "+command",
+            "callback": "SM_youtubeCmd",
+            "defined": true
+          },
+          {
+            "widget": "bilibili_pushButton",
+            "property": "+command",
+            "callback": "SM_bilibiliCmd",
+            "defined": true
+          },
+          {
+            "widget": "language_button",
+            "property": "+command",
+            "callback": "SM_languageCmd",
+            "defined": true
+          },
+          {
+            "widget": "spring_language_list",
+            "property": "+selectCommand",
+            "callback": "SM_languageSelectedCmd",
+            "defined": true
+          }
+        ]
+      }
+    ]
   }
 ]

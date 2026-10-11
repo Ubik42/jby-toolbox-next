@@ -1524,6 +1524,7 @@
       ]
     }
   ],
-  "scope": "All 91 XML control callback declarations and listed implicit workflows; source-wide coverage beyond XML still requires a final function audit.",
+  "scope": "All 91 XML control callback declarations and listed implicit workflows; all 214 source declarations are recorded separately in the function audit.",
+  "function_audit_report": "reports/source-audit/skinmagic-function-coverage.json",
   "source_implementation_complete": false
 }

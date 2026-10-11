@@ -260,4 +260,11 @@ def builtin_registry():
     registry.register(ToolSpec('workbench.shelf','安装查看或移除工具架快捷入口','场景','ubik_maya_tools.features.workbench_shelf:manage_workbench_shelf',('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('weight.clean_unused','清理模型零权重影响对象','蒙皮','ubik_maya_tools.features.skin_inspection:clean_unused_influences',('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('mesh.vertex_display','设置模型顶点显示大小','场景','ubik_maya_tools.features.skin_inspection:set_vertex_display',('47347b6fa191',),status='ready'))
+    for tool_id,label,function in (
+        ('spring.wind','创建弹簧风力对象','create_spring_wind'),
+        ('spring.capsules','创建弹簧胶囊碰撞对象','create_spring_capsules'),
+        ('spring.plane','创建弹簧碰撞平面','create_spring_plane'),
+        ('spring.environment','检查弹簧风力与碰撞对象','inspect_spring_environment'),
+        ('spring.environment_remove','移除弹簧风力与碰撞对象','remove_spring_environment'),
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_environment:'+function,('429adebfd36c',),status='ready'))
     return registry

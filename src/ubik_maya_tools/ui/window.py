@@ -533,7 +533,13 @@ class ToolWindow(QtWidgets.QMainWindow):
             for root,data in getattr(result,'mappings',{}).items():
                 self.add_result(root.rsplit('|',1)[-1],f"接收：{data['receiver']} · {data['descendants']} 个子级影响骨骼",root)
             for node in result.changed:
-                self.add_result(node.rsplit('|',1)[-1],'已完成',node)
+                if self.current_tool_id=='spring.environment':
+                    data=result.details[node];root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],{'wind':'风力对象','capsule':'胶囊碰撞对象','plane':'平面碰撞对象'}[data['kind']]]);root.setToolTip(0,node)
+                    labels={'minForce':'最小风力','maxForce':'最大风力','frequency':'风力频率','length':'长度','radius':'半径','width':'宽度','depth':'深度','owned_nodes':'内部节点数','endpoints':'端点世界位置'}
+                    for key,label in labels.items():
+                        if key in data:QtWidgets.QTreeWidgetItem(root,[label,str(data[key])])
+                    root.setExpanded(True)
+                else:self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             for node,reason in result.skipped.items():
                 self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
             self.display_weight_rows(getattr(result,'weights',{}))

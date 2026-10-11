@@ -706,3 +706,15 @@ SOURCES['mesh.vertex_display']='Yanbin Bai · skinMagic 30700，源码 343–344
 FORMS['weight.inspect']=[('positive_only','仅显示非零权重影响','bool',False),('influences','只显示指定影响（可留空）','nodes','','用户可以载入骨骼选择，或留空显示全部影响'),('name_filter','影响名称包含（可留空）','text','','工具按名称筛选，忽略大小写')]
 HELP['weight.inspect'] += ' 用户可以显示零权重影响，按指定对象或名称筛选，也可以隐藏零权重行。筛选只改变结果显示。顶点总和和非零影响数仍来自完整权重。'
 HELP['weight.inspect'] = '用户选择蒙皮模型或模型顶点。权重表会随选择和权重变化更新，并显示完整数值、总和和锁定状态。用户选择表中的骨骼后，可以写入权重，也可以开启视口骨骼选择和权重颜色显示。过滤只改变列表内容。工具离开此页时会恢复选择优先级，并移除本页新建的颜色代理。'
+
+FORMS['spring.wind']=[('min_force','最小风力','float',.5,-10000.,10000.,4),('max_force','最大风力','float',1.,-10000.,10000.,4),('frequency','风力频率','float',1.,0.,10000.,4)]
+FORMS['spring.capsules']=[('length','默认胶囊长度','float',10.,.0001,100000.,4),('radius','胶囊半径','float',1.,.0001,100000.,4),('attach','跟随所选父对象','bool',True)]
+FORMS['spring.plane']=[('width','平面宽度','float',10.,.0001,100000.,4),('depth','平面深度','float',10.,.0001,100000.,4)]
+FORMS['spring.environment']=[('all_objects','检查场景全部环境对象','bool',True)]
+FORMS['spring.environment_remove']=[('all_objects','移除场景全部本工程环境对象','bool',False)]
+HELP['spring.wind']='工具创建可编辑的风力对象。本地 X 轴表示风向，最小风力、最大风力和频率支持关键帧。用户有选择时，工具使用第一个对象的位置和方向。骨链弹簧求解器仍在开发，当前入口用于准备求解环境。'
+HELP['spring.capsules']='用户可以选择具有一个直接子骨骼的对象。工具在两者之间创建胶囊，并可跟随父对象。用户没有选择时，工具使用默认长度在原点创建胶囊。长度和半径支持关键帧。多个胶囊共同参与一次撤销。'
+HELP['spring.plane']='工具创建有限碰撞平面，本地 Y 正方向表示正面。宽度和深度支持关键帧。用户有选择时，工具使用第一个对象的位置和方向。工具保留已有平面，用户可以创建多个碰撞对象。'
+HELP['spring.environment']='工具读取本工程风力、胶囊和平面的参数、变换与节点所有权。胶囊结果包含两个端点的实际世界位置。用户可以检查所选对象，或检查场景中的全部本工程环境对象。'
+HELP['spring.environment_remove']='工具移除所选的本工程弹簧环境对象，用户也可以选择移除全部对象。工具检查内部节点、外部连接和其他子对象，再执行整批删除。工具保留其他场景对象，删除支持完整撤销。'
+for key in ('spring.wind','spring.capsules','spring.plane','spring.environment','spring.environment_remove'):SOURCES[key]='Yanbin Bai · springMagic 30400（2021），源码 777–795、855–930、991–1107 行；独立实现可动画环境对象与所有权检查，骨链求解器待迁移'

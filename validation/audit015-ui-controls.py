@@ -39,7 +39,7 @@ for widget in ET.parse(path).getroot().iter('widget'):
 assert len(rows)==91 and sum(r['class_name']!='QPushButton' for r in rows)==30
 audit=dict(source_id=reading['source_id'],source_path=reading['path'],source_sha256=reading['sha256'],xml_path=resource['path'],xml_sha256=resource['sha256'],legacy_executed=False,xml_callback_count=91,button_callbacks=61,non_button_callbacks=30,functional_callbacks_mapped=83,administrative_scope_decisions=8,callbacks=rows,
  implicit_workflows=[dict(name='SelectionChanged weight refresh and rename preview',source_lines=[1267,1365,4406,4409,4424,4425],implementation=['ui/skin_inspector.py','ui/window.py','host/workbench_events.py']),dict(name='New/Open scene reset and window close cleanup',source_lines=[1056,1084,4422,4427],implementation=['ui/window.py','ui/skin_inspector.py','host/workbench_events.py']),dict(name='Vertex selection priority lifecycle',source_lines=[1150,1167,1186],implementation=['host/vertex_priority.py','ui/skin_inspector.py'])],
- scope='All 91 XML control callback declarations and listed implicit workflows; source-wide coverage beyond XML still requires a final function audit.',source_implementation_complete=False)
+ scope='All 91 XML control callback declarations and listed implicit workflows; all 214 source declarations are recorded separately in the function audit.',function_audit_report='reports/source-audit/skinmagic-function-coverage.json',source_implementation_complete=False)
 for r in rows:
  for p in r['validation_reports']:assert (ROOT/p).is_file(),p
 (ROOT/'reports/source-audit/skinmagic-ui-control-coverage.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
