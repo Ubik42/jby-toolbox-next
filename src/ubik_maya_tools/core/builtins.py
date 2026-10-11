@@ -236,4 +236,14 @@ def builtin_registry():
         ('skin.seam_inspect','检查接缝来源与目标','skin_seams','inspect_seam_targets'),
         ('skin.seam_make','批量绑定接缝模型','skin_seams','make_seam_skin'),
     ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
+    for tool_id,label,module,function in (
+        ('animation.deformer_sequence','变形模型转逐帧形状动画','animation_capture','deformer_sequence'),
+        ('animation.bake','烘焙所选对象动画','animation_capture','bake_animation'),
+        ('pose.copy','复制对象姿态','pose_clipboard','copy_pose'),
+        ('pose.paste','粘贴对象姿态','pose_clipboard','paste_pose'),
+        ('pose.inspect','检查姿态记录','pose_clipboard','inspect_pose'),
+        ('pose.clear','清除姿态记录','pose_clipboard','clear_pose'),
+        ('pose.save','保存姿态文件','pose_clipboard','save_pose'),
+        ('pose.load','载入姿态文件','pose_clipboard','load_pose'),
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
     return registry

@@ -206,8 +206,6 @@
     ],
     "remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "deformer-to-animated-blendshape",
-      "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
@@ -476,7 +474,8 @@
       "docs/batches/015-skinmagic-rebinding.md",
       "docs/batches/015-skinmagic-color-proxy.md",
       "docs/batches/015-skinmagic-lod.md",
-      "docs/batches/015-skinmagic-seams-and-binding.md"
+      "docs/batches/015-skinmagic-seams-and-binding.md",
+      "docs/batches/015-skinmagic-animation-and-pose.md"
     ]
   },
   {

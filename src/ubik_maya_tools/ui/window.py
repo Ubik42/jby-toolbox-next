@@ -364,7 +364,8 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def choose_weight_file(self,widget,save=False):
         method=QtWidgets.QFileDialog.getSaveFileName if save else QtWidgets.QFileDialog.getOpenFileName
-        path,_=method(self,'保存权重文件' if save else '打开权重文件',widget.text(),'统一权重文件 (*.json);;所有文件 (*)')
+        kind='姿态' if self.current_tool_id.startswith('pose.') else 'LoD 映射' if self.current_tool_id.startswith('weight.lod_') else '权重'
+        path,_=method(self,('保存' if save else '打开')+kind+'文件',widget.text(),kind+'文件 (*.json);;所有文件 (*)')
         if path:widget.setText(path)
 
     def load_source(self,widget,attribute=False,multiple=False):

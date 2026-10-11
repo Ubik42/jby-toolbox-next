@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all164-native-form-parameter-help-source-registration",
+    "native-sequence-range-hide-repeat-controls-result-and-undo-redo",
+    "native-bake-range-sample-simulation-button-result-undo-redo",
+    "native-pose-copy-replace-paste-inspect-clear-results-and-record-undo",
+    "native-pose-file-path-overwrite-matching-key-option-feedback-and-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

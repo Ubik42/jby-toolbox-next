@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-gui-sampled-mesh-deformation-world-shape-and-complete-undo-redo",
+    "native-gui-keyed-local-pose-value-refresh-and-undo-redo"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}
