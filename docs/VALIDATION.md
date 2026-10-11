@@ -20,7 +20,9 @@
 
 第九批正在开发。第一组探查报告为 reports/validation/batch009-build-probe.json，脚本为 validation/batch009_probe.py。四个创建案例通过姿态、循环与节点 UUID 撤销检查。三个含 FK 的案例通过当前 IK 姿态到 FK 再回到 IK 的世界矩阵检查。报告没有覆盖其他 FK 姿态、自动切换或界面。工程尚未把本批登记为可用工具。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。34 个工程 Python 文件通过语法检查；36 个注册入口已经解析为可调用对象。
+第二轮增加 batch009-poses.json、batch009-stretch.json 和 ui009-events.json。两个不同 FK 姿态与段长案例通过；三段普通 RP 案例仍未完成，错误切换已验证回滚。拉伸、肘部固定和跟随的三组检查通过。自动枚举、一次撤销、专用选择和所属事件清理的四组真实 GUI 检查通过。整体工作台表单、场景重开和多段 RP 的完整匹配仍需完成。
+
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。35 个工程 Python 文件通过语法检查；36 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 

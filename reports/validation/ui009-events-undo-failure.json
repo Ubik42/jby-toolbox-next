@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "passed": [
+    "enum-change-auto-matches-FK-pose"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui009_events.py\", line 31, in undo_check\n    assert cmds.getAttr(result.switch_controls[0]+'.ikfk')==10; near_pose()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

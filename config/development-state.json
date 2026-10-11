@@ -8,7 +8,7 @@
   "verified_actions": 36,
   "covered_sources": 37,
   "active_batch": "009-ik-fk-switch-system",
-  "next_step": "Complete batch009 FK pose and stretch/pin/follow validation, automatic selection/enum matching callbacks and lifecycle, scene reopen and external rig matching, native GUI forms; keep unregistered until complete",
+  "next_step": "Finish independent FK pose matching for multi-segment RP; verify automatic failure rollback, reopen, transforms/namespaces, external rigs and keys; integrate workbench forms and owned event lifecycle",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -96,23 +96,29 @@
   "ui_integrated_actions": 36,
   "current_batch_progress": {
     "id": "009-ik-fk-switch-system",
-    "status": "implementation-and-numeric-probe",
+    "status": "matrix-compensation-and-auto-events-probe",
     "fully_read_sources": 2,
     "source_lines": 1276,
     "ready_actions_added": 0,
     "source_coverage_added": 0,
     "modules": [
       "features/ikfk.py",
-      "features/ikfk_match.py"
+      "features/ikfk_match.py",
+      "host/ikfk_events.py"
     ],
     "limited_validation": "reports/validation/batch009-build-probe.json",
     "remaining": [
-      "Different FK poses and stretch/pin/follow tests",
-      "Parent transforms and namespaces",
-      "Scene reopen and external configuration",
-      "Keyframe and matching Undo",
-      "Automatic selection/enum callbacks and cleanup",
-      "UI integration and native GUI"
-    ]
+      "Independent FK poses on multi-segment RP and automatic failure rollback",
+      "Hand mode, parent transforms and namespaces",
+      "Scene reopen and external rig configuration",
+      "Keyframe and additional matching Undo",
+      "UI integration and full native GUI"
+    ],
+    "numeric_reports": [
+      "reports/validation/batch009-build-probe.json",
+      "reports/validation/batch009-poses.json",
+      "reports/validation/batch009-stretch.json"
+    ],
+    "event_probe": "reports/validation/ui009-events.json"
   }
 }

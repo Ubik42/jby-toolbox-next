@@ -119,6 +119,24 @@ def _constraint_mix(first,second,target,weight,name):
     _wire(reverse+'.outputX',constraint+'.'+aliases[0]); _wire(weight,constraint+'.'+aliases[1]); return constraint
 
 
+def _drive_joint_rotation(world_matrix,joint,name):
+    """Remove jointOrient and segment compensation before local rotation extraction."""
+    cmds=commands()
+    for attr in ['rotate']+['rotate'+axis for axis in 'XYZ']:
+        plug=joint+'.'+attr; source=cmds.connectionInfo(plug,sourceFromDestination=True)
+        if source: cmds.disconnectAttr(source,plug)
+    compensation=_utility('composeMatrix',name+'Compensation')
+    condition=_utility('condition',name+'ScaleCompensate'); cmds.setAttr(condition+'.secondTerm',1)
+    _wire(joint+'.segmentScaleCompensate',condition+'.firstTerm'); _wire(joint+'.inverseScale',condition+'.colorIfTrue')
+    cmds.setAttr(condition+'.colorIfFalse',1,1,1,type='double3'); _wire(condition+'.outColor',compensation+'.inputScale')
+    orient=_utility('composeMatrix',name+'OrientInverse'); cmds.setAttr(orient+'.inputRotateOrder',5)
+    for axis in 'XYZ': _wire(_multiply(joint+'.jointOrient'+axis,-1,name+'Orient'+axis),orient+'.inputRotate'+axis)
+    mult=_utility('multMatrix',name+'LocalMatrix')
+    for i,plug in enumerate([world_matrix,joint+'.parentInverseMatrix[0]',compensation+'.outputMatrix',orient+'.outputMatrix']): _wire(plug,mult+f'.matrixIn[{i}]')
+    decompose=_utility('decomposeMatrix',name+'Rotation'); _wire(mult+'.matrixSum',decompose+'.inputMatrix'); _wire(joint+'.rotateOrder',decompose+'.inputRotateOrder')
+    _wire(decompose+'.outputRotate',joint+'.rotate')
+
+
 def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=False,master='',nodes=None):
     cmds=commands(); positive(radius,'控制器大小')
     if isinstance(segments,bool) or not isinstance(segments,int) or not 1<=segments<=10: raise ValueError('IK 段数应为 1 到 10。')
@@ -160,7 +178,15 @@ def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=
                 fk_controls=[_current(uid) for uid in fk_ids]
                 fk_groups=[cmds.listRelatives(c,parent=True,fullPath=True)[0] for c in fk_controls]
                 for i,(joint,control) in enumerate(zip(fk,fk_controls)):
-                    if i<segments: _wire(_add(control,'length',1,.001,100),joint+'.scaleX')
+                    if i<segments:
+                        length_attr=_add(control,'length',1,.001,100); _wire(length_attr,joint+'.scaleX')
+                        next_inner=cmds.listRelatives(fk_controls[i+1],parent=True,fullPath=True)[0]
+                        next_outer=cmds.listRelatives(next_inner,parent=True,fullPath=True)[0]
+                        for axis in 'XYZ':
+                            original=cmds.getAttr(next_outer+'.translate'+axis)
+                            _wire(_multiply(length_attr,original,prefix+f'_FKLength{i}{axis}'),next_outer+'.translate'+axis)
+                for i,(joint,control) in enumerate(zip(fk,fk_controls)):
+                    _drive_joint_rotation(control+'.worldMatrix[0]',joint,prefix+f'_FKRotation{i}')
             solver=cmds.createNode('ikSpringSolver' if spring and segments>2 else 'ikRPsolver',name=prefix+'_Solver')
             cmds.ikSolver(solver,edit=True,epsilon=1e-9,maxIterations=1000)
             handle,effector=cmds.ikHandle(name=prefix+'_IKHandle',startJoint=ik[0],endEffector=ik[-1],solver=solver)
@@ -220,6 +246,10 @@ def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=
                 blend=_range(_add(switch,'ikfk',10,0,10),prefix+'_SwitchRange')
                 for i,(bound,fk_joint,ik_joint) in enumerate(zip(chain,fk,ik)):
                     _constraint_mix(fk_joint,ik_joint,bound,blend,prefix+f'_BindConstraint{i}')
+                    world_blend=_utility('blendMatrix',prefix+f'_BindWorldBlend{i}')
+                    _wire(fk_joint+'.worldMatrix[0]',world_blend+'.inputMatrix'); _wire(ik_joint+'.worldMatrix[0]',world_blend+'.target[0].targetMatrix')
+                    _wire(blend,world_blend+'.target[0].weight')
+                    _drive_joint_rotation(world_blend+'.outputMatrix',bound,prefix+f'_BindRotation{i}')
                     if i<segments: _wire(_blend(fk_joint+'.scaleX',ik_joint+'.scaleX',blend,prefix+f'_ScaleBlend{i}'),bound+'.scaleX')
                 for name,first,second,targets in [('IK',0,2,[ik_group,frame]),('FK',10,4,[cmds.listRelatives(fk_controls[0],parent=True,fullPath=True)[0]])]:
                     visible=_utility('condition',prefix+'_'+name+'Visible'); cmds.setAttr(visible+'.operation',second); cmds.setAttr(visible+'.secondTerm',first)

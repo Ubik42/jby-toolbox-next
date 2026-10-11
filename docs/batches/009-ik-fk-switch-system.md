@@ -18,6 +18,16 @@
 
 开发者发现当前 Maya 创建默认求解器的顺序会影响撤销。新代码先创建缺少的 SC、Spline 和 HIK 默认节点，再创建 RP 默认节点；独立求解器随后创建。四种案例撤销后均恢复原节点 UUID 集合。开发者也发现，为 RP 链重新设置 preferredAngle 会改变已能匹配的姿态。当前匹配流程仅在多段弹簧链中更新该值。失败报告保存了初始匹配误差与求解器节点记录。
 
-后续工作包括不同 FK 姿态的匹配、拉伸与肘部固定的完整数值验证、跟随和手掌模式、父级变换与命名空间、场景重开、外部角色配置、关键帧和匹配撤销。开发者还需实现专用控制器选择与枚举修改的自动匹配，明确管理回调的创建和清理，并完成统一界面和真实 GUI 检查。完成这些工作后，工程才会记录本批来源覆盖与可用入口。
+后续工作包括多段普通 RP 的不同 FK 姿态匹配、手掌模式、父级变换与命名空间、场景重开、外部角色配置、关键帧和更多匹配撤销检查。开发者还需把自动事件接入统一界面，并完成本批工具的真实 GUI 检查。完成这些工作后，工程才会记录本批来源覆盖与可用入口。
+
+第二轮开发增加了不同 FK 姿态与不同段长的检查。原 FK 长度属性只驱动关节缩放，没有移动下一级控制器偏移组。新实现也按长度移动该偏移组，使控制器位置与段长一致。Maya parentConstraint 在父关节具有非均匀缩放时还会产生子关节方向偏差。新实现从目标世界矩阵中去掉父变换、jointOrient 和关节缩放补偿，再提取局部旋转。绑定链的两个世界矩阵通过 blendMatrix 混合，关节旋转使用同样的补偿方式。
+
+reports/validation/batch009-poses.json 记录两个通过案例和一个未完成案例。两段 RP 的不同 FK 姿态和段长匹配误差为 1.54×10⁻⁸，三段弹簧误差为 1.07×10⁻⁷，两个案例的撤销也恢复原姿态。三段普通 RP 对同一类独立 FK 姿态仍有约 0.31 的矩阵误差。显式切换会检查该误差，并撤销本次修改。报告保持 failed，工程没有把该案例算为完成。当前 IK 姿态的四种创建组合与三个往返匹配案例已在矩阵改动后重跑通过。
+
+reports/validation/batch009-stretch.json 的三组检查已通过。检查覆盖距离／总长、拉伸上下限、两个骨骼的缩放、肘部固定的两段独立距离、极向量固定与跟随，以及无依赖循环。
+
+host/ikfk_events.py 已实现本会话的所属事件管理。管理器扫描场景 metadata，注册枚举属性与专用控制器选择事件。事件只记录当前任务的 job ID。关闭管理器时，它会清理这些 ID，并保留其他 job。管理器还准备了新场景与场景重开的重新扫描；这些路径仍需专门验证。该模块目前尚未接入工作台生命周期。
+
+真实 GUI 探查 ui009-events.json 已通过四组检查：枚举触发 FK 姿态匹配、枚举输入和匹配合为一次撤销、选择专用控制器触发切换，以及只清理所属 job。首次检查发现自动事件与显式撤销组重叠，导致一次撤销没有恢复全部操作。自动事件现在使用 scriptJob 的 compressUndo 分组；显式按钮操作保留独立撤销组。测试使用独立 Maya GUI 进程，两个测试进程均已退出。失败与通过记录均已保存。自动事件在未验证的多段 RP 姿态上的失败恢复仍需完成。
 
 官方接口参考为 [ikHandle](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/CommandsPython/ikHandle.html)、[poleVectorConstraint](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/CommandsPython/poleVectorConstraint.html) 和 [ikSolver](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/CommandsPython/ikSolver.html)。弹簧插件使用本机 Maya 2025 安装目录中的 bin/plug-ins/ikSpringSolver.mll。原包二进制没有进入运行路径。

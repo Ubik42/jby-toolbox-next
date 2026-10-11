@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "enum-change-auto-matches-FK-pose",
+    "enum-input-and-match-compress-to-one-undo",
+    "dedicated-control-selection-auto-toggles-and-matches",
+    "close-removes-only-owned-jobs"
+  ]
+}

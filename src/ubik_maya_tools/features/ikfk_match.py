@@ -1,6 +1,7 @@
 """Scene-owned IK/FK matching guides and explicit pose-preserving switches."""
 import json
 import math
+from contextlib import nullcontext
 
 from ..host.scene import OperationResult,atomic_undo_group,commands,node_edit_reason,resolve_nodes
 from .rig_helpers import _check,_transforms
@@ -66,7 +67,19 @@ def _validate_control(node,rotation=False,position=False):
     _check(node,attrs)
 
 
-def switch_ikfk(controller='',mode='toggle',key=False):
+def _set_joint_world_rotation(joint,matrix):
+    from maya.api import OpenMaya as om
+    cmds=commands(); local=om.MMatrix(matrix)*om.MMatrix(cmds.getAttr(joint+'.parentInverseMatrix[0]'))
+    if cmds.getAttr(joint+'.segmentScaleCompensate'):
+        x,y,z=cmds.getAttr(joint+'.inverseScale')[0]
+        local*=om.MMatrix([x,0,0,0,0,y,0,0,0,0,z,0,0,0,0,1])
+    orient=om.MEulerRotation(*[math.radians(v) for v in cmds.getAttr(joint+'.jointOrient')[0]]).asMatrix()
+    local*=orient.inverse(); rotation=om.MTransformationMatrix(local).rotation()
+    rotation.reorderIt(cmds.getAttr(joint+'.rotateOrder'))
+    cmds.setAttr(joint+'.rotate',*[math.degrees(v) for v in (rotation.x,rotation.y,rotation.z)],type='double3')
+
+
+def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
     cmds=commands(); meta=resolve_rig(controller)
     if not cmds.attributeQuery('matchSettings',node=meta,exists=True): raise ValueError('请先配置无缝切换。')
     settings=json.loads(cmds.getAttr(meta+'.matchSettings')); controller=role_nodes(meta,'switch')[0]; plug=controller+'.'+settings['attribute']
@@ -75,11 +88,12 @@ def switch_ikfk(controller='',mode='toggle',key=False):
     joints=role_nodes(meta,'bind'); controls=role_nodes(meta,'fkControls'); ik=role_nodes(meta,'ikControl')[0]; pole=role_nodes(meta,'pole')[0]
     guides=role_nodes(meta,'matchGuides'); matrices=[cmds.xform(g,q=True,ws=True,matrix=True) for g in guides]
     points=[_position(j) for j in joints]; scales=[cmds.getAttr(j+'.scaleX') for j in joints[:-1]]
+    original_pose=[cmds.xform(j,q=True,ws=True,matrix=True) for j in joints]
     _check(controller,[settings['attribute'],'ikfkSwitch'])
     for c in controls if mode=='fk' else [ik]: _validate_control(c,rotation=True,position=mode=='ik')
     if mode=='ik': _validate_control(pole,position=True)
     changed=[]
-    with atomic_undo_group('无缝切换 IK/FK'):
+    with (nullcontext() if _compress_job else atomic_undo_group('无缝切换 IK/FK')):
         snapshots=[]
         for matrix in matrices:
             snapshot=cmds.createNode('transform',name='IKFKPoseSnapshot'); cmds.xform(snapshot,worldSpace=True,matrix=matrix); snapshots.append(snapshot)
@@ -101,15 +115,19 @@ def switch_ikfk(controller='',mode='toggle',key=False):
                     if len(ik_joints)>3 and json.loads(cmds.getAttr(meta+'.settings'))['spring']:
                         cmds.setAttr(handle+'.ikBlend',0)
                         for joint,bound in zip(ik_joints[:-1],joints[:-1]):
-                            cmds.matchTransform(joint,bound,rotation=True,position=False,scale=False)
+                            _set_joint_world_rotation(joint,cmds.xform(bound,q=True,ws=True,matrix=True))
                             cmds.joint(joint,edit=True,setPreferredAngles=True)
-                        cmds.setAttr(handle+'.ikBlend',1)
                         solver=cmds.listConnections(handle+'.ikSolver',source=True,destination=False)[0]
+                        cmds.setAttr(handle+'.ikBlend',1)
                         cmds.ikSolver(solver,edit=True,epsilon=1e-9,maxIterations=1000)
                         cmds.dgdirty(handle)
                 changed.extend([ik,pole])
             cmds.setAttr(plug,settings['ik_value'] if mode=='ik' else settings['fk_value'])
-            cmds.setAttr(controller+'.ikfkSwitch',0 if mode=='ik' else 1)
+            enum=0 if mode=='ik' else 1
+            if cmds.getAttr(controller+'.ikfkSwitch')!=enum: cmds.setAttr(controller+'.ikfkSwitch',enum)
+            if not _compress_job:
+                error=max(abs(a-b) for joint,matrix in zip(joints,original_pose) for a,b in zip(cmds.xform(joint,q=True,ws=True,matrix=True),matrix))
+                if error>1e-4: raise ValueError(f'当前求解器尚未保持该姿态，世界矩阵最大误差为 {error:.8g}。本次切换已撤销。')
             if key:
                 for control in changed: cmds.setKeyframe(control,attribute=['rotateX','rotateY','rotateZ']+(['translateX','translateY','translateZ'] if mode=='ik' else []))
                 cmds.setKeyframe(controller,attribute=[settings['attribute'],'ikfkSwitch'])
