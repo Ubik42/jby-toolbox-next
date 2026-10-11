@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-gui-compute-parity-original-state-and-undo-redo",
+    "existing-paint-context-properties-cache-component-hilite-selection-preserved-with-and-without-new-influences-undo-redo",
+    "actual-model-panel-isolation-state-retained"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

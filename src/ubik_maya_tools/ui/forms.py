@@ -584,3 +584,11 @@ SOURCES['weight.mirror']='Yanbin Bai · skinMagic 30700，源码 2463–2561 行
 FORMS['weight.smooth']=[('influences','平滑影响骨骼（可留空）','nodes','','留空采用所选顶点中的正权重影响物，并按名称排序；填写列表后，工具按列表顺序平滑'),('iterations','平滑次数','int',1,1,100),('strength','平滑强度','float',1.,.001,1.),('respect_locks','保持已锁定骨骼的权重','bool',False)]
 HELP['weight.smooth']='用户选择一个蒙皮模型或其顶点。工具依次对影响骨骼执行 Maya 原生笔刷平滑，并只处理所选顶点。默认流程与源工具一致，会临时解锁需要平滑的骨骼；工具完成后恢复原锁定。用户勾选锁定选项后，已锁定骨骼的权重保持原值。工具还会恢复原工具、选择模式、绘制骨骼和蒙皮设置，整次操作可以撤销。'
 SOURCES['weight.smooth']='Yanbin Bai · skinMagic 30700，源码 2894–2970 行；Maya 原生平滑填充；独立绘制上下文与状态恢复'
+
+FORMS['weight.hold_rebind']=[('joints','重新绑定骨骼（可留空）','nodes','','留空记录当前选择的骨骼；列表顺序会保留')]
+FORMS['weight.rebind']=[('joints','重新绑定骨骼（可留空）','nodes','','留空使用场景记录；用户也可以载入骨骼列表'),('max_influences','自动绑定最大影响数','int',4,1,64),('keep_joints','完成后保留骨骼记录','bool',True),('add_missing','新增目标蒙皮缺少的影响骨骼','bool',True)]
+FORMS['weight.clear_rebind']=[]
+HELP['weight.hold_rebind']='用户选择骨骼，或者在参数中载入列表。工具把骨骼身份和顺序记录到当前场景。骨骼改名后，记录仍可找到原骨骼。用户记录后可以选择需要重新绑定的模型或顶点。记录支持撤销，并随场景保存。'
+HELP['weight.rebind']='用户选择一个蒙皮模型或该模型的顶点。工具使用指定骨骼对临时模型自动绑定，再按原蒙皮设置写回目标顶点。工具保留未选顶点权重、模型姿态、蒙皮设置和双四元数混合权重。默认使用并保留场景骨骼记录。用户可以在完成后清除记录，也可以关闭新增影响骨骼。工具会阻止改变已锁定骨骼的权重，整次操作支持撤销。'
+HELP['weight.clear_rebind']='工具清除当前场景的自动重新绑定骨骼记录。用户可以通过撤销恢复记录。'
+for key in ('weight.hold_rebind','weight.rebind','weight.clear_rebind'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 1188–1260 行；独立实现骨骼记录、原生自动绑定、完整精度局部写回和整次撤销'

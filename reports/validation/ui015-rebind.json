@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all137-native-form-parameter-help-source-registration",
+    "joint-loader-record-default-retain-and-rebind-button-native-parity-undo-redo",
+    "clear-after-rebind-checkbox-and-clear-record-button-undo",
+    "explicit-joint-loader-maximum-widget-disabled-add-error-and-enabled-add-native-result",
+    "empty-selection-feedback-and-narrow-hidden-native-layout-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

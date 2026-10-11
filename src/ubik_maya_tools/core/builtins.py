@@ -206,4 +206,9 @@ def builtin_registry():
         registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('weight.mirror','按绑定姿态镜像全部或局部蒙皮','蒙皮','ubik_maya_tools.features.skin_mirror:mirror_skin_weights',('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('weight.smooth','用原生笔刷平滑顶点权重','蒙皮','ubik_maya_tools.features.skin_smoothing:smooth_skin_weights',('47347b6fa191',),status='ready'))
+    for tool_id,label,function in (
+        ('weight.hold_rebind','记录自动重新绑定骨骼','hold_rebind_joints'),
+        ('weight.rebind','按骨骼自动重新绑定所选顶点','rebind_selected_weights'),
+        ('weight.clear_rebind','清除自动重新绑定骨骼记录','clear_rebind_joints'),
+    ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.skin_rebinding:'+function,('47347b6fa191',),status='ready'))
     return registry

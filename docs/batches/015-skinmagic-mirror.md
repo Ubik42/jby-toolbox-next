@@ -23,3 +23,5 @@
 命令参数依据 [Maya 2025 copySkinWeights 文档](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/Commands/copySkinWeights.html)。影响物与混合权重接口依据 [MFnSkinCluster 文档](https://help.autodesk.com/cloudhelp/2025/ENU/MAYA-API-REF/cpp_ref/class_m_fn_skin_cluster.html)。
 
 第四轮已经完成原生笔刷平滑。工具通过临时模型计算，并用原模型权重撤销命令提交，支持次数、强度、影响物顺序和保留锁定权重选项。详情见 [原生权重平滑](015-skinmagic-native-smoothing.md)。
+
+第五轮已经完成选定顶点自动重新绑定、骨骼记录和清除记录。详情见 [重新绑定](015-skinmagic-rebinding.md)。
