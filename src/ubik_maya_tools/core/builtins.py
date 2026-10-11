@@ -22,8 +22,13 @@ def builtin_registry():
         ('name.rename', '批量重命名', '名称', 'rename', 'rename_nodes', '70aa1130e5e9'),
         ('name.select', '按名称选择', '名称', 'rename', 'select_by_name', '70aa1130e5e9'),
         ('controller.replace_shape', '替换控制器形状', '控制器', 'controllers', 'replace_controller_shapes', '3df506b0afb6'),
+        ('rig.fk', '创建 FK 控制器', '绑定', 'fk', 'create_fk_controls', '9d26ef39282c'),
+        ('joint.insert', '骨骼均匀插段', '骨骼', 'joints', 'insert_joints', 'cf4b75d53fdc'),
+        ('joint.mirror', '镜像骨骼', '骨骼', 'joints', 'mirror_joints', '9b0d2c638b43'),
+        ('joint.from_curve', '曲线生成骨骼', '骨骼', 'joints', 'joints_from_curve', '426b7d6e22ea'),
+        ('curve.rebuild_joints', '重建骨骼曲线', '骨骼', 'joints', 'rebuild_joint_curve', '426b7d6e22ea'),
     ):
         registry.register(ToolSpec(tool_id, label, category,
                           f'ubik_maya_tools.features.{module}:{function}',
-                          (source_id,), status='ready'))
+                          (source_id, '6eee680f3809') if tool_id=='curve.rebuild_joints' else (source_id,), status='ready'))
     return registry

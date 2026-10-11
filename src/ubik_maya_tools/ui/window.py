@@ -301,7 +301,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.rename_plan=preview_rename(**self.parameters())
             self.result.clear()
             for item in self.rename_plan.items:
-                self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem([item.original,item.requested]))
+                self.add_result(item.original,item.requested)
             self.apply.setEnabled(bool(self.rename_plan.items))
             self.status.setText(f'预览完成 · {len(self.rename_plan.items)} 个节点将改名。')
         except Exception as exc:
@@ -318,9 +318,9 @@ class ToolWindow(QtWidgets.QMainWindow):
                 result=self.registry.resolve(self.current_tool_id)(**self.parameters())
             self.result.clear()
             for node in result.changed:
-                self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem([node,'已完成']))
+                self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             for node,reason in result.skipped.items():
-                self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem([node,'已跳过 · '+reason]))
+                self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
             self.status.setText(f'执行完成 · {len(result.changed)} 项已处理，{len(result.skipped)} 项已跳过。')
             try:
                 self._save_log(result)
@@ -336,6 +336,12 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.result.clear()
         self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem(['输入／场景',message]))
         self.invalidate_preview()
+
+    def add_result(self, label, value, full_path=None):
+        item=QtWidgets.QTreeWidgetItem([label,value])
+        item.setToolTip(0,full_path or label)
+        item.setToolTip(1,value)
+        self.result.addTopLevelItem(item)
 
     def undo(self):
         try:

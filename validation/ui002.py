@@ -40,11 +40,12 @@ def main():
         window.show()
         app.processEvents()
         passed = []
+        total_tools = len(window.registry.list_tools())
         for spec in window.registry.list_tools():
             window.choose_tool(spec.id)
             assert set(window.widgets) == {row[0] for row in FORMS[spec.id]}
             window.parameters()
-        passed.append('all-11-tool-forms-and-default-parameters')
+        passed.append(f'all-{total_tools}-tool-forms-and-default-parameters')
         cmds.file(new=True, force=True)
         control = cmds.circle(name='body_control', constructionHistory=False)[0]
         shape = cmds.listRelatives(control, shapes=True, fullPath=True)[0]
@@ -83,7 +84,7 @@ def main():
         window.search.setText('不存在的工具')
         assert window.tools.count() == 0 and not window.apply.isEnabled()
         window.search.clear()
-        assert window.tools.count() == 11 and window.current_tool_id
+        assert window.tools.count() == total_tools and window.current_tool_id
         passed.append('invalid-input-and-empty-search-recovery')
         cmds.select(control)
         window.refresh_selection()

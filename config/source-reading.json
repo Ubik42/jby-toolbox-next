@@ -1,0 +1,169 @@
+[
+  {
+    "source_id": "09dc98e59918",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量连接属性工具.mel",
+    "sha256": "c0b734dfaa68a951b70a0366ceb415335b922d76ab1855b3c7a7f7086438908e",
+    "logic_read_full": true,
+    "source_lines": 83,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "0e364c97a9b3",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节绘制工具.mel",
+    "sha256": "e1c94dd02a08cccf5ac113c5182bb6b3ee339c6251fb51b66f227fe8e2fe1e07",
+    "logic_read_full": true,
+    "source_lines": 90,
+    "implementation_status": "read-pending-implementation"
+  },
+  {
+    "source_id": "3df506b0afb6",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换曲线控制器形态绑定工具.mel",
+    "sha256": "644b6c469ebc12e3fc87ad69dbcf90cb1cb0af4fee818abfb6f8f49695da26db",
+    "logic_read_full": true,
+    "source_lines": 127,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "426b7d6e22ea",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线关节生成工具.mel",
+    "sha256": "282c5332dd998de1a497b3f6b2bd3a54a5ef3a9b40e5b60162c0e5efcc055a05",
+    "logic_read_full": true,
+    "source_lines": 246,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "4e74640d19a3",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量添加属性工具.mel",
+    "sha256": "c242f718ba56a5e0021f92cfb6522f79b45b679a124e7394398717f5755e4bf2",
+    "logic_read_full": true,
+    "source_lines": 86,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "6ad59aa3b024",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel",
+    "sha256": "b7891af95ff393c1c119345427ff55d9c9cd81ae92f30913c3d57fcbc7bf29bb",
+    "logic_read_full": true,
+    "source_lines": 48,
+    "implementation_status": "read-pending-implementation"
+  },
+  {
+    "source_id": "6eee680f3809",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼平均添加段数.mel",
+    "sha256": "1009e75058dc79403a2ea3e9378587f15ef8832bc5199abe56fc0c7b0c99003c",
+    "logic_read_full": true,
+    "source_lines": 69,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "70aa1130e5e9",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/重命名工具-主任推荐版.py",
+    "sha256": "7deafb7a31964491a3de8aa9d41a7f694feae07e99648956f405eb91e6261d6e",
+    "logic_read_full": true,
+    "source_lines": 3,
+    "dependencies_read_full": [
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ig_EzRename.py",
+        "lines": 447,
+        "sha256": "765eca573db7d8ac096682916080325ba84b6d15d35f32f9ffd9ddcd6e8c01db"
+      }
+    ],
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "7729a8c0f17e",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量设置控制器颜色.mel",
+    "sha256": "9119164a4c5f1a38463180cd5a2485da6e1d75a1d6f3f0e3c584e76147b3d0b7",
+    "logic_read_full": true,
+    "source_lines": 82,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "8f6eb45d35aa",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节显示模式工具.mel",
+    "sha256": "7f74eb12fdad95e92c2ce438dcc192e99460113d419791cd6ae38b371d06a815",
+    "logic_read_full": true,
+    "source_lines": 70,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "917316625e67",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/新复制权重大法.py",
+    "sha256": "2ce41e8830b8152c526ae73a9782a92f190b806015741410709854c966f44fbb",
+    "logic_read_full": true,
+    "source_lines": 81,
+    "implementation_status": "read-pending-implementation"
+  },
+  {
+    "source_id": "974df7fe071b",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量复制蒙皮权重.mel",
+    "sha256": "e1b21e7e1970a54940668a04d5cd0c42377341bdfeaa488367930be1f049156f",
+    "logic_read_full": true,
+    "source_lines": 46,
+    "implementation_status": "read-pending-implementation"
+  },
+  {
+    "source_id": "9b0d2c638b43",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量镜像关节工具.mel",
+    "sha256": "3aa3e7e40c311e347b728ac62f10fb6679935f133c2ecdfb6bf4186aa28cc663",
+    "logic_read_full": true,
+    "source_lines": 60,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "9d26ef39282c",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节FK控制绑定工具.mel",
+    "sha256": "22338c5a1a072f20f056216e0971dbc44b4f75dee8de456fcf65b5bc46efd4ea",
+    "logic_read_full": true,
+    "source_lines": 175,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "b0cf50ccb9e2",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/创建Rivet.mel",
+    "sha256": "16436fc20c6b371466d6f7ad90e4a442c99e3d4be66e26a5c2b378946bbde8fc",
+    "logic_read_full": true,
+    "source_lines": 120,
+    "implementation_status": "read-pending-implementation"
+  },
+  {
+    "source_id": "b42b68baedef",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel",
+    "sha256": "b7b80b8a6819473dbbeb55391249bec965eb4dde600292fc78f757eac5f0e4ea",
+    "logic_read_full": true,
+    "source_lines": 19,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "b782c1919eb8",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/把所选择的物体属性回归默认.py",
+    "sha256": "9210c5065dc9a4394cc28966969b2f68f84aeae925a41bde1a2cf92a5b0d8e86",
+    "logic_read_full": true,
+    "source_lines": 24,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "bf9827947146",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线形态缩放工具.mel",
+    "sha256": "7b50151f4a16d36937a88f15de1de1aff20afeb34e1a67b5e7afc0aa8290554d",
+    "logic_read_full": true,
+    "source_lines": 47,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "c5a1cbb5e19a",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/解锁工具.mel",
+    "sha256": "11b9ed004cbe76d53278b82a193cce1dc241a1a4467a46388a6ded82981d2858",
+    "logic_read_full": true,
+    "source_lines": 62,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "cf4b75d53fdc",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/增加骨骼段数大法.mel",
+    "sha256": "fa9ba6a85f7c19166dabef53c9c75ffdf8bd0e84dc897cc830c772962e162dea",
+    "logic_read_full": true,
+    "source_lines": 57,
+    "implementation_status": "mapped"
+  }
+]

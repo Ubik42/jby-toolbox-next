@@ -5,7 +5,7 @@
   "pyside": "6.5.3",
   "qt": "6.5.3",
   "shiboken": "6.5.3",
-  "project_python_files_parsed": 17,
+  "project_python_files_parsed": 19,
   "registry_checks": "pass",
   "qt_bridge": "pass",
   "scene_initialized": false,

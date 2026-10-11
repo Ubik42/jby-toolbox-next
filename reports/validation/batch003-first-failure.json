@@ -1,0 +1,6 @@
+{
+  "batch": "003-fk-and-joint-tools",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch003.py\", line 143, in main\n    report['passed'],report['scene']=run(cmds)\n                                     ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch003.py\", line 89, in run\n    assert cmds.ls(selection=True)==[a,b]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

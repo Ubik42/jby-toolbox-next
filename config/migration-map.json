@@ -217,5 +217,136 @@
     "source_license_notes": [
       "Animate8 source conditions retained in docs/batches/001-general-utilities.md"
     ]
+  },
+  {
+    "source_id": "9d26ef39282c",
+    "source_name": "关节FK控制绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节FK控制绑定工具.mel",
+    "source_sha256": "22338c5a1a072f20f056216e0971dbc44b4f75dee8de456fcf65b5bc46efd4ea",
+    "new_tool_id": "rig.fk",
+    "entrypoint": "ubik_maya_tools.features.fk:create_fk_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "003-fk-and-joint-tools",
+    "validation_report": "reports/validation/batch003.json",
+    "ui_validation_report": "reports/validation/ui003.json",
+    "logic_record": "docs/batches/003-fk-and-joint-tools.md",
+    "source_license_notes": [
+      "Animate8 source use conditions and attribution retained"
+    ]
+  },
+  {
+    "source_id": "cf4b75d53fdc",
+    "source_name": "增加骨骼段数大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/增加骨骼段数大法.mel",
+    "source_sha256": "fa9ba6a85f7c19166dabef53c9c75ffdf8bd0e84dc897cc830c772962e162dea",
+    "new_tool_id": "joint.insert",
+    "entrypoint": "ubik_maya_tools.features.joints:insert_joints",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "003-fk-and-joint-tools",
+    "validation_report": "reports/validation/batch003.json",
+    "ui_validation_report": "reports/validation/ui003.json",
+    "logic_record": "docs/batches/003-fk-and-joint-tools.md",
+    "source_license_notes": [
+      "Source has no complete license declaration; attribution retained"
+    ]
+  },
+  {
+    "source_id": "9b0d2c638b43",
+    "source_name": "批量镜像关节工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量镜像关节工具.mel",
+    "source_sha256": "3aa3e7e40c311e347b728ac62f10fb6679935f133c2ecdfb6bf4186aa28cc663",
+    "new_tool_id": "joint.mirror",
+    "entrypoint": "ubik_maya_tools.features.joints:mirror_joints",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "003-fk-and-joint-tools",
+    "validation_report": "reports/validation/batch003.json",
+    "ui_validation_report": "reports/validation/ui003.json",
+    "logic_record": "docs/batches/003-fk-and-joint-tools.md",
+    "source_license_notes": [
+      "Animate8 source use conditions and attribution retained"
+    ]
+  },
+  {
+    "source_id": "426b7d6e22ea",
+    "source_name": "曲线关节生成工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线关节生成工具.mel",
+    "source_sha256": "282c5332dd998de1a497b3f6b2bd3a54a5ef3a9b40e5b60162c0e5efcc055a05",
+    "new_tool_id": "joint.from_curve",
+    "entrypoint": "ubik_maya_tools.features.joints:joints_from_curve",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "003-fk-and-joint-tools",
+    "validation_report": "reports/validation/batch003.json",
+    "ui_validation_report": "reports/validation/ui003.json",
+    "logic_record": "docs/batches/003-fk-and-joint-tools.md",
+    "source_license_notes": [
+      "Animate8 source use conditions and attribution retained"
+    ]
+  },
+  {
+    "source_id": "426b7d6e22ea",
+    "source_name": "曲线关节生成工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线关节生成工具.mel",
+    "source_sha256": "282c5332dd998de1a497b3f6b2bd3a54a5ef3a9b40e5b60162c0e5efcc055a05",
+    "new_tool_id": "curve.rebuild_joints",
+    "entrypoint": "ubik_maya_tools.features.joints:rebuild_joint_curve",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "003-fk-and-joint-tools",
+    "validation_report": "reports/validation/batch003.json",
+    "ui_validation_report": "reports/validation/ui003.json",
+    "logic_record": "docs/batches/003-fk-and-joint-tools.md",
+    "source_license_notes": [
+      "Animate8 source use conditions and attribution retained"
+    ]
+  },
+  {
+    "source_id": "6eee680f3809",
+    "source_name": "骨骼平均添加段数",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼平均添加段数.mel",
+    "source_sha256": "1009e75058dc79403a2ea3e9378587f15ef8832bc5199abe56fc0c7b0c99003c",
+    "new_tool_id": "curve.rebuild_joints",
+    "entrypoint": "ubik_maya_tools.features.joints:rebuild_joint_curve",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "003-fk-and-joint-tools",
+    "validation_report": "reports/validation/batch003.json",
+    "ui_validation_report": "reports/validation/ui003.json",
+    "logic_record": "docs/batches/003-fk-and-joint-tools.md",
+    "source_license_notes": [
+      "Source has no complete license declaration; attribution retained"
+    ],
+    "remaining_source_behaviors": [
+      "Global joint display scale control",
+      "Open native orient joint settings"
+    ],
+    "coverage": "main-curve-to-joint-workflow"
   }
 ]

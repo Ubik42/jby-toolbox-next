@@ -1,5 +1,18 @@
 """Chinese parameter definitions for explicit, verified tool functions."""
 FORMS = {
+    'rig.fk': [('radius','控制器半径','float',1.0,0.001,1000.0),
+               ('hierarchy','控制整个子层级','bool',False), ('include_ends','包含末端关节','bool',False),
+               ('master_rotation','添加整链旋转与显示属性','bool',True)],
+    'joint.insert': [('count','每段插入关节数','int',1,1,1000)],
+    'joint.mirror': [('plane','镜像平面','choice','YZ',[('YZ · 左右','YZ'),('XY · 前后','XY'),('XZ · 上下','XZ')]),
+                     ('behavior','镜像旋转行为','bool',True), ('search','查找文字','text','_l_',''),
+                     ('replacement','替换文字','text','_r_','')],
+    'joint.from_curve': [('mode','生成方式','choice','arc',[('按曲线长度均匀分布','arc'),('按参数均匀分布','parameter'),('每个 CV 一个关节','cv')]),
+                         ('segments','骨骼段数','int',10,1,1000),('prefix','名称前缀','text','curve_joint',''),
+                         ('radius','关节半径','float',1.0,0.001,1000.0),('orient','沿骨骼方向设置轴向','bool',True)],
+    'curve.rebuild_joints': [('spacing','曲线点间距','float',1.0,0.001,10000.0),('linear','重建为线性曲线','bool',False),
+                            ('create_joints','同时创建 CV 骨骼链','bool',False),('prefix','骨骼名称前缀','text','curve_joint',''),
+                            ('radius','关节半径','float',1.0,0.001,1000.0)],
     'controller.color': [('index', '颜色索引', 'int', 6, 0, 31)],
     'controller.select_children': [],
     'attribute.reset': [('attributes', '属性名', 'optional_words', '', '留空时优先使用通道盒选择；其余情况恢复可动画属性')],
@@ -29,6 +42,11 @@ FORMS = {
 }
 
 HELP = {
+    'rig.fk': '工具会创建两层偏移组和 FK 控制器。层级模式会连接控制器父子关系；整链属性位于最后一个控制器。已有驱动的关节会在创建前报出。',
+    'joint.insert': '工具会在选中关节与其唯一直接子关节之间均匀插段。工具保留原子关节的世界变换。用户应在蒙皮与约束前完成骨架编辑。',
+    'joint.mirror': '工具会镜像选中的关节子树，并合并重复的子层级选择。Maya 会为已有同名节点生成可用名称。',
+    'joint.from_curve': '工具会为每条曲线生成独立骨骼链，并保留原曲线。段数 10 会生成 11 个关节；CV 模式使用原 CV 数量。',
+    'curve.rebuild_joints': '工具会修改所选开放曲线。线性模式按间距生成折线；曲线模式重建三次曲线并整理端部 CV。工具可以同时创建骨骼链。',
     'controller.color': '工具会修改曲线 shape 与关节的索引颜色，并保留当前选择。',
     'controller.select_children': '工具会选择根节点与子层级中的曲线控制器，并合并重复项。',
     'attribute.reset': '工具会恢复属性默认值。锁定属性、已有输入连接与非数值属性会列入跳过结果。',
@@ -43,6 +61,11 @@ HELP = {
 }
 
 SOURCES = {
+    'rig.fk': '老船／Animate8 · 关节 FK 控制绑定工具',
+    'joint.insert': '大肥羊 · 增加骨骼段数大法',
+    'joint.mirror': '老船／Animate8 · 批量镜像关节工具',
+    'joint.from_curve': '老船／Animate8 · 曲线关节生成工具',
+    'curve.rebuild_joints': '老船／Animate8 · 曲线关节生成工具；CVjnt · 骨骼平均添加段数',
     'name.rename': 'Igor Silva · ig_EzRename 1.2 · GPL-3.0-or-later',
     'name.select': 'Igor Silva · ig_EzRename 1.2 · GPL-3.0-or-later',
     'controller.replace_shape': '老船／Animate8 · 替换曲线控制器形态工具',

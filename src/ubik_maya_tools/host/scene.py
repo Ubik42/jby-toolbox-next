@@ -1,5 +1,6 @@
 """Shared scene access and one Undo group per explicit tool operation."""
 from contextlib import contextmanager
+import uuid as uuid_module
 from dataclasses import dataclass, field
 
 
@@ -82,3 +83,17 @@ def undo_group(name):
             cmds.select(remaining, replace=True) if remaining else cmds.select(clear=True)
         finally:
             cmds.undoInfo(closeChunk=True)
+
+
+@contextmanager
+def atomic_undo_group(name):
+    """Undo only this invocation if a Maya write fails after preflight."""
+    cmds = commands()
+    unique_name = name + ' [' + uuid_module.uuid4().hex[:8] + ']'
+    try:
+        with undo_group(unique_name):
+            yield
+    except Exception:
+        if not cmds.undoInfo(query=True, undoQueueEmpty=True) and cmds.undoInfo(query=True, undoName=True) == unique_name:
+            cmds.undo()
+        raise
