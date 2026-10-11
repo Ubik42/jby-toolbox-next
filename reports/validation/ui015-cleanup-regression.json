@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all173-native-form-parameter-help-source-registration",
+    "native-hierarchy-root-loader-method-and-maximum-controls-undo-redo",
+    "native-source-bind-copy-preset-button-loader-and-undo-redo",
+    "native-seam-source-target-list-add-remove-inspect-clear-source-option-and-record-undo",
+    "native-seam-reset-and-clear-controls-batch-undo-default-execution-feedback-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

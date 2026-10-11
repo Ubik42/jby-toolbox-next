@@ -205,9 +205,6 @@
       "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
     ],
     "remaining_workflows": [
-      "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage"
     ],
@@ -477,8 +474,14 @@
       "docs/batches/015-skinmagic-animation-and-pose.md",
       "docs/batches/015-skinmagic-scene-preparation.md",
       "docs/batches/015-skinmagic-rename-and-transfer.md",
-      "docs/batches/015-skinmagic-legacy-vertex-files.md"
-    ]
+      "docs/batches/015-skinmagic-legacy-vertex-files.md",
+      "docs/batches/015-skinmagic-optional-cleanup.md"
+    ],
+    "spring_interface_trace": {
+      "report": "reports/source-audit/skinmagic-spring-dependency.json",
+      "separate_source_id": "429adebfd36c",
+      "status": "located-not-migrated"
+    }
   },
   {
     "source_id": "489ec9201e93",

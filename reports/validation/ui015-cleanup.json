@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "all173-native-form-parameter-help-source-registration",
+    "native-lod-three-cleanup-options-source-and-branch-deletion-single-undo-redo",
+    "native-gore-source-material-options-complete-undo-redo",
+    "native-self-source-error-feedback-and-cleanup-form-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

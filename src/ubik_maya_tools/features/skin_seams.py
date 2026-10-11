@@ -79,7 +79,7 @@ def inspect_seam_targets(nodes=None):
     return WeightResult(changed=targets,message=f'接缝来源为 {source}，目标列表包含 {len(targets)} 个模型。')
 
 
-def make_seam_skin(reset_targets=True,clear_targets=True,nodes=None):
+def make_seam_skin(reset_targets=True,clear_targets=True,nodes=None,delete_source=False,clean_materials=False):
     cmds=commands();record,source,source_skin,joints,targets=_load()
     if not targets:raise ValueError('用户需要先添加接缝目标模型。')
     influence_guard(joints)
@@ -89,6 +89,8 @@ def make_seam_skin(reset_targets=True,clear_targets=True,nodes=None):
         if reset_targets:
             shared=source_history.intersection(cmds.listHistory(shape,pruneDagObjects=True) or [])
             if any('geometryFilter' in (cmds.nodeType(n,inherited=True) or []) for n in shared):raise ValueError('目标模型与来源模型共享变形历史，工具无法删除这段历史。')
+    from .skin_cleanup import cleanup_plan,apply_cleanup
+    cleanup=cleanup_plan(source,targets,delete_source,record=record)
     result=SkinResult();highlight=cmds.ls(hilite=True,long=True) or []
     selected=cmds.ls(sl=True,long=True) or []
     with atomic_undo_group('批量绑定接缝模型',restore_selection=False):
@@ -100,4 +102,6 @@ def make_seam_skin(reset_targets=True,clear_targets=True,nodes=None):
             if created:result.created.append(skin)
         if clear_targets:_store(source,[])
         cmds.select(selected,replace=True) if selected else cmds.select(clear=True);finish_paint(painting);_highlight_bookend(highlight)
+        apply_cleanup(cleanup,clean_materials)
+    result.message=f'工具已绑定 {len(result.changed)} 个接缝模型，并完成所选清理。'
     return result

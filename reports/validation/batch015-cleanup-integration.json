@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "resolved_tools": 173,
+  "forms": 173,
+  "new_actions": 0,
+  "extended_actions": 2,
+  "batch_actions": 59,
+  "mapping_rows": 188,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 10,
+  "gui_scene_groups": 2,
+  "gui_groups": 4,
+  "batch_scene_groups": 220,
+  "batch_gui_groups": 71,
+  "rerun_scene_groups": 28,
+  "rerun_gui_scene_groups": 2,
+  "rerun_gui_groups": 5,
+  "gui_attempt_process_ids": [
+    44192,
+    44376,
+    6696,
+    42272
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Complete skinMagic workbench shelf and plugin rendering-node coverage; then fully read and migrate separate springMagic source 429adebfd36c"
+}

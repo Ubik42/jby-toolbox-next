@@ -176,7 +176,7 @@ def _paint_bookend(phase,skin,shape,joint,context):
     cmds.ubikLodPaintState(phase,cmds.ls(skin,uuid=True)[0],cmds.ls(shape,uuid=True)[0],context,cmds.ls(joint,uuid=True)[0])
 
 
-def apply_lod_weights(target='',remove_unused=True,nodes=None):
+def apply_lod_weights(target='',remove_unused=True,nodes=None,delete_bones=False,delete_source=False,clean_materials=False):
     from maya.api import OpenMaya as om
     cmds=commands();record,source,source_skin,source_joints,mapping=_load();shape=surface_shape(target,('mesh',)) if target else source;parent=cmds.listRelatives(shape,parent=True,fullPath=True)[0];skin=skin_cluster(shape,required=False)
     s=om.MSelectionList();s.add(shape)
@@ -193,6 +193,8 @@ def apply_lod_weights(target='',remove_unused=True,nodes=None):
     required=list(dict.fromkeys(source_joints+list(mapping.values())))
     for joint in required:
         if node_edit_reason(joint) or (cmds.objExists(joint+'.liw') and (cmds.getAttr(joint+'.liw') or plug_edit_reason(joint+'.liw'))):raise ValueError('LoD 影响骨骼已锁定、来自引用或带有输入。')
+    from .skin_cleanup import cleanup_plan,apply_cleanup
+    cleanup=cleanup_plan(source,[shape],delete_source,list(mapping) if delete_bones else [],record)
     highlight=cmds.ls(hilite=True,long=True) or [];selected=cmds.ls(sl=True,long=True) or []
     painted=cmds.ls(cmds.listConnections(skin+'.paintTrans',s=True,d=False) or [],long=True) if skin and not cmds.about(batch=True) else []
     context=cmds.currentCtx() if painted else None
@@ -223,4 +225,5 @@ def apply_lod_weights(target='',remove_unused=True,nodes=None):
             if joint not in surviving:joint=surviving[0]
             _paint_bookend('end',skin,shape,joint,context)
         cmds.select(selected,replace=True) if selected else cmds.select(clear=True);_highlight_bookend(highlight)
-    return WeightResult(changed=[parent],message=f'工具已转移 {len(destinations)} 个影响骨骼的权重，目标为 {parent}。工具保留骨架节点和来源模型。')
+        apply_cleanup(cleanup,clean_materials)
+    return WeightResult(changed=[parent],message=f'工具已转移 {len(destinations)} 个影响骨骼的权重，目标为 {parent}。工具已完成所选清理。')

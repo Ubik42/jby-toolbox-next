@@ -619,7 +619,7 @@ HELP['weight.lod_clear']='工具清除当前场景的 LoD 来源和全部骨骼�
 HELP['weight.lod_inspect']='工具列出来源模型、每个移除骨骼的接收骨骼，以及该移除骨骼下的影响骨骼数。工具检查记录中的原节点身份和接收范围。'
 HELP['weight.lod_save']='工具把来源模型和骨骼映射保存为 JSON。默认保存操作会阻止覆盖已有文件。场景记录保持原值。'
 HELP['weight.lod_load']='工具载入 JSON 映射并检查骨骼。原节点身份匹配支持改名；唯一名称匹配可用于其他场景。工具也可以读取旧 BoneList 的纯名称字典。场景记录的替换支持撤销。'
-HELP['weight.lod_apply']='工具把移除骨骼及其子级的权重累加到接收骨骼，再归一化全部顶点。用户可以处理来源模型，或者指定其他目标模型。目标没有蒙皮时，工具会绑定来源骨骼，再复制权重并裁剪小于 0.04 的权重。工具可移除零权重影响骨骼，并保留骨架节点、来源模型和已有变形历史。整次操作支持撤销。'
+HELP['weight.lod_apply']='工具把移除骨骼及其子级的权重累加到接收骨骼，再归一化全部顶点。用户可以处理来源模型，或者指定其他目标模型。目标没有蒙皮时，工具会绑定来源骨骼，再复制权重并裁剪小于 0.04 的权重。工具可移除零权重影响骨骼。默认流程保留骨架节点、来源模型和已有变形历史。整次操作支持撤销。'
 for key in ('weight.lod_add','weight.lod_receiver','weight.lod_remove','weight.lod_clear','weight.lod_inspect','weight.lod_save','weight.lod_load','weight.lod_apply'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 2996–3740、4273–4274 行；独立实现骨骼映射、名称文件读取、完整精度权重转移及撤销'
 
 _bind_fields=[('max_influences','最大影响骨骼数','int',3,1,64),('prune','裁剪小权重阈值','float',.03,0.,1.,4),('method','新蒙皮方法','choice',0,[('线性',0),('双四元数',1),('混合',2)])]
@@ -684,3 +684,8 @@ HELP['skin.copy']+=' 工具可采用 skinMagic 的名称、距离、顺序关联
 SOURCES['skin.copy']+='；Yanbin Bai · skinMagic 30700，源码 2466–2513 行；独立补齐原关联方式和双四元数权重撤销'
 
 SOURCES['weight.convert_file']='Yanbin Bai · skinMagic 30700（2017）；独立实现旧数据读取与 JSON 转换，保留原数据精度'
+
+FORMS['weight.lod_apply'] += [('delete_bones','删除移除骨骼及其子级','bool',False),('delete_source','删除来源模型','bool',False),('clean_materials','清理未使用材质网络','bool',False)]
+FORMS['skin.seam_make'] += [('delete_source','删除来源模型','bool',False),('clean_materials','清理未使用材质网络','bool',False)]
+HELP['weight.lod_apply'] += ' 用户可以明确选择删除移除骨骼层级、来源模型和未使用材质。工具会检查骨骼是否仍用于其他蒙皮。用户处理来源模型时需要保留来源。删除选项、权重转移和工具记录清除共同参与一次撤销。'
+HELP['skin.seam_make'] += ' 用户可以明确选择删除来源模型和清理未使用材质网络。工具完成全部目标绑定后再执行清理。来源模型、蒙皮和工具记录可以随绑定一起撤销。'

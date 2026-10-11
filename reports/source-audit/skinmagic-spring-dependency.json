@@ -1,0 +1,31 @@
+{
+  "status": "located-separate-source-not-migrated",
+  "skin_source_id": "47347b6fa191",
+  "spring_source_id": "429adebfd36c",
+  "skin_source": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\skinMagic.py",
+  "spring_source": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\动画\\springMagic.py",
+  "spring_sha256": "79c0b49b69ff7ff89cb8d24ebccd0946512ea3afc48e0cfedb78d27f12db1a59",
+  "script_copy_sha256": "79c0b49b69ff7ff89cb8d24ebccd0946512ea3afc48e0cfedb78d27f12db1a59",
+  "copies_identical": true,
+  "skin_callback_lines": [
+    485,
+    540
+  ],
+  "skin_import_lines": [
+    147,
+    168
+  ],
+  "skin_spring_widget_names": [],
+  "skin_imports_spring": false,
+  "spring_definitions": {
+    "springMutipleChain": 1118,
+    "springAddWindObj": 777,
+    "springAddBody": 1050,
+    "springRemoveBody": 1100,
+    "springBindController": 797,
+    "springClearBind": 834
+  },
+  "spring_read_status": "targeted-interface-inspection-not-full-logic-read",
+  "migration_status": "pending-complete-source-reading-and-native-animation-implementation",
+  "legacy_executed": false
+}

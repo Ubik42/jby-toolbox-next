@@ -12,7 +12,7 @@ def paint_snapshot():
     cmds=commands()
     if cmds.about(batch=True):return None
     context=cmds.currentCtx()
-    if cmds.contextInfo(context,c=True)!='artAttrSkin':return None
+    if cmds.contextInfo(context,c=True) not in {'artAttr','artAttrSkin'}:return None
     selected=cmds.artAttrSkinPaintCtx(context,q=True,paintNodeArray=True)
     if not isinstance(selected,str):return None
     skins=list(dict.fromkeys(n for n in selected.split() if cmds.objExists(n) and cmds.nodeType(n)=='skinCluster'))

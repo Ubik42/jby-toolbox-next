@@ -8,7 +8,7 @@
   "verified_actions": 173,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Trace skinMagic spring implementations; add unified workbench shelf; integrate LoD/Gore optional cleanup and plugin rendering-node coverage",
+  "next_step": "Complete skinMagic workbench shelf and plugin rendering-node coverage; then fully read and migrate separate springMagic source 429adebfd36c",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -307,7 +307,9 @@
         "reports/validation/batch015-preparation-gui.json",
         "reports/validation/batch015-rename-copy.json",
         "reports/validation/batch015-rename-copy-gui.json",
-        "reports/validation/batch015-legacy-file.json"
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json"
       ],
       "ui_reports": [
         "reports/validation/ui015-weights.json",
@@ -321,12 +323,13 @@
         "reports/validation/ui015-animation.json",
         "reports/validation/ui015-preparation.json",
         "reports/validation/ui015-rename-copy.json",
-        "reports/validation/ui015-legacy-file.json"
+        "reports/validation/ui015-legacy-file.json",
+        "reports/validation/ui015-cleanup.json"
       ],
       "source_lines": 4438,
       "entry_only_sources": 1,
-      "scene_checks": 208,
-      "ui_check_groups": 67,
+      "scene_checks": 220,
+      "ui_check_groups": 71,
       "regression_checks": 12,
       "regression_reports": [
         "reports/validation/batch007.json"
@@ -345,9 +348,10 @@
         "docs/batches/015-skinmagic-animation-and-pose.md",
         "docs/batches/015-skinmagic-scene-preparation.md",
         "docs/batches/015-skinmagic-rename-and-transfer.md",
-        "docs/batches/015-skinmagic-legacy-vertex-files.md"
+        "docs/batches/015-skinmagic-legacy-vertex-files.md",
+        "docs/batches/015-skinmagic-optional-cleanup.md"
       ],
-      "rerun_scene_checks": 115,
+      "rerun_scene_checks": 143,
       "additional_regression_scene_checks": 2,
       "uuid_rerun_reports": [
         "reports/validation/batch015-seams.json",
@@ -361,7 +365,15 @@
       ],
       "legacy_file_regression_reports": [
         "reports/validation/batch015-files.json"
-      ]
+      ],
+      "cleanup_regression_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/batch015-seams.json",
+        "reports/validation/batch015-cleanup-regression-gui.json",
+        "reports/validation/ui015-cleanup-regression.json"
+      ],
+      "cleanup_gui_regression_scene_checks": 2,
+      "cleanup_gui_regression_ui_checks": 5
     }
   ],
   "remaining_unmapped_sources": 167,
@@ -383,12 +395,9 @@
       "47347b6fa191"
     ],
     "remaining": [
-      "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Gore optional source deletion and unused-shader cleanup",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage",
-      "Trace skinMagic spring implementations; add unified workbench shelf; integrate LoD/Gore optional cleanup and plugin rendering-node coverage"
+      "Complete skinMagic workbench shelf and plugin rendering-node coverage; then fully read and migrate separate springMagic source 429adebfd36c"
     ],
     "reused_ready_actions": 2
   },

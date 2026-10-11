@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "active-target-paint-self-lod-branch-deletion-full-uuid-weight-dq-undo-redo",
+    "active-source-paint-delete-preflight-retains-context-weight-and-scene"
+  ],
+  "legacy_executed": false,
+  "source_paint_preflight": {
+    "context": "cleanupPaint",
+    "context_class": "artAttr",
+    "paint_nodes": "|body|bodyShape |body|bodyShape skinCluster1",
+    "source_skin": "skinCluster1"
+  }
+}

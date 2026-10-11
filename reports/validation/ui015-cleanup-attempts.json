@@ -1,0 +1,29 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "standalone_attempt1": "validation script queried owned record after locking it; node handle retained in corrected script; no feature failure",
+  "gui_attempts": [
+    {
+      "pid": 44192,
+      "status": "failed",
+      "reason": "source paint deletion check omitted artAttr context"
+    },
+    {
+      "pid": 44376,
+      "status": "failed",
+      "reason": "new context inspection proved artAttr plus valid skin paintNodeArray"
+    },
+    {
+      "pid": 6696,
+      "status": "passed",
+      "scene_groups": 2,
+      "ui_groups": 4
+    },
+    {
+      "pid": 42272,
+      "status": "passed-regression",
+      "scene_groups": 2,
+      "ui_groups": 5
+    }
+  ]
+}
