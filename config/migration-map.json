@@ -1313,5 +1313,53 @@
     "source_license_notes": [
       "Dmitry Kryukov 2013-2014; BSD-style; full notice in docs/licenses/variable-kinematics.txt"
     ]
+  },
+  {
+    "source_id": "28ce93d905a6",
+    "source_name": "飘带动画工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel",
+    "source_sha256": "1ad8ab113905f6e252e961975d60a89a69453fde115040f8f45a57359723f08c",
+    "new_tool_id": "animation.overlap",
+    "entrypoint": "ubik_maya_tools.features.overlap:bake_overlap",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "012-tail-and-ribbon-tools",
+    "validation_report": "reports/validation/batch012-overlap.json",
+    "additional_validation_reports": [
+      "reports/validation/batch012-overlap-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui012-overlap.json",
+    "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
+    "source_license_notes": [
+      "Dmitrii Kolpakov 2018; purchase link; visible source lacks an open-source license; this module is an independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "28ce93d905a6",
+    "source_name": "飘带动画工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel",
+    "source_sha256": "1ad8ab113905f6e252e961975d60a89a69453fde115040f8f45a57359723f08c",
+    "new_tool_id": "animation.overlap_cleanup",
+    "entrypoint": "ubik_maya_tools.features.overlap:cleanup_overlap",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "012-tail-and-ribbon-tools",
+    "validation_report": "reports/validation/batch012-overlap.json",
+    "additional_validation_reports": [
+      "reports/validation/batch012-overlap-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui012-overlap.json",
+    "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
+    "source_license_notes": [
+      "Dmitrii Kolpakov 2018; purchase link; visible source lacks an open-source license; this module is an independent behavior implementation"
+    ]
   }
 ]

@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 49,
   "source_entry_read": 2,
-  "implemented_actions": 54,
-  "verified_actions": 54,
-  "covered_sources": 48,
-  "active_batch": "012-tail-and-ribbon-tools",
-  "next_step": "Implement the fully read Overlapper delayed aim/twist animation, optional translation/wind, cycle, hierarchy and animation-layer workflows; validate baked results, original scene preservation and Undo",
+  "implemented_actions": 56,
+  "verified_actions": 56,
+  "covered_sources": 49,
+  "active_batch": "013-blendshape-and-corrective-targets",
+  "next_step": "Read the complete implementation and dependencies of expression mirror, blend target mirror, blend divider and skinned corrective target sources; then implement native editable mesh workflows",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -158,52 +158,65 @@
     },
     {
       "id": "012-tail-and-ribbon-tools",
-      "status": "in-progress-variable-FK-IK-scene-and-gui-validated",
-      "actions": 2,
-      "mapped_sources": 1,
+      "status": "scene-and-gui-validated",
+      "actions": 4,
+      "mapped_sources": 2,
       "fully_read_sources": 2,
       "source_ids": [
         "fc248ab6bd43",
         "28ce93d905a6"
       ],
       "source_lines": 1373,
-      "scene_checks": 10,
-      "ui_check_groups": 4,
+      "scene_checks": 23,
+      "ui_check_groups": 8,
       "reports": [
         "reports/validation/batch012-variable.json",
-        "reports/validation/batch012-variable-environment.json"
+        "reports/validation/batch012-variable-environment.json",
+        "reports/validation/batch012-overlap.json",
+        "reports/validation/batch012-overlap-environment.json"
       ],
       "ui_reports": [
-        "reports/validation/ui012-variable.json"
+        "reports/validation/ui012-variable.json",
+        "reports/validation/ui012-overlap.json"
       ],
       "reading_report": "reports/source-audit/batch012-reading.json",
       "logic_record": "docs/batches/012-tail-and-ribbon-tools.md"
+    },
+    {
+      "id": "013-blendshape-and-corrective-targets",
+      "status": "planned",
+      "actions": 0,
+      "mapped_sources": 0,
+      "fully_read_sources": 0,
+      "source_ids": [
+        "df7cc0569966",
+        "3d9013aeefa7",
+        "f2b3a349bc73",
+        "d637f4463cae"
+      ]
     }
   ],
-  "remaining_unmapped_sources": 177,
-  "ui_integrated_actions": 54,
+  "remaining_unmapped_sources": 176,
+  "ui_integrated_actions": 56,
   "current_batch_progress": {
-    "id": "012-tail-and-ribbon-tools",
-    "status": "in-progress",
-    "fully_read_sources": 2,
-    "source_lines": 1373,
-    "ready_actions_added": 2,
-    "source_coverage_added": 1,
+    "id": "013-blendshape-and-corrective-targets",
+    "status": "planned",
+    "fully_read_sources": 0,
+    "source_lines": 0,
+    "ready_actions_added": 0,
+    "source_coverage_added": 0,
     "source_ids": [
-      "fc248ab6bd43",
-      "28ce93d905a6"
+      "df7cc0569966",
+      "3d9013aeefa7",
+      "f2b3a349bc73",
+      "d637f4463cae"
     ],
-    "validated_source_ids": [
-      "fc248ab6bd43"
-    ],
-    "read_unimplemented_source_ids": [
-      "28ce93d905a6"
-    ],
+    "validated_source_ids": [],
+    "read_unimplemented_source_ids": [],
     "remaining": [
-      "Delayed offset aim and twist baking with source motion preservation",
-      "Optional translation, wind, adaptive scale and first-control skip",
-      "Hierarchy chains, cycle animation, animation layer and selection set",
-      "Workbench options, exact-owned cleanup, scene results and native Undo"
+      "Read actual target mirror, divider and corrective shape implementations",
+      "Record mesh topology, space, skin deformation and source license rules",
+      "Implement complete target workflows and validate model data, actual deformation, Undo and Chinese workbench"
     ]
   }
 }

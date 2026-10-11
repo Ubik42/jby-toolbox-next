@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "zero-delay-preserves-source-pose-time-selection-and-full-undo-redo",
+    "nonzero-delay-secondary-motion-first-control-skip-outside-keys-and-clean-output",
+    "optional-translation-debug-retention-exact-owned-cleanup-preserves-baked-motion-and-undo",
+    "deterministic-wind-actual-static-chain-motion-override-animation-layer-and-no-cycle",
+    "baked-wind-layer-scene-reopen-preserves-all-sampled-values",
+    "cyclic-source-three-cycle-warmup-and-matching-baked-endpoints"
+  ]
+}

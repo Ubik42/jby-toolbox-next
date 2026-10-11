@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch012-overlap-environment.py\", line 28, in <module>\n    assert cmds.objExists(constraint) and cmds.keyframe(before_curve,q=True,valueChange=True)==keys;assert result.layers\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

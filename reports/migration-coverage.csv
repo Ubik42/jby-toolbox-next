@@ -21,7 +21,7 @@ c23695f5be36,神级真实摄像机,MST5_2022_07_29_11_03_06/resource/tools/MSToo
 4360df10e52e,约束管理工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,待读取实际逻辑,,
 fb49bea0a26f,脚步定位工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py,待读取实际逻辑,,
 b42b68baedef,选择当前所有子控制器,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel,Maya2025已验证,controller.select_children,docs/batches/001-general-utilities.md
-28ce93d905a6,飘带动画工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel,已完整读取逻辑,,docs/batches/012-tail-and-ribbon-tools.md
+28ce93d905a6,飘带动画工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel,Maya2025已验证,animation.overlap;animation.overlap_cleanup,docs/batches/012-tail-and-ribbon-tools.md
 b1b88a1c7ca7,3DCG各种机械零件,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/3DCG各种机械零件.mel,待读取实际逻辑,,
 656c041bcbb7,Arrange_tool,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Arrange_tool.py,待读取实际逻辑,,
 df713ef8d2cf,DS_Marvelous_Designer_Retopo_Toolkit_Maya2022,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py,待读取实际逻辑,,

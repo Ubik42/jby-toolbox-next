@@ -273,3 +273,22 @@ HELP.update({
     'rig.variable_fk':'用户选择开放曲线。工具创建输出骨骼、总控制器和参数控制器。参数控制器的 position（0–10）设置影响位置，falloff 设置影响范围，旋转驱动范围内的骨骼。总控制器的 length 调整骨骼长度。用户可以把输出骨骼用于蒙皮。',
     'rig.variable_ik':'用户选择开放曲线。路径控制器移动曲线点，参数控制器的 X 旋转驱动局部扭转。position（0–10）设置扭转位置，falloff 设置影响范围。总控制器的 stretch（0–10）设置拉伸比例。工具创建的输出骨骼可以用于蒙皮。',
 })
+
+FORMS.update({
+    'animation.overlap': [('softness','延迟帧数','float',3.,0,1000),('amplitude','摆动强度','float',1.,.001,1000),
+        ('translate','同时处理平移','bool',False),('skip_first','保留首控制器动画','bool',False),
+        ('hierarchy','按控制器层级处理','bool',False),('cycle','生成循环动画','bool',False),
+        ('wind','加入风','bool',False),('wind_scale','风幅度','float',1.,0,1000),('wind_speed','风速','float',1.,.001,1000),
+        ('adaptive_scale','按控制器间距调整强度','bool',True),('on_layer','写入独立动画层','bool',False),
+        ('selection_set','创建控制器选择集','bool',True),('keep_debug','保留调试节点','bool',False),
+        ('start_frame','开始帧（可留空）','optional_number','','留空使用时间轴选择范围或播放范围'),
+        ('end_frame','结束帧（可留空）','optional_number','','留空使用时间轴选择范围或播放范围'),
+        ('seed','风的随机种子','int',0,0,2147483647),('prefix','名称前缀','text','overlap','用户按顺序选择控制器，或选择层级起点')],
+    'animation.overlap_cleanup': [],
+})
+HELP.update({
+    'animation.overlap':'用户按顺序选择至少两个控制器，或启用层级处理并选择起点。工具按延迟轨迹计算瞄准与扭转，再生成关键帧。风与循环可以一起使用。工具会保留锁定轴、帧范围外的动画和已有约束；已有约束或动画层输入会自动使用独立动画层。用户可以撤销整次生成。',
+    'animation.overlap_cleanup':'用户选择延迟跟随控制器、记录节点或调试总组。工具清理所选记录关联的调试节点、选择集和记录。工具保留已生成的动画关键帧与动画层。用户可以撤销清理。',
+})
+SOURCES.update({key:'Dmitrii Kolpakov · Overlapper 1.1 行为参考；原包可见文本未附开放源码许可；本模块独立实现'
+    for key in ('animation.overlap','animation.overlap_cleanup')})

@@ -45,9 +45,8 @@
   "total_lines": 1373,
   "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
   "implemented_sources": [
-    "fc248ab6bd43"
-  ],
-  "read_unimplemented_sources": [
+    "fc248ab6bd43",
     "28ce93d905a6"
-  ]
+  ],
+  "read_unimplemented_sources": []
 }

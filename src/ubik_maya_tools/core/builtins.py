@@ -93,4 +93,9 @@ def builtin_registry():
         ('rig.variable_ik','创建可变 IK 绑定','create_variable_ik'),
     ):
         registry.register(ToolSpec(tool_id,label,'绑定','ubik_maya_tools.features.variable_kinematics:'+function,('fc248ab6bd43',),status='ready'))
+    for tool_id,label,function in (
+        ('animation.overlap','生成延迟跟随动画','bake_overlap'),
+        ('animation.overlap_cleanup','清理延迟跟随调试节点','cleanup_overlap'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.overlap:'+function,('28ce93d905a6',),status='ready'))
     return registry

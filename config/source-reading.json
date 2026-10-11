@@ -83,7 +83,7 @@
     "sha256": "1ad8ab113905f6e252e961975d60a89a69453fde115040f8f45a57359723f08c",
     "logic_read_full": true,
     "source_lines": 744,
-    "implementation_status": "read-unimplemented",
+    "implementation_status": "mapped",
     "source_author": "Dmitrii Kolpakov",
     "source_license_notes": [
       "Copyright 2018; purchase link; visible source has no open-source license"

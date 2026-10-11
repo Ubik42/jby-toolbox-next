@@ -1,0 +1,12 @@
+{
+  "status": "failed",
+  "passed": [
+    "existing-rig-constraint-and-driver-animation-preserved-automatic-override-layer-real-motion",
+    "existing-animation-layer-settings-outside-range-original-motion-and-full-undo",
+    "hierarchy-expansion-namespace-and-individual-locked-axis-preservation",
+    "branched-control-hierarchy-shared-root-and-all-leaf-chains",
+    "invalid-options-and-mid-bake-failure-restores-node-UUIDs-time-selection",
+    "non-default-frame-range-cyclic-wind-layer-endpoints-and-repeatable-seed-values"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch012-overlap-environment.py\", line 70, in <module>\n    for n in controls:assert max(abs(a-cmds.getAttr(n+'.rotateZ',time=t)) for a,t in zip(before[n],outside))<1e-4,(n,before[n],[cmds.getAttr(n+'.rotateZ',time=t) for t in outside])\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('|control0', [11.11111111111111, 6.000000000000001, 0.88888888888889, 0.031343749999999795, 0.4759999999999995, 3.672000000000002, 13.328000000000005, 16.524000000000004], [11.11111111111111, 6.000000000000001, 0.88888888888889, 19.261536875, 18.778760000000002, 17.83692, 17.06588, 17.002440000000004])\n"
+}
