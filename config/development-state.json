@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 42,
+  "source_logic_read_full": 47,
   "source_entry_read": 3,
-  "implemented_actions": 42,
-  "verified_actions": 42,
-  "covered_sources": 42,
+  "implemented_actions": 45,
+  "verified_actions": 45,
+  "covered_sources": 43,
   "active_batch": "011-curve-and-deformer-rigs",
-  "next_step": "Read complete spring curve, cluster, wire and soft modification source logic, then implement native controller workflows",
+  "next_step": "Implement bound cluster controllers, CV controls and wire rig, then both softMod center workflows using the fully read Batch011 sources",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -129,16 +129,29 @@
       "environment_report": "reports/validation/batch010-environment.json",
       "ui_report": "reports/validation/ui010.json",
       "shared_regression": "reports/validation/batch009-build-probe.json"
+    },
+    {
+      "id": "011-curve-and-deformer-rigs",
+      "status": "in-progress-spring-scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 1,
+      "fully_read_sources": 5,
+      "source_lines": 1395,
+      "scene_checks": 9,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch011-spring.json",
+      "ui_report": "reports/validation/ui011-spring.json"
     }
   ],
-  "remaining_unmapped_sources": 183,
-  "ui_integrated_actions": 42,
+  "remaining_unmapped_sources": 182,
+  "ui_integrated_actions": 45,
   "current_batch_progress": {
     "id": "011-curve-and-deformer-rigs",
-    "status": "planned",
-    "fully_read_sources": 0,
-    "ready_actions_added": 0,
-    "source_coverage_added": 0,
+    "status": "in-progress",
+    "fully_read_sources": 5,
+    "source_lines": 1395,
+    "ready_actions_added": 3,
+    "source_coverage_added": 1,
     "source_ids": [
       "cc4edc9a8ce9",
       "df55d5b8f4fa",
@@ -146,10 +159,20 @@
       "e388a9b8993e",
       "359c0896d133"
     ],
+    "validated_source_ids": [
+      "cc4edc9a8ce9"
+    ],
+    "read_unimplemented_source_ids": [
+      "df55d5b8f4fa",
+      "90a1fc724f91",
+      "e388a9b8993e",
+      "359c0896d133"
+    ],
     "remaining": [
-      "Complete source reading and behavior map",
-      "Native curve and deformer controller implementation",
-      "Unified forms and focused Maya 2025 validation"
+      "Bound cluster controls, surface following, radius update and bind-pose reset",
+      "Per-CV curve controls and wire deformation workflow",
+      "Surface-bound softMod reference projection and movable-center softMod workflow",
+      "New deformer forms, actual model deformation and Undo validation"
     ]
   }
 }

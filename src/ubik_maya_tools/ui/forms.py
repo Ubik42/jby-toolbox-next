@@ -205,3 +205,22 @@ SOURCES.update({
     'rig.spline_ik':'Animate8 · 老船 · 样条 IK 骨骼拉伸工具；原文件声明限学习与个人创作，商用需授权',
     'rig.simple_spline_ik':'Animate8 · 老船 · 简单样条 IK 骨骼拉伸工具；原文件声明限学习与个人创作，商用需授权',
 })
+
+FORMS.update({
+    'curve.spring_vertical': [('radius','弹簧半径','float',1.0,.001,10000),
+        ('speed','旋转速度','float',1.0,.001,1000),('growth','竖直增长速度','float',1.0,.001,1000),
+        ('samples','曲线采样数','int',200,8,1000),('start_frame','开始帧','float',1.0,-100000,100000),
+        ('end_frame','结束帧','float',200.0,-100000,100000),('name','名称前缀','text','spring','')],
+    'curve.spring_path': [('source','路径曲线','source','','用户可以载入一条曲线，或选择多条曲线后执行'),
+        ('radius','弹簧半径','float',1.0,.001,10000),('speed','旋转速度','float',3.0,.001,1000),
+        ('samples','曲线采样数','int',200,8,1000),('start_frame','开始帧','float',1.0,-100000,100000),
+        ('end_frame','结束帧','float',200.0,-100000,100000),('name','名称前缀','text','pathSpring','')],
+    'curve.spring_freeze': [],
+})
+HELP.update({
+    'curve.spring_vertical':'工具创建从原点生长的竖直弹簧曲线。控制器的 radius、speed 和 growth 属性分别设置半径、旋转速度和高度增长速度。开始帧与结束帧限制生长时间。曲线使用固定数量的线性采样点；较快的旋转速度需要更多采样点。用户拖动时间轴时，曲线会直接计算当前形状。',
+    'curve.spring_path':'工具沿路径长度生成弹簧。控制器的 radius 与 speed 属性设置半径与绕路径旋转的速度。用户修改路径形状或变换时，弹簧会更新。工具以世界 Y 方向确定路径朝向。路径切线接近世界 Y 方向时，Maya 的朝向求解可能出现翻转。较快的旋转速度需要更多采样点。',
+    'curve.spring_freeze':'用户应选择本工程生成的弹簧曲线或其控制器。工具保存当前形状并移除该弹簧的驱动节点。曲线随后保持当前形状。用户可以撤销这次操作，恢复实时计算。',
+})
+SOURCES.update({key:'Animate8 · 老船 · 弹簧曲线生成器工具；原文件声明限学习与个人创作，商用需授权'
+    for key in ('curve.spring_vertical','curve.spring_path','curve.spring_freeze')})

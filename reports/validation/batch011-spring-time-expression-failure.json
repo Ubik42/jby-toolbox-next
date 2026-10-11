@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "passed": [],
+  "measurements": {},
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-spring.py\", line 18, in <module>\n    before=set(cmds.ls(uuid=True));root,curve=pair(create_vertical_spring(samples=80));p=points(curve)\n                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_curves.py\", line 83, in create_vertical_spring\n    expression = cmds.expression(name=':'+name+'_expression', string='\\n'.join(lines), alwaysEvaluate=True, unitConversion='none')\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: float $seconds=(frame==0)?0.041666666666666664:time/frame;\nLine 3.51: Syntax error\n\n"
+}

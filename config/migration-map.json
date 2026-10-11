@@ -842,5 +842,230 @@
     "source_license_notes": [
       "Original source declares personal, learning and research use; commercial authorization and attribution required; new Python implementation independently written"
     ]
+  },
+  {
+    "source_id": "cc4edc9a8ce9",
+    "source_name": "弹簧曲线生成器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/弹簧曲线生成器工具.mel",
+    "source_sha256": "aa0c88c7b8cca4cbd4ba422e9de0534110df861deb73823d08dc8284283753d1",
+    "new_tool_id": "curve.spring_vertical",
+    "entrypoint": "ubik_maya_tools.features.spring_curves:create_vertical_spring",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-spring.json",
+    "ui_validation_report": "reports/validation/ui011-spring.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "cc4edc9a8ce9",
+    "source_name": "弹簧曲线生成器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/弹簧曲线生成器工具.mel",
+    "source_sha256": "aa0c88c7b8cca4cbd4ba422e9de0534110df861deb73823d08dc8284283753d1",
+    "new_tool_id": "curve.spring_path",
+    "entrypoint": "ubik_maya_tools.features.spring_curves:create_path_spring",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-spring.json",
+    "ui_validation_report": "reports/validation/ui011-spring.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "cc4edc9a8ce9",
+    "source_name": "弹簧曲线生成器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/弹簧曲线生成器工具.mel",
+    "source_sha256": "aa0c88c7b8cca4cbd4ba422e9de0534110df861deb73823d08dc8284283753d1",
+    "new_tool_id": "curve.spring_freeze",
+    "entrypoint": "ubik_maya_tools.features.spring_curves:freeze_springs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-spring.json",
+    "ui_validation_report": "reports/validation/ui011-spring.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "19444dde1c35",
+    "source_name": "IKFK切换绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/IKFK切换绑定工具.mel",
+    "source_sha256": "1a9ada683036140c258104253527b1cf58a183988816f81524e4dd6d36aedc14",
+    "new_tool_id": "rig.ikfk",
+    "entrypoint": "ubik_maya_tools.features.ikfk:create_ikfk_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "009-ik-fk-switch-system",
+    "validation_report": "reports/validation/batch009-build-probe.json",
+    "additional_validation_reports": [
+      "reports/validation/batch009-poses.json",
+      "reports/validation/batch009-stretch.json",
+      "reports/validation/batch009-multisegment.json",
+      "reports/validation/batch009-keys.json",
+      "reports/validation/batch009-environment.json",
+      "reports/validation/batch009-external.json",
+      "reports/validation/batch009-reference.json",
+      "reports/validation/batch009-controls.json",
+      "reports/validation/batch009-failure-restore.json"
+    ],
+    "ui_validation_report": "reports/validation/ui009.json",
+    "logic_record": "docs/batches/009-ik-fk-switch-system.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "71ffda1573ce",
+    "source_name": "ikfk无缝切换绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/ikfk无缝切换绑定工具.mel",
+    "source_sha256": "9c16403c212e1218f1ede566e9156627d3a4daee9e0d04ba7dff743ce8769d3e",
+    "new_tool_id": "rig.ikfk_match",
+    "entrypoint": "ubik_maya_tools.host.ikfk_tools:configure_matching",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "009-ik-fk-switch-system",
+    "validation_report": "reports/validation/batch009-build-probe.json",
+    "additional_validation_reports": [
+      "reports/validation/batch009-poses.json",
+      "reports/validation/batch009-stretch.json",
+      "reports/validation/batch009-multisegment.json",
+      "reports/validation/batch009-keys.json",
+      "reports/validation/batch009-environment.json",
+      "reports/validation/batch009-external.json",
+      "reports/validation/batch009-reference.json",
+      "reports/validation/batch009-controls.json",
+      "reports/validation/batch009-failure-restore.json"
+    ],
+    "ui_validation_report": "reports/validation/ui009.json",
+    "logic_record": "docs/batches/009-ik-fk-switch-system.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "71ffda1573ce",
+    "source_name": "ikfk无缝切换绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/ikfk无缝切换绑定工具.mel",
+    "source_sha256": "9c16403c212e1218f1ede566e9156627d3a4daee9e0d04ba7dff743ce8769d3e",
+    "new_tool_id": "rig.ikfk_switch",
+    "entrypoint": "ubik_maya_tools.features.ikfk_match:switch_ikfk",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "009-ik-fk-switch-system",
+    "validation_report": "reports/validation/batch009-build-probe.json",
+    "additional_validation_reports": [
+      "reports/validation/batch009-poses.json",
+      "reports/validation/batch009-stretch.json",
+      "reports/validation/batch009-multisegment.json",
+      "reports/validation/batch009-keys.json",
+      "reports/validation/batch009-environment.json",
+      "reports/validation/batch009-external.json",
+      "reports/validation/batch009-reference.json",
+      "reports/validation/batch009-controls.json",
+      "reports/validation/batch009-failure-restore.json"
+    ],
+    "ui_validation_report": "reports/validation/ui009.json",
+    "logic_record": "docs/batches/009-ik-fk-switch-system.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "126de9243de7",
+    "source_name": "分段IK骨骼拉伸工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/分段IK骨骼拉伸工具.mel",
+    "source_sha256": "87489eb6165523427e95d699ff16c6f22550f34c2e06c11a816515d5b53f3f49",
+    "new_tool_id": "rig.segment_ik",
+    "entrypoint": "ubik_maya_tools.features.segment_ik:create_segment_ik",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "010-spline-ik-and-segment-stretch",
+    "validation_report": "reports/validation/batch010.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui010.json",
+    "logic_record": "docs/batches/010-spline-ik-and-segment-stretch.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "cef1ed70b33a",
+    "source_name": "样条IK骨骼拉伸工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/样条IK骨骼拉伸工具.mel",
+    "source_sha256": "02520074ee6f0791b45f252fdb520a457d60742afaf383ddc29253a1a93137d3",
+    "new_tool_id": "rig.spline_ik",
+    "entrypoint": "ubik_maya_tools.features.spline_ik:create_spline_ik",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "010-spline-ik-and-segment-stretch",
+    "validation_report": "reports/validation/batch010.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui010.json",
+    "logic_record": "docs/batches/010-spline-ik-and-segment-stretch.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "61009c187292",
+    "source_name": "简单样条IK骨骼拉伸工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/简单样条IK骨骼拉伸工具.mel",
+    "source_sha256": "2482611377b02f8350b3244004027573a75207b9dde540c06ea22fabe706488d",
+    "new_tool_id": "rig.simple_spline_ik",
+    "entrypoint": "ubik_maya_tools.features.spline_ik:create_simple_spline_ik",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "010-spline-ik-and-segment-stretch",
+    "validation_report": "reports/validation/batch010.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui010.json",
+    "logic_record": "docs/batches/010-spline-ik-and-segment-stretch.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
   }
 ]

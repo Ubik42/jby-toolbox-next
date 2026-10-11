@@ -68,4 +68,10 @@ def builtin_registry():
         ('rig.simple_spline_ik','创建简单样条 IK','spline_ik:create_simple_spline_ik','61009c187292'),
     ):
         registry.register(ToolSpec(tool_id,label,'绑定','ubik_maya_tools.features.'+entry,(source,),status='ready'))
+    for tool_id,label,function in (
+        ('curve.spring_vertical','创建竖直弹簧曲线','create_vertical_spring'),
+        ('curve.spring_path','创建沿路径弹簧曲线','create_path_spring'),
+        ('curve.spring_freeze','固定当前弹簧曲线','freeze_springs'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'曲线','ubik_maya_tools.features.spring_curves:'+function,('cc4edc9a8ce9',),status='ready'))
     return registry

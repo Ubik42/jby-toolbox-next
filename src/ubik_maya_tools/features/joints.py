@@ -22,7 +22,7 @@ def name_value(value):
         raise ValueError('名称应使用字母、数字或下划线，并以字母或下划线开头。')
     cmds = commands()
     namespace = value.rpartition(':')[0]
-    if namespace and not cmds.namespace(exists=namespace):
+    if namespace and not cmds.namespace(exists=':'+namespace):
         raise ValueError('名称指定的命名空间不存在。')
     return value
 

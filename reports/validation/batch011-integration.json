@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "syntax_checked_files": 37,
+  "resolved_tools": 45,
+  "forms": 45,
+  "source_hashes_checked": 5,
+  "coverage_rows": 225,
+  "covered_sources": 43,
+  "fully_read_sources": 47
+}

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "passed": [
+    "vertical-numeric-endpoint-origin-and-creation-undo-redo",
+    "repeated-and-backward-scrubbing-radius-growth-speed-and-attribute-undo",
+    "path-native-arc-length-orientation-endpoint-live-transform-and-no-cycles",
+    "selected-freeze-preserves-CVs-unrelated-expression-and-full-undo-redo",
+    "30fps-time-conversion-and-live-scene-reopen-without-Python-service",
+    "changing-scene-frame-rate-updates-seconds-based-vertical-speed",
+    "curved-path-constant-radius-live-CV-edit-Undo-and-scene-reopen",
+    "invalid-sampling-frame-range-radius-and-unowned-freeze-without-scene-changes",
+    "nonuniform-path-scale-namespace-rename-selection-restore-and-shape-transform-deduplication"
+  ],
+  "measurements": {
+    "curved_path_radius_error": 3.70500290003406e-07
+  }
+}
