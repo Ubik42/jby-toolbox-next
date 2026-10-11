@@ -1,10 +1,13 @@
 {
   "status": "passed",
-  "syntax_checked_files": 37,
-  "resolved_tools": 45,
-  "forms": 45,
+  "syntax_checked_files": 38,
+  "resolved_tools": 50,
+  "forms": 50,
   "source_hashes_checked": 5,
   "coverage_rows": 225,
-  "covered_sources": 43,
-  "fully_read_sources": 47
+  "covered_sources": 45,
+  "fully_read_sources": 47,
+  "mapping_rows": 55,
+  "batch_scene_groups": 28,
+  "batch_ui_groups": 11
 }

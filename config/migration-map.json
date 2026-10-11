@@ -1067,5 +1067,155 @@
     "source_license_notes": [
       "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
     ]
+  },
+  {
+    "source_id": "90a1fc724f91",
+    "source_name": "线变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel",
+    "source_sha256": "2bfc58b67c3e2e48d9533e99bd297272e5dc6add529360772f8e0dfb1b0815d9",
+    "new_tool_id": "wire.paint",
+    "entrypoint": "ubik_maya_tools.host.painting:paint_wire_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-deformers.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-deformers-environment.json",
+      "reports/validation/batch011-spring-deformer-workflow.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-deformers.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "df55d5b8f4fa",
+    "source_name": "簇变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel",
+    "source_sha256": "22b0f554a1c99731e9ba96374c30bcb14511a6f38d8fdce6261e339ffc584fe7",
+    "new_tool_id": "cluster.create_bound",
+    "entrypoint": "ubik_maya_tools.features.deformer_rigs:create_bound_clusters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-deformers.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-deformers-environment.json",
+      "reports/validation/batch011-spring-deformer-workflow.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-deformers.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "df55d5b8f4fa",
+    "source_name": "簇变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel",
+    "source_sha256": "22b0f554a1c99731e9ba96374c30bcb14511a6f38d8fdce6261e339ffc584fe7",
+    "new_tool_id": "cluster.refresh_bound",
+    "entrypoint": "ubik_maya_tools.features.deformer_rigs:refresh_bound_cluster_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-deformers.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-deformers-environment.json",
+      "reports/validation/batch011-spring-deformer-workflow.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-deformers.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "df55d5b8f4fa",
+    "source_name": "簇变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel",
+    "source_sha256": "22b0f554a1c99731e9ba96374c30bcb14511a6f38d8fdce6261e339ffc584fe7",
+    "new_tool_id": "cluster.reset_bound",
+    "entrypoint": "ubik_maya_tools.features.deformer_rigs:reset_bound_cluster_pose",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-deformers.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-deformers-environment.json",
+      "reports/validation/batch011-spring-deformer-workflow.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-deformers.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "90a1fc724f91",
+    "source_name": "线变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel",
+    "source_sha256": "2bfc58b67c3e2e48d9533e99bd297272e5dc6add529360772f8e0dfb1b0815d9",
+    "new_tool_id": "curve.cv_controls",
+    "entrypoint": "ubik_maya_tools.features.deformer_rigs:create_curve_cv_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-deformers.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-deformers-environment.json",
+      "reports/validation/batch011-spring-deformer-workflow.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-deformers.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
+  },
+  {
+    "source_id": "90a1fc724f91",
+    "source_name": "线变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel",
+    "source_sha256": "2bfc58b67c3e2e48d9533e99bd297272e5dc6add529360772f8e0dfb1b0815d9",
+    "new_tool_id": "wire.create_rig",
+    "entrypoint": "ubik_maya_tools.features.deformer_rigs:create_wire_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-deformers.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-deformers-environment.json",
+      "reports/validation/batch011-spring-deformer-workflow.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-deformers.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
   }
 ]

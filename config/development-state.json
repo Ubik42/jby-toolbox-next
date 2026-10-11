@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 47,
   "source_entry_read": 3,
-  "implemented_actions": 45,
-  "verified_actions": 45,
-  "covered_sources": 43,
+  "implemented_actions": 50,
+  "verified_actions": 50,
+  "covered_sources": 45,
   "active_batch": "011-curve-and-deformer-rigs",
-  "next_step": "Implement bound cluster controllers, CV controls and wire rig, then both softMod center workflows using the fully read Batch011 sources",
+  "next_step": "Implement the fully read surface-bound softMod reference projection and movable-center softMod workflows, then validate deformation, Undo and unified forms",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -132,26 +132,37 @@
     },
     {
       "id": "011-curve-and-deformer-rigs",
-      "status": "in-progress-spring-scene-and-gui-validated",
-      "actions": 3,
-      "mapped_sources": 1,
+      "status": "in-progress-spring-cluster-wire-scene-and-gui-validated",
+      "actions": 8,
+      "mapped_sources": 3,
       "fully_read_sources": 5,
       "source_lines": 1395,
-      "scene_checks": 9,
-      "ui_check_groups": 5,
+      "scene_checks": 28,
+      "ui_check_groups": 11,
       "report": "reports/validation/batch011-spring.json",
-      "ui_report": "reports/validation/ui011-spring.json"
+      "ui_report": "reports/validation/ui011-spring.json",
+      "reports": [
+        "reports/validation/batch011-spring.json",
+        "reports/validation/batch011-deformers.json",
+        "reports/validation/batch011-deformers-environment.json",
+        "reports/validation/batch011-spring-deformer-workflow.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui011-spring.json",
+        "reports/validation/ui011-deformers.json"
+      ],
+      "shared_regression": "reports/validation/batch005.json"
     }
   ],
-  "remaining_unmapped_sources": 182,
-  "ui_integrated_actions": 45,
+  "remaining_unmapped_sources": 180,
+  "ui_integrated_actions": 50,
   "current_batch_progress": {
     "id": "011-curve-and-deformer-rigs",
     "status": "in-progress",
     "fully_read_sources": 5,
     "source_lines": 1395,
-    "ready_actions_added": 3,
-    "source_coverage_added": 1,
+    "ready_actions_added": 8,
+    "source_coverage_added": 3,
     "source_ids": [
       "cc4edc9a8ce9",
       "df55d5b8f4fa",
@@ -160,19 +171,18 @@
       "359c0896d133"
     ],
     "validated_source_ids": [
-      "cc4edc9a8ce9"
+      "cc4edc9a8ce9",
+      "df55d5b8f4fa",
+      "90a1fc724f91"
     ],
     "read_unimplemented_source_ids": [
-      "df55d5b8f4fa",
-      "90a1fc724f91",
       "e388a9b8993e",
       "359c0896d133"
     ],
     "remaining": [
-      "Bound cluster controls, surface following, radius update and bind-pose reset",
-      "Per-CV curve controls and wire deformation workflow",
-      "Surface-bound softMod reference projection and movable-center softMod workflow",
-      "New deformer forms, actual model deformation and Undo validation"
+      "Surface-bound softMod reference projection, center offsets and movable reference system",
+      "Independent movable-center softMod workflow and component center calculation",
+      "SoftMod forms, real model and surface deformation, native Undo and scene-reopen validation"
     ]
   }
 }

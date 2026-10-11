@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-50-forms-and-defaults",
+    "cluster-model-loader-create-refresh-buttons-and-real-deformation-undo",
+    "model-wide-reset-button-and-cluster-controller-native-weight-paint",
+    "per-CV-control-button-changes-real-curve-point-and-full-undo",
+    "wire-loader-create-distance-deformation-undo-and-any-control-native-paint",
+    "invalid-component-feedback-and-narrow-workbench-scroll"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

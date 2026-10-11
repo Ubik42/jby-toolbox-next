@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui011-deformers.py\", line 29, in run\n    area=next(s for s in app.screens() if s!=app.primaryScreen()).availableGeometry()\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n"
+}

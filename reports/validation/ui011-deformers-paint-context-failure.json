@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-50-forms-and-defaults",
+    "cluster-model-loader-create-refresh-buttons-and-real-deformation-undo"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui011-deformers.py\", line 45, in run\n    window.choose_tool('cluster.paint');cmds.select(mesh);window.source_loaders['mesh'].click();cmds.select(control);click();assert cmds.currentCtx()=='artAttrCtx';assert cmds.artAttrCtx('artAttrCtx',q=True,attrSelected=True)=='cluster.'+cluster+'.weights';cmds.setToolTo('selectSuperContext')\n                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

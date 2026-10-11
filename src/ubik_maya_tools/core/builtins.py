@@ -55,7 +55,8 @@ def builtin_registry():
         ('cluster.paint','绘制簇权重','paint_cluster_weights','f7c7081b728c'),
         ('wire.paint','绘制线变形权重','paint_wire_weights','21ba5372b843'),
     ):
-        registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.host.painting:'+function,(source_id,),status='ready'))
+        registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.host.painting:'+function,
+                          (source_id,'90a1fc724f91') if tool_id=='wire.paint' else (source_id,),status='ready'))
     for tool_id,label,entry,source in (
         ('rig.ikfk','创建 IK/FK 绑定','features.ikfk:create_ikfk_rig','19444dde1c35'),
         ('rig.ikfk_match','配置 IK/FK 无缝匹配','host.ikfk_tools:configure_matching','71ffda1573ce'),
@@ -74,4 +75,12 @@ def builtin_registry():
         ('curve.spring_freeze','固定当前弹簧曲线','freeze_springs'),
     ):
         registry.register(ToolSpec(tool_id,label,'曲线','ubik_maya_tools.features.spring_curves:'+function,('cc4edc9a8ce9',),status='ready'))
+    for tool_id,label,function,source in (
+        ('cluster.create_bound','创建表面跟随簇','create_bound_clusters','df55d5b8f4fa'),
+        ('cluster.refresh_bound','更新簇控制器影响范围','refresh_bound_cluster_weights','df55d5b8f4fa'),
+        ('cluster.reset_bound','恢复簇控制器绑定姿态','reset_bound_cluster_pose','df55d5b8f4fa'),
+        ('curve.cv_controls','创建曲线点控制器','create_curve_cv_controls','90a1fc724f91'),
+        ('wire.create_rig','创建线变形控制器绑定','create_wire_rig','90a1fc724f91'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.features.deformer_rigs:'+function,(source,),status='ready'))
     return registry

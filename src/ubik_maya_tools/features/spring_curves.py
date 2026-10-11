@@ -144,10 +144,21 @@ def freeze_springs(nodes=None):
         curve = cmds.listConnections(meta+'.curve', source=True, destination=False)[0]
         if node_edit_reason(root) or node_edit_reason(curve): raise ValueError('弹簧控制器或曲线已锁定。')
         if not cmds.getAttr(root+'.liveSpring'): raise ValueError('所选弹簧已经固定。')
-        shape = cmds.listRelatives(curve, shapes=True, noIntermediate=True, fullPath=True)[0]
+        owned = (cmds.listConnections(meta+'.expression', source=True, destination=False) or []) + (cmds.listConnections(meta+'.nodes', source=True, destination=False) or [])
+        # Adding deformers transfers CV driver connections to an intermediate
+        # original shape. Resolve that actual generator, preserving downstream
+        # deformers instead of writing final positions as additional tweaks.
+        generated = []
+        parent = cmds.ls(curve, long=True)[0]
+        for driver in owned:
+            for candidate in cmds.listConnections(driver, source=False, destination=True, type='nurbsCurve', shapes=True) or []:
+                candidate = cmds.ls(candidate, long=True)[0]
+                if (cmds.listRelatives(candidate, parent=True, fullPath=True) or []) == [parent]: generated.append(candidate)
+        generated = list(dict.fromkeys(generated))
+        if len(generated) != 1: raise ValueError('弹簧生成节点的连接不完整或不唯一，请检查该弹簧的驱动节点。')
+        shape = generated[0]
         cvs = cmds.ls(shape+'.cv[*]', flatten=True) or []
         points = [cmds.pointPosition(cv, local=True) for cv in cvs]
-        owned = (cmds.listConnections(meta+'.expression', source=True, destination=False) or []) + (cmds.listConnections(meta+'.nodes', source=True, destination=False) or [])
         plans.append((root, curve, shape, points, owned))
     with atomic_undo_group('固定当前弹簧曲线'):
         for root, curve, shape, points, owned in plans:

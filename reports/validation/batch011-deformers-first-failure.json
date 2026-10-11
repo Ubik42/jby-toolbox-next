@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "passed": [
+    "cluster-creation-rest-pose-smooth-weights-no-cycle-selection-and-undo-redo"
+  ],
+  "measurements": {},
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-deformers.py\", line 29, in <module>\n    cmds.setAttr(control+'.rotateY',90);q=meshpoints(mesh);near(q[13],[0,0,-1]);near(cmds.xform(control,q=True,ws=True,t=True),q[12]);cmds.undo()\n                                                           ^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-deformers.py\", line 10, in near\n    def near(a,b,tol=1e-4):assert max(abs(x-y) for x,y in zip(a,b))<tol,(a,b)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([0.47679921984672546, 0.0, -0.8790122270584106], [0, 0, -1])\n"
+}

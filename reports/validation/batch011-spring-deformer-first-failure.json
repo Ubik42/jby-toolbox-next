@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-spring-deformer-workflow.py\", line 24, in <module>\n    cmds.setAttr(controls[5]+'.translateZ',.5);before=points(curve);count=len(cmds.ls(type='cluster'));cmds.flushUndo();freeze_springs([root]);same(points(curve),before)\n                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-spring-deformer-workflow.py\", line 12, in same\n    def same(a,b):assert max(math.dist(p,q) for p,q in zip(a,b))<1e-4,(a[-1],b[-1])\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([1.196944236755371, 5.0, -1.6022871732711792], [0.5984721183776855, 2.5, -0.8011435866355896])\n"
+}

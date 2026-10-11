@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "cluster-creation-rest-pose-smooth-weights-no-cycle-selection-and-undo-redo",
+    "actual-cluster-translation-rotation-scale-and-countertranslated-surface-control",
+    "radius-refresh-per-controller-and-model-wide-bind-pose-reset-with-undo"
+  ],
+  "measurements": {},
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-deformers.py\", line 40, in <module>\n    cmds.setAttr(control+'.rotateY',90);near(meshpoints(mesh)[12],pivot);cmds.undo()\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-deformers.py\", line 10, in near\n    def near(a,b,tol=1e-4):assert max(abs(x-y) for x,y in zip(a,b))<tol,(a,b)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([14.999999877857043, 1.9999999108467728, 6.999999927818613], [9.0, 2.0, 0.9999999999999998])\n"
+}

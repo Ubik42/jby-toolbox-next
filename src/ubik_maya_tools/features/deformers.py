@@ -14,6 +14,11 @@ def deformer_node(node,kind='cluster'):
         found=[]
         for item in [node]+shapes:
             found.extend(cmds.listConnections(item,source=False,destination=True,type=kind) or [])
+        if cmds.attributeQuery('ubikDeformerRig',node=node,exists=True):
+            for meta in cmds.listConnections(node+'.ubikDeformerRig',source=True,destination=False,type='network') or []:
+                role='deformer' if kind=='cluster' else 'wire'
+                if cmds.attributeQuery(role,node=meta,exists=True):
+                    found.extend(n for n in cmds.listConnections(meta+'.'+role,source=True,destination=False) or [] if cmds.nodeType(n)==kind)
         found=list(dict.fromkeys(found))
         if len(found)!=1: raise ValueError(f'节点对应的 {kind} 不唯一，请直接指定变形节点。')
         result=found[0]

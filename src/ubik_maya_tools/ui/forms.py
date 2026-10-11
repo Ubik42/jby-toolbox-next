@@ -220,7 +220,31 @@ FORMS.update({
 HELP.update({
     'curve.spring_vertical':'工具创建从原点生长的竖直弹簧曲线。控制器的 radius、speed 和 growth 属性分别设置半径、旋转速度和高度增长速度。开始帧与结束帧限制生长时间。曲线使用固定数量的线性采样点；较快的旋转速度需要更多采样点。用户拖动时间轴时，曲线会直接计算当前形状。',
     'curve.spring_path':'工具沿路径长度生成弹簧。控制器的 radius 与 speed 属性设置半径与绕路径旋转的速度。用户修改路径形状或变换时，弹簧会更新。工具以世界 Y 方向确定路径朝向。路径切线接近世界 Y 方向时，Maya 的朝向求解可能出现翻转。较快的旋转速度需要更多采样点。',
-    'curve.spring_freeze':'用户应选择本工程生成的弹簧曲线或其控制器。工具保存当前形状并移除该弹簧的驱动节点。曲线随后保持当前形状。用户可以撤销这次操作，恢复实时计算。',
+    'curve.spring_freeze':'用户应选择本工程生成的弹簧曲线或其控制器。工具固定当前弹簧形状并移除其生成节点。已有曲线点控制器与变形器会继续作用于曲线。用户可以撤销这次操作，恢复实时生成。',
 })
 SOURCES.update({key:'Animate8 · 老船 · 弹簧曲线生成器工具；原文件声明限学习与个人创作，商用需授权'
     for key in ('curve.spring_vertical','curve.spring_path','curve.spring_freeze')})
+
+FORMS.update({
+    'cluster.create_bound': [('mesh','变形模型（可留空）','source','','用户选择模型顶点后执行；载入模型时，顶点应属于该模型'),
+        ('radius','影响半径','float',.5,.001,100000),('mouth','嘴巴模式 · 沿拓扑扩展','bool',False),
+        ('control_size','控制器大小比例','float',1.0,.001,1000),('prefix','名称前缀','text','cluster',''),
+        ('uv_set','UV 集名称','text','','留空使用当前 UV 集')],
+    'cluster.refresh_bound': [],
+    'cluster.reset_bound': [('mesh','变形模型（可留空）','source','','载入模型时恢复其全部簇控制器；留空时恢复所选簇控制器')],
+    'curve.cv_controls': [('control_size','控制器大小比例','float',1.0,.001,1000),('prefix','名称前缀','text','curveCV','')],
+    'wire.create_rig': [('mesh','变形模型','source','','用户先载入模型，再选择一条或多条路径曲线'),
+        ('control_size','控制器大小比例','float',1.0,.001,1000),('dropoff','衰减距离（0 为自动）','float',0.0,0,100000),
+        ('hide_curves','隐藏路径曲线','bool',True),('prefix','名称前缀','text','wire','')],
+})
+HELP.update({
+    'cluster.create_bound':'用户选择模型顶点后执行。工具为每个顶点创建簇和表面跟随控制器。控制器的位移、旋转和缩放驱动模型变形。模型需要有效 UV。工具按影响半径设置平滑权重；嘴巴模式沿连接拓扑确定影响区域。',
+    'cluster.refresh_bound':'用户选择本工程生成的簇控制器，并修改其 clusterRadius 或 mouthMode 属性，再执行本工具。工具按每个控制器的当前设置重新计算权重。用户可以撤销权重更新。',
+    'cluster.reset_bound':'工具把簇控制器的位移和旋转恢复为零，把缩放恢复为一。用户可以选择个别控制器，或载入模型并恢复该模型的全部簇控制器。工具保留影响半径与权重。',
+    'curve.cv_controls':'用户选择一条或多条曲线。工具为每个曲线点创建平移控制器与簇。控制器的本地 X 轴沿相邻曲线点方向。用户可以移动控制器改变对应曲线点，也可以移动控制器总组。',
+    'wire.create_rig':'用户载入模型，再选择路径曲线。工具创建曲线点控制器并建立线变形。用户移动控制器时，路径与附近模型会变形。红色首控制器的 distance 属性设置衰减距离。用户可以选择控制器，再使用“绘制线变形权重”调整模型权重。',
+})
+SOURCES.update({key:'Animate8 · 老船 · 簇变形工具；原文件声明限学习与个人创作，商用需授权'
+    for key in ('cluster.create_bound','cluster.refresh_bound','cluster.reset_bound')})
+SOURCES.update({key:'Animate8 · 老船 · 线变形工具；原文件声明限学习与个人创作，商用需授权'
+    for key in ('curve.cv_controls','wire.create_rig')})

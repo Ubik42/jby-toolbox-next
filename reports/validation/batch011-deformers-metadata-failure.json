@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "cluster-creation-rest-pose-smooth-weights-no-cycle-selection-and-undo-redo",
+    "actual-cluster-translation-rotation-scale-and-countertranslated-surface-control"
+  ],
+  "measurements": {},
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-deformers.py\", line 32, in <module>\n    cmds.setAttr(control+'.clusterRadius',1.0);old=list(weights);cmds.flushUndo();refresh_bound_cluster_weights([control]);new=cmds.percent(cluster,mesh+'.vtx[*]',q=True,value=True)\n                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\deformer_rigs.py\", line 142, in refresh_bound_cluster_weights\n    _editable(shape)\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\deformer_rigs.py\", line 26, in _editable\n    cmds=commands(); parent=cmds.listRelatives(shape,parent=True,fullPath=True)[0]\n                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nTypeError: 'NoneType' object is not subscriptable\n"
+}
