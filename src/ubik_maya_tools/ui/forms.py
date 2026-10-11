@@ -1,5 +1,7 @@
 """Chinese parameter definitions for explicit, verified tool functions."""
 FORMS = {
+    'skin.bezier': [('curve','权重曲线','bezier',None),('mode','解算模式','choice','soft',[('次级 · 软选择','soft'),('关节 · 两骨骼过渡','joint'),('脊椎','spine'),('背带','belt'),('眉毛 · X 方向','brow'),('裙子 · 距离分配','cloth'),('眼皮 · 拓扑分区','eye')]),
+                    ('mesh','蒙皮模型','source','','留空使用当前选择'),('target','绘制骨骼','source','','次级和关节模式；留空使用 Maya 当前绘制骨骼'),('influences','可编辑骨骼','optional_words','','留空使用未锁定骨骼；多个名称用空格分开'),('radius','半径比例','float',1.,.001,1000.),('live','实时解算','bool',False)],
     'rig.fk_skin': [('radius','控制器半径','float',1.0,0.001,1000.0),('align_end','末端朝向与前一关节一致','bool',True),('master_rotation','添加整链旋转与显示属性','bool',True)],
     'skin.copy': [('source','来源蒙皮模型','source','','留空时使用当前选择中的第一个模型'),
                   ('descendants','包含目标子层级','bool',True),('bind_missing','绑定未蒙皮目标','bool',True),
@@ -61,6 +63,7 @@ FORMS = {
 }
 
 HELP = {
+    'skin.bezier': '用户拖动曲线控制点，再解算七种权重分布。次级与关节模式会修改指定绘制骨骼，并把剩余权重分配给未锁定背景骨骼。其他锁定骨骼保持原值。实时模式会固定输入；每次更新都可以撤销。',
     'rig.fk_skin': '工具会为单链骨骼创建 FK 控制器、曲线簇和独立蒙皮骨骼。用户可以移动或旋转控制器；蒙皮骨骼会沿曲线切线转向。用户应使用新生成的 BJTA 骨骼蒙皮。',
     'skin.copy': '工具会把来源权重复制到目标模型或组。工具可以为未蒙皮目标绑定来源骨骼。默认按名称匹配骨骼，目标已有的锁定权重会在执行前报出。',
     'cluster.falloff': '工具会按簇控制点到模型点的距离设置平滑衰减。嘴巴模式会沿连接的拓扑扩展成员区域，避免影响邻近的独立表面。',
@@ -91,6 +94,7 @@ HELP = {
 }
 
 SOURCES = {
+    'skin.bezier': '劲爆羊工具盒 · weights/compute.py、weight.py、ui.py；原副本未提供完整许可声明',
     'rig.fk_skin': '老船／Animate8 · FK 单关节蒙皮绑定工具',
     'skin.copy': '劲爆羊／大肥羊／Animate8 · 三个蒙皮权重复制来源',
     'cluster.falloff': '老船／Animate8 · 编辑簇权重工具',

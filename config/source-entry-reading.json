@@ -1,0 +1,26 @@
+[
+  {
+    "source_id": "48e879ff1fdb",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/ngSkinTools.py",
+    "sha256": "fd668c0ca36e5f2a4f726442e8b00f5148cb768beff7d4291e4113cef8c059f1",
+    "source_lines": 11,
+    "read_scope": "entry-only",
+    "logic_read_full": false
+  },
+  {
+    "source_id": "fc248ab6bd43",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py",
+    "sha256": "34718a4527fe2dba11bd4835b7ed59af2d9b9b9d4ad9b12213e168398dff1f43",
+    "source_lines": 2,
+    "read_scope": "entry-only",
+    "logic_read_full": false
+  },
+  {
+    "source_id": "ca29f265f828",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/一键拉伸绑定工具.py",
+    "sha256": "5b066012159f791fcaba9cacd540dd46d40afe0755895af8040e080854aa247b",
+    "source_lines": 2,
+    "read_scope": "entry-only",
+    "logic_read_full": false
+  }
+]

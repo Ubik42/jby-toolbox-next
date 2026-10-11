@@ -72,6 +72,46 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "53a239f9588f",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/bezier权重工具.py",
+    "sha256": "832dc99ba99c47cdcb4db3f7db6f34297d6d56ee99d1743a939c2e76d5853048",
+    "logic_read_full": true,
+    "source_lines": 2,
+    "dependencies": [
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/weights/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_lines": 0,
+        "logic_read_full": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/weights/compute.py",
+        "sha256": "d153685b6bd7f8f1d4aed87ffcc4d08a9731c8e5e3c915f1503ee35b21ebf86a",
+        "source_lines": 114,
+        "logic_read_full": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/weights/weight.py",
+        "sha256": "050ba788a4fd54a6fa3bc31df443bef63fe974f69e2d003fc7911d4d4fe2b980",
+        "source_lines": 372,
+        "logic_read_full": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/weights/ui.py",
+        "sha256": "d07ae64a50a80b4f2f48040d33c56154232150629b176e999b618ce43ab10162",
+        "source_lines": 300,
+        "logic_read_full": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/weights/explorer.py",
+        "sha256": "e121829db701817cb900b7222307074d990f1c86d076421cd76dfadb919b8889",
+        "source_lines": 12,
+        "logic_read_full": true
+      }
+    ],
+    "implementation_status": "mapped"
+  },
+  {
     "source_id": "6ad59aa3b024",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel",
     "sha256": "b7891af95ff393c1c119345427ff55d9c9cd81ae92f30913c3d57fcbc7bf29bb",

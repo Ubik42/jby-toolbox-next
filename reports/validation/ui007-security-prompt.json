@@ -1,0 +1,46 @@
+[
+  {
+    "class": "ToolWindow",
+    "title": "Maya 工具工作台",
+    "text": [
+      "Maya 工具工作台",
+      "Maya 2025 · PySide6",
+      "当前选择 · 1 个对象\nuiWeights",
+      "Bezier 权重解算",
+      "用户拖动曲线控制点，再解算七种权重分布。次级与关节模式会修改指定绘制骨骼，并把剩余权重分配给未锁定背景骨骼。其他锁定骨骼保持原值。实时模式会固定输入；每次更新都可以撤销。",
+      "权重曲线",
+      "解算模式",
+      "蒙皮模型",
+      "绘制骨骼",
+      "可编辑骨骼",
+      "半径比例",
+      "工具将处理当前 Maya 选择。",
+      "来源参考：劲爆羊工具盒 · weights/compute.py、weight.py、ui.py；原副本未提供完整许可声明",
+      "28 个工具可用"
+    ],
+    "buttons": [
+      "刷新选择",
+      "载入选择",
+      "载入选择",
+      "实时解算",
+      "预览名称",
+      "停止绘制",
+      "执行工具",
+      "撤销"
+    ]
+  },
+  {
+    "class": "QDialog",
+    "title": "不受信任的插件加载 - 安全警告",
+    "text": [
+      "",
+      "<b>警告:</b> 正在尝试从不受信任的位置加载插件 <b>weight_command.py</b>。<br><br><b>关于此插件:</b><br>名称: weight_command.py<br>位置: D:/3D/_tools/_DCC/maya-unified-tools/src/ubik_maya_tools/host<br><br><b>您要执行什么操作？</b><br><br>选择“允许”将加载插件。<br>选择“拒绝”将阻止加载插件。",
+      "<html><a href='SecurePluginLoading' style='text-decoration:none;'>了解有关“安全插件加载”的详细信息</a></html>"
+    ],
+    "buttons": [
+      "允许",
+      "拒绝",
+      "应用于此位置中的所有插件"
+    ]
+  }
+]

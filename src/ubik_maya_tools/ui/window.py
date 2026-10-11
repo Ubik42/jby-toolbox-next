@@ -50,6 +50,13 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.current_tool_id = None
         self.rename_plan = None
         self.drawing_session = None
+        self.weight_plan = None
+        self.weight_signature = None
+        self.weight_timer = QtCore.QTimer(self)
+        self.weight_timer.setSingleShot(True)
+        self.weight_timer.timeout.connect(self.execute)
+        from maya.api import OpenMaya as om
+        self.weight_undo_callback=om.MEventMessage.addEventCallback('Undo',lambda *args:self.stop_weights())
         self._selection = None
         central = QtWidgets.QWidget()
         self.setCentralWidget(central)
@@ -176,6 +183,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.tools.setCurrentRow(row)
         else:
             self.stop_drawing()
+            self.stop_weights()
             self.drawing_stop.hide()
             self.current_tool_id = None
             self.title.setText('没有匹配的工具')
@@ -199,6 +207,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         if not current:
             return
         self.stop_drawing()
+        self.stop_weights()
         self.current_tool_id = current.data(QtCore.Qt.ItemDataRole.UserRole)
         self.rename_plan = None
         spec = next(s for s in self.registry.list_tools() if s.id==self.current_tool_id)
@@ -215,7 +224,11 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.widgets = {}
         for definition in FORMS[spec.id]:
             name, label, kind, default, *extra = definition
-            if kind == 'bool':
+            if kind == 'bezier':
+                from .bezier_editor import BezierEditor
+                widget=BezierEditor(); widget.valueChanged.connect(self.invalidate_preview)
+                form.addRow(label,widget)
+            elif kind == 'bool':
                 widget = QtWidgets.QCheckBox(label)
                 widget.setChecked(default)
                 widget.toggled.connect(self.invalidate_preview)
@@ -268,6 +281,11 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.rename_plan = None
         if self.current_tool_id=='name.rename':
             self.apply.setEnabled(False)
+        if self.current_tool_id=='skin.bezier' and 'live' in self.widgets:
+            if self.widgets['live'][1].isChecked():
+                if not self.weight_timer.isActive(): self.weight_timer.start(120)
+            else:
+                self.weight_timer.stop(); self.weight_plan=None; self.weight_signature=None
 
     def refresh_selection(self):
         from maya import cmds
@@ -275,8 +293,11 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.apply.setEnabled(True)
             self.drawing_stop.setEnabled(False)
         selection = cmds.ls(selection=True,long=True,objectsOnly=True) or []
+        if self.current_tool_id=='skin.bezier' and self.weight_plan and tuple(cmds.ls(selection=True,long=True) or [])!=self.weight_signature[-1]:
+            self.stop_weights()
+            self.status.setText('选择已改变，实时解算已停止。')
         if selection != self._selection:
-            self.invalidate_preview()
+            if self.current_tool_id!='skin.bezier': self.invalidate_preview()
             self._selection=selection
         names = '、'.join(n.rsplit('|',1)[-1] for n in selection[:3])
         self.selection_label.setText(f'当前选择 · {len(selection)} 个对象' + ('\n'+names if names else '\n请在 Maya 中选择要处理的对象。'))
@@ -299,6 +320,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             if kind=='bool': value=widget.isChecked()
             elif kind=='choice': value=widget.currentData()
             elif kind in {'float','int'}: value=widget.value()
+            elif kind=='bezier': value=widget.value()
             elif kind=='optional_number': value=float(widget.text()) if widget.text().strip() else None
             elif kind in {'words','optional_words'}: value=widget.text().split() or (None if kind=='optional_words' else [])
             else: value=widget.text().strip()
@@ -307,6 +329,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             from maya import cmds
             if cmds.channelBox('mainChannelBox',exists=True):
                 values['attributes']=cmds.channelBox('mainChannelBox',query=True,selectedMainAttributes=True) or None
+        if self.current_tool_id=='skin.bezier': values.pop('live',None)
         return values
 
     def preview_names(self):
@@ -324,6 +347,7 @@ class ToolWindow(QtWidgets.QMainWindow):
     def execute(self):
         if not self.current_tool_id:
             return
+        if self.current_tool_id=='skin.bezier': self.weight_timer.stop()
         try:
             if self.current_tool_id=='joint.draw':
                 self.stop_drawing()
@@ -337,7 +361,19 @@ class ToolWindow(QtWidgets.QMainWindow):
                 from ..features.rename import apply_rename
                 result=apply_rename(self.rename_plan)
             else:
-                result=self.registry.resolve(self.current_tool_id)(**self.parameters())
+                parameters=self.parameters()
+                if self.current_tool_id=='skin.bezier':
+                    from maya import cmds
+                    key=(parameters['mesh'],parameters['mode'],parameters['target'],tuple(parameters['influences'] or []),tuple(cmds.ls(selection=True,long=True) or []))
+                    live=self.widgets['live'][1].isChecked()
+                    if live and self.weight_plan:
+                        if key!=self.weight_signature:
+                            self.widgets['live'][1].setChecked(False)
+                            raise ValueError('来源或选择已改变。请重新开启实时解算。')
+                        parameters['plan']=self.weight_plan
+                result=self.registry.resolve(self.current_tool_id)(**parameters)
+                if self.current_tool_id=='skin.bezier' and live:
+                    self.weight_plan=result.plan; self.weight_signature=key
             self.result.clear()
             for node in result.changed:
                 self.add_result(node.rsplit('|',1)[-1],'已完成',node)
@@ -348,12 +384,13 @@ class ToolWindow(QtWidgets.QMainWindow):
                 self._save_log(result)
             except OSError as exc:
                 self.status.setText(self.status.text() + ' 日志保存失败：' + str(exc))
-            self.invalidate_preview()
+            if self.current_tool_id!='skin.bezier': self.invalidate_preview()
             self.refresh_selection()
         except Exception as exc:
             self.show_error(str(exc))
 
     def show_error(self,message):
+        self.stop_weights()
         self.status.setText('工具未完成 · '+message)
         self.result.clear()
         self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem(['输入／场景',message]))
@@ -406,8 +443,17 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def closeEvent(self,event):
         self.stop_drawing()
+        self.stop_weights()
+        from maya.api import OpenMaya as om
+        if self.weight_undo_callback is not None:
+            om.MMessage.removeCallback(self.weight_undo_callback); self.weight_undo_callback=None
         self.selection_timer.stop()
         super().closeEvent(event)
+
+    def stop_weights(self):
+        self.weight_timer.stop(); self.weight_plan=None; self.weight_signature=None
+        if self.current_tool_id=='skin.bezier' and 'live' in self.widgets:
+            self.widgets['live'][1].setChecked(False)
 
     def resizeEvent(self, event):
         super().resizeEvent(event)

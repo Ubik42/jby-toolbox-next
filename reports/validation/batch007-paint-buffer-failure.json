@@ -1,0 +1,6 @@
+{
+  "batch": "007-bezier-weight-system",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch007.py\", line 80, in main\n    report['maya_version']=cmds.about(version=True); report['passed']=run(cmds); report['status']='passed'\n                                                                      ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch007.py\", line 50, in run\n    apply_bezier_weights(mode='joint'); near(read(skin,shape),values)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\bezier_weights.py\", line 153, in apply_bezier_weights\n    refresh_paint_weights(plan.skin,joints,values)\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\host\\skin_weights.py\", line 41, in refresh_paint_weights\n    cmds.setAttr(skin+'.paintWeights',len(weights),*weights,type='doubleArray')\nRuntimeError: setAttr: 提供的数据太多。最后 13 个元素未使用。\n\n"
+}

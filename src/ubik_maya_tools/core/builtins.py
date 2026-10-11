@@ -32,6 +32,7 @@ def builtin_registry():
         ('attachment.tracking_joints', '表面跟踪骨骼', '附着', 'attachments', 'tracking_joints', '6ad59aa3b024'),
         ('attachment.follicle', '毛囊附着物体', '附着', 'attachments', 'attach_follicles', '7c6134ff2415'),
         ('skin.copy', '批量复制蒙皮权重', '蒙皮', 'skinning', 'copy_skin_weights', '917316625e67'),
+        ('skin.bezier', 'Bezier 权重解算', '蒙皮', 'bezier_weights', 'apply_bezier_weights', '53a239f9588f'),
         ('cluster.falloff', '簇距离衰减权重', '变形器', 'deformers', 'edit_cluster_falloff', '2f0d19ae39b4'),
         ('cluster.mirror', '镜像簇权重', '变形器', 'deformers', 'mirror_cluster_weights', '2ba4eb41a84b'),
         ('cluster.copy', '拷贝簇权重', '变形器', 'deformers', 'copy_cluster_weights', 'aad16d661ee9'),

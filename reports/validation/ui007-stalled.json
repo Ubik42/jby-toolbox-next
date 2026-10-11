@@ -1,0 +1,5 @@
+{
+  "observed": "Owned GUI process remained live and responding; no final report or solve log; CPU 8.45 seconds",
+  "status": "interrupted-for-debug",
+  "process_id": 7652
+}

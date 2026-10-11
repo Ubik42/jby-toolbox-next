@@ -14,7 +14,9 @@
 
 第六批完成 FK 单关节蒙皮系统，并通过 6 组场景检查、3 组 GUI 检查。报告为 reports/validation/batch006.json 和 ui006.json。检查包含完整绑定节点、曲线控制点、世界切线、实际蒙皮模型的矩阵变形、缩放、可选参数、父组变换、短链、命名空间和一次撤销。实际姿态截图位于 reports/images/fk-skin-posed-scene.png。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。25 个工程 Python 文件通过语法检查；27 个注册入口已经解析为可调用对象。
+第七批完成 Bezier 权重系统的七种模式，并通过 12 组场景检查、5 组 GUI 检查。报告为 reports/validation/batch007.json 和 ui007.json。检查包含已知曲线值、数值权重、真实模型变形、原生软选择、绘制缓存、锁定权重、稀疏骨骼索引、断开的拓扑、单个可编辑骨骼、同名新场景和一次撤销与重做。真实界面检查覆盖全部 28 个表单、曲线拖动、Ctrl 镜像、实时更新和事件清理。失败记录与最终通过记录均已保存。
+
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。30 个工程 Python 文件通过语法检查；28 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 
