@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-softmods.py\", line 16, in <module>\n    cmds.file(new=True,force=True);mesh=plane();p=points(mesh);before=set(cmds.ls(uuid=True));result=create_movable_softmod(radius=2,items=[mesh+'.vtx[12]']);control=result.controls[0];center=result.center_controls[0];node=result.deformers[0]\n                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\softmods.py\", line 79, in create_movable_softmod\n    cmds.connectAttr(shape+'.worldMatrix[0]',softmod+'.geomMatrix',force=True)\nRuntimeError: 连接未生成:“pPlaneShape1.worldMatrix[0]”->“softMod_group_deformer.geomMatrix”。  多属性父级别不兼容。\n无法将属性“pPlaneShape1.worldMatrix[0]”连接到“softMod_group_deformer.geomMatrix”。\n\n"
+}

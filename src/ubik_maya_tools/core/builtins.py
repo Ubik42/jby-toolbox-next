@@ -83,4 +83,9 @@ def builtin_registry():
         ('wire.create_rig','创建线变形控制器绑定','create_wire_rig','90a1fc724f91'),
     ):
         registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.features.deformer_rigs:'+function,(source,),status='ready'))
+    for tool_id,label,function,source in (
+        ('softmod.movable','创建独立中心软修改','create_movable_softmod','359c0896d133'),
+        ('softmod.surface','创建表面投影软修改','create_surface_softmods','e388a9b8993e'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.features.softmods:'+function,(source,),status='ready'))
     return registry

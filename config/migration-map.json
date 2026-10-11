@@ -1217,5 +1217,53 @@
     "source_license_notes": [
       "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
     ]
+  },
+  {
+    "source_id": "359c0896d133",
+    "source_name": "CreateSoftMode",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/CreateSoftMode.py",
+    "source_sha256": "0028e1451cf96b419923df2a0f9830dcbf913ba250ab091c9b93c6234d8a4066",
+    "new_tool_id": "softmod.movable",
+    "entrypoint": "ubik_maya_tools.features.softmods:create_movable_softmod",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-softmods.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-softmods-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-softmods.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "CreateSoftMode.py 可见源码未明确标注作者与许可"
+    ]
+  },
+  {
+    "source_id": "e388a9b8993e",
+    "source_name": "软修改变形工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/软修改变形工具.mel",
+    "source_sha256": "08051067424f0021592da4cf652b0172fcefccf7de9cc09c20fd0f2429a8b6e9",
+    "new_tool_id": "softmod.surface",
+    "entrypoint": "ubik_maya_tools.features.softmods:create_surface_softmods",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "011-curve-and-deformer-rigs",
+    "validation_report": "reports/validation/batch011-softmods.json",
+    "additional_validation_reports": [
+      "reports/validation/batch011-softmods-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui011-softmods.json",
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "source_license_notes": [
+      "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
+    ]
   }
 ]

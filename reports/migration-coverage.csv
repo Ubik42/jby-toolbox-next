@@ -119,7 +119,7 @@ a37c5e2ce502,双击提取所选毛发面片的线,MST5_2022_07_29_11_03_06/resou
 7053a57c6d20,曲线的枢轴点归于起点,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/曲线的枢轴点归于起点.mel,待读取实际逻辑,,
 8bfbc148a84e,模型填充毛发曲线,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/模型填充毛发曲线.mst5,待读取实际逻辑,,
 36640bee7f95,BB控制器创建工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel,待读取实际逻辑,,
-359c0896d133,CreateSoftMode,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/CreateSoftMode.py,已完整读取逻辑，待实现,,docs/batches/011-curve-and-deformer-rigs.md
+359c0896d133,CreateSoftMode,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/CreateSoftMode.py,Maya2025已验证,softmod.movable,docs/batches/011-curve-and-deformer-rigs.md
 9ccd0726928f,JT_Controller_Tools_Ver_2.0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py,待读取实际逻辑,,
 b305c24b58c2,KK牌控制器创建工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel,待读取实际逻辑,,
 9b3c4f03c0ba,Mixamo_Auto_Control_Rig_v_1_6_0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/Mixamo_Auto_Control_Rig_v_1_6_0.py,待读取实际逻辑,,
@@ -222,5 +222,5 @@ df55d5b8f4fa,簇变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/�
 2f0d19ae39b4,编辑簇权重工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/编辑簇权重工具.mel,Maya2025已验证,cluster.falloff,docs/batches/005-skinning-and-weight-transfer.md
 3af0c21efea0,表情控制框工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/表情控制框工具.mel,待读取实际逻辑,,
 c5a1cbb5e19a,解锁工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/解锁工具.mel,Maya2025已验证,node.lock,docs/batches/001-general-utilities.md
-e388a9b8993e,软修改变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/软修改变形工具.mel,已完整读取逻辑，待实现,,docs/batches/011-curve-and-deformer-rigs.md
+e388a9b8993e,软修改变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/软修改变形工具.mel,Maya2025已验证,softmod.surface,docs/batches/011-curve-and-deformer-rigs.md
 2ba4eb41a84b,镜像簇权重工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/镜像簇权重工具.mel,Maya2025已验证,cluster.mirror,docs/batches/005-skinning-and-weight-transfer.md

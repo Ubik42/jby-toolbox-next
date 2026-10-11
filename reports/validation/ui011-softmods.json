@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-52-forms-and-defaults",
+    "movable-button-radius-real-deformation-independent-center-and-creation-undo",
+    "multi-model-loader-single-native-deformer-button-center-visibility-and-undo",
+    "reference-master-keeps-rest-model-and-second-button-creation-reuses-reference",
+    "empty-selection-feedback-and-narrow-workbench-scroll"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 47,
   "source_entry_read": 3,
-  "implemented_actions": 50,
-  "verified_actions": 50,
-  "covered_sources": 45,
-  "active_batch": "011-curve-and-deformer-rigs",
-  "next_step": "Implement the fully read surface-bound softMod reference projection and movable-center softMod workflows, then validate deformation, Undo and unified forms",
+  "implemented_actions": 52,
+  "verified_actions": 52,
+  "covered_sources": 47,
+  "active_batch": "012-tail-and-ribbon-tools",
+  "next_step": "Read the actual implementation and dependencies of tail/ribbon rigging source fc248ab6bd43 and ribbon animation source 28ce93d905a6, then implement their Maya 2025 native workflows",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -132,57 +132,61 @@
     },
     {
       "id": "011-curve-and-deformer-rigs",
-      "status": "in-progress-spring-cluster-wire-scene-and-gui-validated",
-      "actions": 8,
-      "mapped_sources": 3,
+      "status": "scene-and-gui-validated",
+      "actions": 10,
+      "mapped_sources": 5,
       "fully_read_sources": 5,
       "source_lines": 1395,
-      "scene_checks": 28,
-      "ui_check_groups": 11,
+      "scene_checks": 41,
+      "ui_check_groups": 16,
       "report": "reports/validation/batch011-spring.json",
       "ui_report": "reports/validation/ui011-spring.json",
       "reports": [
         "reports/validation/batch011-spring.json",
         "reports/validation/batch011-deformers.json",
         "reports/validation/batch011-deformers-environment.json",
-        "reports/validation/batch011-spring-deformer-workflow.json"
+        "reports/validation/batch011-spring-deformer-workflow.json",
+        "reports/validation/batch011-softmods.json",
+        "reports/validation/batch011-softmods-environment.json"
       ],
       "ui_reports": [
         "reports/validation/ui011-spring.json",
-        "reports/validation/ui011-deformers.json"
+        "reports/validation/ui011-deformers.json",
+        "reports/validation/ui011-softmods.json"
       ],
       "shared_regression": "reports/validation/batch005.json"
+    },
+    {
+      "id": "012-tail-and-ribbon-tools",
+      "status": "planned",
+      "actions": 0,
+      "mapped_sources": 0,
+      "fully_read_sources": 0,
+      "source_ids": [
+        "fc248ab6bd43",
+        "28ce93d905a6"
+      ]
     }
   ],
-  "remaining_unmapped_sources": 180,
-  "ui_integrated_actions": 50,
+  "remaining_unmapped_sources": 178,
+  "ui_integrated_actions": 52,
   "current_batch_progress": {
-    "id": "011-curve-and-deformer-rigs",
-    "status": "in-progress",
-    "fully_read_sources": 5,
-    "source_lines": 1395,
-    "ready_actions_added": 8,
-    "source_coverage_added": 3,
+    "id": "012-tail-and-ribbon-tools",
+    "status": "planned",
+    "fully_read_sources": 0,
+    "source_lines": 0,
+    "ready_actions_added": 0,
+    "source_coverage_added": 0,
     "source_ids": [
-      "cc4edc9a8ce9",
-      "df55d5b8f4fa",
-      "90a1fc724f91",
-      "e388a9b8993e",
-      "359c0896d133"
+      "fc248ab6bd43",
+      "28ce93d905a6"
     ],
-    "validated_source_ids": [
-      "cc4edc9a8ce9",
-      "df55d5b8f4fa",
-      "90a1fc724f91"
-    ],
-    "read_unimplemented_source_ids": [
-      "e388a9b8993e",
-      "359c0896d133"
-    ],
+    "validated_source_ids": [],
+    "read_unimplemented_source_ids": [],
     "remaining": [
-      "Surface-bound softMod reference projection, center offsets and movable reference system",
-      "Independent movable-center softMod workflow and component center calculation",
-      "SoftMod forms, real model and surface deformation, native Undo and scene-reopen validation"
+      "Follow the tail/ribbon entry to its complete implementation and dependencies",
+      "Read ribbon animation logic and record source license",
+      "Implement complete native rigging/animation workflows and validate scene results, Undo and Chinese workbench"
     ]
   }
 }

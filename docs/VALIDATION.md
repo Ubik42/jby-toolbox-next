@@ -1,6 +1,6 @@
 # 当前验证状态
 
-工程累计完成 50 个动作，覆盖 45 项来源。第十一批已完成弹簧曲线、簇和线变形流程，两项软修改来源继续开发。下文按批次与轮次保留历史记录，当前结果以最后一轮和 development-state.json 为准。
+工程累计完成 52 个动作，覆盖 47 项来源。第十一批的五项来源已完成场景与工作台检查。下文按批次与轮次保留历史记录，当前结果以最后一轮和 development-state.json 为准。
 
 主要支持版本为 Maya 2025。第一批 8 个场景操作已经通过 11 项集中检查。检查包含实际场景结果、Undo、选择恢复、复合属性默认值、多 shape、锁定和连接属性、重名、引用节点、非法输入与依赖循环。
 
@@ -24,7 +24,7 @@
 
 第二轮增加 batch009-poses.json、batch009-stretch.json 和 ui009-events.json。两个不同 FK 姿态与段长案例通过；三段普通 RP 案例仍未完成，错误切换已验证回滚。拉伸、肘部固定和跟随的三组检查通过。自动枚举、一次撤销、专用选择和所属事件清理的四组真实 GUI 检查通过。整体工作台表单、场景重开和多段 RP 的完整匹配仍需完成。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。最新入口核对位于 reports/validation/batch011-integration.json；src 下 38 个 Python 文件通过语法检查，50 个注册入口已经解析为可调用对象。
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。最新入口核对位于 reports/validation/batch011-integration.json；src 下 39 个 Python 文件通过语法检查，52 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 
@@ -47,3 +47,5 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 第十一批已完整读取五项来源的 1,395 行。弹簧曲线的三个动作通过九组场景检查和五组 GUI 检查。报告为 batch011-spring.json 与 ui011-spring.json。检查验证数值、时间轴反复拖动、路径变换与曲线点编辑、帧率变化、场景重开、改名、命名空间、选择恢复、固定节点归属和撤销重做。工程累计完整读取 47 项来源、提供 45 个工具、覆盖 43 项来源。四项变形器来源尚未实现，仍在第十一批待办中。两个失败报告保留了修复前的表达式语法与命名空间问题。新 GUI 进程已正常退出。
 
 第十一批第二轮新增五个簇与线变形工具。batch011-deformers.json 通过七组基础检查，batch011-deformers-environment.json 通过九组环境与边界检查，batch011-spring-deformer-workflow.json 通过三组组合流程检查。ui011-deformers.json 在真实 Maya GUI 会话中通过六组按钮、模型载入、权重笔刷填充与撤销、错误反馈和布局检查。当前系统缺少副屏，工作台以隐藏部件渲染运行，截图已经保存。共享簇权重检查与弹簧场景检查均已重跑并通过。工程累计提供 50 个工具、覆盖 45 项来源，剩余 180 项。两项软修改仍在第十一批待办中。
+
+第十一批第三轮完成两种软修改工具，新增 13 组场景检查和五组工作台检查。报告为 batch011-softmods.json、batch011-softmods-environment.json 与 ui011-softmods.json。工作台已检查全部 52 个参数表单。GUI 会话以隐藏部件渲染运行，测试进程 9856 已退出。第十一批累计通过 41 组场景检查和 16 组 GUI 检查。工程当前提供 52 个工具，覆盖 47 项来源，剩余 178 项来源待处理。第十二批计划读取尾巴与飘带工具。

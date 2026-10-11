@@ -248,3 +248,19 @@ SOURCES.update({key:'Animate8 · 老船 · 簇变形工具；原文件声明限�
     for key in ('cluster.create_bound','cluster.refresh_bound','cluster.reset_bound')})
 SOURCES.update({key:'Animate8 · 老船 · 线变形工具；原文件声明限学习与个人创作，商用需授权'
     for key in ('curve.cv_controls','wire.create_rig')})
+
+FORMS.update({
+    'softmod.movable': [('radius','影响半径','float',1.0,0,100000),('control_size','控制器大小','float',1.0,.001,1000),
+        ('prefix','名称前缀','text','softMod','用户选择一个多边形模型，或同一模型上的顶点、边、面')],
+    'softmod.surface': [('geometries','变形模型列表（可留空）','nodes','','首个模型用于表面跟随；用户载入模型后，再选择首个模型的顶点或曲面控制点'),
+        ('radius','影响半径','float',2.0,0,100000),('control_size','控制器大小','float',1.0,.001,1000),
+        ('prefix','名称前缀','text','surfaceSoftMod',''),('uv_set','UV 集名称','text','','多边形模型留空时使用当前 UV 集')],
+})
+HELP.update({
+    'softmod.movable':'用户选择一个多边形模型，或同一模型上的顶点、边、面。蓝色圆环控制影响中心，黄色十字控制模型变形。黄色控制器的 radius 与 scaleValue 的乘积设置影响半径。用户移动中心时，模型保持原位。工具使用空间距离计算衰减。',
+    'softmod.surface':'用户选择模型顶点或 NURBS 曲面控制点。工具创建表面跟随控制器和独立参考表面，并按表面距离计算衰减。influenceRadius 设置半径，centerPivX/Y/Z 设置中心偏移，showCenterPivLoc 显示中心定位器。工具会把影响中心投影到参考表面。用户可以移动参考总控制器，改变整个参考系统。',
+})
+SOURCES.update({
+    'softmod.movable':'劲爆羊工具盒 · CreateSoftMode.py；可见源码未明确标注作者与许可',
+    'softmod.surface':'Animate8 · 老船 · 软修改变形工具；原文件声明限学习与个人创作，商用需授权',
+})

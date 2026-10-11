@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "passed": [
+    "movable-center-rest-creation-undo-deformation-independent-center-and-radius-product",
+    "movable-world-space-normal-rotated-scaled-model-and-center-move-without-deformation"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-softmods.py\", line 31, in <module>\n    cmds.setAttr(center+'.translateY',1);near(cmds.getAttr(node+'.falloffCenter')[0],[0,0,1]);same(points(mesh),p);cmds.undo()\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch011-softmods.py\", line 10, in near\n    def near(a,b,tol=1e-4):assert max(abs(x-y) for x,y in zip(a,b))<tol,(a,b)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ((-1.0, 0.0, 0.0), [0, 0, 1])\n"
+}
