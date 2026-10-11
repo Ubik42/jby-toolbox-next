@@ -27,3 +27,5 @@
 第五轮已经完成选定顶点自动重新绑定、骨骼记录和清除记录。详情见 [重新绑定](015-skinmagic-rebinding.md)。
 
 第六轮已经完成实时权重颜色代理。详情见 [颜色代理](015-skinmagic-color-proxy.md)。
+
+第七轮已经完成 LoD 骨骼映射和权重转移。详情见 [LoD 工具](015-skinmagic-lod.md)。

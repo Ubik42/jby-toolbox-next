@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all148-native-form-parameter-help-source-registration",
+    "native-source-bone-receiver-loaders-add-edit-inspect-buttons-and-undo",
+    "native-json-save-load-remove-clear-controls-and-record-undo",
+    "native-self-model-apply-button-remap-and-influence-removal-undo-redo",
+    "native-different-topology-target-loader-and-bind-undo-missing-record-feedback-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

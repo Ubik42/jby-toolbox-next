@@ -599,3 +599,21 @@ for key in ('weight.color_create','weight.color_update'):
 FORMS['weight.color_clear']=[('all_proxies','清除当前场景的全部颜色代理','bool',False)]
 HELP['weight.color_clear']='工具清除所选模型的颜色代理，并恢复创建前的显示设置。用户勾选全部清除后，工具会处理当前场景中本工具创建的全部颜色代理。工具按记录的节点身份进行清理，操作支持撤销。'
 for key in ('weight.color_create','weight.color_update','weight.color_clear'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 1457–1709 行；独立实现实时网格与权重颜色代理、原显示设置恢复及撤销'
+
+FORMS['weight.lod_add']=[('source','LoD 来源模型（已有记录时可留空）','source','','用户先载入来源模型，再选择移除骨骼'),('bones','移除骨骼（可留空）','nodes','','留空使用当前选择的骨骼；子级影响骨骼也会转移')]
+FORMS['weight.lod_receiver']=[('receiver','接收权重的骨骼','source','','接收骨骼需要位于全部移除范围之外'),('bones','修改的映射骨骼（可留空）','nodes','','留空使用当前选择的骨骼')]
+FORMS['weight.lod_remove']=[('bones','移除的映射骨骼（可留空）','nodes','','工具删除映射条目，模型权重保持原值')]
+FORMS['weight.lod_clear']=[]
+FORMS['weight.lod_inspect']=[]
+FORMS['weight.lod_save']=[('path','保存 LoD JSON 文件','file_save','','骨骼映射使用版本化 JSON'),('overwrite','覆盖已有文件','bool',False)]
+FORMS['weight.lod_load']=[('path','LoD JSON 或旧 BoneList 文件','file_open','','旧文件只读取骨骼名称字典'),('source','来源模型（可留空）','source','','旧 BoneList 文件需要填写来源模型'),('matching','JSON 节点匹配','choice','identity',[('原节点身份','identity'),('身份或唯一名称','name')])]
+FORMS['weight.lod_apply']=[('target','目标模型（可留空）','source','','留空处理记录的来源模型；填写时先复制蒙皮'),('remove_unused','从目标蒙皮移除零权重影响骨骼','bool',True)]
+HELP['weight.lod_add']='用户载入来源蒙皮模型，再选择需要移除影响的骨骼。工具把权重接收骨骼默认设为移除范围外的父骨骼。记录会随场景保存，并支持撤销。用户可以继续添加骨骼。'
+HELP['weight.lod_receiver']='用户选择已经加入映射的骨骼，再载入接收权重的骨骼。工具检查接收骨骼是否位于全部移除范围之外。父级和子级分别设置映射时，子级采用自己的接收骨骼。'
+HELP['weight.lod_remove']='工具从 LoD 记录中删除指定映射条目。工具保留模型权重和骨架。操作支持撤销。'
+HELP['weight.lod_clear']='工具清除当前场景的 LoD 来源和全部骨骼映射。工具保留模型权重和骨架。操作支持撤销。'
+HELP['weight.lod_inspect']='工具列出来源模型、每个移除骨骼的接收骨骼，以及该移除骨骼下的影响骨骼数。工具检查记录中的原节点身份和接收范围。'
+HELP['weight.lod_save']='工具把来源模型和骨骼映射保存为 JSON。默认保存操作会阻止覆盖已有文件。场景记录保持原值。'
+HELP['weight.lod_load']='工具载入 JSON 映射并检查骨骼。原节点身份匹配支持改名；唯一名称匹配可用于其他场景。工具也可以读取旧 BoneList 的纯名称字典。场景记录的替换支持撤销。'
+HELP['weight.lod_apply']='工具把移除骨骼及其子级的权重累加到接收骨骼，再归一化全部顶点。用户可以处理来源模型，或者指定其他目标模型。目标没有蒙皮时，工具会绑定来源骨骼，再复制权重并裁剪小于 0.04 的权重。工具可移除零权重影响骨骼，并保留骨架节点、来源模型和已有变形历史。整次操作支持撤销。'
+for key in ('weight.lod_add','weight.lod_receiver','weight.lod_remove','weight.lod_clear','weight.lod_inspect','weight.lod_save','weight.lod_load','weight.lod_apply'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 2996–3740、4273–4274 行；独立实现骨骼映射、名称文件读取、完整精度权重转移及撤销'

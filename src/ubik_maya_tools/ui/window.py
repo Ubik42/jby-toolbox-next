@@ -443,6 +443,8 @@ class ToolWindow(QtWidgets.QMainWindow):
                 if self.current_tool_id=='skin.bezier' and live:
                     self.weight_plan=result.plan; self.weight_signature=key
             self.result.clear()
+            for root,data in getattr(result,'mappings',{}).items():
+                self.add_result(root.rsplit('|',1)[-1],f"接收：{data['receiver']} · {data['descendants']} 个子级影响骨骼",root)
             for node in result.changed:
                 self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             for node,reason in result.skipped.items():

@@ -206,14 +206,14 @@
     ],
     "remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
-      "trace missing spring function dependencies"
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
     ],
     "resources": [
       {
@@ -475,7 +475,8 @@
       "docs/batches/015-skinmagic-mirror.md",
       "docs/batches/015-skinmagic-native-smoothing.md",
       "docs/batches/015-skinmagic-rebinding.md",
-      "docs/batches/015-skinmagic-color-proxy.md"
+      "docs/batches/015-skinmagic-color-proxy.md",
+      "docs/batches/015-skinmagic-lod.md"
     ]
   },
   {

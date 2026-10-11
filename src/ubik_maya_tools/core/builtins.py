@@ -216,4 +216,14 @@ def builtin_registry():
         ('weight.color_update','更新颜色代理的显示骨骼','update_weight_color_proxy'),
         ('weight.color_clear','清除权重颜色代理','clear_weight_color_proxy'),
     ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.weight_color_proxy:'+function,('47347b6fa191',),status='ready'))
+    for tool_id,label,function in (
+        ('weight.lod_add','添加 LoD 移除骨骼','add_lod_bones'),
+        ('weight.lod_receiver','修改 LoD 接收骨骼','set_lod_receiver'),
+        ('weight.lod_remove','移除 LoD 映射条目','remove_lod_bones'),
+        ('weight.lod_clear','清除 LoD 来源与映射','clear_lod_bones'),
+        ('weight.lod_inspect','检查 LoD 骨骼映射','inspect_lod_bones'),
+        ('weight.lod_save','保存 LoD 骨骼映射','save_lod_bones'),
+        ('weight.lod_load','载入 LoD 骨骼映射','load_lod_bones'),
+        ('weight.lod_apply','按映射转移 LoD 蒙皮权重','apply_lod_weights'),
+    ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.skin_lod:'+function,('47347b6fa191',),status='ready'))
     return registry
