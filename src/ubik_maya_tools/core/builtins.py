@@ -18,4 +18,12 @@ def builtin_registry():
         registry.register(ToolSpec(tool_id, label, category,
                           'ubik_maya_tools.features.general:' + function,
                           (source_id,), status='ready'))
+    for tool_id, label, category, module, function, source_id in (
+        ('name.rename', '批量重命名', '名称', 'rename', 'rename_nodes', '70aa1130e5e9'),
+        ('name.select', '按名称选择', '名称', 'rename', 'select_by_name', '70aa1130e5e9'),
+        ('controller.replace_shape', '替换控制器形状', '控制器', 'controllers', 'replace_controller_shapes', '3df506b0afb6'),
+    ):
+        registry.register(ToolSpec(tool_id, label, category,
+                          f'ubik_maya_tools.features.{module}:{function}',
+                          (source_id,), status='ready'))
     return registry

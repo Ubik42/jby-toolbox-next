@@ -11,13 +11,14 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
     "source_license_notes": [
       "window -w 300 -t \"colorChangeWin 作者：未知\" colorChageWin;"
-    ]
+    ],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "b42b68baedef",
@@ -31,11 +32,12 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "b782c1919eb8",
@@ -49,11 +51,12 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "bf9827947146",
@@ -67,11 +70,12 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "c5a1cbb5e19a",
@@ -85,11 +89,12 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "8f6eb45d35aa",
@@ -103,11 +108,12 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "4e74640d19a3",
@@ -121,11 +127,12 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
   },
   {
     "source_id": "09dc98e59918",
@@ -139,10 +146,76 @@
     "scene_validated_maya": [
       "2025"
     ],
-    "ui_integrated": false,
+    "ui_integrated": true,
     "batch": "001-general-utilities",
     "validation_report": "reports/validation/batch001.json",
     "logic_record": "docs/batches/001-general-utilities.md",
-    "source_license_notes": []
+    "source_license_notes": [],
+    "ui_validation_report": "reports/validation/ui002.json"
+  },
+  {
+    "source_id": "70aa1130e5e9",
+    "source_name": "重命名工具-主任推荐版",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/重命名工具-主任推荐版.py",
+    "source_sha256": "7deafb7a31964491a3de8aa9d41a7f694feae07e99648956f405eb91e6261d6e",
+    "new_tool_id": "name.rename",
+    "entrypoint": "ubik_maya_tools.features.rename:rename_nodes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "002-rename-and-controller-shapes",
+    "validation_report": "reports/validation/batch002.json",
+    "ui_validation_report": "reports/validation/ui002.json",
+    "logic_record": "docs/batches/002-rename-and-controller-shapes.md",
+    "implementation_source": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ig_EzRename.py",
+    "source_license_notes": [
+      "Igor Silva copyright 2020; ig_EzRename 1.2; GPL-3.0-or-later source header"
+    ]
+  },
+  {
+    "source_id": "70aa1130e5e9",
+    "source_name": "重命名工具-主任推荐版",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/重命名工具-主任推荐版.py",
+    "source_sha256": "7deafb7a31964491a3de8aa9d41a7f694feae07e99648956f405eb91e6261d6e",
+    "new_tool_id": "name.select",
+    "entrypoint": "ubik_maya_tools.features.rename:select_by_name",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "002-rename-and-controller-shapes",
+    "validation_report": "reports/validation/batch002.json",
+    "ui_validation_report": "reports/validation/ui002.json",
+    "logic_record": "docs/batches/002-rename-and-controller-shapes.md",
+    "implementation_source": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ig_EzRename.py",
+    "source_license_notes": [
+      "Igor Silva copyright 2020; ig_EzRename 1.2; GPL-3.0-or-later source header"
+    ]
+  },
+  {
+    "source_id": "3df506b0afb6",
+    "source_name": "替换曲线控制器形态绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换曲线控制器形态绑定工具.mel",
+    "source_sha256": "644b6c469ebc12e3fc87ad69dbcf90cb1cb0af4fee818abfb6f8f49695da26db",
+    "new_tool_id": "controller.replace_shape",
+    "entrypoint": "ubik_maya_tools.features.controllers:replace_controller_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "002-rename-and-controller-shapes",
+    "validation_report": "reports/validation/batch002.json",
+    "ui_validation_report": "reports/validation/ui002.json",
+    "logic_record": "docs/batches/002-rename-and-controller-shapes.md",
+    "source_license_notes": [
+      "Animate8 source conditions retained in docs/batches/001-general-utilities.md"
+    ]
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "batch": "002-rename-and-controller-shapes",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "hierarchy-preview-identity-selection-and-undo",
+    "namespace-number-letter-prefix-suffix-replace-trim-and-pasted",
+    "name-conflict-invalid-name-stale-plan-and-pattern-selection",
+    "multiple-curve-replacement-display-wiring-custom-transform-selection-and-undo",
+    "curve-output-dependencies-preserved"
+  ],
+  "scene": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch002.ma"
+}

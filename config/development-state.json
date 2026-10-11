@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 12,
-  "source_entry_read": 5,
-  "implemented_actions": 8,
-  "verified_actions": 8,
-  "covered_sources": 8,
-  "active_batch": "002-rename-and-controller-shapes",
-  "next_step": "Read full rename/controller libraries; implement next related group; integrate Chinese PySide6 UI",
+  "source_logic_read_full": 15,
+  "source_entry_read": 4,
+  "implemented_actions": 11,
+  "verified_actions": 11,
+  "covered_sources": 10,
+  "active_batch": "003-fk-and-joint-tools",
+  "next_step": "Implement fully read FK controller source 9d26ef39282c; read related joint tools; validate transforms, hierarchy, master controls and Undo",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -17,8 +17,18 @@
       "mapped_sources": 8,
       "checks": 11,
       "report": "reports/validation/batch001.json"
+    },
+    {
+      "id": "002-rename-and-controller-shapes",
+      "status": "scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 2,
+      "scene_checks": 5,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch002.json",
+      "ui_report": "reports/validation/ui002.json"
     }
   ],
-  "remaining_unmapped_sources": 217,
-  "ui_integrated_actions": 0
+  "remaining_unmapped_sources": 215,
+  "ui_integrated_actions": 11
 }

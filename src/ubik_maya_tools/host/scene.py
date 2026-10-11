@@ -58,6 +58,11 @@ def plug_edit_reason(plug):
 def undo_group(name):
     cmds = commands()
     selection = cmds.ls(selection=True, long=True) or []
+    identities = []
+    for item in selection:
+        node, separator, suffix = item.partition('.')
+        uuids = cmds.ls(node, uuid=True) or []
+        identities.append((item, uuids[0] if uuids else None, separator + suffix))
     if not cmds.undoInfo(query=True, state=True):
         raise RuntimeError('当前 Maya 的撤销功能已关闭。请先启用撤销。')
     cmds.undoInfo(openChunk=True, chunkName=name)
@@ -65,7 +70,15 @@ def undo_group(name):
         yield
     finally:
         try:
-            remaining = [node for node in selection if cmds.objExists(node)]
+            remaining = []
+            for original, uuid, suffix in identities:
+                original_uuids = cmds.ls(original.partition('.')[0], uuid=True) if cmds.objExists(original) else []
+                if cmds.objExists(original) and (not uuid or uuid in original_uuids):
+                    remaining.append(original)
+                    continue
+                renamed = cmds.ls(uuid, long=True) if uuid else []
+                if renamed and cmds.objExists(renamed[0] + suffix):
+                    remaining.append(renamed[0] + suffix)
             cmds.select(remaining, replace=True) if remaining else cmds.select(clear=True)
         finally:
             cmds.undoInfo(closeChunk=True)

@@ -1,0 +1,387 @@
+"""Unified Chinese PySide6 surface; scene functions remain independent."""
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from ..core.builtins import builtin_registry
+from ..host.qt import QtCore, QtGui, QtWidgets
+from .forms import FORMS, HELP, SOURCES
+
+STYLE = '''
+QWidget { color: #ebeff7; background: #202630; font: 13px "Microsoft YaHei UI"; }
+QMainWindow { background: #202630; }
+QLabel#brand { color: #ffcf58; font-size: 23px; font-weight: 700; }
+QLabel#title { font-size: 21px; font-weight: 700; }
+QLabel#muted { color: #adb9ca; }
+QFrame#context { background: #2b3542; border-left: 4px solid #55d6bd; border-radius: 5px; }
+QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox { background: #303a48; border: 1px solid #536173; border-radius: 5px; padding: 6px; min-height: 22px; }
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus { border: 1px solid #ffcf58; }
+QComboBox QAbstractItemView { background: #303a48; selection-background-color: #576c7c; }
+QPushButton { background: #3b4859; border: 1px solid #586a7c; border-radius: 5px; padding: 8px 15px; }
+QPushButton:hover { background: #53657b; }
+QPushButton:focus { border: 2px solid #ffcf58; }
+QPushButton#apply { background: #ffcf58; color: #252b35; border: none; font-weight: 700; }
+QPushButton#apply:hover { background: #ffdf88; }
+QPushButton:disabled { background: #303641; color: #788495; border-color: #404854; }
+QListWidget { background: #242e3b; border: none; border-radius: 6px; outline: none; }
+QListWidget::item { padding: 11px 12px; border-left: 3px solid transparent; }
+QListWidget::item:selected { background: #3a4a5c; border-left: 3px solid #ffcf58; color: #ffffff; }
+QListWidget::item:hover { background: #303f50; }
+QTreeWidget { background: #1b222b; border: 1px solid #445262; border-radius: 5px; alternate-background-color: #26303c; }
+QTreeWidget::item { padding: 5px 8px; }
+QHeaderView::section { background: #354151; padding: 6px; border: none; font-weight: 600; }
+QCheckBox { spacing: 8px; }
+QScrollArea { border: none; }
+QSplitter::handle { background: #354151; width: 3px; }
+'''
+
+
+class ToolWindow(QtWidgets.QMainWindow):
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setObjectName('UbikMayaToolsWindow')
+        self.setWindowTitle('Maya 工具工作台')
+        self.resize(900, 780)
+        self.setMinimumSize(620, 550)
+        self.setStyleSheet(STYLE)
+        self.registry = builtin_registry()
+        self.widgets = {}
+        self.current_tool_id = None
+        self.rename_plan = None
+        self._selection = None
+        central = QtWidgets.QWidget()
+        self.setCentralWidget(central)
+        layout = QtWidgets.QVBoxLayout(central)
+        layout.setContentsMargins(20, 16, 20, 16)
+        layout.setSpacing(12)
+        header = QtWidgets.QHBoxLayout()
+        brand = QtWidgets.QLabel('Maya 工具工作台')
+        brand.setObjectName('brand')
+        header.addWidget(brand)
+        header.addStretch()
+        version = QtWidgets.QLabel('Maya 2025 · PySide6')
+        version.setObjectName('muted')
+        header.addWidget(version)
+        layout.addLayout(header)
+        context = QtWidgets.QFrame()
+        context.setObjectName('context')
+        context_layout = QtWidgets.QHBoxLayout(context)
+        context_layout.setContentsMargins(12, 8, 12, 8)
+        self.selection_label = QtWidgets.QLabel()
+        self.selection_label.setWordWrap(True)
+        context_layout.addWidget(self.selection_label, 1)
+        refresh = QtWidgets.QPushButton('刷新选择')
+        refresh.clicked.connect(self.refresh_selection)
+        context_layout.addWidget(refresh)
+        layout.addWidget(context)
+        splitter = QtWidgets.QSplitter(QtCore.Qt.Orientation.Horizontal)
+        layout.addWidget(splitter, 1)
+        sidebar = QtWidgets.QWidget()
+        side = QtWidgets.QVBoxLayout(sidebar)
+        side.setContentsMargins(0, 0, 8, 0)
+        self.search = QtWidgets.QLineEdit()
+        self.search.setPlaceholderText('搜索工具名称或分类')
+        self.search.setAccessibleName('搜索工具')
+        self.search.textChanged.connect(self.filter_tools)
+        side.addWidget(self.search)
+        self.category = QtWidgets.QComboBox()
+        self.category.addItem('全部分类', '')
+        for category in dict.fromkeys(spec.category for spec in self.registry.list_tools()):
+            self.category.addItem(category, category)
+        self.category.currentIndexChanged.connect(self.filter_tools)
+        side.addWidget(self.category)
+        self.tools = QtWidgets.QListWidget()
+        self.tools.setAccessibleName('工具列表')
+        self.tools.currentItemChanged.connect(self._tool_changed)
+        side.addWidget(self.tools, 1)
+        self.tool_count = QtWidgets.QLabel()
+        self.tool_count.setObjectName('muted')
+        side.addWidget(self.tool_count)
+        splitter.addWidget(sidebar)
+        panel = QtWidgets.QWidget()
+        right = QtWidgets.QVBoxLayout(panel)
+        right.setContentsMargins(10, 0, 0, 0)
+        self.title = QtWidgets.QLabel()
+        self.title.setObjectName('title')
+        right.addWidget(self.title)
+        self.help = QtWidgets.QLabel()
+        self.help.setObjectName('muted')
+        self.help.setWordWrap(True)
+        right.addWidget(self.help)
+        self.scroll = QtWidgets.QScrollArea()
+        self.scroll.setWidgetResizable(True)
+        right.addWidget(self.scroll, 1)
+        actions = QtWidgets.QHBoxLayout()
+        self.preview = QtWidgets.QPushButton('预览名称')
+        self.preview.clicked.connect(self.preview_names)
+        actions.addWidget(self.preview)
+        self.apply = QtWidgets.QPushButton('执行工具')
+        self.apply.setObjectName('apply')
+        self.apply.clicked.connect(self.execute)
+        actions.addWidget(self.apply, 1)
+        undo = QtWidgets.QPushButton('撤销')
+        undo.clicked.connect(self.undo)
+        actions.addWidget(undo)
+        right.addLayout(actions)
+        self.status = QtWidgets.QLabel('请选择工具与场景对象。')
+        self.status.setWordWrap(True)
+        right.addWidget(self.status)
+        self.result = QtWidgets.QTreeWidget()
+        self.result.setColumnCount(2)
+        self.result.setHeaderLabels(['对象／原名称', '结果／新名称'])
+        self.result.setAlternatingRowColors(True)
+        self.result.setMinimumHeight(100)
+        self.result.setMaximumHeight(210)
+        self.result.header().setSectionResizeMode(QtWidgets.QHeaderView.ResizeMode.Interactive)
+        self.result.header().setStretchLastSection(True)
+        right.addWidget(self.result)
+        self.source = QtWidgets.QLabel()
+        self.source.setObjectName('muted')
+        self.source.setWordWrap(True)
+        right.addWidget(self.source)
+        splitter.addWidget(panel)
+        splitter.setSizes([245, 615])
+        self.selection_timer = QtCore.QTimer(self)
+        self.selection_timer.setInterval(750)
+        self.selection_timer.timeout.connect(self.refresh_selection)
+        self.selection_timer.start()
+        self.filter_tools()
+        self.refresh_selection()
+
+    def filter_tools(self):
+        previous = self.current_tool_id
+        self.tools.blockSignals(True)
+        self.tools.clear()
+        query = self.search.text().strip().casefold()
+        category = self.category.currentData()
+        for spec in self.registry.list_tools():
+            if category and spec.category != category:
+                continue
+            if query and query not in (spec.label + spec.category).casefold():
+                continue
+            item = QtWidgets.QListWidgetItem(spec.label)
+            item.setData(QtCore.Qt.ItemDataRole.UserRole, spec.id)
+            item.setToolTip(spec.category + ' · ' + HELP[spec.id])
+            self.tools.addItem(item)
+        self.tools.blockSignals(False)
+        self.tool_count.setText(f'{self.tools.count()} 个工具可用')
+        row = next((i for i in range(self.tools.count()) if self.tools.item(i).data(QtCore.Qt.ItemDataRole.UserRole)==previous), 0)
+        if self.tools.count():
+            self.tools.setCurrentRow(row)
+        else:
+            self.current_tool_id = None
+            self.title.setText('没有匹配的工具')
+            self.help.setText('请调整搜索文字或分类。')
+            self.apply.setEnabled(False)
+            self.preview.hide()
+            self.scroll.setWidget(QtWidgets.QWidget())
+            self.widgets = {}
+            self.source.clear()
+
+    def choose_tool(self, tool_id):
+        self.search.clear()
+        self.category.setCurrentIndex(0)
+        for row in range(self.tools.count()):
+            if self.tools.item(row).data(QtCore.Qt.ItemDataRole.UserRole)==tool_id:
+                self.tools.setCurrentRow(row)
+                return
+        raise ValueError('工具不存在。')
+
+    def _tool_changed(self, current, previous):
+        if not current:
+            return
+        self.current_tool_id = current.data(QtCore.Qt.ItemDataRole.UserRole)
+        self.rename_plan = None
+        spec = next(s for s in self.registry.list_tools() if s.id==self.current_tool_id)
+        self.title.setText(spec.label)
+        self.help.setText(HELP[spec.id])
+        self.source.setText('来源参考：' + SOURCES[spec.id])
+        self.result.clear()
+        self.status.setText('工具将处理当前 Maya 选择。' if spec.id!='name.select' else '工具将按指定范围选择节点。')
+        container = QtWidgets.QWidget()
+        form = QtWidgets.QFormLayout(container)
+        form.setContentsMargins(0, 12, 6, 12)
+        form.setVerticalSpacing(12)
+        form.setFieldGrowthPolicy(QtWidgets.QFormLayout.FieldGrowthPolicy.ExpandingFieldsGrow)
+        self.widgets = {}
+        for definition in FORMS[spec.id]:
+            name, label, kind, default, *extra = definition
+            if kind == 'bool':
+                widget = QtWidgets.QCheckBox(label)
+                widget.setChecked(default)
+                widget.toggled.connect(self.invalidate_preview)
+                form.addRow('', widget)
+            elif kind == 'choice':
+                widget = QtWidgets.QComboBox()
+                for text, value in extra[0]:
+                    widget.addItem(text, value)
+                widget.setCurrentIndex(widget.findData(default))
+                widget.currentIndexChanged.connect(self.invalidate_preview)
+                form.addRow(label, widget)
+            elif kind in {'int', 'float'}:
+                widget = QtWidgets.QSpinBox() if kind=='int' else QtWidgets.QDoubleSpinBox()
+                if kind=='float':
+                    widget.setDecimals(4)
+                widget.setRange(extra[0], extra[1])
+                widget.setValue(default)
+                widget.valueChanged.connect(self.invalidate_preview)
+                form.addRow(label, widget)
+            else:
+                widget = QtWidgets.QLineEdit(default)
+                if extra:
+                    widget.setPlaceholderText(extra[0])
+                    widget.setToolTip(extra[0])
+                widget.textChanged.connect(self.invalidate_preview)
+                if kind=='source':
+                    row = QtWidgets.QHBoxLayout()
+                    row.addWidget(widget,1)
+                    load = QtWidgets.QPushButton('载入选择')
+                    load.clicked.connect(lambda _checked=False, w=widget, attr=(spec.id=='attribute.connect'): self.load_source(w,attr))
+                    row.addWidget(load)
+                    form.addRow(label,row)
+                else:
+                    form.addRow(label,widget)
+            widget.setAccessibleName(label)
+            self.widgets[name] = (kind,widget)
+        if not FORMS[spec.id]:
+            empty = QtWidgets.QLabel('此工具无需额外参数。请选择根控制器，再点击执行。')
+            empty.setWordWrap(True)
+            form.addRow(empty)
+        self.scroll.setWidget(container)
+        is_rename = spec.id=='name.rename'
+        self.preview.setVisible(is_rename)
+        self.apply.setText('应用名称' if is_rename else '执行工具')
+        self.apply.setEnabled(not is_rename)
+
+    def invalidate_preview(self, *args):
+        self.rename_plan = None
+        if self.current_tool_id=='name.rename':
+            self.apply.setEnabled(False)
+
+    def refresh_selection(self):
+        from maya import cmds
+        selection = cmds.ls(selection=True,long=True,objectsOnly=True) or []
+        if selection != self._selection:
+            self.invalidate_preview()
+            self._selection=selection
+        names = '、'.join(n.rsplit('|',1)[-1] for n in selection[:3])
+        self.selection_label.setText(f'当前选择 · {len(selection)} 个对象' + ('\n'+names if names else '\n请在 Maya 中选择要处理的对象。'))
+
+    def load_source(self,widget,attribute=False):
+        from maya import cmds
+        selection=cmds.ls(selection=True,long=True,objectsOnly=True) or []
+        if not selection:
+            self.show_error('请先选择一个来源对象。')
+            return
+        value=selection[0]
+        if attribute:
+            channels=(cmds.channelBox('mainChannelBox',query=True,selectedMainAttributes=True) or []) if cmds.channelBox('mainChannelBox',exists=True) else []
+            value+='.'+(channels[0] if channels else 'translateX')
+        widget.setText(value)
+
+    def parameters(self):
+        values={}
+        for name,(kind,widget) in self.widgets.items():
+            if kind=='bool': value=widget.isChecked()
+            elif kind=='choice': value=widget.currentData()
+            elif kind in {'float','int'}: value=widget.value()
+            elif kind=='optional_number': value=float(widget.text()) if widget.text().strip() else None
+            elif kind in {'words','optional_words'}: value=widget.text().split() or (None if kind=='optional_words' else [])
+            else: value=widget.text().strip()
+            values[name]=value
+        if self.current_tool_id=='attribute.reset' and values.get('attributes') is None:
+            from maya import cmds
+            if cmds.channelBox('mainChannelBox',exists=True):
+                values['attributes']=cmds.channelBox('mainChannelBox',query=True,selectedMainAttributes=True) or None
+        return values
+
+    def preview_names(self):
+        try:
+            from ..features.rename import preview_rename
+            self.rename_plan=preview_rename(**self.parameters())
+            self.result.clear()
+            for item in self.rename_plan.items:
+                self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem([item.original,item.requested]))
+            self.apply.setEnabled(bool(self.rename_plan.items))
+            self.status.setText(f'预览完成 · {len(self.rename_plan.items)} 个节点将改名。')
+        except Exception as exc:
+            self.show_error(str(exc))
+
+    def execute(self):
+        if not self.current_tool_id:
+            return
+        try:
+            if self.current_tool_id=='name.rename':
+                from ..features.rename import apply_rename
+                result=apply_rename(self.rename_plan)
+            else:
+                result=self.registry.resolve(self.current_tool_id)(**self.parameters())
+            self.result.clear()
+            for node in result.changed:
+                self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem([node,'已完成']))
+            for node,reason in result.skipped.items():
+                self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem([node,'已跳过 · '+reason]))
+            self.status.setText(f'执行完成 · {len(result.changed)} 项已处理，{len(result.skipped)} 项已跳过。')
+            try:
+                self._save_log(result)
+            except OSError as exc:
+                self.status.setText(self.status.text() + ' 日志保存失败：' + str(exc))
+            self.invalidate_preview()
+            self.refresh_selection()
+        except Exception as exc:
+            self.show_error(str(exc))
+
+    def show_error(self,message):
+        self.status.setText('工具未完成 · '+message)
+        self.result.clear()
+        self.result.addTopLevelItem(QtWidgets.QTreeWidgetItem(['输入／场景',message]))
+        self.invalidate_preview()
+
+    def undo(self):
+        try:
+            from maya import cmds
+            if cmds.undoInfo(query=True,undoQueueEmpty=True):
+                self.status.setText('当前没有可撤销的操作。')
+                return
+            cmds.undo()
+            self.status.setText('Maya 已撤销上一个操作。')
+            self.refresh_selection()
+            self.invalidate_preview()
+        except Exception as exc:
+            self.show_error(str(exc))
+
+    def _save_log(self,result):
+        root=Path(__file__).resolve().parents[3]
+        folder=root/'reports/runtime-logs'
+        folder.mkdir(parents=True,exist_ok=True)
+        row={'time':datetime.now(timezone.utc).isoformat(),'tool':self.current_tool_id,
+             'changed':result.changed,'skipped':result.skipped}
+        with (folder/'operations.jsonl').open('a',encoding='utf-8') as stream:
+            stream.write(json.dumps(row,ensure_ascii=False)+'\n')
+
+    def closeEvent(self,event):
+        self.selection_timer.stop()
+        super().closeEvent(event)
+
+    def resizeEvent(self, event):
+        super().resizeEvent(event)
+        if hasattr(self, 'result'):
+            self.result.setColumnWidth(0, max(150, self.result.viewport().width() // 2))
+
+
+_window = None
+
+
+def show():
+    global _window
+    from maya import OpenMayaUI
+    from ..host.qt import wrap_instance
+    if _window is not None:
+        _window.close()
+        _window.deleteLater()
+    pointer=OpenMayaUI.MQtUtil.mainWindow()
+    parent=wrap_instance(pointer) if pointer else None
+    _window=ToolWindow(parent)
+    _window.setWindowFlags(QtCore.Qt.WindowType.Window)
+    _window.show()
+    return _window

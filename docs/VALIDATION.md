@@ -4,7 +4,11 @@
 
 报告：reports/validation/batch001.json。可重跑脚本：validation/batch001.py。测试场景：work/validation/batch001.ma。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。中文 GUI、安装卸载和后续工具仍待逐批验证。
+第二批新增 3 个操作，并通过 5 组重命名与曲线替换场景检查。报告为 reports/validation/batch002.json。开发者修改共同的选择恢复逻辑后，已重跑第一批并通过全部 11 组检查。
+
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。17 个工程 Python 文件通过语法检查。
+
+中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 
 首次 standalone 检查在初始化阶段停留。开发者核对本任务进程后终止该进程，预先建立项目 MAYA_APP_DIR，并将 maya.cmds 的导入放到 standalone.initialize 之后。后续两次场景检查均在约 5 秒内正常完成，进程已经退出。
 
