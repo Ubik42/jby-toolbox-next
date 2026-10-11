@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 55,
-  "source_entry_read": 2,
+  "source_logic_read_full": 56,
+  "source_entry_read": 1,
   "implemented_actions": 100,
   "verified_actions": 100,
   "covered_sources": 55,
   "active_batch": "014-controller-libraries",
-  "next_step": "Fully read KK controller tool 2086 lines and migrate its shape, hierarchy, naming, color, locking and editing workflows; then fully read and migrate mz controller creator 3400 lines",
+  "next_step": "Implement KK controllers from complete 2086-line reading: 28 procedural shapes, average-target pose, hierarchy, color, locking, mirror, freeze, slider and shape combination; then fully read and migrate mz controller creator 3400 lines",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -225,7 +225,7 @@
       "status": "in-progress",
       "actions": 24,
       "mapped_sources": 2,
-      "fully_read_sources": 2,
+      "fully_read_sources": 3,
       "source_ids": [
         "36640bee7f95",
         "9ccd0726928f",
@@ -234,7 +234,7 @@
       ],
       "logic_record": "docs/batches/014-controller-libraries.md",
       "mapped_actions": 25,
-      "source_lines": 1956,
+      "source_lines": 4042,
       "scene_checks": 74,
       "ui_check_groups": 27,
       "reports": [
@@ -258,7 +258,8 @@
         "docs/batches/014-bb-controller-workflows.md",
         "docs/batches/014-jt-controller-workflows.md",
         "docs/batches/014-jt-ribbon.md",
-        "docs/batches/014-jt-rig-mirror.md"
+        "docs/batches/014-jt-rig-mirror.md",
+        "docs/batches/014-kk-controller-reading.md"
       ],
       "partially_mapped_sources": 0
     }
@@ -268,8 +269,8 @@
   "current_batch_progress": {
     "id": "014-controller-libraries",
     "status": "in-progress",
-    "fully_read_sources": 2,
-    "source_lines": 1956,
+    "fully_read_sources": 3,
+    "source_lines": 4042,
     "ready_actions_added": 24,
     "source_coverage_added": 2,
     "source_ids": [
@@ -282,9 +283,11 @@
       "36640bee7f95",
       "9ccd0726928f"
     ],
-    "read_unimplemented_source_ids": [],
+    "read_unimplemented_source_ids": [
+      "b305c24b58c2"
+    ],
     "remaining": [
-      "Fully read and migrate KK controllers",
+      "Implement and validate KK controllers from complete source reading",
       "Fully read and migrate mz controller creator"
     ],
     "partially_implemented_source_ids": []

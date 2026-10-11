@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "purpose": "source-reading-and-state-consistency-only",
+  "source_id": "b305c24b58c2",
+  "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+  "source_lines": 2086,
+  "fully_read_sources": 56,
+  "implemented_actions": 100,
+  "verified_actions": 100,
+  "covered_sources": 55,
+  "remaining_unmapped_sources": 170,
+  "kk_implementation_status": "read-unimplemented",
+  "new_scene_or_gui_validation": false
+}

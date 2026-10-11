@@ -6,13 +6,15 @@
     "b305c24b58c2",
     "64e2a8805552"
   ],
-  "fully_read_sources": 2,
-  "fully_read_lines": 1956,
+  "fully_read_sources": 3,
+  "fully_read_lines": 4042,
   "implemented_sources": [
     "36640bee7f95",
     "9ccd0726928f"
   ],
-  "read_unimplemented_sources": [],
+  "read_unimplemented_sources": [
+    "b305c24b58c2"
+  ],
   "files": [
     {
       "source_id": "36640bee7f95",
@@ -41,19 +43,23 @@
           1244
         ]
       ]
-    }
-  ],
-  "partial_sources": [
+    },
     {
       "source_id": "b305c24b58c2",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+      "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+      "lines": 2086,
+      "encoding": "gb18030",
+      "fully_read": true,
       "read_ranges": [
         [
           1,
-          22
+          2086
         ]
-      ],
-      "status": "header-preview-only"
-    },
+      ]
+    }
+  ],
+  "partial_sources": [
     {
       "source_id": "64e2a8805552",
       "read_ranges": [
@@ -66,7 +72,6 @@
     }
   ],
   "remaining_full_read_sources": [
-    "b305c24b58c2",
     "64e2a8805552"
   ],
   "partially_implemented_sources": []

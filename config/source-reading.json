@@ -116,6 +116,30 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "36640bee7f95",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "logic_read_full": true,
+    "source_lines": 712,
+    "implementation_status": "mapped",
+    "source_author": "LiuBen",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "logic_read_full": true,
+    "source_lines": 744,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / LaoChuan; foreign original author unnamed",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
     "source_id": "3df506b0afb6",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换曲线控制器形态绑定工具.mel",
     "sha256": "644b6c469ebc12e3fc87ad69dbcf90cb1cb0af4fee818abfb6f8f49695da26db",
@@ -326,6 +350,19 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "9ccd0726928f",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "logic_read_full": true,
+    "source_lines": 1244,
+    "implementation_status": "mapped",
+    "source_author": "professor Li",
+    "source_license_notes": [
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
+    ],
+    "remaining_workflows": []
+  },
+  {
     "source_id": "9d26ef39282c",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节FK控制绑定工具.mel",
     "sha256": "22338c5a1a072f20f056216e0971dbc44b4f75dee8de456fcf65b5bc46efd4ea",
@@ -360,6 +397,34 @@
     "logic_read_full": true,
     "source_lines": 120,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "logic_read_full": true,
+    "source_lines": 2086,
+    "logic_record": "docs/batches/014-kk-controller-reading.md",
+    "implementation_status": "read-unimplemented",
+    "source_author": "Karim Kashefy",
+    "source_license_notes": [
+      "Header identifies kk_controllers 1.8; no explicit open source license found; verify permission before copying coordinates or code"
+    ],
+    "read_ranges": [
+      [
+        1,
+        2086
+      ]
+    ],
+    "remaining_workflows": [
+      "28 independent curve presets and average-target creation",
+      "root color",
+      "read and apply channel locks",
+      "three-plane controller mirror with copy and in-place modes",
+      "freeze preserving individual channel states",
+      "2D and 1D limited sliders",
+      "combine shapes"
+    ]
   },
   {
     "source_id": "b42b68baedef",
@@ -432,6 +497,18 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "d637f4463cae",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel",
+    "sha256": "002e7d639495a2889d4d2afa8b0c609ed5b5b2d9f240f4b3a4a119dfb67c95cb",
+    "logic_read_full": true,
+    "source_lines": 881,
+    "implementation_status": "mapped",
+    "source_author": "LaoChuan / Animate8; original foreign author unnamed",
+    "source_license_notes": [
+      "LaoChuan / Animate8 localized an unnamed foreign author; learning, research and personal use statement; commercial use requires authorization; retain attribution; independently implemented using current Maya host inversion and projected mirror displacement"
+    ]
+  },
+  {
     "source_id": "df55d5b8f4fa",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel",
     "sha256": "22b0f554a1c99731e9ba96374c30bcb14511a6f38d8fdce6261e339ffc584fe7",
@@ -441,6 +518,18 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "df7cc0569966",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "logic_read_full": true,
+    "source_lines": 1179,
+    "implementation_status": "mapped",
+    "source_author": "Unnamed in visible source",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
     "source_id": "e388a9b8993e",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/软修改变形工具.mel",
     "sha256": "08051067424f0021592da4cf652b0172fcefccf7de9cc09c20fd0f2429a8b6e9",
@@ -448,6 +537,18 @@
     "source_lines": 363,
     "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "f2b3a349bc73",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
+    "sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
+    "logic_read_full": true,
+    "source_lines": 692,
+    "implementation_status": "mapped",
+    "source_author": "Jingtian Li",
+    "source_license_notes": [
+      "Jingtian Li / BlendShape Divider 1.0 / reference BlendTapper 5.0; visible source lacks an open-source license; independently implemented local-space mesh and open NURBS division workflows"
+    ]
   },
   {
     "source_id": "f3d4b673c2c3",
@@ -515,78 +616,5 @@
     "logic_read_full": true,
     "source_lines": 164,
     "implementation_status": "mapped"
-  },
-  {
-    "source_id": "3d9013aeefa7",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
-    "sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
-    "logic_read_full": true,
-    "source_lines": 744,
-    "implementation_status": "mapped",
-    "source_author": "Animate8 / LaoChuan; foreign original author unnamed",
-    "source_license_notes": [
-      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
-    ]
-  },
-  {
-    "source_id": "df7cc0569966",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
-    "sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
-    "logic_read_full": true,
-    "source_lines": 1179,
-    "implementation_status": "mapped",
-    "source_author": "Unnamed in visible source",
-    "source_license_notes": [
-      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
-    ]
-  },
-  {
-    "source_id": "f2b3a349bc73",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
-    "sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
-    "logic_read_full": true,
-    "source_lines": 692,
-    "implementation_status": "mapped",
-    "source_author": "Jingtian Li",
-    "source_license_notes": [
-      "Jingtian Li / BlendShape Divider 1.0 / reference BlendTapper 5.0; visible source lacks an open-source license; independently implemented local-space mesh and open NURBS division workflows"
-    ]
-  },
-  {
-    "source_id": "d637f4463cae",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel",
-    "sha256": "002e7d639495a2889d4d2afa8b0c609ed5b5b2d9f240f4b3a4a119dfb67c95cb",
-    "logic_read_full": true,
-    "source_lines": 881,
-    "implementation_status": "mapped",
-    "source_author": "LaoChuan / Animate8; original foreign author unnamed",
-    "source_license_notes": [
-      "LaoChuan / Animate8 localized an unnamed foreign author; learning, research and personal use statement; commercial use requires authorization; retain attribution; independently implemented using current Maya host inversion and projected mirror displacement"
-    ]
-  },
-  {
-    "source_id": "36640bee7f95",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
-    "sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
-    "logic_read_full": true,
-    "source_lines": 712,
-    "implementation_status": "mapped",
-    "source_author": "LiuBen",
-    "source_license_notes": [
-      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
-    ]
-  },
-  {
-    "source_id": "9ccd0726928f",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
-    "sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
-    "logic_read_full": true,
-    "source_lines": 1244,
-    "implementation_status": "mapped",
-    "source_author": "professor Li",
-    "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
-    ],
-    "remaining_workflows": []
   }
 ]
