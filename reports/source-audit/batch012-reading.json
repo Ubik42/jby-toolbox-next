@@ -1,0 +1,53 @@
+{
+  "status": "fully-read",
+  "source_ids": [
+    "fc248ab6bd43",
+    "28ce93d905a6"
+  ],
+  "files": [
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py",
+      "sha256": "34718a4527fe2dba11bd4835b7ed59af2d9b9b9d4ad9b12213e168398dff1f43",
+      "lines": 2,
+      "fully_read": true
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0,
+      "fully_read": true
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/variableKinematics.py",
+      "sha256": "f3dc03c917c2c010dd642ce75ec9046a6b72ae039c1d95b6283f36e02afa7aca",
+      "lines": 352,
+      "fully_read": true
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/setup_utils.py",
+      "sha256": "3f82b141401ba7102df98a362a3f8c4038d8c7ae01f2d2850bf77984bb6e7d06",
+      "lines": 210,
+      "fully_read": true
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/OpenMayaHelper.py",
+      "sha256": "2d1ce6b0076242f29ad3bb9ca161008fd0be249956c4e802f89a6e8ceefa22a2",
+      "lines": 65,
+      "fully_read": true
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel",
+      "sha256": "1ad8ab113905f6e252e961975d60a89a69453fde115040f8f45a57359723f08c",
+      "lines": 744,
+      "fully_read": true
+    }
+  ],
+  "total_lines": 1373,
+  "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
+  "implemented_sources": [
+    "fc248ab6bd43"
+  ],
+  "read_unimplemented_sources": [
+    "28ce93d905a6"
+  ]
+}

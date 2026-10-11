@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 47,
-  "source_entry_read": 3,
-  "implemented_actions": 52,
-  "verified_actions": 52,
-  "covered_sources": 47,
+  "source_logic_read_full": 49,
+  "source_entry_read": 2,
+  "implemented_actions": 54,
+  "verified_actions": 54,
+  "covered_sources": 48,
   "active_batch": "012-tail-and-ribbon-tools",
-  "next_step": "Read the actual implementation and dependencies of tail/ribbon rigging source fc248ab6bd43 and ribbon animation source 28ce93d905a6, then implement their Maya 2025 native workflows",
+  "next_step": "Implement the fully read Overlapper delayed aim/twist animation, optional translation/wind, cycle, hierarchy and animation-layer workflows; validate baked results, original scene preservation and Undo",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -158,35 +158,52 @@
     },
     {
       "id": "012-tail-and-ribbon-tools",
-      "status": "planned",
-      "actions": 0,
-      "mapped_sources": 0,
-      "fully_read_sources": 0,
+      "status": "in-progress-variable-FK-IK-scene-and-gui-validated",
+      "actions": 2,
+      "mapped_sources": 1,
+      "fully_read_sources": 2,
       "source_ids": [
         "fc248ab6bd43",
         "28ce93d905a6"
-      ]
+      ],
+      "source_lines": 1373,
+      "scene_checks": 10,
+      "ui_check_groups": 4,
+      "reports": [
+        "reports/validation/batch012-variable.json",
+        "reports/validation/batch012-variable-environment.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui012-variable.json"
+      ],
+      "reading_report": "reports/source-audit/batch012-reading.json",
+      "logic_record": "docs/batches/012-tail-and-ribbon-tools.md"
     }
   ],
-  "remaining_unmapped_sources": 178,
-  "ui_integrated_actions": 52,
+  "remaining_unmapped_sources": 177,
+  "ui_integrated_actions": 54,
   "current_batch_progress": {
     "id": "012-tail-and-ribbon-tools",
-    "status": "planned",
-    "fully_read_sources": 0,
-    "source_lines": 0,
-    "ready_actions_added": 0,
-    "source_coverage_added": 0,
+    "status": "in-progress",
+    "fully_read_sources": 2,
+    "source_lines": 1373,
+    "ready_actions_added": 2,
+    "source_coverage_added": 1,
     "source_ids": [
       "fc248ab6bd43",
       "28ce93d905a6"
     ],
-    "validated_source_ids": [],
-    "read_unimplemented_source_ids": [],
+    "validated_source_ids": [
+      "fc248ab6bd43"
+    ],
+    "read_unimplemented_source_ids": [
+      "28ce93d905a6"
+    ],
     "remaining": [
-      "Follow the tail/ribbon entry to its complete implementation and dependencies",
-      "Read ribbon animation logic and record source license",
-      "Implement complete native rigging/animation workflows and validate scene results, Undo and Chinese workbench"
+      "Delayed offset aim and twist baking with source motion preservation",
+      "Optional translation, wind, adaptive scale and first-control skip",
+      "Hierarchy chains, cycle animation, animation layer and selection set",
+      "Workbench options, exact-owned cleanup, scene results and native Undo"
     ]
   }
 }

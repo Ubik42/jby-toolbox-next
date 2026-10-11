@@ -264,3 +264,12 @@ SOURCES.update({
     'softmod.movable':'劲爆羊工具盒 · CreateSoftMode.py；可见源码未明确标注作者与许可',
     'softmod.surface':'Animate8 · 老船 · 软修改变形工具；原文件声明限学习与个人创作，商用需授权',
 })
+
+for key in ('rig.variable_fk','rig.variable_ik'):
+    FORMS[key]=[('segments','骨骼段数','int',20,3,1000),('control_count','参数控制器数量','int',2,1,1000),
+        ('control_size','控制器大小','float',1.,.001,1000),('prefix','名称前缀','text','variable','用户选择一条或多条开放曲线')]
+    SOURCES[key]='Dmitry Kryukov · Variable Kinematics 1.4 · BSD 类许可；工具盒尾巴飘带入口'
+HELP.update({
+    'rig.variable_fk':'用户选择开放曲线。工具创建输出骨骼、总控制器和参数控制器。参数控制器的 position（0–10）设置影响位置，falloff 设置影响范围，旋转驱动范围内的骨骼。总控制器的 length 调整骨骼长度。用户可以把输出骨骼用于蒙皮。',
+    'rig.variable_ik':'用户选择开放曲线。路径控制器移动曲线点，参数控制器的 X 旋转驱动局部扭转。position（0–10）设置扭转位置，falloff 设置影响范围。总控制器的 stretch（0–10）设置拉伸比例。工具创建的输出骨骼可以用于蒙皮。',
+})

@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "passed": [
+    "FK-rest-full-creation-undo-redo-and-original-selection"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch012-variable.py\", line 21, in <module>\n    assert abs(p(control)[0]-5)<1e-4,p(control)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: [4.920060154329169, 0.4855820227803676, 0.25]\n"
+}

@@ -2,9 +2,9 @@
 
 本工程持续迁移劲爆羊工具盒 4.3.18 的绑定与通用工具。主要支持版本为 **Maya 2025**。工程使用 Maya 自带的 Python 3.11、PySide6 与 shiboken6。
 
-工程跟踪 225 项来源候选。开发者已完整读取 47 项来源，累计实现并验证 52 个参数化工具，覆盖 47 项来源。中文工作台已经接入全部 52 个工具。工程还需处理 178 项未覆盖来源，并完成安装、卸载与完整交付。
+工程跟踪 225 项来源候选。开发者已完整读取 49 项来源，累计实现并验证 54 个参数化工具，覆盖 48 项来源。中文工作台已经接入全部 54 个工具。工程还需处理 177 项未覆盖来源，并完成安装、卸载与完整交付。
 
-第十一批已完成五项来源的迁移，新增十个工具。弹簧曲线、簇控制器、曲线点控制器、线变形与两种软修改流程共通过 41 组场景检查和 16 组工作台检查。第十二批将读取尾巴飘带绑定与飘带动画的实际源码。当前状态以 [config/development-state.json](config/development-state.json) 为准。长期开发要求位于 [GOAL.md](GOAL.md)。
+第十一批已完成五项来源的迁移，新增十个工具。弹簧曲线、簇控制器、曲线点控制器、线变形与两种软修改流程共通过 41 组场景检查和 16 组工作台检查。第十二批已完整读取两项来源，完成可变 FK 与可变 IK 两套绑定，并通过十组场景和四组工作台检查。飘带动画继续开发。当前状态以 [config/development-state.json](config/development-state.json) 为准。长期开发要求位于 [GOAL.md](GOAL.md)。
 
 开发者可以将本工程的 src 目录加入 Maya Python 路径，再运行以下入口打开工作台。
 
@@ -31,6 +31,7 @@ show()
 - [第九批 IK/FK 系统](docs/batches/009-ik-fk-switch-system.md)
 - [第十批分段与样条 IK](docs/batches/010-spline-ik-and-segment-stretch.md)
 - [第十一批弹簧曲线与变形器控制器](docs/batches/011-curve-and-deformer-rigs.md)
+- [第十二批尾巴与飘带工具](docs/batches/012-tail-and-ribbon-tools.md)
 - [原始来源清单](reports/source-audit/tool-catalog.md)
 - [持续来源覆盖清单](reports/migration-coverage.csv)
 - [来源与新入口映射](config/migration-map.json)

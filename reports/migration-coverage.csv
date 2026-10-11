@@ -21,7 +21,7 @@ c23695f5be36,神级真实摄像机,MST5_2022_07_29_11_03_06/resource/tools/MSToo
 4360df10e52e,约束管理工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,待读取实际逻辑,,
 fb49bea0a26f,脚步定位工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py,待读取实际逻辑,,
 b42b68baedef,选择当前所有子控制器,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel,Maya2025已验证,controller.select_children,docs/batches/001-general-utilities.md
-28ce93d905a6,飘带动画工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel,待读取实际逻辑,,
+28ce93d905a6,飘带动画工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel,已完整读取逻辑,,docs/batches/012-tail-and-ribbon-tools.md
 b1b88a1c7ca7,3DCG各种机械零件,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/3DCG各种机械零件.mel,待读取实际逻辑,,
 656c041bcbb7,Arrange_tool,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Arrange_tool.py,待读取实际逻辑,,
 df713ef8d2cf,DS_Marvelous_Designer_Retopo_Toolkit_Maya2022,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py,待读取实际逻辑,,
@@ -135,7 +135,7 @@ ca29f265f828,一键拉伸绑定工具,MST5_2022_07_29_11_03_06/resource/tools/MS
 b0cf50ccb9e2,创建Rivet,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/创建Rivet.mel,Maya2025已验证,attachment.rivet,docs/batches/004-attachments-and-drawn-joints.md
 67d7b878bebe,删除场景中音频文件,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/删除场景中音频文件.mel,待读取实际逻辑,,
 cf4b75d53fdc,增加骨骼段数大法,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/增加骨骼段数大法.mel,Maya2025已验证,joint.insert,docs/batches/003-fk-and-joint-tools.md
-fc248ab6bd43,尾巴飘带绑定工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py,仅入口已读,,
+fc248ab6bd43,尾巴飘带绑定工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py,Maya2025已验证,rig.variable_fk;rig.variable_ik,docs/batches/012-tail-and-ribbon-tools.md
 974df7fe071b,批量复制蒙皮权重,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量复制蒙皮权重.mel,Maya2025已验证,skin.copy,docs/batches/005-skinning-and-weight-transfer.md
 6ad59aa3b024,批量建立跟踪骨骼,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel,Maya2025已验证,attachment.tracking_joints,docs/batches/004-attachments-and-drawn-joints.md
 36a822b78b22,批量改名工具1,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具1.mel,待读取实际逻辑,,

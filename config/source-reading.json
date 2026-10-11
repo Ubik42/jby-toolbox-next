@@ -36,6 +36,15 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "126de9243de7",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/分段IK骨骼拉伸工具.mel",
+    "sha256": "87489eb6165523427e95d699ff16c6f22550f34c2e06c11a816515d5b53f3f49",
+    "logic_read_full": true,
+    "source_lines": 786,
+    "logic_record": "docs/batches/010-spline-ik-and-segment-stretch.md",
+    "implementation_status": "mapped"
+  },
+  {
     "source_id": "166f0f92fb80",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/单段骨骼IK工具.mel",
     "sha256": "3479397313bfa153e6f6bb7e753c42c93819905b8bcc59dd8393c46e50db50f3",
@@ -53,7 +62,7 @@
     "sha256": "1a9ada683036140c258104253527b1cf58a183988816f81524e4dd6d36aedc14",
     "logic_read_full": true,
     "source_lines": 907,
-    "implementation_status": "in-progress",
+    "implementation_status": "mapped",
     "logic_record": "docs/batches/009-ik-fk-switch-system.md",
     "source_author": "Animate8 / 老船",
     "source_license_notes": [
@@ -69,6 +78,19 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "28ce93d905a6",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel",
+    "sha256": "1ad8ab113905f6e252e961975d60a89a69453fde115040f8f45a57359723f08c",
+    "logic_read_full": true,
+    "source_lines": 744,
+    "implementation_status": "read-unimplemented",
+    "source_author": "Dmitrii Kolpakov",
+    "source_license_notes": [
+      "Copyright 2018; purchase link; visible source has no open-source license"
+    ],
+    "logic_record": "docs/batches/012-tail-and-ribbon-tools.md"
+  },
+  {
     "source_id": "2ba4eb41a84b",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/镜像簇权重工具.mel",
     "sha256": "7c499a544f673a2940529bfb184cb476680cd4d719b5d09f9c4ad266dc1bb40e",
@@ -82,6 +104,15 @@
     "sha256": "35d1c6f2553333901bd7fd2fc96f43cdfa3805eff66af1e92e9061f2c65c3c7a",
     "logic_read_full": true,
     "source_lines": 225,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "359c0896d133",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/CreateSoftMode.py",
+    "sha256": "0028e1451cf96b419923df2a0f9830dcbf913ba250ab091c9b93c6234d8a4066",
+    "logic_read_full": true,
+    "source_lines": 114,
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
     "implementation_status": "mapped"
   },
   {
@@ -161,6 +192,15 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "61009c187292",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/简单样条IK骨骼拉伸工具.mel",
+    "sha256": "2482611377b02f8350b3244004027573a75207b9dde540c06ea22fabe706488d",
+    "logic_read_full": true,
+    "source_lines": 1227,
+    "logic_record": "docs/batches/010-spline-ik-and-segment-stretch.md",
+    "implementation_status": "mapped"
+  },
+  {
     "source_id": "6ad59aa3b024",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel",
     "sha256": "b7891af95ff393c1c119345427ff55d9c9cd81ae92f30913c3d57fcbc7bf29bb",
@@ -197,7 +237,7 @@
     "sha256": "9c16403c212e1218f1ede566e9156627d3a4daee9e0d04ba7dff743ce8769d3e",
     "logic_read_full": true,
     "source_lines": 369,
-    "implementation_status": "in-progress",
+    "implementation_status": "mapped",
     "logic_record": "docs/batches/009-ik-fk-switch-system.md",
     "source_author": "Animate8 / 老船",
     "source_license_notes": [
@@ -238,6 +278,15 @@
     "sha256": "7f74eb12fdad95e92c2ce438dcc192e99460113d419791cd6ae38b371d06a815",
     "logic_read_full": true,
     "source_lines": 70,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "90a1fc724f91",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel",
+    "sha256": "2bfc58b67c3e2e48d9533e99bd297272e5dc6add529360772f8e0dfb1b0815d9",
+    "logic_read_full": true,
+    "source_lines": 272,
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
     "implementation_status": "mapped"
   },
   {
@@ -357,11 +406,47 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "cc4edc9a8ce9",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/弹簧曲线生成器工具.mel",
+    "sha256": "aa0c88c7b8cca4cbd4ba422e9de0534110df861deb73823d08dc8284283753d1",
+    "logic_read_full": true,
+    "source_lines": 143,
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "cef1ed70b33a",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/样条IK骨骼拉伸工具.mel",
+    "sha256": "02520074ee6f0791b45f252fdb520a457d60742afaf383ddc29253a1a93137d3",
+    "logic_read_full": true,
+    "source_lines": 650,
+    "logic_record": "docs/batches/010-spline-ik-and-segment-stretch.md",
+    "implementation_status": "mapped"
+  },
+  {
     "source_id": "cf4b75d53fdc",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/增加骨骼段数大法.mel",
     "sha256": "fa9ba6a85f7c19166dabef53c9c75ffdf8bd0e84dc897cc830c772962e162dea",
     "logic_read_full": true,
     "source_lines": 57,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "df55d5b8f4fa",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel",
+    "sha256": "22b0f554a1c99731e9ba96374c30bcb14511a6f38d8fdce6261e339ffc584fe7",
+    "logic_read_full": true,
+    "source_lines": 503,
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "e388a9b8993e",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/软修改变形工具.mel",
+    "sha256": "08051067424f0021592da4cf652b0172fcefccf7de9cc09c20fd0f2429a8b6e9",
+    "logic_read_full": true,
+    "source_lines": 363,
+    "logic_record": "docs/batches/011-curve-and-deformer-rigs.md",
     "implementation_status": "mapped"
   },
   {
@@ -383,6 +468,45 @@
     "logic_read_full": true,
     "source_lines": 71,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "fc248ab6bd43",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py",
+    "sha256": "34718a4527fe2dba11bd4835b7ed59af2d9b9b9d4ad9b12213e168398dff1f43",
+    "logic_read_full": true,
+    "source_lines": 2,
+    "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
+    "implementation_status": "mapped",
+    "dependencies": [
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "fully_read": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/variableKinematics.py",
+        "sha256": "f3dc03c917c2c010dd642ce75ec9046a6b72ae039c1d95b6283f36e02afa7aca",
+        "lines": 352,
+        "fully_read": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/setup_utils.py",
+        "sha256": "3f82b141401ba7102df98a362a3f8c4038d8c7ae01f2d2850bf77984bb6e7d06",
+        "lines": 210,
+        "fully_read": true
+      },
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rigtools/OpenMayaHelper.py",
+        "sha256": "2d1ce6b0076242f29ad3bb9ca161008fd0be249956c4e802f89a6e8ceefa22a2",
+        "lines": 65,
+        "fully_read": true
+      }
+    ],
+    "source_author": "Dmitry Kryukov",
+    "source_license_notes": [
+      "BSD-style; docs/licenses/variable-kinematics.txt"
+    ]
   },
   {
     "source_id": "ff5c04928bf5",

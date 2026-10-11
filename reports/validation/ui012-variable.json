@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-54-forms-and-defaults",
+    "FK-button-count-parameters-actual-bending-and-full-creation-undo",
+    "IK-button-per-CV-control-actual-stretch-setting-and-creation-undo",
+    "empty-selection-error-and-narrow-window-scroll"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

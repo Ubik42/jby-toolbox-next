@@ -88,4 +88,9 @@ def builtin_registry():
         ('softmod.surface','创建表面投影软修改','create_surface_softmods','e388a9b8993e'),
     ):
         registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.features.softmods:'+function,(source,),status='ready'))
+    for tool_id,label,function in (
+        ('rig.variable_fk','创建可变 FK 绑定','create_variable_fk'),
+        ('rig.variable_ik','创建可变 IK 绑定','create_variable_ik'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'绑定','ubik_maya_tools.features.variable_kinematics:'+function,('fc248ab6bd43',),status='ready'))
     return registry

@@ -1265,5 +1265,53 @@
     "source_license_notes": [
       "Animate8 老船；限学习研究与个人创作，商用需授权，转载需注明出处"
     ]
+  },
+  {
+    "source_id": "fc248ab6bd43",
+    "source_name": "尾巴飘带绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py",
+    "source_sha256": "34718a4527fe2dba11bd4835b7ed59af2d9b9b9d4ad9b12213e168398dff1f43",
+    "new_tool_id": "rig.variable_fk",
+    "entrypoint": "ubik_maya_tools.features.variable_kinematics:create_variable_fk",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "012-tail-and-ribbon-tools",
+    "validation_report": "reports/validation/batch012-variable.json",
+    "additional_validation_reports": [
+      "reports/validation/batch012-variable-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui012-variable.json",
+    "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
+    "source_license_notes": [
+      "Dmitry Kryukov 2013-2014; BSD-style; full notice in docs/licenses/variable-kinematics.txt"
+    ]
+  },
+  {
+    "source_id": "fc248ab6bd43",
+    "source_name": "尾巴飘带绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py",
+    "source_sha256": "34718a4527fe2dba11bd4835b7ed59af2d9b9b9d4ad9b12213e168398dff1f43",
+    "new_tool_id": "rig.variable_ik",
+    "entrypoint": "ubik_maya_tools.features.variable_kinematics:create_variable_ik",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "012-tail-and-ribbon-tools",
+    "validation_report": "reports/validation/batch012-variable.json",
+    "additional_validation_reports": [
+      "reports/validation/batch012-variable-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui012-variable.json",
+    "logic_record": "docs/batches/012-tail-and-ribbon-tools.md",
+    "source_license_notes": [
+      "Dmitry Kryukov 2013-2014; BSD-style; full notice in docs/licenses/variable-kinematics.txt"
+    ]
   }
 ]

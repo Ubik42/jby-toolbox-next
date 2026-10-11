@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch012-variable-environment.py\", line 26, in <module>\n    for old,joint in zip(rest,result.joints[0]):near(p(joint),[a[i]+2*(old[i]-a[i]) for i in range(3)])\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch012-variable-environment.py\", line 13, in near\n    def near(a,b,tol=2e-4):assert max(abs(x-y) for x,y in zip(a,b))<tol,(a,b)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([9.634139481689383, 7.56670399226419, -9.0], [6.3170697408446905, 4.783351996132097, -6.5000000000000036])\n"
+}

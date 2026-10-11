@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "both-modes-transformed-source-rest-master-uniform-scale-rotation-and-source-preservation",
+    "generated-output-joints-skin-real-mesh-deformation-and-rotation-undo",
+    "multiple-sources-single-control-namespace-selection-restore-and-renamed-live-control",
+    "invalid-count-lock-and-partial-native-rig-failure-restores-all-nodes-selection"
+  ]
+}
