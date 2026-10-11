@@ -37,8 +37,10 @@ def run():
         report['passed'].append('multiple-target-selection-average-pose-custom-name-size-root-color-channel-fields-and-undo')
         cmds.file(new=True,force=True);tool();choice('shape',10);window.widgets['name'][1].setText('hand');click();first='|hand_grp|hand';cmds.select(first);window.choose_tool('kk.freeze');click();window.choose_tool('kk.mirror');click();mirrored='|hand_grp|hand_mirror';assert cmds.objExists(mirrored);cmds.select([first,mirrored]);window.choose_tool('kk.combine');click();assert not cmds.objExists(first) and len(cmds.listRelatives(mirrored,shapes=True))==2;window.undo();assert cmds.objExists(first)
         report['passed'].append('created-hand-real-freeze-mirror-combine-buttons-chained-workflow-and-undo')
-        cmds.file(new=True,force=True);tool();window.widgets['name'][1].setText('invalid name');before=ids();window.apply.click();assert window.status.text().startswith('工具未完成') and ids()==before;tool();choice('shape',17);click();window.refresh_selection();window.resize(640,min(750,area.height()//2));app.processEvents();assert window.scroll.widget().minimumWidth()<=window.scroll.viewport().width();window.resize(min(1100,area.width()),min(1000,area.height()//2));app.processEvents();assert window.grab().save(str(ROOT/'reports/images/workbench-kk-create.png'))
-        report['passed'].append('invalid-name-error-no-write-narrow-layout-native-widget-render')
+        cmds.file(new=True,force=True);tool();window.widgets['name'][1].setText('invalid name');before=ids();window.apply.click();assert window.status.text().startswith('工具未完成') and ids()==before;tool();choice('shape',17);window.widgets['color'][1].setValue(31);click();window.refresh_selection();window.resize(640,min(750,area.height()//2));app.processEvents();assert window.scroll.widget().minimumWidth()<=window.scroll.viewport().width();window.resize(min(1100,area.width()),min(1000,area.height()//2));app.processEvents()
+        spin=window.widgets['color'][1];line=spin.findChild(QtWidgets.QLineEdit);assert line.contentsRect().width()>=line.fontMetrics().horizontalAdvance(line.text())+8
+        assert window.grab().save(str(ROOT/'reports/images/workbench-kk-create.png'))
+        report['passed'].append('invalid-name-error-no-write-narrow-layout-two-digit-numeric-text-visible-native-widget-render')
         finish()
     except Exception:finish(traceback.format_exc())
 QtCore.QTimer.singleShot(1800,run)

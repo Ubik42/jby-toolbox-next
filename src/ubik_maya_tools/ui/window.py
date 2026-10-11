@@ -257,6 +257,8 @@ class ToolWindow(QtWidgets.QMainWindow):
                     widget.setDecimals(4)
                 widget.setRange(extra[0], extra[1])
                 widget.setValue(default)
+                texts = [widget.textFromValue(v) for v in (widget.minimum(), widget.maximum(), widget.value())]
+                widget.setMinimumWidth(max(100, max(widget.fontMetrics().horizontalAdvance(t) for t in texts) + 44))
                 widget.valueChanged.connect(self.invalidate_preview)
                 form.addRow(label, widget)
             else:
