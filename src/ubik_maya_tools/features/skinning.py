@@ -36,7 +36,7 @@ def skin_cluster(shape,required=True):
 def copy_skin_weights(source='',descendants=True,bind_missing=True,association='name',surface='closestPoint',nodes=None):
     """Transfer to all selected meshes; bind missing skins to source influences."""
     cmds=commands()
-    if association not in {'name','oneToOne','closestJoint','label'} or surface not in {'closestPoint','closestComponent','rayCast'}:
+    if association not in {'name','oneToOne','closestJoint','label','legacy'} or surface not in {'closestPoint','closestComponent','rayCast'}:
         raise ValueError('请选择有效的表面与骨骼匹配方式。')
     if not source:
         selection=resolve_nodes(nodes)
@@ -45,7 +45,8 @@ def copy_skin_weights(source='',descendants=True,bind_missing=True,association='
     source_shape=surface_shape(source,('mesh',)); source_skin=skin_cluster(source_shape)
     if len(cmds.skinCluster(source_skin,query=True,geometry=True) or [])!=1:
         raise ValueError('来源蒙皮影响多个模型，请拆分后复制权重。')
-    influences=cmds.ls(cmds.skinCluster(source_skin,query=True,influence=True),long=True) or []
+    from ..host.skin_weights import skin_data,validate_weight_plugs,validate_blend_plugs,write_weights
+    influences=skin_data(source_skin,source_shape)[3]
     if not influences: raise ValueError('来源蒙皮没有影响骨骼。')
     plans=[]; result=SkinResult()
     for shape in mesh_targets(nodes,descendants):
@@ -60,17 +61,22 @@ def copy_skin_weights(source='',descendants=True,bind_missing=True,association='
             raise ValueError(f'目标模型或蒙皮来自引用或已锁定：{shape}')
         if not cluster and not bind_missing:
             result.skipped[shape]='目标没有蒙皮，自动绑定已关闭。'; continue
-        target_influences=cmds.skinCluster(cluster,query=True,influence=True) if cluster else influences
+        target_influences=skin_data(cluster,shape)[3] if cluster else influences
         for joint in target_influences:
             if cmds.objExists(joint+'.lockInfluenceWeights') and cmds.getAttr(joint+'.lockInfluenceWeights'):
                 raise ValueError(f'影响骨骼权重已经锁定：{joint}')
         if cluster:
-            for plug in cmds.ls(cluster+'.weightList[*].weights[*]',flatten=True) or []:
-                if cmds.getAttr(plug,lock=True) or cmds.listConnections(plug,source=True,destination=False):
-                    raise ValueError('目标权重含有锁定或输入连接。')
+            fn,path,component,ordered,values=skin_data(cluster,shape);count=len(values)//len(ordered)
+            validate_weight_plugs(fn,range(len(ordered)),count);validate_blend_plugs(fn,range(count))
+            if any(fn.findPlug(a,False).isLocked or (a=='paintWeights' and fn.findPlug(a,False).isDestination) for a in ('paintWeights','paintTrans')):raise ValueError('目标绘制缓存已锁定或带有输入。')
         plans.append((shape,parent,cluster))
     if not plans: return result
-    with atomic_undo_group('复制蒙皮权重'):
+    # Imports are local because skin_presets uses this module's cluster helpers.
+    from .skin_presets import paint_snapshot,finish_paint
+    from .skin_rebinding import _highlight_bookend
+    selected=cmds.ls(sl=True,long=True) or [];highlight=cmds.ls(hilite=True,long=True) or []
+    with atomic_undo_group('复制蒙皮权重',restore_selection=False):
+        painting=paint_snapshot();_highlight_bookend(highlight)
         for shape,parent,cluster in plans:
             if not cluster:
                 cluster=cmds.skinCluster(influences,parent,toSelectedBones=True,
@@ -80,8 +86,13 @@ def copy_skin_weights(source='',descendants=True,bind_missing=True,association='
                     maximumInfluences=cmds.getAttr(source_skin+'.maxInfluences'),
                     obeyMaxInfluences=bool(cmds.getAttr(source_skin+'.maintainMaxInfluences')))[0]
                 result.created.append(cluster)
-            match=[association] if association=='closestJoint' else [association,'closestJoint']
+            fn,path,component,ordered,values=skin_data(cluster,shape)
+            write_weights(cluster,shape,values,blend_weights=list(fn.getBlendWeights(path,component)))
+            match=['name','closestJoint','oneToOne'] if association=='legacy' else [association] if association=='closestJoint' else [association,'closestJoint']
             cmds.copySkinWeights(sourceSkin=source_skin,destinationSkin=cluster,noMirror=True,
                                   surfaceAssociation=surface,influenceAssociation=match,normalize=True)
+            fn,path,component,ordered,values=skin_data(cluster,shape)
+            write_weights(cluster,shape,values,blend_weights=list(fn.getBlendWeights(path,component)))
             result.changed.append(parent); result.clusters[parent]=cluster
+        cmds.select(selected,replace=True) if selected else cmds.select(clear=True);finish_paint(painting);_highlight_bookend(highlight)
     return result

@@ -209,8 +209,6 @@
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
-      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
-      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage"
     ],
@@ -478,7 +476,8 @@
       "docs/batches/015-skinmagic-lod.md",
       "docs/batches/015-skinmagic-seams-and-binding.md",
       "docs/batches/015-skinmagic-animation-and-pose.md",
-      "docs/batches/015-skinmagic-scene-preparation.md"
+      "docs/batches/015-skinmagic-scene-preparation.md",
+      "docs/batches/015-skinmagic-rename-and-transfer.md"
     ]
   },
   {

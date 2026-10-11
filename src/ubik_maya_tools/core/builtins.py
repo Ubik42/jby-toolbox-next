@@ -48,7 +48,7 @@ def builtin_registry():
         registry.register(ToolSpec(tool_id, label, category,
                           f'ubik_maya_tools.features.{module}:{function}',
                           (source_id, '6eee680f3809') if tool_id=='curve.rebuild_joints' else
-                          (source_id,'974df7fe071b','0a1a7d0bac1e') if tool_id=='skin.copy' else (source_id,), status='ready'))
+                          (source_id,'974df7fe071b','0a1a7d0bac1e','47347b6fa191') if tool_id=='skin.copy' else (source_id,'47347b6fa191') if tool_id=='name.rename' else (source_id,), status='ready'))
     registry.register(ToolSpec('joint.draw','绘制关节链','骨骼',
                       'ubik_maya_tools.host.drawing:DrawJointSession',('0e364c97a9b3',),status='ready'))
     for tool_id,label,function,source_id in (

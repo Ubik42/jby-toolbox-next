@@ -4,7 +4,7 @@ import fnmatch
 import re
 import uuid as uuid_module
 
-from ..host.scene import OperationResult, commands, node_edit_reason, resolve_nodes, undo_group
+from ..host.scene import OperationResult, commands, node_edit_reason, resolve_nodes, atomic_undo_group
 
 
 @dataclass(frozen=True)
@@ -28,24 +28,38 @@ def _letters(number):
 
 
 def preview_rename(nodes=None, mode='number', text='control', replacement='', start=1,
-                   padding=2, trim_start=0, trim_end=0, scope='selected', lettering=False):
+                   padding=2, trim_start=0, trim_end=0, scope='selected', lettering=False,
+                   step=1,letter_start='',uppercase=True,insert_at=1,case_sensitive=True,regex=False,search=''):
     """Return exact final names; namespaces and DAG parents are retained."""
     cmds = commands()
-    if mode not in {'number', 'prefix', 'suffix', 'replace', 'trim', 'remove_pasted'}:
+    if mode not in {'number', 'template','insert','prefix', 'suffix', 'replace', 'trim', 'remove_pasted'}:
         raise ValueError('请选择有效的重命名规则。')
     if scope not in {'selected', 'hierarchy', 'scene'}:
         raise ValueError('范围应为当前选择、子层级或整个场景。')
-    for value in (start, padding, trim_start, trim_end):
+    for value in (start, padding, trim_start, trim_end,insert_at):
         if isinstance(value, bool) or not isinstance(value, int) or value < 0:
             raise ValueError('编号、位数与裁剪数量应为非负整数。')
     if padding > 32 or (lettering and start < 1):
         raise ValueError('编号位数最多为 32，字母编号应从 1 开始。')
     if mode == 'replace' and not text:
         raise ValueError('查找文字不能为空。')
+    if type(step) is not int:raise ValueError('编号步长需要是整数。')
+    if letter_start and not re.fullmatch('[A-Za-z]',letter_start):raise ValueError('开始字母需要是一个英文字母。')
+    if mode=='template' and text.count('#')!=1:raise ValueError('名称模板需要包含恰好一个 # 编号位置。')
+    pattern=search if mode in {'prefix','suffix','insert'} else text if mode=='replace' else ''
+    substitute=None
+    if pattern:
+        try:compiled=re.compile(pattern if regex else re.escape(pattern),0 if case_sensitive else re.IGNORECASE)
+        except re.error as error:raise ValueError('查找表达式无效：'+str(error)) from error
+        substitute=lambda value:compiled.sub(replacement if regex else lambda match:replacement,value)
     if scope == 'scene':
         targets = cmds.ls(dag=True, long=True) or []
     else:
-        targets = resolve_nodes(nodes, descendants=scope == 'hierarchy')
+        roots=resolve_nodes(nodes);targets=[]
+        for root in roots:
+            targets.append(root)
+            if scope=='hierarchy':targets.extend(reversed(cmds.listRelatives(root,allDescendents=True,fullPath=True) or []))
+        targets=list(dict.fromkeys(targets))
     # Instanced DAG nodes have one name across all parent paths. Leave them explicit.
     if len({(cmds.ls(n, uuid=True) or [n])[0] for n in targets}) != len(targets):
         targets = list({(cmds.ls(n, uuid=True) or [n])[0]: n for n in targets}.values())
@@ -53,21 +67,31 @@ def preview_rename(nodes=None, mode='number', text='control', replacement='', st
     for index, node in enumerate(targets):
         if node_edit_reason(node):
             raise ValueError(f'节点无法重命名：{node}；{node_edit_reason(node)}')
-        if len(cmds.ls(node, long=True, allPaths=True) or []) > 1:
-            raise ValueError(f'节点具有多个实例路径，请先处理实例：{node}')
+        if cmds.objectType(node,isAType='dagNode'):
+            from maya.api import OpenMaya as om
+            selection=om.MSelectionList();selection.add(node)
+            if len(om.MDagPath.getAllPathsTo(selection.getDependNode(0)))>1:
+                raise ValueError(f'节点具有多个实例路径，请先处理实例：{node}')
         leaf = node.rsplit('|', 1)[-1]
         namespace, separator, base = leaf.rpartition(':')
         if not separator:
             base = leaf
-        if mode == 'number':
-            suffix = _letters(start + index) if lettering else str(start + index).zfill(padding)
-            new = text + '_' + suffix
+        if substitute:base=substitute(base)
+        if mode in {'number','template'}:
+            number=start+index*step
+            if lettering:
+                first=ord(letter_start.upper())-ord('A')+1 if letter_start else start
+                suffix=_letters(first+index);suffix=suffix if uppercase else suffix.lower()
+            else:suffix=str(number).zfill(padding) if mode=='number' else str(number)
+            new=text+'_'+suffix if mode=='number' else text.replace('#',suffix)
         elif mode == 'prefix':
             new = text + base
         elif mode == 'suffix':
             new = base + text
         elif mode == 'replace':
-            new = base.replace(text, replacement)
+            new = base
+        elif mode=='insert':
+            new=base[:insert_at]+text+base[insert_at:]
         elif mode == 'trim':
             new = base[trim_start:len(base) - trim_end if trim_end else None]
         else:
@@ -114,7 +138,7 @@ def apply_rename(plan):
     result = OperationResult()
     if not plan.items:
         return result
-    with undo_group('批量重命名'):
+    with atomic_undo_group('批量重命名'):
         # UUID lookups survive parent changes and temporary names permit name swaps.
         for item in plan.items:
             path = cmds.ls(item.uuid, long=True)[0]

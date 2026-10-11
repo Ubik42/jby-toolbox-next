@@ -308,6 +308,29 @@ class ToolWindow(QtWidgets.QMainWindow):
         if spec.id == 'kk.create':
             self.widgets['geometry'][1].currentIndexChanged.connect(self.update_kk_geometry_fields)
             self.update_kk_geometry_fields()
+        if spec.id=='name.rename':
+            self.rename_form=form
+            self.widgets['mode'][1].currentIndexChanged.connect(self.update_rename_fields)
+            self.widgets['lettering'][1].toggled.connect(self.update_rename_fields)
+            self.widgets['search'][1].textChanged.connect(self.update_rename_fields)
+            self.update_rename_fields()
+
+    def update_rename_fields(self,*args):
+        if self.current_tool_id!='name.rename':return
+        mode=self.widgets['mode'][1].currentData();visible={'mode','scope'}
+        if mode!='remove_pasted' and mode!='trim':visible.add('text')
+        if mode in {'number','template'}:
+            visible.update(('start','lettering'))
+            if self.widgets['lettering'][1].isChecked():visible.update(('letter_start','uppercase'))
+            else:visible.add('step')
+            if mode=='number':visible.add('padding')
+        if mode in {'prefix','suffix','insert'}:
+            visible.add('search')
+            if self.widgets['search'][1].text().strip():visible.update(('replacement','case_sensitive','regex'))
+        if mode=='insert':visible.add('insert_at')
+        if mode=='replace':visible.update(('replacement','case_sensitive','regex'))
+        if mode=='trim':visible.update(('trim_start','trim_end'))
+        for name,(_,widget) in self.widgets.items():self.rename_form.setRowVisible(widget,name in visible)
 
     def update_kk_geometry_fields(self, *args):
         if self.current_tool_id != 'kk.create':
@@ -400,6 +423,7 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def preview_names(self):
         try:
+            self.refresh_selection()
             from ..features.rename import preview_rename
             self.rename_plan=preview_rename(**self.parameters())
             self.result.clear()

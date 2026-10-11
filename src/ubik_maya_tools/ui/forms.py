@@ -13,7 +13,7 @@ FORMS = {
     'rig.fk_skin': [('radius','控制器半径','float',1.0,0.001,1000.0),('align_end','末端朝向与前一关节一致','bool',True),('master_rotation','添加整链旋转与显示属性','bool',True)],
     'skin.copy': [('source','来源蒙皮模型','source','','留空时使用当前选择中的第一个模型'),
                   ('descendants','包含目标子层级','bool',True),('bind_missing','绑定未蒙皮目标','bool',True),
-                  ('association','骨骼匹配方式','choice','name',[('名称优先，距离补充','name'),('按影响骨骼顺序','oneToOne'),('仅按最近骨骼','closestJoint'),('标签优先，距离补充','label')]),
+                  ('association','骨骼匹配方式','choice','name',[('名称优先，距离补充','name'),('按影响骨骼顺序','oneToOne'),('仅按最近骨骼','closestJoint'),('skinMagic 名称、距离、顺序补充','legacy'),('标签优先，距离补充','label')]),
                   ('surface','表面匹配方式','choice','closestPoint',[('最近表面点','closestPoint'),('最近模型点','closestComponent'),('射线投射','rayCast')])],
     'cluster.falloff': [('mesh','变形模型','source','','载入模型，再选择一个或多个簇控制节点'),('radius','影响半径','float',0.5,0.001,100000.0),('mouth','嘴巴模式 · 沿拓扑扩展','bool',False)],
     'cluster.mirror': [('mesh','变形模型','source','','载入模型，再选择簇控制节点'),('axis','世界镜像轴','choice','X',[('X','X'),('Y','Y'),('Z','Z')]),
@@ -57,12 +57,14 @@ FORMS = {
     'attribute.connect': [('source', '来源属性', 'source', '', '例如 control.translateX'),
                           ('target_attribute', '目标属性', 'text', 'translateX', ''),
                           ('replace', '替换已有输入', 'bool', False)],
-    'name.rename': [('mode', '重命名方式', 'choice', 'number', [('名称与编号', 'number'), ('添加前缀', 'prefix'), ('添加后缀', 'suffix'),
+    'name.rename': [('mode', '重命名方式', 'choice', 'number', [('名称与编号', 'number'), ('# 名称模板', 'template'), ('指定位置插入', 'insert'), ('添加前缀', 'prefix'), ('添加后缀', 'suffix'),
                    ('查找替换', 'replace'), ('裁剪字符', 'trim'), ('移除 pasted__', 'remove_pasted')]),
                    ('text', '名称／查找文字', 'text', 'control', ''),
                    ('replacement', '替换文字', 'text', '', ''),
                    ('start', '开始编号', 'int', 1, 0, 1000000), ('padding', '编号位数', 'int', 2, 0, 32),
                    ('lettering', '使用字母编号', 'bool', False),
+                   ('step','数字编号步长','int',1,-1000000,1000000),('letter_start','开始字母（可留空）','text','','留空按开始编号；用户可以填写 A 到 Z'),('uppercase','使用大写字母','bool',True),
+                   ('insert_at','插入位置（从零开始）','int',1,0,1000),('search','前缀／后缀／插入前的查找文字','text','','可留空；工具先替换，再添加文字'),('case_sensitive','查找区分大小写','bool',True),('regex','查找使用正则表达式','bool',False),
                    ('trim_start', '移除开头字符', 'int', 0, 0, 1000), ('trim_end', '移除末尾字符', 'int', 0, 0, 1000),
                    ('scope', '作用范围', 'choice', 'selected', [('当前选择', 'selected'), ('选择的子层级', 'hierarchy'), ('整个场景', 'scene')])],
     'name.select': [('pattern', '名称规则', 'text', '*_Ctrl', '使用 * 匹配任意文字'),
@@ -673,3 +675,8 @@ HELP['mesh.inspect_preparation']='工具检查所选模型的 UV 集、历史和
 HELP['mesh.prepare']='工具把模型边设置为平滑，并烘焙非变形历史。默认保留蒙皮和变形器。工具会冻结可冻结的变换，并保留无法冻结的蒙皮、输入驱动或子对象变换。用户勾选删除全部历史后，工具会删除蒙皮和变形器。多个 UV 集或非模型对象会跳过。整批操作支持撤销。'
 HELP['scene.clean_unused_materials']='工具清理整个场景未使用的材质、贴图、着色组和渲染辅助网络。工具保留已分配材质、被其他场景节点使用的网络、默认节点、锁定节点和引用节点。操作支持撤销。'
 for key in ('joint.scale_positions','joint.inspect_custom','joint.clear_custom','scene.inspect_unknown','scene.remove_unknown','mesh.inspect_preparation','mesh.prepare','scene.clean_unused_materials'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 3942–4022、3627–3631、3894–3898 行；独立实现位置、属性、未知节点、模型和材质清理'
+
+HELP['name.rename']='工具先预览再应用改名。名称与编号模式支持编号位数和数字步长。# 模板模式把数字或字母放到指定位置，数字模板不补零。用户可以指定开始字母和大小写。指定位置插入采用从零开始的字符位置。前缀、后缀和插入可以先查找替换。查找支持大小写选择和正则表达式。层级采用父级优先顺序。工具保留命名空间，检查冲突，并支持整批撤销。'
+SOURCES['name.rename']+='；Yanbin Bai · skinMagic 30700，源码 682–832 行；独立补齐模板、步长、插入和查找选项'
+HELP['skin.copy']+=' 工具可采用 skinMagic 的名称、距离、顺序关联。撤销会恢复目标原双四元数混合权重、绘制目标和组件高亮。'
+SOURCES['skin.copy']+='；Yanbin Bai · skinMagic 30700，源码 2466–2513 行；独立补齐原关联方式和双四元数权重撤销'

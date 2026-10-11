@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-gui-copy-existing-user-paint-context-selection-highlight-original-dq-and-uuid-undo-redo",
+    "native-gui-hierarchy-template-letter-start-and-original-uuid-undo-redo"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

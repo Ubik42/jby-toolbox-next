@@ -8,7 +8,7 @@
   "verified_actions": 172,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Implement skinMagic renaming options and complete whole-mesh/component copy plus original DQ Undo; inspect legacy VertexWeight and missing spring modules; integrate LoD/Gore optional cleanup and workbench shelf",
+  "next_step": "Complete legacy VertexWeight safe compatibility and trace spring implementations; add unified workbench shelf; integrate LoD/Gore optional cleanup and plugin rendering-node coverage",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -280,7 +280,7 @@
     {
       "id": "015-skinning-workflows",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 56,
+      "actions": 58,
       "mapped_sources": 1,
       "fully_read_sources": 1,
       "source_ids": [
@@ -304,7 +304,9 @@
         "reports/validation/batch015-animation.json",
         "reports/validation/batch015-animation-gui.json",
         "reports/validation/batch015-preparation.json",
-        "reports/validation/batch015-preparation-gui.json"
+        "reports/validation/batch015-preparation-gui.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/batch015-rename-copy-gui.json"
       ],
       "ui_reports": [
         "reports/validation/ui015-weights.json",
@@ -316,12 +318,13 @@
         "reports/validation/ui015-lod.json",
         "reports/validation/ui015-seams.json",
         "reports/validation/ui015-animation.json",
-        "reports/validation/ui015-preparation.json"
+        "reports/validation/ui015-preparation.json",
+        "reports/validation/ui015-rename-copy.json"
       ],
       "source_lines": 4438,
       "entry_only_sources": 1,
-      "scene_checks": 178,
-      "ui_check_groups": 57,
+      "scene_checks": 197,
+      "ui_check_groups": 62,
       "regression_checks": 12,
       "regression_reports": [
         "reports/validation/batch007.json"
@@ -338,13 +341,20 @@
         "docs/batches/015-skinmagic-lod.md",
         "docs/batches/015-skinmagic-seams-and-binding.md",
         "docs/batches/015-skinmagic-animation-and-pose.md",
-        "docs/batches/015-skinmagic-scene-preparation.md"
+        "docs/batches/015-skinmagic-scene-preparation.md",
+        "docs/batches/015-skinmagic-rename-and-transfer.md"
       ],
-      "rerun_scene_checks": 84,
+      "rerun_scene_checks": 96,
       "additional_regression_scene_checks": 2,
       "uuid_rerun_reports": [
         "reports/validation/batch015-seams.json",
         "reports/validation/batch015-animation.json"
+      ],
+      "reused_actions": 2,
+      "newly_added_actions": 56,
+      "rename_copy_regression_reports": [
+        "reports/validation/batch002.json",
+        "reports/validation/batch005.json"
       ]
     }
   ],
@@ -371,12 +381,11 @@
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
-      "skinMagic renaming template, numbering step, insertion position, case and letter start options",
-      "skinMagic whole-mesh and component transfer parity; general copySkinWeights original DQ blend-weight Undo",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage",
-      "Implement skinMagic renaming options and complete whole-mesh/component copy plus original DQ Undo; inspect legacy VertexWeight and missing spring modules; integrate LoD/Gore optional cleanup and workbench shelf"
-    ]
+      "Complete legacy VertexWeight safe compatibility and trace spring implementations; add unified workbench shelf; integrate LoD/Gore optional cleanup and plugin rendering-node coverage"
+    ],
+    "reused_ready_actions": 2
   },
   "partially_covered_sources": 1,
   "remaining_not_fully_covered_sources": 168

@@ -1,0 +1,19 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "attempts": [
+    {
+      "pid": 44112,
+      "status": "passed",
+      "scene_groups": 2,
+      "ui_groups": 5
+    },
+    {
+      "pid": 43456,
+      "status": "passed",
+      "scene_groups": 2,
+      "ui_groups": 5,
+      "purpose": "Verify selection header refresh during preview"
+    }
+  ]
+}
