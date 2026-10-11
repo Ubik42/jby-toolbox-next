@@ -1,0 +1,12 @@
+{
+  "status": "failed",
+  "cases": [
+    {
+      "segments": 3,
+      "spring": true,
+      "spatial": true,
+      "status": "failed",
+      "error_detail": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\spring_undo_diagnostic.py\", line 35, in <module>\n    switch_ikfk(result.metadata[0],'ik',_compress_job=True)\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\ikfk_match.py\", line 164, in switch_ikfk\n    if error>1e-4: raise ValueError(f'当前求解器尚未保持该姿态，世界矩阵最大误差为 {error:.8g}。本次切换已撤销。')\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 当前求解器尚未保持该姿态，世界矩阵最大误差为 2.3132863。本次切换已撤销。\n"
+    }
+  ]
+}

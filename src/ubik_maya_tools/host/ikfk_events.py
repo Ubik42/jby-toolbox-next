@@ -4,14 +4,23 @@ from .scene import commands
 
 class IKFKEvents:
     def __init__(self):
-        self.jobs=[]; self.attribute_jobs={}; self.running=False; self.last_auto=None
+        self.jobs=[]; self.attribute_jobs={}; self.callbacks=[]; self.running=False; self.last_auto=None; self.suspended=False
 
     def start(self):
         if self.jobs: return self
         cmds=commands()
         self.jobs=[cmds.scriptJob(event=['SelectionChanged',self.selection_changed],compressUndo=True),
                    cmds.scriptJob(event=['SceneOpened',self.scan]),cmds.scriptJob(event=['NewSceneOpened',self.scan])]
+        from maya.api import OpenMaya as om
+        self.callbacks=[om.MEventMessage.addEventCallback(event,self.undo_redo) for event in ['Undo','Redo']]
         self.scan(); return self
+
+    def undo_redo(self,*args):
+        self.suspended=True
+        commands().evalDeferred(self.resume,lowestPriority=True)
+
+    def resume(self):
+        self.suspended=False
 
     def scan(self,*args):
         cmds=commands()
@@ -42,12 +51,23 @@ class IKFKEvents:
             from ..features.ikfk_match import switch_ikfk
             switch_ikfk(meta,mode,_compress_job=True)
         except Exception as exc:
+            import json
+            from ..features.ikfk import role_nodes
             from maya.api import OpenMaya as om
+            cmds=commands(); controller=role_nodes(meta,'switch')[0]
+            settings=json.loads(cmds.getAttr(meta+'.matchSettings'))
+            restored=0 if cmds.getAttr(controller+'.'+settings['attribute'])>=5 else 1
+            if cmds.getAttr(controller+'.ikfkSwitch')!=restored:
+                # The input setAttr command is still executing here. Restore its
+                # enum directly as part of the failed invocation's restoration.
+                selection=om.MSelectionList(); selection.add(controller+'.ikfkSwitch')
+                selection.getPlug(0).setInt(restored)
             om.MGlobal.displayWarning('IK/FK 自动匹配失败：'+str(exc))
         finally: self.running=False
 
     def enum_changed(self,uid):
-        if self.running: return
+        from maya.api import OpenMaya as om
+        if self.running or self.suspended or om.MGlobal.isUndoing(): return
         cmds=commands(); meta=self._meta(uid)
         if not meta: return
         import json
@@ -59,7 +79,8 @@ class IKFKEvents:
         if abs(value-expected)>1e-8: self._execute(meta,mode)
 
     def selection_changed(self,*args):
-        if self.running: return
+        from maya.api import OpenMaya as om
+        if self.running or self.suspended or om.MGlobal.isUndoing(): return
         self.scan(); cmds=commands(); selection=cmds.ls(selection=True,long=True,objectsOnly=True) or []
         if len(selection)!=1 or not cmds.attributeQuery('ubikIKFKAuto',node=selection[0],exists=True):
             self.last_auto=None; return
@@ -72,4 +93,7 @@ class IKFKEvents:
         cmds=commands()
         for job in self.jobs+[item[0] for item in self.attribute_jobs.values()]:
             if cmds.scriptJob(exists=job): cmds.scriptJob(kill=job,force=True)
+        from maya.api import OpenMaya as om
+        for callback in self.callbacks: om.MMessage.removeCallback(callback)
+        self.callbacks=[]; self.suspended=False
         self.jobs=[]; self.attribute_jobs={}; self.last_auto=None

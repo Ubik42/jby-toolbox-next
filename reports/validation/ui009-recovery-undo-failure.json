@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "passed": [
+    "failed-auto-match-restores-pose-controls-and-enum"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui009_recovery.py\", line 34, in failure_check\n    assert cmds.getAttr(switch+'.ikfk')==0 and cmds.getAttr(switch+'.ikfkSwitch')==1\n                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "failed",
+  "passed": [
+    "failed-auto-match-restores-pose-controls-and-enum",
+    "scene-reopen-rebuilds-owned-enum-job",
+    "reopened-scene-callback-restores-failed-match"
+  ],
+  "history_before_input": {
+    "name": "PreviousIndependentEdit",
+    "state": true
+  },
+  "history_after_input": {
+    "name": "",
+    "state": true
+  },
+  "failure_undo_name": "",
+  "history_preserved": false,
+  "after_failure_undo": {
+    "blend": 0.0,
+    "enum": 1,
+    "next_undo": ""
+  },
+  "error": "自动失败恢复清空了此前的独立撤销历史。"
+}

@@ -31,3 +31,19 @@ host/ikfk_events.py 已实现本会话的所属事件管理。管理器扫描场
 真实 GUI 探查 ui009-events.json 已通过四组检查：枚举触发 FK 姿态匹配、枚举输入和匹配合为一次撤销、选择专用控制器触发切换，以及只清理所属 job。首次检查发现自动事件与显式撤销组重叠，导致一次撤销没有恢复全部操作。自动事件现在使用 scriptJob 的 compressUndo 分组；显式按钮操作保留独立撤销组。测试使用独立 Maya GUI 进程，两个测试进程均已退出。失败与通过记录均已保存。自动事件在未验证的多段 RP 姿态上的失败恢复仍需完成。
 
 官方接口参考为 [ikHandle](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/CommandsPython/ikHandle.html)、[poleVectorConstraint](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/CommandsPython/poleVectorConstraint.html) 和 [ikSolver](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/CommandsPython/ikSolver.html)。弹簧插件使用本机 Maya 2025 安装目录中的 bin/plug-ins/ikSpringSolver.mll。原包二进制没有进入运行路径。
+
+第三轮开发修正了多段普通 RP 的不同 FK 姿态匹配。原极向量算法使用第二个中间关节。该关节可能落在整条链的另一侧，更新首选角度后，求解器会把根部方向翻转。普通 RP 的独立 FK 姿态现在使用第一个中间关节确定极向量，并更新首选角度。代码会先比较当前 IK 链与目标姿态；当前 IK 链已经匹配时，代码保留已有极向量与首选角度。第一组创建与往返检查保持通过。batch009-poses.json 的三个案例现已全部通过，三段普通 RP 的误差约为 1.72×10⁻⁸。此前失败记录保存在 Git 历史与独立失败报告中。
+
+新增的 batch009-multisegment.json 扩展了独立 FK 姿态范围。四个普通 RP 案例通过，其中包括三段平面姿态，以及三、四、五段的空间旋转和不同段长。最大矩阵误差为 7.18×10⁻⁸，撤销恢复原 FK 姿态。三个空间弹簧案例仍失败，报告整体保持 failed。开发者已保留 spring-spatial-failure 与 spring-rest-reset-failure 报告。把 springRestPose 设为 0 没有改善结果，该试验没有留在生产代码。普通 RP 的通过结果不能证明弹簧模式已经完成。
+
+更长链的初始姿态还暴露了内部 FK 辅助节点的方向偏移。内部 FK 控制器通过世界矩阵驱动关节；其匹配辅助节点现在从对应绑定关节读取初始方向。外部绑定仍使用用户控制器与关节之间的初始偏移。开发者保存了 guide-offset-failure 报告。
+
+自动事件现在对失败写入保存参数值，并在失败后恢复控制器、首选角度、求解器混合与枚举。该流程保留 scriptJob 的压缩撤销组。管理器还拥有 Undo 与 Redo 的 API 回调；撤销和重做期间，它会暂停自动匹配，并在空闲队列结束后恢复。管理器关闭时同时移除所属 scriptJob 与 API 回调。该模块尚未接入工作台。
+
+原生 GUI 的 recovery 探查覆盖两段折叠链的失败恢复、原有撤销历史、场景重开后的事件重建和重新匹配。spring-recovery 探查对空间弹簧姿态执行同类检查，并比较 IK 关节首选角度。报告以各 JSON 的 status 为准。测试等待初始场景事件完成，再执行用户动作，避免启动期间的渲染器事件干扰撤销历史。开发者没有移除 Maya 或其他工具的事件。
+
+Maya 2025 的[弹簧求解器说明](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-CharacterAnimation/files/GUID-695C3AF4-5DA7-4126-B890-3F4CB4F65E96.htm)指出，弹簧求解器使用创建时的姿态作为休息姿态，并按偏置分配关节夹角。开发者仍需进一步处理空间姿态的休息姿态和方向关系。后续工作还包括父级变换、命名空间、手掌模式、外部绑定、关键帧和统一界面。
+
+第三轮的追加检查发现，失败恢复虽然保留了场景姿态和控制器值，但自动回调清空了此前的撤销历史。ui009-spring-recovery.json 因此保持 failed。原先没有保留独立历史的检查不足以证明撤销安全，当前脚本加入 PreviousIndependentEdit，并核对其仍可撤销。开发者仍在定位具体原因；该问题列为下一步工作。回调失败恢复尚未完成，先前的四项通过记录仅覆盖成功切换与事件清理。
+
+最终的成功事件回归检查 ui009-events.json 仍通过四项检查。追加的空间弹簧恢复检查通过场景值恢复、场景重开事件重建和重开后的失败恢复三项检查；它的独立撤销历史检查失败，整体状态保持 failed。所有 GUI 检查使用本任务独立进程，进程退出后才启动下一项。

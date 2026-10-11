@@ -29,3 +29,7 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 首次 standalone 检查在初始化阶段停留。开发者核对本任务进程后终止该进程，预先建立项目 MAYA_APP_DIR，并将 maya.cmds 的导入放到 standalone.initialize 之后。后续两次场景检查均在约 5 秒内正常完成，进程已经退出。
 
 原包扫描现已使用 Maya 2025 的 mayapy 重跑。source-audit/summary.json 记录解释器和语法解析结果。早期 Maya 2024 检查记录保留为准备阶段历史。
+
+第三轮新增 batch009-multisegment.json 和两个 recovery GUI 报告。原 batch009-poses.json 的三个案例已全部通过。多段报告的四个普通 RP 案例通过；三个空间弹簧案例仍失败，报告整体保持 failed。自动失败恢复和重开场景的检查使用原生事件；脚本还核对原有独立撤销历史。新增检查仍未完成手掌模式、父级变换、外部绑定、关键帧与工作台接入。可用工具数量保持 36。
+
+追加的独立历史检查使 ui009-spring-recovery.json 保持 failed：场景值已恢复，但回调后的撤销历史为空。开发者保存了 history-failure 报告。原先对空历史调用 Undo 的检查不能证明它保留其他操作；当前检查已加入独立编辑。该问题仍待修复。

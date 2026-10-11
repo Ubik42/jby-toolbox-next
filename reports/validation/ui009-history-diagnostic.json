@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "passed": [
+    "failed-auto-match-restores-pose-controls-and-enum"
+  ],
+  "history_before_input": {
+    "name": "PreviousIndependentEdit",
+    "state": true
+  },
+  "history_after_input": {
+    "name": "",
+    "state": true
+  },
+  "failure_undo_name": "",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/work/gui009_history_diagnostic.py\", line 34, in failure_check\n    assert cmds.undoInfo(query=True,undoName=True)=='PreviousIndependentEdit'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}
