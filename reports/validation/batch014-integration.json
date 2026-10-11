@@ -1,38 +1,40 @@
 {
   "status": "passed",
-  "syntax_checked_files": 55,
-  "resolved_tools": 108,
-  "forms": 108,
+  "syntax_checked_files": 57,
+  "resolved_tools": 116,
+  "forms": 116,
   "coverage_rows": 225,
-  "fully_read_sources": 56,
-  "covered_sources": 56,
+  "fully_read_sources": 57,
+  "covered_sources": 57,
   "partially_covered_sources": 0,
-  "reading_index_rows": 56,
-  "mapping_rows": 121,
-  "mapped_source_ids": 56,
-  "batch_new_actions": 32,
-  "batch_mapped_actions": 33,
-  "batch_scene_groups": 106,
-  "batch_ui_groups": 41,
+  "reading_index_rows": 57,
+  "mapping_rows": 129,
+  "mapped_source_ids": 57,
+  "batch_new_actions": 40,
+  "batch_mapped_actions": 41,
+  "batch_scene_groups": 121,
+  "batch_ui_groups": 49,
   "gui_process_ids": [
-    45420,
-    30324
+    20064
   ],
   "gui_process_exited": true,
-  "kk_default_geometry_status": "exact-original-numeric-data-validated-all-28",
-  "kk_source_execution": false,
-  "kk_data_dependency": {
+  "mz_source_execution": false,
+  "mz_shape_count": 45,
+  "mz_curve_count": 57,
+  "mz_data_dependency": {
     "kind": "local-numeric-geometry-data",
-    "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\KK牌控制器创建工具.mel",
-    "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\mz控制器工具.py",
+    "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
     "configurations": [
       "source_file parameter",
-      "UBIK_MAYA_KK_SOURCE",
+      "UBIK_MAYA_MZ_SOURCE",
       "config/project.json reference_root"
     ],
     "bundled": false,
     "legacy_code_executed": false,
     "license_status": "header-has-no-explicit-open-source-license"
   },
-  "kk_remaining_workflows": []
+  "mz_remaining_workflows": [],
+  "batch_status": "scene-and-gui-validated",
+  "next_batch": "015-skinning-workflows"
 }

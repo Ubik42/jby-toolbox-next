@@ -2849,5 +2849,203 @@
     },
     "default_geometry_status": "exact-original-points-order-knots-and-samples",
     "optional_variant_limitations": "Procedural geometry is independently generated and differs from original contours/order; explicit optional mode"
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.create",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:create_mz_controller",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
+    "runtime_data_dependency": {
+      "kind": "local-numeric-geometry-data",
+      "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\mz控制器工具.py",
+      "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+      "configurations": [
+        "source_file parameter",
+        "UBIK_MAYA_MZ_SOURCE",
+        "config/project.json reference_root"
+      ],
+      "bundled": false,
+      "legacy_code_executed": false,
+      "license_status": "header-has-no-explicit-open-source-license"
+    },
+    "default_geometry_status": "exact-original-degree-points-order-knots-hierarchy-and-samples"
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.groups",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:make_mz_groups",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.mirror",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:mirror_mz_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.color",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:color_mz_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.combine",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:combine_mz_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.center_pivot",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:center_mz_pivots",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.freeze",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:freeze_mz_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "64e2a8805552",
+    "source_name": "mz控制器工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "new_tool_id": "mz.unlock",
+    "entrypoint": "ubik_maya_tools.features.mz_controllers:unlock_mz_channels",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mz.json",
+    "ui_validation_report": "reports/validation/ui014-mz.json",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
   }
 ]

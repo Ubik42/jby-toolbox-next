@@ -1,0 +1,3336 @@
+{
+  "source_sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+  "source_executed": false,
+  "line_count": 3400,
+  "shape_count": 45,
+  "curve_count": 57,
+  "snap_body_variants": 1,
+  "functions": [
+    {
+      "name": "mz_ctrlCreator",
+      "start": 35,
+      "end": 47,
+      "curves": []
+    },
+    {
+      "name": "mz_ccUI",
+      "start": 54,
+      "end": 140,
+      "curves": []
+    },
+    {
+      "name": "mz_hideManipulator",
+      "start": 148,
+      "end": 154,
+      "curves": []
+    },
+    {
+      "name": "mz_showManipulator",
+      "start": 157,
+      "end": 161,
+      "curves": []
+    },
+    {
+      "name": "mz_setColor",
+      "start": 164,
+      "end": 171,
+      "curves": []
+    },
+    {
+      "name": "mz_groups",
+      "start": 178,
+      "end": 180,
+      "curves": []
+    },
+    {
+      "name": "mz_makeGroups",
+      "start": 182,
+      "end": 212,
+      "curves": []
+    },
+    {
+      "name": "mz_unlockAttrs",
+      "start": 220,
+      "end": 233,
+      "curves": []
+    },
+    {
+      "name": "mz_mirrorX",
+      "start": 236,
+      "end": 241,
+      "curves": []
+    },
+    {
+      "name": "mz_mirrorY",
+      "start": 244,
+      "end": 249,
+      "curves": []
+    },
+    {
+      "name": "mz_mirrorZ",
+      "start": 252,
+      "end": 257,
+      "curves": []
+    },
+    {
+      "name": "mz_combineShapes",
+      "start": 264,
+      "end": 279,
+      "curves": []
+    },
+    {
+      "name": "mz_centerPivot",
+      "start": 286,
+      "end": 287,
+      "curves": []
+    },
+    {
+      "name": "mz_freezeTrans",
+      "start": 294,
+      "end": 296,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton01",
+      "start": 305,
+      "end": 323,
+      "curves": [
+        {
+          "line": 306,
+          "degree": 3,
+          "knots": 13,
+          "points": 11,
+          "bounds": [
+            [
+              -2.77048546888597,
+              2.77048546888597
+            ],
+            [
+              -1.6964330807777287e-16,
+              1.6964330807777285e-16
+            ],
+            [
+              -2.77048546888597,
+              2.7704854688859704
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap01",
+      "start": 326,
+      "end": 341,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton02",
+      "start": 345,
+      "end": 369,
+      "curves": [
+        {
+          "line": 346,
+          "degree": 1,
+          "knots": 17,
+          "points": 17,
+          "bounds": [
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap02",
+      "start": 372,
+      "end": 386,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton03",
+      "start": 390,
+      "end": 405,
+      "curves": [
+        {
+          "line": 391,
+          "degree": 1,
+          "knots": 8,
+          "points": 8,
+          "bounds": [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap03",
+      "start": 408,
+      "end": 422,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton04",
+      "start": 426,
+      "end": 444,
+      "curves": [
+        {
+          "line": 427,
+          "degree": 1,
+          "knots": 11,
+          "points": 11,
+          "bounds": [
+            [
+              -4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap04",
+      "start": 447,
+      "end": 461,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton05",
+      "start": 465,
+      "end": 517,
+      "curves": [
+        {
+          "line": 466,
+          "degree": 1,
+          "knots": 44,
+          "points": 44,
+          "bounds": [
+            [
+              -2.999992,
+              2.999999
+            ],
+            [
+              -0.592945,
+              0.592945
+            ],
+            [
+              -2.999988,
+              3.592945
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap05",
+      "start": 520,
+      "end": 534,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton06",
+      "start": 538,
+      "end": 578,
+      "curves": [
+        {
+          "line": 539,
+          "degree": 1,
+          "knots": 32,
+          "points": 32,
+          "bounds": [
+            [
+              -3.972325078380167,
+              3.9723250783801674
+            ],
+            [
+              1.2415055594954054,
+              3.663554174453
+            ],
+            [
+              -0.23864000000000055,
+              0.2386399999999995
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap06",
+      "start": 581,
+      "end": 595,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton07",
+      "start": 599,
+      "end": 630,
+      "curves": [
+        {
+          "line": 600,
+          "degree": 1,
+          "knots": 24,
+          "points": 24,
+          "bounds": [
+            [
+              -3.812837,
+              3.812837
+            ],
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap07",
+      "start": 633,
+      "end": 647,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton08",
+      "start": 651,
+      "end": 716,
+      "curves": [
+        {
+          "line": 652,
+          "degree": 1,
+          "knots": 56,
+          "points": 56,
+          "bounds": [
+            [
+              -0.934487,
+              0.934487
+            ],
+            [
+              0.297318,
+              2.208513
+            ],
+            [
+              -1.993747,
+              1.993775
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap08",
+      "start": 719,
+      "end": 733,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton09",
+      "start": 737,
+      "end": 752,
+      "curves": [
+        {
+          "line": 738,
+          "degree": 1,
+          "knots": 8,
+          "points": 8,
+          "bounds": [
+            [
+              -2,
+              2
+            ],
+            [
+              -2,
+              2
+            ],
+            [
+              -2,
+              2
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap09",
+      "start": 755,
+      "end": 769,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton10",
+      "start": 773,
+      "end": 835,
+      "curves": [
+        {
+          "line": 774,
+          "degree": 1,
+          "knots": 53,
+          "points": 53,
+          "bounds": [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap10",
+      "start": 838,
+      "end": 852,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton11",
+      "start": 856,
+      "end": 972,
+      "curves": [
+        {
+          "line": 858,
+          "degree": 3,
+          "knots": 32,
+          "points": 30,
+          "bounds": [
+            [
+              -1.569721131888149,
+              2.651248255236349
+            ],
+            [
+              -3.865250453992383,
+              0.2127623481061619
+            ],
+            [
+              0.004029063622544393,
+              0.004029063622545331
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 898,
+          "degree": 3,
+          "knots": 10,
+          "points": 8,
+          "bounds": [
+            [
+              1.8241121380753016,
+              3.820792463832328
+            ],
+            [
+              -0.443769611191874,
+              2.534798289287915
+            ],
+            [
+              -0.00402906362254583,
+              -0.004029063622545387
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 910,
+          "degree": 3,
+          "knots": 10,
+          "points": 8,
+          "bounds": [
+            [
+              0.8957443607257809,
+              2.6657919111013118
+            ],
+            [
+              -0.12705728919153217,
+              3.410465645741272
+            ],
+            [
+              -0.0040290636225455735,
+              -0.004029063622545181
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 922,
+          "degree": 3,
+          "knots": 12,
+          "points": 10,
+          "bounds": [
+            [
+              -0.15156948964073394,
+              0.9315140156748539
+            ],
+            [
+              0.14441041538018454,
+              3.865250453992383
+            ],
+            [
+              -0.004029063622545188,
+              -0.004029063622544948
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 936,
+          "degree": 3,
+          "knots": 10,
+          "points": 8,
+          "bounds": [
+            [
+              -1.3115491151032015,
+              -0.15516888382709695
+            ],
+            [
+              -1.8312712123360144,
+              3.3647159049917263
+            ],
+            [
+              -0.004029063622544947,
+              -0.0040290636225446905
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 948,
+          "degree": 3,
+          "knots": 13,
+          "points": 11,
+          "bounds": [
+            [
+              -3.820792463832328,
+              -1.086624916498797
+            ],
+            [
+              -3.4299143614802916,
+              -0.419592504627849
+            ],
+            [
+              -0.004029063622544741,
+              -0.004029063622544134
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap11",
+      "start": 975,
+      "end": 989,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton12",
+      "start": 993,
+      "end": 1043,
+      "curves": [
+        {
+          "line": 994,
+          "degree": 1,
+          "knots": 42,
+          "points": 42,
+          "bounds": [
+            [
+              -0.846144,
+              0.846144
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2.120128,
+              2.182925
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap12",
+      "start": 1046,
+      "end": 1060,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton13",
+      "start": 1064,
+      "end": 1096,
+      "curves": [
+        {
+          "line": 1065,
+          "degree": 1,
+          "knots": 25,
+          "points": 25,
+          "bounds": [
+            [
+              -4.5,
+              4.5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -4.5,
+              4.5
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap13",
+      "start": 1099,
+      "end": 1113,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton14",
+      "start": 1117,
+      "end": 1219,
+      "curves": [
+        {
+          "line": 1118,
+          "degree": 1,
+          "knots": 91,
+          "points": 91,
+          "bounds": [
+            [
+              -2.5135064000000003,
+              2.5135064000000003
+            ],
+            [
+              0,
+              2.5135064000000003
+            ],
+            [
+              -2.5135056000000002,
+              2.5135064000000003
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap14",
+      "start": 1222,
+      "end": 1236,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton15",
+      "start": 1240,
+      "end": 1333,
+      "curves": [
+        {
+          "line": 1241,
+          "degree": 1,
+          "knots": 73,
+          "points": 73,
+          "bounds": [
+            [
+              -2.612853,
+              2.612853
+            ],
+            [
+              0.04590959999999995,
+              2.4341247
+            ],
+            [
+              -2.612853,
+              2.612853
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap15",
+      "start": 1336,
+      "end": 1350,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton16",
+      "start": 1354,
+      "end": 1403,
+      "curves": [
+        {
+          "line": 1355,
+          "degree": 1,
+          "knots": 41,
+          "points": 41,
+          "bounds": [
+            [
+              -1.4734209,
+              1.4734209
+            ],
+            [
+              0,
+              2.4341247000000004
+            ],
+            [
+              -2.6128530000000003,
+              2.6128529999999994
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap16",
+      "start": 1406,
+      "end": 1420,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton17",
+      "start": 1424,
+      "end": 1446,
+      "curves": [
+        {
+          "line": 1425,
+          "degree": 1,
+          "knots": 13,
+          "points": 13,
+          "bounds": [
+            [
+              -2.5600000000000005,
+              2.5600000000000005
+            ],
+            [
+              -2.5600000000000005,
+              2.5600000000000005
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap17",
+      "start": 1449,
+      "end": 1463,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton18",
+      "start": 1467,
+      "end": 1487,
+      "curves": [
+        {
+          "line": 1468,
+          "degree": 1,
+          "knots": 13,
+          "points": 13,
+          "bounds": [
+            [
+              -3,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -3,
+              3
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap18",
+      "start": 1490,
+      "end": 1504,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton19",
+      "start": 1508,
+      "end": 1562,
+      "curves": [
+        {
+          "line": 1509,
+          "degree": 1,
+          "knots": 38,
+          "points": 38,
+          "bounds": [
+            [
+              -1.9998459999999993,
+              1.9998460000000011
+            ],
+            [
+              -8.881784197001252e-15,
+              5.599999999999992
+            ],
+            [
+              -2,
+              1.9998452000000002
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap19",
+      "start": 1565,
+      "end": 1579,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton20",
+      "start": 1583,
+      "end": 1636,
+      "curves": [
+        {
+          "line": 1584,
+          "degree": 1,
+          "knots": 38,
+          "points": 38,
+          "bounds": [
+            [
+              -1.9998460000000002,
+              1.9998460000000002
+            ],
+            [
+              0,
+              5.6000000000000005
+            ],
+            [
+              -2,
+              1.9998452000000002
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap20",
+      "start": 1639,
+      "end": 1653,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton21",
+      "start": 1657,
+      "end": 1700,
+      "curves": [
+        {
+          "line": 1658,
+          "degree": 1,
+          "knots": 30,
+          "points": 30,
+          "bounds": [
+            [
+              -0.8000059999999996,
+              0.8000060000000004
+            ],
+            [
+              -5.329070518200751e-15,
+              7.200005999999995
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap21",
+      "start": 1703,
+      "end": 1717,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton22",
+      "start": 1721,
+      "end": 1765,
+      "curves": [
+        {
+          "line": 1722,
+          "degree": 1,
+          "knots": 30,
+          "points": 30,
+          "bounds": [
+            [
+              -0.800006,
+              0.800006
+            ],
+            [
+              -0.800006,
+              6.4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap22",
+      "start": 1768,
+      "end": 1782,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton23",
+      "start": 1786,
+      "end": 1818,
+      "curves": [
+        {
+          "line": 1787,
+          "degree": 1,
+          "knots": 25,
+          "points": 25,
+          "bounds": [
+            [
+              -1.9998460000000002,
+              1.9998460000000002
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              1.9998452000000002
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap23",
+      "start": 1821,
+      "end": 1835,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton24",
+      "start": 1839,
+      "end": 1884,
+      "curves": [
+        {
+          "line": 1840,
+          "degree": 1,
+          "knots": 37,
+          "points": 37,
+          "bounds": [
+            [
+              -1.5991784838738627,
+              1.5991784838738625
+            ],
+            [
+              -1.599208683604728,
+              4.4
+            ],
+            [
+              -2.9753977059954196e-15,
+              -1.7412290737588495e-15
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap24",
+      "start": 1887,
+      "end": 1901,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton25",
+      "start": 1905,
+      "end": 1951,
+      "curves": [
+        {
+          "line": 1906,
+          "degree": 1,
+          "knots": 38,
+          "points": 38,
+          "bounds": [
+            [
+              -1.5991784838738632,
+              1.599178483873862
+            ],
+            [
+              -1.599208683604728,
+              4
+            ],
+            [
+              -8.881784197001252e-16,
+              2.571723705664322e-16
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap25",
+      "start": 1954,
+      "end": 1968,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton26",
+      "start": 1972,
+      "end": 1993,
+      "curves": [
+        {
+          "line": 1973,
+          "degree": 1,
+          "knots": 13,
+          "points": 13,
+          "bounds": [
+            [
+              -0.8000000000000005,
+              0.7999999999999996
+            ],
+            [
+              0,
+              3.2
+            ],
+            [
+              -0.8,
+              0.8
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap26",
+      "start": 1996,
+      "end": 2010,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton27",
+      "start": 2014,
+      "end": 2072,
+      "curves": [
+        {
+          "line": 2015,
+          "degree": 1,
+          "knots": 42,
+          "points": 42,
+          "bounds": [
+            [
+              -4.0469904,
+              3.2000248
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -3.2,
+              3.2000248
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap27",
+      "start": 2075,
+      "end": 2089,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton28",
+      "start": 2093,
+      "end": 2176,
+      "curves": [
+        {
+          "line": 2094,
+          "degree": 1,
+          "knots": 63,
+          "points": 63,
+          "bounds": [
+            [
+              -0.21165975,
+              4.1625948
+            ],
+            [
+              -0.21165975,
+              4.1625948
+            ],
+            [
+              -0.18330285,
+              4.1625948
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap28",
+      "start": 2179,
+      "end": 2193,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton29",
+      "start": 2197,
+      "end": 2215,
+      "curves": [
+        {
+          "line": 2198,
+          "degree": 1,
+          "knots": 11,
+          "points": 11,
+          "bounds": [
+            [
+              -2.0857863095420344,
+              2.085786309542034
+            ],
+            [
+              -5.195736798751214e-16,
+              5.195736798751214e-16
+            ],
+            [
+              -2.8284273758870384,
+              2.8284273758870384
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap29",
+      "start": 2218,
+      "end": 2232,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton30",
+      "start": 2236,
+      "end": 2260,
+      "curves": [
+        {
+          "line": 2237,
+          "degree": 1,
+          "knots": 17,
+          "points": 17,
+          "bounds": [
+            [
+              -2.0857863095420344,
+              2.085786309542034
+            ],
+            [
+              -5.195736798751214e-16,
+              2.8284273758870384
+            ],
+            [
+              -2.8284273758870384,
+              2.8284273758870384
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap30",
+      "start": 2263,
+      "end": 2277,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton31",
+      "start": 2281,
+      "end": 2327,
+      "curves": [
+        {
+          "line": 2282,
+          "degree": 3,
+          "knots": 37,
+          "points": 35,
+          "bounds": [
+            [
+              -3.020372481066026,
+              3.020372481066026
+            ],
+            [
+              -0.5347044198495904,
+              0.5347044198495904
+            ],
+            [
+              -3.02037222377541,
+              3.02037222377541
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap31",
+      "start": 2330,
+      "end": 2344,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton32",
+      "start": 2348,
+      "end": 2434,
+      "curves": [
+        {
+          "line": 2349,
+          "degree": 1,
+          "knots": 77,
+          "points": 77,
+          "bounds": [
+            [
+              -3.999691829459013,
+              3.9996918294590156
+            ],
+            [
+              -2.4491040123521448e-16,
+              2.449293598294707e-16
+            ],
+            [
+              -4.000000000000002,
+              3.9996903826594057
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap32",
+      "start": 2437,
+      "end": 2451,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton33",
+      "start": 2455,
+      "end": 2548,
+      "curves": [
+        {
+          "line": 2457,
+          "degree": 3,
+          "knots": 37,
+          "points": 35,
+          "bounds": [
+            [
+              -4.158675912347342e-17,
+              2.049021059437897e-16
+            ],
+            [
+              -0.8803710457016272,
+              0.07866960287365185
+            ],
+            [
+              -3.2165052773850884,
+              3.2165057674880586
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 2500,
+          "degree": 3,
+          "knots": 37,
+          "points": 35,
+          "bounds": [
+            [
+              -4.0582602516255544e-16,
+              3.3267209098805653e-16
+            ],
+            [
+              -0.033690795710892445,
+              0.9189822541885793
+            ],
+            [
+              -3.2165057674880586,
+              3.2165052773850884
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap33",
+      "start": 2551,
+      "end": 2565,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton34",
+      "start": 2569,
+      "end": 2596,
+      "curves": [
+        {
+          "line": 2570,
+          "degree": 3,
+          "knots": 21,
+          "points": 19,
+          "bounds": [
+            [
+              -5.851790582736648e-16,
+              5.851821670443091e-16
+            ],
+            [
+              0.8456286237146187,
+              2.5674936881655688
+            ],
+            [
+              -2.5674507283722168,
+              2.567082681514063
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap34",
+      "start": 2599,
+      "end": 2613,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton35",
+      "start": 2617,
+      "end": 2632,
+      "curves": [
+        {
+          "line": 2618,
+          "degree": 1,
+          "knots": 8,
+          "points": 8,
+          "bounds": [
+            [
+              0,
+              1.0658141036401504e-15
+            ],
+            [
+              0,
+              4.800000000000001
+            ],
+            [
+              -2.4000000000000004,
+              2.4000000000000004
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap35",
+      "start": 2635,
+      "end": 2649,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton36",
+      "start": 2653,
+      "end": 2719,
+      "curves": [
+        {
+          "line": 2655,
+          "degree": 3,
+          "knots": 21,
+          "points": 19,
+          "bounds": [
+            [
+              -6.588620011054947e-16,
+              6.588763998374968e-16
+            ],
+            [
+              -2.2062370182034554,
+              2.2062370182034488
+            ],
+            [
+              -3.9034406501274796,
+              3.902881087658999
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 2679,
+          "degree": 3,
+          "knots": 13,
+          "points": 11,
+          "bounds": [
+            [
+              -3.444959567780221e-16,
+              3.444959567780221e-16
+            ],
+            [
+              -1.551471862576143,
+              1.551471862576143
+            ],
+            [
+              -3.5514718625761432,
+              -0.4485281374238568
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 2696,
+          "degree": 3,
+          "knots": 13,
+          "points": 11,
+          "bounds": [
+            [
+              -3.444959567780221e-16,
+              3.444959567780221e-16
+            ],
+            [
+              -1.551471862576143,
+              1.551471862576143
+            ],
+            [
+              0.448528137423857,
+              3.5514718625761432
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap36",
+      "start": 2722,
+      "end": 2736,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton37",
+      "start": 2740,
+      "end": 2794,
+      "curves": [
+        {
+          "line": 2741,
+          "degree": 3,
+          "knots": 41,
+          "points": 39,
+          "bounds": [
+            [
+              -0.020394479919590557,
+              0.017782594746068095
+            ],
+            [
+              -3.216221628007007,
+              3.8280190286673745
+            ],
+            [
+              -2.5365799327539627,
+              2.0283752743153745
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap37",
+      "start": 2797,
+      "end": 2811,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton38",
+      "start": 2815,
+      "end": 2873,
+      "curves": [
+        {
+          "line": 2816,
+          "degree": 1,
+          "knots": 49,
+          "points": 49,
+          "bounds": [
+            [
+              -5.6000000000000005,
+              5.6000000000000005
+            ],
+            [
+              -1.920577106767697e-16,
+              1.9206572749663185e-16
+            ],
+            [
+              -5.6000000000000005,
+              5.6000000000000005
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap38",
+      "start": 2876,
+      "end": 2890,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton39",
+      "start": 2894,
+      "end": 2917,
+      "curves": [
+        {
+          "line": 2895,
+          "degree": 1,
+          "knots": 16,
+          "points": 16,
+          "bounds": [
+            [
+              -4.000000953674316,
+              3.9999988079071045
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -3.804227828979492,
+              3.8042266368865967
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap39",
+      "start": 2920,
+      "end": 2934,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton40",
+      "start": 2938,
+      "end": 2977,
+      "curves": [
+        {
+          "line": 2939,
+          "degree": 1,
+          "knots": 31,
+          "points": 31,
+          "bounds": [
+            [
+              -0.8000059999999993,
+              0.8000060000000007
+            ],
+            [
+              0,
+              7.200006000000001
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap40",
+      "start": 2980,
+      "end": 2994,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton41",
+      "start": 2998,
+      "end": 3014,
+      "curves": [
+        {
+          "line": 2999,
+          "degree": 1,
+          "knots": 9,
+          "points": 9,
+          "bounds": [
+            [
+              -2,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap41",
+      "start": 3017,
+      "end": 3031,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton42",
+      "start": 3035,
+      "end": 3110,
+      "curves": [
+        {
+          "line": 3036,
+          "degree": 1,
+          "knots": 56,
+          "points": 56,
+          "bounds": [
+            [
+              -1.4896573996191746,
+              1.4896573996191746
+            ],
+            [
+              0,
+              4.421311519474499
+            ],
+            [
+              -1.4896459790000023,
+              1.4896573996191746
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap42",
+      "start": 3113,
+      "end": 3127,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton43",
+      "start": 3131,
+      "end": 3145,
+      "curves": [
+        {
+          "line": 3132,
+          "degree": 1,
+          "knots": 7,
+          "points": 7,
+          "bounds": [
+            [
+              -0.7,
+              0.7
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              -1.7097434579227411e-15,
+              0
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap43",
+      "start": 3148,
+      "end": 3162,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton44",
+      "start": 3166,
+      "end": 3218,
+      "curves": [
+        {
+          "line": 3167,
+          "degree": 3,
+          "knots": 39,
+          "points": 37,
+          "bounds": [
+            [
+              -1,
+              4.6590444909250195
+            ],
+            [
+              0,
+              1.7192344502809114
+            ],
+            [
+              -1.2246467991473532e-16,
+              5.7056839228964345e-16
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap44",
+      "start": 3221,
+      "end": 3235,
+      "curves": []
+    },
+    {
+      "name": "mz_ccButton45",
+      "start": 3239,
+      "end": 3379,
+      "curves": [
+        {
+          "line": 3241,
+          "degree": 2,
+          "knots": 35,
+          "points": 34,
+          "bounds": [
+            [
+              -2.7630913685427787,
+              2.64766910436926
+            ],
+            [
+              -2.3094990856093935,
+              0.571168238177103
+            ],
+            [
+              -4.484232147133997e-16,
+              2.933244909221897e-17
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 3282,
+          "degree": 1,
+          "knots": 18,
+          "points": 18,
+          "bounds": [
+            [
+              -3.8193249476843567,
+              -2.5036018533637825
+            ],
+            [
+              -0.8050530946124472,
+              0.6421897058979735
+            ],
+            [
+              -1.0580732860597924e-16,
+              1.0579218097543764e-16
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 3305,
+          "degree": 1,
+          "knots": 18,
+          "points": 18,
+          "bounds": [
+            [
+              -1.805090965616143,
+              -0.4942124654353258
+            ],
+            [
+              0.7090461496668934,
+              2.3094990856093935
+            ],
+            [
+              -1.0579975479070844e-16,
+              1.0579975479070844e-16
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 3327,
+          "degree": 1,
+          "knots": 18,
+          "points": 18,
+          "bounds": [
+            [
+              0.49421246543532715,
+              1.8050909656161447
+            ],
+            [
+              0.7090461496668929,
+              2.3094990856093927
+            ],
+            [
+              2.553994723500018e-16,
+              5.189493416088647e-16
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        },
+        {
+          "line": 3349,
+          "degree": 1,
+          "knots": 18,
+          "points": 18,
+          "bounds": [
+            [
+              2.5036018533637825,
+              3.8193249476843567
+            ],
+            [
+              -0.8050530946124472,
+              0.6421897058979735
+            ],
+            [
+              2.55391898534731e-16,
+              5.189417677935938e-16
+            ]
+          ],
+          "keywords": [
+            "degree",
+            "knot",
+            "point"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mz_ccButtonSnap45",
+      "start": 3382,
+      "end": 3396,
+      "curves": []
+    }
+  ],
+  "shapes": {
+    "1": [
+      {
+        "role": "control",
+        "degree": 3,
+        "points": 11,
+        "knots": 13,
+        "bounds": [
+          [
+            -2.77048546888597,
+            2.77048546888597
+          ],
+          [
+            -1.6964330807777287e-16,
+            1.6964330807777285e-16
+          ],
+          [
+            -2.77048546888597,
+            2.7704854688859704
+          ]
+        ]
+      }
+    ],
+    "2": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 17,
+        "knots": 17,
+        "bounds": [
+          [
+            -0.5,
+            0.5
+          ],
+          [
+            -0.5,
+            0.5
+          ],
+          [
+            -0.5,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "3": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 8,
+        "knots": 8,
+        "bounds": [
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      }
+    ],
+    "4": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 11,
+        "knots": 11,
+        "bounds": [
+          [
+            -4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      }
+    ],
+    "5": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 44,
+        "knots": 44,
+        "bounds": [
+          [
+            -2.999992,
+            2.999999
+          ],
+          [
+            -0.592945,
+            0.592945
+          ],
+          [
+            -2.999988,
+            3.592945
+          ]
+        ]
+      }
+    ],
+    "6": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 32,
+        "knots": 32,
+        "bounds": [
+          [
+            -3.972325078380167,
+            3.9723250783801674
+          ],
+          [
+            1.2415055594954054,
+            3.663554174453
+          ],
+          [
+            -0.23864000000000055,
+            0.2386399999999995
+          ]
+        ]
+      }
+    ],
+    "7": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 24,
+        "knots": 24,
+        "bounds": [
+          [
+            -3.812837,
+            3.812837
+          ],
+          [
+            -0.5,
+            0.5
+          ],
+          [
+            -0.5,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "8": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 56,
+        "knots": 56,
+        "bounds": [
+          [
+            -0.934487,
+            0.934487
+          ],
+          [
+            0.297318,
+            2.208513
+          ],
+          [
+            -1.993747,
+            1.993775
+          ]
+        ]
+      }
+    ],
+    "9": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 8,
+        "knots": 8,
+        "bounds": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ]
+      }
+    ],
+    "10": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 53,
+        "knots": 53,
+        "bounds": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      }
+    ],
+    "11": [
+      {
+        "role": "handCtrl",
+        "degree": 3,
+        "points": 30,
+        "knots": 32,
+        "bounds": [
+          [
+            -1.569721131888149,
+            2.651248255236349
+          ],
+          [
+            -3.865250453992383,
+            0.2127623481061619
+          ],
+          [
+            0.004029063622544393,
+            0.004029063622545331
+          ]
+        ]
+      },
+      {
+        "role": "pinkyCtrl",
+        "degree": 3,
+        "points": 8,
+        "knots": 10,
+        "bounds": [
+          [
+            1.8241121380753016,
+            3.820792463832328
+          ],
+          [
+            -0.443769611191874,
+            2.534798289287915
+          ],
+          [
+            -0.00402906362254583,
+            -0.004029063622545387
+          ]
+        ]
+      },
+      {
+        "role": "ringCtrl",
+        "degree": 3,
+        "points": 8,
+        "knots": 10,
+        "bounds": [
+          [
+            0.8957443607257809,
+            2.6657919111013118
+          ],
+          [
+            -0.12705728919153217,
+            3.410465645741272
+          ],
+          [
+            -0.0040290636225455735,
+            -0.004029063622545181
+          ]
+        ]
+      },
+      {
+        "role": "midCtrl",
+        "degree": 3,
+        "points": 10,
+        "knots": 12,
+        "bounds": [
+          [
+            -0.15156948964073394,
+            0.9315140156748539
+          ],
+          [
+            0.14441041538018454,
+            3.865250453992383
+          ],
+          [
+            -0.004029063622545188,
+            -0.004029063622544948
+          ]
+        ]
+      },
+      {
+        "role": "indexCtrl",
+        "degree": 3,
+        "points": 8,
+        "knots": 10,
+        "bounds": [
+          [
+            -1.3115491151032015,
+            -0.15516888382709695
+          ],
+          [
+            -1.8312712123360144,
+            3.3647159049917263
+          ],
+          [
+            -0.004029063622544947,
+            -0.0040290636225446905
+          ]
+        ]
+      },
+      {
+        "role": "thumbCtrl",
+        "degree": 3,
+        "points": 11,
+        "knots": 13,
+        "bounds": [
+          [
+            -3.820792463832328,
+            -1.086624916498797
+          ],
+          [
+            -3.4299143614802916,
+            -0.419592504627849
+          ],
+          [
+            -0.004029063622544741,
+            -0.004029063622544134
+          ]
+        ]
+      }
+    ],
+    "12": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 42,
+        "knots": 42,
+        "bounds": [
+          [
+            -0.846144,
+            0.846144
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2.120128,
+            2.182925
+          ]
+        ]
+      }
+    ],
+    "13": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 25,
+        "knots": 25,
+        "bounds": [
+          [
+            -4.5,
+            4.5
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -4.5,
+            4.5
+          ]
+        ]
+      }
+    ],
+    "14": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 91,
+        "knots": 91,
+        "bounds": [
+          [
+            -2.5135064000000003,
+            2.5135064000000003
+          ],
+          [
+            0,
+            2.5135064000000003
+          ],
+          [
+            -2.5135056000000002,
+            2.5135064000000003
+          ]
+        ]
+      }
+    ],
+    "15": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 73,
+        "knots": 73,
+        "bounds": [
+          [
+            -2.612853,
+            2.612853
+          ],
+          [
+            0.04590959999999995,
+            2.4341247
+          ],
+          [
+            -2.612853,
+            2.612853
+          ]
+        ]
+      }
+    ],
+    "16": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 41,
+        "knots": 41,
+        "bounds": [
+          [
+            -1.4734209,
+            1.4734209
+          ],
+          [
+            0,
+            2.4341247000000004
+          ],
+          [
+            -2.6128530000000003,
+            2.6128529999999994
+          ]
+        ]
+      }
+    ],
+    "17": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 13,
+        "knots": 13,
+        "bounds": [
+          [
+            -2.5600000000000005,
+            2.5600000000000005
+          ],
+          [
+            -2.5600000000000005,
+            2.5600000000000005
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "18": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 13,
+        "knots": 13,
+        "bounds": [
+          [
+            -3,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -3,
+            3
+          ]
+        ]
+      }
+    ],
+    "19": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 38,
+        "knots": 38,
+        "bounds": [
+          [
+            -1.9998459999999993,
+            1.9998460000000011
+          ],
+          [
+            -8.881784197001252e-15,
+            5.599999999999992
+          ],
+          [
+            -2,
+            1.9998452000000002
+          ]
+        ]
+      }
+    ],
+    "20": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 38,
+        "knots": 38,
+        "bounds": [
+          [
+            -1.9998460000000002,
+            1.9998460000000002
+          ],
+          [
+            0,
+            5.6000000000000005
+          ],
+          [
+            -2,
+            1.9998452000000002
+          ]
+        ]
+      }
+    ],
+    "21": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 30,
+        "knots": 30,
+        "bounds": [
+          [
+            -0.8000059999999996,
+            0.8000060000000004
+          ],
+          [
+            -5.329070518200751e-15,
+            7.200005999999995
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "22": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 30,
+        "knots": 30,
+        "bounds": [
+          [
+            -0.800006,
+            0.800006
+          ],
+          [
+            -0.800006,
+            6.4
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "23": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 25,
+        "knots": 25,
+        "bounds": [
+          [
+            -1.9998460000000002,
+            1.9998460000000002
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            1.9998452000000002
+          ]
+        ]
+      }
+    ],
+    "24": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 37,
+        "knots": 37,
+        "bounds": [
+          [
+            -1.5991784838738627,
+            1.5991784838738625
+          ],
+          [
+            -1.599208683604728,
+            4.4
+          ],
+          [
+            -2.9753977059954196e-15,
+            -1.7412290737588495e-15
+          ]
+        ]
+      }
+    ],
+    "25": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 38,
+        "knots": 38,
+        "bounds": [
+          [
+            -1.5991784838738632,
+            1.599178483873862
+          ],
+          [
+            -1.599208683604728,
+            4
+          ],
+          [
+            -8.881784197001252e-16,
+            2.571723705664322e-16
+          ]
+        ]
+      }
+    ],
+    "26": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 13,
+        "knots": 13,
+        "bounds": [
+          [
+            -0.8000000000000005,
+            0.7999999999999996
+          ],
+          [
+            0,
+            3.2
+          ],
+          [
+            -0.8,
+            0.8
+          ]
+        ]
+      }
+    ],
+    "27": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 42,
+        "knots": 42,
+        "bounds": [
+          [
+            -4.0469904,
+            3.2000248
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -3.2,
+            3.2000248
+          ]
+        ]
+      }
+    ],
+    "28": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 63,
+        "knots": 63,
+        "bounds": [
+          [
+            -0.21165975,
+            4.1625948
+          ],
+          [
+            -0.21165975,
+            4.1625948
+          ],
+          [
+            -0.18330285,
+            4.1625948
+          ]
+        ]
+      }
+    ],
+    "29": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 11,
+        "knots": 11,
+        "bounds": [
+          [
+            -2.0857863095420344,
+            2.085786309542034
+          ],
+          [
+            -5.195736798751214e-16,
+            5.195736798751214e-16
+          ],
+          [
+            -2.8284273758870384,
+            2.8284273758870384
+          ]
+        ]
+      }
+    ],
+    "30": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 17,
+        "knots": 17,
+        "bounds": [
+          [
+            -2.0857863095420344,
+            2.085786309542034
+          ],
+          [
+            -5.195736798751214e-16,
+            2.8284273758870384
+          ],
+          [
+            -2.8284273758870384,
+            2.8284273758870384
+          ]
+        ]
+      }
+    ],
+    "31": [
+      {
+        "role": "control",
+        "degree": 3,
+        "points": 35,
+        "knots": 37,
+        "bounds": [
+          [
+            -3.020372481066026,
+            3.020372481066026
+          ],
+          [
+            -0.5347044198495904,
+            0.5347044198495904
+          ],
+          [
+            -3.02037222377541,
+            3.02037222377541
+          ]
+        ]
+      }
+    ],
+    "32": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 77,
+        "knots": 77,
+        "bounds": [
+          [
+            -3.999691829459013,
+            3.9996918294590156
+          ],
+          [
+            -2.4491040123521448e-16,
+            2.449293598294707e-16
+          ],
+          [
+            -4.000000000000002,
+            3.9996903826594057
+          ]
+        ]
+      }
+    ],
+    "33": [
+      {
+        "role": "lowerLipCtrl",
+        "degree": 3,
+        "points": 35,
+        "knots": 37,
+        "bounds": [
+          [
+            -4.158675912347342e-17,
+            2.049021059437897e-16
+          ],
+          [
+            -0.8803710457016272,
+            0.07866960287365185
+          ],
+          [
+            -3.2165052773850884,
+            3.2165057674880586
+          ]
+        ]
+      },
+      {
+        "role": "upperLipCtrl",
+        "degree": 3,
+        "points": 35,
+        "knots": 37,
+        "bounds": [
+          [
+            -4.0582602516255544e-16,
+            3.3267209098805653e-16
+          ],
+          [
+            -0.033690795710892445,
+            0.9189822541885793
+          ],
+          [
+            -3.2165057674880586,
+            3.2165052773850884
+          ]
+        ]
+      }
+    ],
+    "34": [
+      {
+        "role": "control",
+        "degree": 3,
+        "points": 19,
+        "knots": 21,
+        "bounds": [
+          [
+            -5.851790582736648e-16,
+            5.851821670443091e-16
+          ],
+          [
+            0.8456286237146187,
+            2.5674936881655688
+          ],
+          [
+            -2.5674507283722168,
+            2.567082681514063
+          ]
+        ]
+      }
+    ],
+    "35": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 8,
+        "knots": 8,
+        "bounds": [
+          [
+            0,
+            1.0658141036401504e-15
+          ],
+          [
+            0,
+            4.800000000000001
+          ],
+          [
+            -2.4000000000000004,
+            2.4000000000000004
+          ]
+        ]
+      }
+    ],
+    "36": [
+      {
+        "role": "eyesCtrl",
+        "degree": 3,
+        "points": 19,
+        "knots": 21,
+        "bounds": [
+          [
+            -6.588620011054947e-16,
+            6.588763998374968e-16
+          ],
+          [
+            -2.2062370182034554,
+            2.2062370182034488
+          ],
+          [
+            -3.9034406501274796,
+            3.902881087658999
+          ]
+        ]
+      },
+      {
+        "role": "leftEyeCtrl",
+        "degree": 3,
+        "points": 11,
+        "knots": 13,
+        "bounds": [
+          [
+            -3.444959567780221e-16,
+            3.444959567780221e-16
+          ],
+          [
+            -1.551471862576143,
+            1.551471862576143
+          ],
+          [
+            -3.5514718625761432,
+            -0.4485281374238568
+          ]
+        ]
+      },
+      {
+        "role": "rightEyeCtrl",
+        "degree": 3,
+        "points": 11,
+        "knots": 13,
+        "bounds": [
+          [
+            -3.444959567780221e-16,
+            3.444959567780221e-16
+          ],
+          [
+            -1.551471862576143,
+            1.551471862576143
+          ],
+          [
+            0.448528137423857,
+            3.5514718625761432
+          ]
+        ]
+      }
+    ],
+    "37": [
+      {
+        "role": "control",
+        "degree": 3,
+        "points": 39,
+        "knots": 41,
+        "bounds": [
+          [
+            -0.020394479919590557,
+            0.017782594746068095
+          ],
+          [
+            -3.216221628007007,
+            3.8280190286673745
+          ],
+          [
+            -2.5365799327539627,
+            2.0283752743153745
+          ]
+        ]
+      }
+    ],
+    "38": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 49,
+        "knots": 49,
+        "bounds": [
+          [
+            -5.6000000000000005,
+            5.6000000000000005
+          ],
+          [
+            -1.920577106767697e-16,
+            1.9206572749663185e-16
+          ],
+          [
+            -5.6000000000000005,
+            5.6000000000000005
+          ]
+        ]
+      }
+    ],
+    "39": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 16,
+        "knots": 16,
+        "bounds": [
+          [
+            -4.000000953674316,
+            3.9999988079071045
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -3.804227828979492,
+            3.8042266368865967
+          ]
+        ]
+      }
+    ],
+    "40": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 31,
+        "knots": 31,
+        "bounds": [
+          [
+            -0.8000059999999993,
+            0.8000060000000007
+          ],
+          [
+            0,
+            7.200006000000001
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "41": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 9,
+        "knots": 9,
+        "bounds": [
+          [
+            -2,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    ],
+    "42": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 56,
+        "knots": 56,
+        "bounds": [
+          [
+            -1.4896573996191746,
+            1.4896573996191746
+          ],
+          [
+            0,
+            4.421311519474499
+          ],
+          [
+            -1.4896459790000023,
+            1.4896573996191746
+          ]
+        ]
+      }
+    ],
+    "43": [
+      {
+        "role": "control",
+        "degree": 1,
+        "points": 7,
+        "knots": 7,
+        "bounds": [
+          [
+            -0.7,
+            0.7
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            -1.7097434579227411e-15,
+            0
+          ]
+        ]
+      }
+    ],
+    "44": [
+      {
+        "role": "control",
+        "degree": 3,
+        "points": 37,
+        "knots": 39,
+        "bounds": [
+          [
+            -1,
+            4.6590444909250195
+          ],
+          [
+            0,
+            1.7192344502809114
+          ],
+          [
+            -1.2246467991473532e-16,
+            5.7056839228964345e-16
+          ]
+        ]
+      }
+    ],
+    "45": [
+      {
+        "role": "pawCtrl",
+        "degree": 2,
+        "points": 34,
+        "knots": 35,
+        "bounds": [
+          [
+            -2.7630913685427787,
+            2.64766910436926
+          ],
+          [
+            -2.3094990856093935,
+            0.571168238177103
+          ],
+          [
+            -4.484232147133997e-16,
+            2.933244909221897e-17
+          ]
+        ]
+      },
+      {
+        "role": "fingerCtrl1",
+        "degree": 1,
+        "points": 18,
+        "knots": 18,
+        "bounds": [
+          [
+            -3.8193249476843567,
+            -2.5036018533637825
+          ],
+          [
+            -0.8050530946124472,
+            0.6421897058979735
+          ],
+          [
+            -1.0580732860597924e-16,
+            1.0579218097543764e-16
+          ]
+        ]
+      },
+      {
+        "role": "fingerCtrl2",
+        "degree": 1,
+        "points": 18,
+        "knots": 18,
+        "bounds": [
+          [
+            -1.805090965616143,
+            -0.4942124654353258
+          ],
+          [
+            0.7090461496668934,
+            2.3094990856093935
+          ],
+          [
+            -1.0579975479070844e-16,
+            1.0579975479070844e-16
+          ]
+        ]
+      },
+      {
+        "role": "fingerCtrl3",
+        "degree": 1,
+        "points": 18,
+        "knots": 18,
+        "bounds": [
+          [
+            0.49421246543532715,
+            1.8050909656161447
+          ],
+          [
+            0.7090461496668929,
+            2.3094990856093927
+          ],
+          [
+            2.553994723500018e-16,
+            5.189493416088647e-16
+          ]
+        ]
+      },
+      {
+        "role": "fingerCtrl4",
+        "degree": 1,
+        "points": 18,
+        "knots": 18,
+        "bounds": [
+          [
+            2.5036018533637825,
+            3.8193249476843567
+          ],
+          [
+            -0.8050530946124472,
+            0.6421897058979735
+          ],
+          [
+            2.55391898534731e-16,
+            5.189417677935938e-16
+          ]
+        ]
+      }
+    ]
+  }
+}

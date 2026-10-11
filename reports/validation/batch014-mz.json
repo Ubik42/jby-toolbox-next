@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-45-57-curve-data-independent-literal-extraction-degree-points-knots-and-source-hash",
+    "90-real-creations-all-45-presets-zero-three-groups-57-curves-child-hierarchy-cvs-knots-parameter-length-samples-undo-redo",
+    "six-part-hand-average-target-pose-locked-transform-joint-orient-size-knot-domain-selection-and-undo",
+    "four-empty-nested-groups-three-offset-layers-per-transform-joint-nonuniform-parent-world-matrix-selection-and-undo",
+    "three-world-planes-inplace-compound-eyes-mirror-freeze-world-cvs-nine-channel-unlock-visibility-preserved-undo",
+    "freeze-nonuniform-scaled-curve-world-cvs-unlock-trs-visibility-preservation-undo",
+    "three-controllers-four-shapes-last-target-freeze-nonuniform-parent-world-outline-ordered-selection-undo-redo",
+    "center-world-bounds-pivots-preserve-geometry-nine-channel-unlock-visibility-root-color31-undo",
+    "custom-attributes-connected-trs-multi-target-color-preflight-locked-node-instances-rejected-before-writes",
+    "missing-modified-file-invalid-values-before-write-environment-source-path-five-part-paw",
+    "second-curve-and-second-shape-parent-failure-atomic-rollback-geometry-selection-no-deleted-source",
+    "referenced-control-mutations-rejected-pose-read-allowed-all116-entrypoints-and-forms",
+    "selected-parent-child-depth-order-namespace-existing-name-collision-zero-local-trs-world-matrix-selection-undo",
+    "second-object-group-parent-and-freeze-after-first-write-rollback-transforms-geometry-channel-locks-selection",
+    "ambiguous-duplicate-leaf-and-multi-target-locked-pivot-preflight-no-first-object-write"
+  ],
+  "source_executed": false,
+  "creations": 90,
+  "native_sample_comparisons": 7524
+}

@@ -1,17 +1,18 @@
 {
-  "status": "in-progress",
+  "status": "scene-and-gui-validated",
   "source_ids": [
     "36640bee7f95",
     "9ccd0726928f",
     "b305c24b58c2",
     "64e2a8805552"
   ],
-  "fully_read_sources": 3,
-  "fully_read_lines": 4042,
+  "fully_read_sources": 4,
+  "fully_read_lines": 7442,
   "implemented_sources": [
     "36640bee7f95",
     "9ccd0726928f",
-    "b305c24b58c2"
+    "b305c24b58c2",
+    "64e2a8805552"
   ],
   "read_unimplemented_sources": [],
   "files": [
@@ -56,22 +57,24 @@
           2086
         ]
       ]
-    }
-  ],
-  "partial_sources": [
+    },
     {
       "source_id": "64e2a8805552",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+      "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+      "lines": 3400,
+      "encoding": "utf-8-sig",
+      "fully_read": true,
       "read_ranges": [
         [
           1,
-          22
+          3400
         ]
       ],
-      "status": "header-preview-only"
+      "structure_audit": "reports/source-audit/mz-controller-structure.json"
     }
   ],
-  "remaining_full_read_sources": [
-    "64e2a8805552"
-  ],
+  "partial_sources": [],
+  "remaining_full_read_sources": [],
   "partially_implemented_sources": []
 }

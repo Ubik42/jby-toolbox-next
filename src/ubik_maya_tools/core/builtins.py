@@ -171,4 +171,15 @@ def builtin_registry():
         ('kk.combine', '按世界轮廓合并控制器形状', 'combine_kk_shapes'),
     ):
         registry.register(ToolSpec(tool_id, label, '控制器', 'ubik_maya_tools.features.kk_controllers:' + function, ('b305c24b58c2',), status='ready'))
+    for tool_id, label, function in (
+        ('mz.create', '创建 mz 形状与子控制器', 'create_mz_controller'),
+        ('mz.groups', '创建 mz 多层上层组', 'make_mz_groups'),
+        ('mz.mirror', '原位镜像并冻结 mz 控制器', 'mirror_mz_controllers'),
+        ('mz.color', '设置 mz 控制器根节点颜色', 'color_mz_controllers'),
+        ('mz.combine', '将多个控制器形状合并到末项', 'combine_mz_shapes'),
+        ('mz.center_pivot', '将 mz 控制器轴心移到中心', 'center_mz_pivots'),
+        ('mz.freeze', '解锁并冻结 mz 控制器', 'freeze_mz_controllers'),
+        ('mz.unlock', '解锁 mz 平移旋转缩放通道', 'unlock_mz_channels'),
+    ):
+        registry.register(ToolSpec(tool_id, label, '控制器', 'ubik_maya_tools.features.mz_controllers:' + function, ('64e2a8805552',), status='ready'))
     return registry

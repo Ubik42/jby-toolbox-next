@@ -10,9 +10,9 @@
   "source_sha256": "a06ee6579f8c514afa5ccbfe12a39f95def58b233a154d609e668b5a82a0a106",
   "reference_root": "D:/3D/_tools/_reference/_maya/jby-toolbox-4.3.18",
   "catalog": "reports/source-audit/tool-catalog.json",
-  "implemented_tools": 108,
-  "maya_validated_tools": 108,
-  "next_batch": "014-controller-libraries",
+  "implemented_tools": 116,
+  "maya_validated_tools": 116,
+  "next_batch": "015-skinning-workflows",
   "minimum_maya": "2025",
   "qt_runtime_by_maya": {
     "2025+": "PySide6 + shiboken6"
@@ -32,6 +32,19 @@
       "configurations": [
         "source_file parameter",
         "UBIK_MAYA_KK_SOURCE",
+        "config/project.json reference_root"
+      ],
+      "bundled": false,
+      "legacy_code_executed": false,
+      "license_status": "header-has-no-explicit-open-source-license"
+    },
+    "mz": {
+      "kind": "local-numeric-geometry-data",
+      "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\mz控制器工具.py",
+      "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+      "configurations": [
+        "source_file parameter",
+        "UBIK_MAYA_MZ_SOURCE",
         "config/project.json reference_root"
       ],
       "bundled": false,

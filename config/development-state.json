@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 56,
-  "source_entry_read": 1,
-  "implemented_actions": 108,
-  "verified_actions": 108,
-  "covered_sources": 56,
-  "active_batch": "014-controller-libraries",
-  "next_step": "Fully read and migrate mz controller creator 3400 lines, including shape definitions, creation, editing, transformations, colors and channel workflows; keep local KK geometry data dependency recorded for installation",
+  "source_logic_read_full": 57,
+  "source_entry_read": 0,
+  "implemented_actions": 116,
+  "verified_actions": 116,
+  "covered_sources": 57,
+  "active_batch": "015-skinning-workflows",
+  "next_step": "Fully read skinMagic 4438 lines and trace skinningTool actual implementation, then migrate complete Maya2025 skinning and weight-edit workflows; retain local KK/mz numeric data configuration for installation",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -222,10 +222,10 @@
     },
     {
       "id": "014-controller-libraries",
-      "status": "in-progress",
-      "actions": 32,
-      "mapped_sources": 3,
-      "fully_read_sources": 3,
+      "status": "scene-and-gui-validated",
+      "actions": 40,
+      "mapped_sources": 4,
+      "fully_read_sources": 4,
       "source_ids": [
         "36640bee7f95",
         "9ccd0726928f",
@@ -233,10 +233,10 @@
         "64e2a8805552"
       ],
       "logic_record": "docs/batches/014-controller-libraries.md",
-      "mapped_actions": 33,
-      "source_lines": 4042,
-      "scene_checks": 106,
-      "ui_check_groups": 41,
+      "mapped_actions": 41,
+      "source_lines": 7442,
+      "scene_checks": 121,
+      "ui_check_groups": 49,
       "reports": [
         "reports/validation/batch014-bb.json",
         "reports/validation/batch014-bb-environment.json",
@@ -250,7 +250,8 @@
         "reports/validation/batch014-kk-environment.json",
         "reports/validation/batch014-kk-create.json",
         "reports/validation/batch014-kk-trace.json",
-        "reports/validation/batch014-kk-source-data.json"
+        "reports/validation/batch014-kk-source-data.json",
+        "reports/validation/batch014-mz.json"
       ],
       "ui_reports": [
         "reports/validation/ui014-bb.json",
@@ -258,7 +259,8 @@
         "reports/validation/ui014-ribbon.json",
         "reports/validation/ui014-mirror.json",
         "reports/validation/ui014-kk.json",
-        "reports/validation/ui014-kk-create.json"
+        "reports/validation/ui014-kk-create.json",
+        "reports/validation/ui014-mz.json"
       ],
       "reading_report": "reports/source-audit/batch014-reading.json",
       "additional_logic_records": [
@@ -270,36 +272,44 @@
         "docs/batches/014-kk-controller-editing.md",
         "docs/batches/014-kk-controller-creation.md",
         "docs/batches/014-kk-single-trace.md",
-        "docs/batches/014-kk-source-geometry.md"
+        "docs/batches/014-kk-source-geometry.md",
+        "docs/batches/014-mz-controller-workflows.md"
       ],
       "partially_mapped_sources": 0
+    },
+    {
+      "id": "015-skinning-workflows",
+      "status": "prepared",
+      "actions": 0,
+      "mapped_sources": 0,
+      "fully_read_sources": 0,
+      "source_ids": [
+        "47347b6fa191",
+        "23a4beee929d"
+      ],
+      "reports": [],
+      "ui_reports": []
     }
   ],
-  "remaining_unmapped_sources": 169,
-  "ui_integrated_actions": 108,
+  "remaining_unmapped_sources": 168,
+  "ui_integrated_actions": 116,
   "current_batch_progress": {
-    "id": "014-controller-libraries",
-    "status": "in-progress",
-    "fully_read_sources": 3,
-    "source_lines": 4042,
-    "ready_actions_added": 32,
-    "source_coverage_added": 3,
+    "id": "015-skinning-workflows",
+    "status": "prepared",
+    "fully_read_sources": 0,
+    "source_lines": 0,
+    "ready_actions_added": 0,
+    "source_coverage_added": 0,
     "source_ids": [
-      "36640bee7f95",
-      "9ccd0726928f",
-      "b305c24b58c2",
-      "64e2a8805552"
+      "47347b6fa191",
+      "23a4beee929d"
     ],
-    "validated_source_ids": [
-      "36640bee7f95",
-      "9ccd0726928f",
-      "b305c24b58c2"
-    ],
+    "validated_source_ids": [],
     "read_unimplemented_source_ids": [],
+    "partially_implemented_source_ids": [],
     "remaining": [
-      "Fully read and migrate mz controller creator 3400 lines"
-    ],
-    "partially_implemented_source_ids": []
+      "Fully read skinMagic 4438 lines and trace skinningTool actual implementation, then migrate complete Maya2025 skinning and weight-edit workflows; retain local KK/mz numeric data configuration for installation"
+    ]
   },
   "partially_covered_sources": 0
 }

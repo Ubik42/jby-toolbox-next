@@ -225,6 +225,41 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "64e2a8805552",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+    "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "logic_read_full": true,
+    "source_lines": 3400,
+    "read_ranges": [
+      [
+        1,
+        3400
+      ]
+    ],
+    "reading_method": "full-scene-and-ui-logic-reading-plus-complete-AST-numeric-table-and-function-structure-inspection; all45-snap-bodies-equivalent",
+    "logic_record": "docs/batches/014-mz-controller-workflows.md",
+    "structure_audit": "reports/source-audit/mz-controller-structure.json",
+    "implementation_status": "mapped",
+    "source_author": "Mingquan Zhou",
+    "source_license_notes": [
+      "Mingquan Zhou, mz_ctrlCreator 1.0.0, 2012-01-27; references Karim Kashefy kk_controllers 1.7; header has no explicit open source license; all scene operations independently implemented; numeric geometry is statically read from the user local hash-verified source and not redistributed with this package"
+    ],
+    "remaining_workflows": [],
+    "runtime_data_dependency": {
+      "kind": "local-numeric-geometry-data",
+      "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\mz控制器工具.py",
+      "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+      "configurations": [
+        "source_file parameter",
+        "UBIK_MAYA_MZ_SOURCE",
+        "config/project.json reference_root"
+      ],
+      "bundled": false,
+      "legacy_code_executed": false,
+      "license_status": "header-has-no-explicit-open-source-license"
+    }
+  },
+  {
     "source_id": "6ad59aa3b024",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel",
     "sha256": "b7891af95ff393c1c119345427ff55d9c9cd81ae92f30913c3d57fcbc7bf29bb",
