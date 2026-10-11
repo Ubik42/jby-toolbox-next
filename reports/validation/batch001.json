@@ -1,0 +1,20 @@
+{
+  "batch": "001-general-utilities",
+  "status": "passed",
+  "passed": [
+    "controller-color-multiple-shapes-selection-and-undo",
+    "descendant-controllers-deduplication-and-undo",
+    "numeric-and-compound-defaults-lock-connection-and-undo",
+    "curve-cv-scale-preserves-transform-and-undo",
+    "recursive-node-lock-unlock-and-undo",
+    "recursive-joint-display-and-undo",
+    "numeric-types-range-existing-attribute-and-undo",
+    "numeric-connection-existing-input-self-connection-and-undo",
+    "invalid-input-and-ambiguous-name-preflight",
+    "dependency-cycle-rejected",
+    "referenced-controller-preserved"
+  ],
+  "maya_version": "2025",
+  "maya_api_version": 20250303,
+  "scene": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch001.ma"
+}

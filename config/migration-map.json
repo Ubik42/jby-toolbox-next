@@ -1,0 +1,148 @@
+[
+  {
+    "source_id": "7729a8c0f17e",
+    "source_name": "批量设置控制器颜色",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量设置控制器颜色.mel",
+    "source_sha256": "9119164a4c5f1a38463180cd5a2485da6e1d75a1d6f3f0e3c584e76147b3d0b7",
+    "new_tool_id": "controller.color",
+    "entrypoint": "ubik_maya_tools.features.general:set_controller_color",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": [
+      "window -w 300 -t \"colorChangeWin 作者：未知\" colorChageWin;"
+    ]
+  },
+  {
+    "source_id": "b42b68baedef",
+    "source_name": "选择当前所有子控制器",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel",
+    "source_sha256": "b7b80b8a6819473dbbeb55391249bec965eb4dde600292fc78f757eac5f0e4ea",
+    "new_tool_id": "controller.select_children",
+    "entrypoint": "ubik_maya_tools.features.general:select_child_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  },
+  {
+    "source_id": "b782c1919eb8",
+    "source_name": "把所选择的物体属性回归默认",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/把所选择的物体属性回归默认.py",
+    "source_sha256": "9210c5065dc9a4394cc28966969b2f68f84aeae925a41bde1a2cf92a5b0d8e86",
+    "new_tool_id": "attribute.reset",
+    "entrypoint": "ubik_maya_tools.features.general:reset_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  },
+  {
+    "source_id": "bf9827947146",
+    "source_name": "曲线形态缩放工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线形态缩放工具.mel",
+    "source_sha256": "7b50151f4a16d36937a88f15de1de1aff20afeb34e1a67b5e7afc0aa8290554d",
+    "new_tool_id": "controller.scale_shape",
+    "entrypoint": "ubik_maya_tools.features.general:scale_controller_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  },
+  {
+    "source_id": "c5a1cbb5e19a",
+    "source_name": "解锁工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/解锁工具.mel",
+    "source_sha256": "11b9ed004cbe76d53278b82a193cce1dc241a1a4467a46388a6ded82981d2858",
+    "new_tool_id": "node.lock",
+    "entrypoint": "ubik_maya_tools.features.general:set_node_locked",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  },
+  {
+    "source_id": "8f6eb45d35aa",
+    "source_name": "关节显示模式工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节显示模式工具.mel",
+    "source_sha256": "7f74eb12fdad95e92c2ce438dcc192e99460113d419791cd6ae38b371d06a815",
+    "new_tool_id": "joint.display",
+    "entrypoint": "ubik_maya_tools.features.general:set_joint_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  },
+  {
+    "source_id": "4e74640d19a3",
+    "source_name": "批量添加属性工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量添加属性工具.mel",
+    "source_sha256": "c242f718ba56a5e0021f92cfb6522f79b45b679a124e7394398717f5755e4bf2",
+    "new_tool_id": "attribute.add_numeric",
+    "entrypoint": "ubik_maya_tools.features.general:add_numeric_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  },
+  {
+    "source_id": "09dc98e59918",
+    "source_name": "批量连接属性工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量连接属性工具.mel",
+    "source_sha256": "c0b734dfaa68a951b70a0366ceb415335b922d76ab1855b3c7a7f7086438908e",
+    "new_tool_id": "attribute.connect",
+    "entrypoint": "ubik_maya_tools.features.general:connect_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": false,
+    "batch": "001-general-utilities",
+    "validation_report": "reports/validation/batch001.json",
+    "logic_record": "docs/batches/001-general-utilities.md",
+    "source_license_notes": []
+  }
+]

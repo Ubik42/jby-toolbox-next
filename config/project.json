@@ -1,0 +1,27 @@
+{
+  "project": "ubik-maya-tools",
+  "stage": "development",
+  "target_maya": "2025",
+  "python": "3.11",
+  "qt_binding": "PySide6",
+  "maya_executable": "C:/Program Files/Autodesk/Maya2025/bin/maya.exe",
+  "mayapy_executable": "C:/Program Files/Autodesk/Maya2025/bin/mayapy.exe",
+  "source_archive": "D:/Downloads/劲爆羊工具盒5典藏免费版_4.3.18.zip",
+  "source_sha256": "a06ee6579f8c514afa5ccbfe12a39f95def58b233a154d609e668b5a82a0a106",
+  "reference_root": "D:/3D/_tools/_reference/_maya/jby-toolbox-4.3.18",
+  "catalog": "reports/source-audit/tool-catalog.json",
+  "implemented_tools": 8,
+  "maya_validated_tools": 8,
+  "next_batch": "002-rename-and-controller-shapes",
+  "minimum_maya": "2025",
+  "qt_runtime_by_maya": {
+    "2025+": "PySide6 + shiboken6"
+  },
+  "preparation_checked_hosts": [
+    "2025"
+  ],
+  "future_hosts_pending": [
+    "2026",
+    "2027"
+  ]
+}

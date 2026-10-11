@@ -1,0 +1,2961 @@
+[
+  {
+    "sha256": "094481d0a115762f5e45faa4b71e8841789bfcc99eeab705e7b8031ca102d7fd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/01_安装及更新方法.txt",
+      "MST5_2022_07_29_11_03_06/resource/deploy/01_安装及更新方法.txt"
+    ]
+  },
+  {
+    "sha256": "5b4f488708fd1d1abc3d461bdd8ecbb67b0b6b4812f0fca1bbc8c3c69299f43b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/03_把俺直接拖拽到maya视窗.mel",
+      "MST5_2022_07_29_11_03_06/resource/deploy/03_把俺直接拖拽到maya视窗.mel",
+      "MST5_2022_07_29_11_03_06/resource/deploy/install.mel"
+    ]
+  },
+  {
+    "sha256": "36a9967f0d64ec8ef122169835d0e43da58afe8f2a13930ceefea4963db1fa4c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/05_如何中心化部署（个人用户无需理会）.txt",
+      "MST5_2022_07_29_11_03_06/resource/deploy/05_如何中心化部署（个人用户无需理会）.txt"
+    ]
+  },
+  {
+    "sha256": "c2d03ff5825397be7411b9272ec65fa18cfb0e8685a99ad4bf4412b05aea9e5e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/06_关于自定义工具的部署.txt",
+      "MST5_2022_07_29_11_03_06/resource/deploy/06_关于自定义工具的部署.txt"
+    ]
+  },
+  {
+    "sha256": "f6d24ae9f91b1aa6e4f506aa869cf35c53ccc430647daef349177168df9b041e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/deploy/自己添加羊盒工具包包说明.txt",
+      "MST5_2022_07_29_11_03_06/resource/自己添加羊盒工具包包说明.txt",
+      "MST5_2022_07_29_11_03_06/自己添加羊盒工具包包说明.txt"
+    ]
+  },
+  {
+    "sha256": "07a801ede53f7168a3ba746118feccf22313bc1c97a19807adc837c76b7a768b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/icons/destro_pfxShelf.bmp",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/icons/destro_pfxShelf.bmp"
+    ]
+  },
+  {
+    "sha256": "b416fc5ffc3ee8957344d5853d0893b87d0a700b370fc3b52aae76788213e4a1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/icons/destro_pfxlogo.bmp",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/icons/destro_pfxlogo.bmp"
+    ]
+  },
+  {
+    "sha256": "bb513f0eb4868ff9e71242b956096f12a3fc0fcd0aa6084b5562f403fa6ae350",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/certifi/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/certifi/__init__.py"
+    ]
+  },
+  {
+    "sha256": "1a14f6e1fd11efff72e1863f8645f090eec1b616614460c210c3b7e3c13d4b5e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/certifi/cacert.pem",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/certifi/cacert.pem"
+    ]
+  },
+  {
+    "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/certifi-2020.6.20.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet-3.0.4.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/click-7.1.2.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/decorator-4.4.2.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/future-0.18.2.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/geocoder-1.38.1.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna-2.10.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip-20.2.3.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip-20.2.3.dist-info/top_level.txt",
+      "MST5_2022_07_29_11_03_06/resource/scripts/ratelim-0.1.6.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests-2.24.0.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools-44.1.1.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/six-1.15.0.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3-1.25.10.dist-info/INSTALLER",
+      "MST5_2022_07_29_11_03_06/resource/scripts/wheel-0.35.1.dist-info/INSTALLER"
+    ]
+  },
+  {
+    "sha256": "9064fbe0b5b245466b2f85602e1ebf835d8879597ff6ef5956169dae05d95046",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/certifi-2020.6.20.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/click-7.1.2.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/six-1.15.0.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3-1.25.10.dist-info/WHEEL"
+    ]
+  },
+  {
+    "sha256": "62c3f9c1096c1c9d9ab85d516497f2a624ab080eff6d08919b7112fcd23bebe6",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/__init__.py"
+    ]
+  },
+  {
+    "sha256": "0ffccae46cb3a15b117acd0790b2738a5b45417d1b2822ceac57bdff10ef3bff",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/big5freq.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/big5freq.py"
+    ]
+  },
+  {
+    "sha256": "901c476dd7ad0693deef1ae56fe7bdf748a8b7ae20fde1922dddf6941eff8773",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/big5prober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/big5prober.py"
+    ]
+  },
+  {
+    "sha256": "df0a164bad8aac6a282b2ab3e334129e315b2696ba57b834d9d68089b4f0725f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/chardistribution.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/chardistribution.py"
+    ]
+  },
+  {
+    "sha256": "e9b0eef1822246e49c5f871af4881bd14ebd4c0d8f1975c37a3e82738ffd90ee",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/charsetgroupprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/charsetgroupprober.py"
+    ]
+  },
+  {
+    "sha256": "2929b0244ae3ca9ca3d1b459982e45e5e33b73c61080b6088d95e29ed64db2d8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/charsetprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/charsetprober.py"
+    ]
+  },
+  {
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/cli/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/cli/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools-44.1.1.dist-info/zip-safe",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/wiresrc/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/wiresrc/utils/__init__.py"
+    ]
+  },
+  {
+    "sha256": "558a7fe9ccb2922e6c1e05c34999d75b8ab5a1e94773772ef40c904d7eeeba0f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/codingstatemachine.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/codingstatemachine.py"
+    ]
+  },
+  {
+    "sha256": "3ca4f31e449bb5b1c3a92f4fcae8cc6d7ef8ab56bc98ca5e4130d5b10859311c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/compat.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/compat.py"
+    ]
+  },
+  {
+    "sha256": "4d9e37e105fccf306c9d4bcbffcc26e004154d9d9992a10440bfe5370f5ff68c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/cp949prober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/cp949prober.py"
+    ]
+  },
+  {
+    "sha256": "0229b075bf5ab357492996853541f63a158854155de9990927f58ae6c358f1c5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/enums.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/enums.py"
+    ]
+  },
+  {
+    "sha256": "924caa560d58c370c8380309d9b765c9081415086e1c05bc7541ac913a0d5927",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/escprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/escprober.py"
+    ]
+  },
+  {
+    "sha256": "46e5e580dbd32036ab9ddbe594d0a4e56641229742c50d2471df4402ec5487ce",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/escsm.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/escsm.py"
+    ]
+  },
+  {
+    "sha256": "883f09769d084918e08e254dedfd1ef3119e409e46336a1e675740f276d2794c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/eucjpprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/eucjpprober.py"
+    ]
+  },
+  {
+    "sha256": "fbb19d9af8167b3e3e78ee12b97a5aeed0620e2e6f45743c5af74503355a49fa",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/euckrfreq.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/euckrfreq.py"
+    ]
+  },
+  {
+    "sha256": "32a14c4d05f15b81dbcc8a59f652831c1dc637c48fe328877a74e67fc83f3f16",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/euckrprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/euckrprober.py"
+    ]
+  },
+  {
+    "sha256": "368d56c9db853a00795484d403b3cbc82e6825137347231b07168a235975e8c0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/euctwfreq.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/euctwfreq.py"
+    ]
+  },
+  {
+    "sha256": "d77a7a10fe3245ac6a9cfe221edc47389e91db3c47ab5fe6f214d18f3559f797",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/euctwprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/euctwprober.py"
+    ]
+  },
+  {
+    "sha256": "257f25b3078a2e69c2c2693c507110b0b824affacffe411bbe2bc2e2a3ceae57",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/gb2312freq.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/gb2312freq.py"
+    ]
+  },
+  {
+    "sha256": "806bc85a2f568438c4fb14171ef348cab9cbbc46cc01883251267ae4751fca5c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/gb2312prober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/gb2312prober.py"
+    ]
+  },
+  {
+    "sha256": "737499f8aee1bf2cc663a251019c4983027fb144bd93459892f318d34601605a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/hebrewprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/hebrewprober.py"
+    ]
+  },
+  {
+    "sha256": "be9989bf606ed09f209cc5513c730579f4d1be8fe16b59abc8b8a0f0207080e8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/jisfreq.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/jisfreq.py"
+    ]
+  },
+  {
+    "sha256": "3d894da915104fc2ccddc4f91661c63f48a2b1c1654d6103f763002ef06e9e0a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/jpcntx.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/jpcntx.py"
+    ]
+  },
+  {
+    "sha256": "d47a904bd3dbb678f5c508318ad24cbf0f17ea42abe4ea1c90d09959f110acf1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langbulgarianmodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langbulgarianmodel.py"
+    ]
+  },
+  {
+    "sha256": "2ce0da8efb1eb47f3bc980c340a0360942d7507f3bb48db6ddd85f8e1f59c7d7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langcyrillicmodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langcyrillicmodel.py"
+    ]
+  },
+  {
+    "sha256": "f18016edb53c6304896a9d2420949b3ccc35044ab31a35b3a9ca9fd168142800",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langgreekmodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langgreekmodel.py"
+    ]
+  },
+  {
+    "sha256": "2529ea984e44eb6b432d33d3bcba50b20e6038c3b83db75646f57b02f91cd070",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langhebrewmodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langhebrewmodel.py"
+    ]
+  },
+  {
+    "sha256": "4616a96121b997465a3be555e056a7e6c5b4591190aa1c0133ad72c77cb1c8e0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langhungarianmodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langhungarianmodel.py"
+    ]
+  },
+  {
+    "sha256": "f25d35ef71aefd6e86f26c6640e4c417896cd98744ec5c567f74244b11065c94",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langthaimodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langthaimodel.py"
+    ]
+  },
+  {
+    "sha256": "5b6d9e44d26ca88eae5807f05d22955969c27ab62aac8f1d6504e6fccd254459",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/langturkishmodel.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/langturkishmodel.py"
+    ]
+  },
+  {
+    "sha256": "4b6228391845937f451053a54855ad815c9b4623fa87b0652e574755c94d914f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/latin1prober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/latin1prober.py"
+    ]
+  },
+  {
+    "sha256": "011f797851fdbeea927ef2d064df8be628de6b6e4d3810a85eac3cb393bdc4b4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/mbcharsetprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/mbcharsetprober.py"
+    ]
+  },
+  {
+    "sha256": "87a4d19e762ad8ec46d56743e493b2c5c755a67edd1b4abebc1f275abe666e1e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/mbcsgroupprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/mbcsgroupprober.py"
+    ]
+  },
+  {
+    "sha256": "498df6c15205dc7cdc8d8dc1684b29cbd99eb5b3522b120807444a3e7eed8e92",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/mbcssm.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/mbcssm.py"
+    ]
+  },
+  {
+    "sha256": "2c34a90a5743085958c149069300f6a05c4b94f5885974f4f5a907ff63e263be",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/sbcharsetprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/sbcharsetprober.py"
+    ]
+  },
+  {
+    "sha256": "d48a6b70207f935a9f9a7c460ba3016f110b94aa83dec716e92f1823075ec970",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/sbcsgroupprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/sbcsgroupprober.py"
+    ]
+  },
+  {
+    "sha256": "208b7e9598f4589a8ae2b9946732993f8189944f0a504b45615b98f7a7a4e4c4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/sjisprober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/sjisprober.py"
+    ]
+  },
+  {
+    "sha256": "a8bd35ef8952644e38d9e076d679e4b53f7f55c0327b4ee5685594794ae3b6d6",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/universaldetector.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/universaldetector.py"
+    ]
+  },
+  {
+    "sha256": "21d0fcbf7cd63ac07c38b8b23e2fb2fdfab08a9445c55f4d73578a04b4ae204c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/utf8prober.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/utf8prober.py"
+    ]
+  },
+  {
+    "sha256": "b29dc1d3c9ab0d707ea5fdcaf5fa89ff37831ce08b0bc46b9e04320c56a9ffb8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet/version.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/chardet/version.py"
+    ]
+  },
+  {
+    "sha256": "a3693e41af9130d20999474873b294e95591fc4acd45b58d9710c8a65ee59b7e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/chardet-3.0.4.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/geocoder-1.38.1.dist-info/WHEEL"
+    ]
+  },
+  {
+    "sha256": "c81f45f9f0d0a73bb5bfc701a0a808acbd9271436a8e592a133b58ac654243ed",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/test/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/urllib/__init__.py"
+    ]
+  },
+  {
+    "sha256": "929ae59a946dbc36d6e46ab8dc7d668b62a6349da4bb32d039b6b46b91300e45",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/colorchooser.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/colorchooser.py"
+    ]
+  },
+  {
+    "sha256": "99d51bab5219a8e19a480efff11dfaec8ba40c2b0c7f35e2547ad3410a69ed9d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/commondialog.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/commondialog.py"
+    ]
+  },
+  {
+    "sha256": "d2a454ad92d13dd571b9e0012fd293cf311612c93ac4cd6b3a3c4ae8e1f15ed0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/constants.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/constants.py"
+    ]
+  },
+  {
+    "sha256": "92ca7ecefb3efc0f743fd44d1d2f12dbb7f593c7f8f331b605e9768f0655e72d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/dialog.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/dialog.py"
+    ]
+  },
+  {
+    "sha256": "0bf021d14ae7c9fd97284e6efa83fa9968b5e91ccc49780c035ba1052030298f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/dnd.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/dnd.py"
+    ]
+  },
+  {
+    "sha256": "4d76ab7e5849471a9ea5a44d483c3a2455151b3e4fd53d42e3fb85f5546a8f7c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/font.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/font.py"
+    ]
+  },
+  {
+    "sha256": "589b78b7cde42e6aff527a42585b8ba326b366bdf001438497a0039f7a2ca040",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/messagebox.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/messagebox.py"
+    ]
+  },
+  {
+    "sha256": "0d1ccdf1a040943054a350762831f3769452cd705f1f8ace3b3d22b875db41c8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/scrolledtext.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/scrolledtext.py"
+    ]
+  },
+  {
+    "sha256": "e8c86e561642255e177cfa4f49458a9432cb1848b4636665190f536ec98914bd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/simpledialog.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/simpledialog.py"
+    ]
+  },
+  {
+    "sha256": "68d78e7db5921a670debd5261067f8b49f902312d3e92539ca7ce6d625a07a90",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/tix.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/tix.py"
+    ]
+  },
+  {
+    "sha256": "ad1ac9a438dc3f682340dba4102bb8174dba3fe0a45bedc26b6b4de8e89af85c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/future/moves/tkinter/ttk.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/tkinter/ttk.py"
+    ]
+  },
+  {
+    "sha256": "72e23b4dc27569ebc0b6aefdf88228c7fa2159ce19bec03fc431b8195775293f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/http/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/xmlrpc/__init__.py"
+    ]
+  },
+  {
+    "sha256": "f4db7bc69c9eb770e63ab3d41a8a03740c261d966ed6a500cb611a27dde41a24",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/__init__.py"
+    ]
+  },
+  {
+    "sha256": "96f61bef2bbb3e102a15a00801d59cc2069623652682c794b9afb573402c1b40",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/codec.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/codec.py"
+    ]
+  },
+  {
+    "sha256": "47e876f43fba9ab9c9cdb5f1ca6ad6516ee2654bf2fb6e934306748a3e7b8b85",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/compat.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/compat.py"
+    ]
+  },
+  {
+    "sha256": "8c2a1a2dbddb036b52fc30f1f4fa46b8d4c46593768c0cc1dfaf5a3fe2076111",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/core.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/core.py"
+    ]
+  },
+  {
+    "sha256": "826cc5c195a3766b3790a67f33fbf0cfbf8b3ff4828187d2784d37076d50a6c9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/idnadata.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/idnadata.py"
+    ]
+  },
+  {
+    "sha256": "4d8d65a7164841610fead36a8d9905039860a0c58e8f53819a7506f22853f3b1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/intranges.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/intranges.py"
+    ]
+  },
+  {
+    "sha256": "6f1063a4b9c4d3aff58d260a132e6cbce32ed7333738cced5d551bd6d3e5729d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/package_data.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/package_data.py"
+    ]
+  },
+  {
+    "sha256": "94c770db3763907d495165cf3c47c5512613dc5ca3eb46c199f2efbf2e66ee4a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna/uts46data.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/idna/uts46data.py"
+    ]
+  },
+  {
+    "sha256": "f3335865bc10497a01f487d73a33df78dc2f02c00b0237df824dbb16abc259ba",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/idna-2.10.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools-44.1.1.dist-info/WHEEL"
+    ]
+  },
+  {
+    "sha256": "09903f2a0bd340e3c0635fccae525e43a78c87611e8b8fca22fe09bb2024a5fc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/libfuturize/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/libpasteurize/__init__.py"
+    ]
+  },
+  {
+    "sha256": "46b674fb7c34f4a6a6afdc9e55c33785caf05ca5b54c4c57b5f5414c0d7279d2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/README.md",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/README.md"
+    ]
+  },
+  {
+    "sha256": "99838669da1ad463e9d15201f986d4c1d19825d3a6371027bb8931f4fefb9dd3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/__init__.py"
+    ]
+  },
+  {
+    "sha256": "27e108f19d8a13fe9ab6aad2c7a10785f00660cb29e9e9fc6292b6a3a2995c00",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/animation.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/animation.py"
+    ]
+  },
+  {
+    "sha256": "173d74e65970297452e12e4562b13df523e94fa12b1173f4d30dc8e53659c400",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/attribute.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/attribute.py"
+    ]
+  },
+  {
+    "sha256": "a4ed7b05f4d878c4329dbe428e7073bde14667a1ef24941c94f874eed20acb51",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/cmds.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/cmds.py"
+    ]
+  },
+  {
+    "sha256": "85a1d1e9ac2b2b723577f38ac238329b46bac68f2d6444edf2ba9d9295f15522",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/decorators.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/decorators.py"
+    ]
+  },
+  {
+    "sha256": "8fd41647f55ccca84a0e61f6e878eee7304d40a34f53981f10865b9626b41660",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/gui/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/gui/__init__.py"
+    ]
+  },
+  {
+    "sha256": "5423f8a94c627e2ae09549f83e530390ad90d0481d9e646d3daf3d42832c40cb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/gui/framerangemenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/gui/framerangemenu.py"
+    ]
+  },
+  {
+    "sha256": "baa34cac33f72c28124119b843a2df7cc0a5f80ada06c92200cc88002f3f8a07",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/gui/modelpanelwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/gui/modelpanelwidget.py"
+    ]
+  },
+  {
+    "sha256": "5159cb441b750dc906fa1ce2237f12aaa03a5e6f17c0a0390645cc13c5dd2080",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/gui/thumbnailcapturedialog.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/gui/thumbnailcapturedialog.py"
+    ]
+  },
+  {
+    "sha256": "312d19e1d030645097da0322323ccb48e95b41d543947e5563f965f845475e0d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/gui/thumbnailcapturemenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/gui/thumbnailcapturemenu.py"
+    ]
+  },
+  {
+    "sha256": "e261f21aa085621e7ab82975d65f55d8ac233d94fd40f7f65c95e76c8734173f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/matchnames.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/matchnames.py"
+    ]
+  },
+  {
+    "sha256": "6a46daff766d03d615681525c24085d5611b2d6ca56ef77fcfe43e824150a350",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/mirrortable.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/mirrortable.py"
+    ]
+  },
+  {
+    "sha256": "473c4548381e316cac3a08b63813b48f6668d0cd383c125ae4bebc5c412d522f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/namespace.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/namespace.py"
+    ]
+  },
+  {
+    "sha256": "7acb5125196f8c0810f975c3202ddbaceedf3b7a9bf7f22e7b655a44750e429a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/node.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/node.py"
+    ]
+  },
+  {
+    "sha256": "11ab77e2b7f8c412c7cbe4c5843c4bba08d8cca5fccfb50e457b976bd2c7aafe",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/playblast.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/playblast.py"
+    ]
+  },
+  {
+    "sha256": "c0ba7fd5bf7b27d54e90bd7617c0a27f7d6074913adfb78d7517ce623a622ff0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/pose.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/pose.py"
+    ]
+  },
+  {
+    "sha256": "d2489577bee065dc359a65a2cc885c078a35565498ec34da15197eae85df546d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/scriptjob.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/scriptjob.py"
+    ]
+  },
+  {
+    "sha256": "7a2fb7cdbebf786e007fd1d9551b789a8ffc6dda1ce40db3c20884d0c7e601b5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/selectionset.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/selectionset.py"
+    ]
+  },
+  {
+    "sha256": "f4b36670f82efdc1fd38dc8b712ee1eeed5478b5ba9bf2b6423dae1387a2564b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/__init__.py"
+    ]
+  },
+  {
+    "sha256": "32bd20460cf5e31526bc0cc161da8e84bae922b1780de77bcf82d7e7bd211e48",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/anim.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/anim.ma"
+    ]
+  },
+  {
+    "sha256": "d0bd445c72559ef2fab18c68d91001a7962adc405ad107b543f469d9f33c79f3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/animation.anim",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/animation.anim"
+    ]
+  },
+  {
+    "sha256": "dda27ac8a7c2f6d02d309aee940c7824be4b82e5fcd463126b00f335aa4670c7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/pose.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/pose.json"
+    ]
+  },
+  {
+    "sha256": "d9419e1ed6985e46091f21f18b852df7e59cb79d3a2c911053f43c27b41c4399",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/sphere.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/sphere.ma"
+    ]
+  },
+  {
+    "sha256": "009bf09ea0df1b580604636b65c5b6bd4f218f0e552d4d10dc346f51cca94e5b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test.ma"
+    ]
+  },
+  {
+    "sha256": "01e641c20f7e1c7e0dacd56a5a70486cd373f36f56f67b548250bc0707efb64c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_anim.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_anim.ma"
+    ]
+  },
+  {
+    "sha256": "9715b5a8f6a7d3a65af2f7cdf96c91ac8c3d57eaa439f9f064b0e644291f01f5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_bake_connected.anim/animation.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_bake_connected.anim/animation.ma"
+    ]
+  },
+  {
+    "sha256": "3cead6c5aeb6008169f17b529c445f00db52f7f68346a8061bfdf4228f81edcb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_bake_connected.anim/animation.mb",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_bake_connected.anim/animation.mb"
+    ]
+  },
+  {
+    "sha256": "cefa6cbe047220143fd07fa6a699c1bf29cf2deda82cdb8d7514136d79b71a23",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_bake_connected.anim/pose.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_bake_connected.anim/pose.json"
+    ]
+  },
+  {
+    "sha256": "145b956c648ef3c7d84f49acf8e89321707cb969d29c74a5c82fa6099b785039",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_bake_connected.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_bake_connected.ma"
+    ]
+  },
+  {
+    "sha256": "a5ff731ea127335a0bb968fb11e52d69d8244824841d93991b7fc0fa4f6161b9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_insert.anim/animation.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_insert.anim/animation.ma"
+    ]
+  },
+  {
+    "sha256": "bf20621901e5288fc3dd0160950eb90ec41ce8516ec5d0c230d04668ed25efc7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_insert.anim/animation.mb",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_insert.anim/animation.mb"
+    ]
+  },
+  {
+    "sha256": "4fb3cc92cfec5c476534b2d2e06e600d5f4d3863862167bcc12389172b256bc7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_insert.anim/pose.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_insert.anim/pose.json"
+    ]
+  },
+  {
+    "sha256": "1354da741245a6a8a4dc052a7d2dff344d79139c674da62329761c76596dc115",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_replace.anim/animation.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_replace.anim/animation.ma"
+    ]
+  },
+  {
+    "sha256": "24c3c2e0ccbcee9d817236ba6aaafa4df023abb220d8668005f1856a67a77c74",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_replace.anim/animation.mb",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_replace.anim/animation.mb"
+    ]
+  },
+  {
+    "sha256": "b49919c2931e7ac98534c401d2eaab842dc5966c07df4461cdb2db2b9f7217a5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_replace.anim/pose.json",
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_replace_completely.anim/pose.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_replace.anim/pose.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_replace_completely.anim/pose.json"
+    ]
+  },
+  {
+    "sha256": "d15251986abff118f4ae107b2741dc59ff22fe1dc390e0e899059f412a0d8eba",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_replace_completely.anim/animation.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_replace_completely.anim/animation.ma"
+    ]
+  },
+  {
+    "sha256": "ced18746c535da56d0a07fd7022de5c8417a845f6bedc6def112d920014a158a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_load_replace_completely.anim/animation.mb",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_load_replace_completely.anim/animation.mb"
+    ]
+  },
+  {
+    "sha256": "90a957b0c152717202fc558685e254cef0da19baac8afaed033e6661d0b28078",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_mirror_tables.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_mirror_tables.ma"
+    ]
+  },
+  {
+    "sha256": "3382091bf2eff30ed610f026f3da8b60a3c1717688699fd13deb3498964cde16",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_non_unique_names.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_non_unique_names.ma"
+    ]
+  },
+  {
+    "sha256": "e67f13ea3e8c33a123c3a12b349e62e844a5c8374942f786700167ce674f1aef",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_non_unique_names.pose",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_non_unique_names.pose"
+    ]
+  },
+  {
+    "sha256": "a2ee3c0d06f5e6224392b7ff75047706b56c5ed59a4fd93404a6635aed9775b0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_older_version.anim/.studioLibrary/record.dict",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_older_version.anim/.studioLibrary/record.dict"
+    ]
+  },
+  {
+    "sha256": "eaebed1d3d4b1330e0d36f7463741efb9328b0feadc3401aa4c0530f20d9b55b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_older_version.anim/animation.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_older_version.anim/animation.ma"
+    ]
+  },
+  {
+    "sha256": "ed25324c7f43cc34149d66260d0c473e6a4ab70f74bf4156d1b6eaa8436172fa",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_older_version.anim/pose.dict",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_older_version.anim/pose.dict"
+    ]
+  },
+  {
+    "sha256": "3f752419fd9afddb416bed2dae0e565f227bea05aee7dde7c3ede034527dc2c4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_older_version.dict",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_older_version.dict"
+    ]
+  },
+  {
+    "sha256": "c740ab1ef318727d0483a077ea576b4178bb566bcec7e9faff872c5767574b27",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_pose.ma",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_pose.ma"
+    ]
+  },
+  {
+    "sha256": "2c7ad8ff5c6776f35fd56dd9f9a7e98489ebc3727ff8a91dd6282414caccf377",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_pose.pose",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_pose.pose"
+    ]
+  },
+  {
+    "sha256": "08f1ff1e620d56ac5e359f1f9fbca470196682c7ffa5259c638c20ebdabc19d5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/data/test_poseplugin.pose/.studiolibrary/record.dict",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/data/test_poseplugin.pose/.studiolibrary/record.dict"
+    ]
+  },
+  {
+    "sha256": "158c4a5c13ed120539b621c0b392d183888163bb83b99c9a4aaec38d01075128",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/run.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/run.py"
+    ]
+  },
+  {
+    "sha256": "b599268a5ec8cc0416a78ffeaedbec11ad58aa74efb09e514a9ecf01679380a5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_anim.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_anim.py"
+    ]
+  },
+  {
+    "sha256": "841bda346311b2160ba59d570e070f4bc3d6725a51af5d5e195d0c12a035cefc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_attribute.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_attribute.py"
+    ]
+  },
+  {
+    "sha256": "5284edd3b857d5d2efecdde672cc9a86616a7ba42939f94e55a6524265d3c326",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_base.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_base.py"
+    ]
+  },
+  {
+    "sha256": "7bb01209ef0208b580a9d92984df899a630a6c28f18fd58fcfbd576a0ff4071f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_match.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_match.py"
+    ]
+  },
+  {
+    "sha256": "5f97003202a68da522eeee32fed15224cc4439af70a0c44b47c7602429eb041a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_mirrortable.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_mirrortable.py"
+    ]
+  },
+  {
+    "sha256": "b976470c7aefe66dc7ff0ad8d61bd9e0677ae5b7205e37054f4bf2322634fc0d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_pose.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_pose.py"
+    ]
+  },
+  {
+    "sha256": "a0167b631d2aae81a6b4ab748c43b88228fc8d578519c3c734ec477ca101f18e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/tests/test_utils.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/tests/test_utils.py"
+    ]
+  },
+  {
+    "sha256": "a96e8e3a3c309024822d0eacceae03418d9cb5ffc908c3ad33995ad80116561b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/mutils/transferobject.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/mutils/transferobject.py"
+    ]
+  },
+  {
+    "sha256": "e9e9dba795e045f8c18ec23df9b9f4d078c77f94c7db53c330e2a4256f31c3ec",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/packaging/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/_vendor/packaging/__init__.py"
+    ]
+  },
+  {
+    "sha256": "5f0932d453253242491a2741339d090bb14a728b16ce48c85be5a1406ac17453",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/__version__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/__version__.py"
+    ]
+  },
+  {
+    "sha256": "671dcf9c451c7327ec07e89ed759d95405bca82949cb4831d6a34c13bae04f5f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/_internal_utils.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/_internal_utils.py"
+    ]
+  },
+  {
+    "sha256": "3e51ccf874f73d0e65cae7e8786995fa7271462ed49d4c86561ece57b07d5d5e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/api.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/api.py"
+    ]
+  },
+  {
+    "sha256": "38ca092152b244bcbd4c7afdd72f2bc72b19b9c9703c1f8ad57835cc1a265214",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/auth.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/auth.py"
+    ]
+  },
+  {
+    "sha256": "63e6ca5fa4ef5b716762513a02ed125ed55559c68d745bee030431c3e1b48932",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/cookies.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/cookies.py"
+    ]
+  },
+  {
+    "sha256": "411786cb2d1b45caf9ae4c02b8e6cd6a46d8b1cec492229e0701b8a877a4af64",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/hooks.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/hooks.py"
+    ]
+  },
+  {
+    "sha256": "381b7042cd6f8e4075c5a985762fe9e72f0155e5f5e8126841cc12c31fd8ddf2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/sessions.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/sessions.py"
+    ]
+  },
+  {
+    "sha256": "813efd3dbb3f7108c1829f9fbeb520835767d8340edf66c38f84c89e39cc3d27",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/status_codes.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/status_codes.py"
+    ]
+  },
+  {
+    "sha256": "9ac02dafd9aad49c4777e251ca220b7dd165a5b270bef16e3f7adf5104ff4311",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/structures.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/structures.py"
+    ]
+  },
+  {
+    "sha256": "541b3df5cbd5f19dbd5865de599a87cd9f34fe7bb5030c2363325f7b4c1022fb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/requests/utils.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests/utils.py"
+    ]
+  },
+  {
+    "sha256": "53867fcafe77e16e423728d8f62f15d4e5d8d928c09f2f32d8be6f0cb8614e13",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/six.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/six.py"
+    ]
+  },
+  {
+    "sha256": "1a8b95b0dcf083a8c00d94e68a6308ea8aa6c0a4acc27328f5d879b4635558ee",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/_collections.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/_collections.py"
+    ]
+  },
+  {
+    "sha256": "6c36f2384856d8228b25c42a00a032ac41cdf9a925b321c52aaeaf17c645b269",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/contrib/_appengine_environ.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/contrib/_appengine_environ.py"
+    ]
+  },
+  {
+    "sha256": "57b1a7ba3c67599876376b0cb15e4de1df489b29a89249b7cc1c20b7beff6d21",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/contrib/_securetransport/low_level.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/contrib/_securetransport/low_level.py"
+    ]
+  },
+  {
+    "sha256": "6b8d3603018dfcb97737ee2eaff012e94ad4fb2714b659d8aa8045efa94e460f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/contrib/ntlmpool.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/contrib/ntlmpool.py"
+    ]
+  },
+  {
+    "sha256": "bc10c58d29c7da059afb3b4c2956a2c16e3a2b59a50d92aabe8fd50289df75c6",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/contrib/securetransport.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/contrib/securetransport.py"
+    ]
+  },
+  {
+    "sha256": "9f30cc80320525656e6ca1eabc89f6f922823bdd618492273fdd968070a11b30",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/contrib/socks.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/contrib/socks.py"
+    ]
+  },
+  {
+    "sha256": "0f626f69beccee6fe7d2b9e6066ab8f35a5aa154f7d95bd5781e95790334cbec",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/exceptions.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/exceptions.py"
+    ]
+  },
+  {
+    "sha256": "92ba03efa40af867471d6edffc050de17c430b73903c8d8516b4bd7922f8042b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/fields.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/fields.py"
+    ]
+  },
+  {
+    "sha256": "be3d2a6eba53d40173bef5b84ae0bc3399098b0ef07ed1dc4abfbb6fc5293e9c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/filepost.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/filepost.py"
+    ]
+  },
+  {
+    "sha256": "87804b843e2d2da071d5a75a0ed2977eea6c82a634c162d76ff7f5ff256557a0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/packages/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/packages/__init__.py"
+    ]
+  },
+  {
+    "sha256": "d34e70aef1fefe95929d316a436b1dcf3878cd50ad414510e26476632c707340",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/packages/backports/makefile.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/packages/backports/makefile.py"
+    ]
+  },
+  {
+    "sha256": "69dc78cfe78cfc3d15beed0822a573140090feec7d97ae32ec391211f6f1083b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/packages/six.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/packages/six.py"
+    ]
+  },
+  {
+    "sha256": "cb080a32d7c78b5f83ad79733df540873b0bcf3a9c2bb193e9e2e076875ed458",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/packages/ssl_match_hostname/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/packages/ssl_match_hostname/__init__.py"
+    ]
+  },
+  {
+    "sha256": "896100206ad5346a0e990c9f885c02a86f88c98cba18843e8c9f500ac5fd962e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/poolmanager.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/poolmanager.py"
+    ]
+  },
+  {
+    "sha256": "861a07bc411ab7277d4e7e446c68d0d1e9a7f8434c0b2639f75c8d5939de20d0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/request.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/request.py"
+    ]
+  },
+  {
+    "sha256": "6d635a6affce4fed4befeb319b9f5c19be7dac339195b85bff89e876e3399b45",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/__init__.py"
+    ]
+  },
+  {
+    "sha256": "36cc5400a43df062b2c2d6befb3839ec2755a5e4c223a37e184942abbf0397c5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/connection.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/connection.py"
+    ]
+  },
+  {
+    "sha256": "9b24d7dc90c79ed8252903417f76fa75ab071feb85f96e7dbf319242215d01f2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/queue.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/queue.py"
+    ]
+  },
+  {
+    "sha256": "0beebe0167dfc591b4dc07511a8639f6eaac9f809522d294ea08f1cfb1dcdcc7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/request.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/request.py"
+    ]
+  },
+  {
+    "sha256": "fd66d342bf31450b89b98dab4c867155d243ea69c43ad42ea6368afdb17f563f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/response.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/response.py"
+    ]
+  },
+  {
+    "sha256": "df06efed277360d3b13dc0621643c2b9b4db2b5ffabd649ea739ce5e2ae151f0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/retry.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/retry.py"
+    ]
+  },
+  {
+    "sha256": "dea6b0528f9366ae2aeedc9e453a0c20e74d1843818ce39056aee71e72ebc8fe",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/timeout.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/timeout.py"
+    ]
+  },
+  {
+    "sha256": "938e8acea218bb7567ce56b9616dc4bed22736553f432705a900208483b1a008",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/urllib3/util/wait.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/urllib3/util/wait.py"
+    ]
+  },
+  {
+    "sha256": "00329ec9a1b2285e43c01344d2c444e69bd6f9b4a414c25f06e873677adc78fe",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pip-20.2.3.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/wheel-0.35.1.dist-info/WHEEL"
+    ]
+  },
+  {
+    "sha256": "b66ae9fa5bbea8ed62ef967320de40d769ca4510f50a6e15a64fb92d1f6b8a6b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pkg_resources/_vendor/pyparsing.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/_vendor/pyparsing.py"
+    ]
+  },
+  {
+    "sha256": "03a85d259563237b7f81e79b67d07352fc11ac85e8d257f0cd094cd8b70ac9ab",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/pkg_resources/_vendor/six.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/_vendor/six.py"
+    ]
+  },
+  {
+    "sha256": "02f47459e4e90dac53eb8e5b979150c542ba34fb1396cdadb69706260de3d578",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/ratelim-0.1.6.dist-info/WHEEL",
+      "MST5_2022_07_29_11_03_06/resource/scripts/requests-2.24.0.dist-info/WHEEL"
+    ]
+  },
+  {
+    "sha256": "75f12ea2f30d9c0d872dade345f30f562e6d93847b6a509ba53beec6d0b2c346",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/cli-32.exe",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/cli.exe"
+    ]
+  },
+  {
+    "sha256": "5c1af46c7300e87a73dacf6cf41ce397e3f05df6bd9c7e227b4ac59f85769160",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/gui-32.exe",
+      "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/gui.exe"
+    ]
+  },
+  {
+    "sha256": "98fc6e1dd157f1fa6af30821017595264d08f9277064c6b0e664a3fe0fc62cc9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/__init__.py"
+    ]
+  },
+  {
+    "sha256": "738b7d1d52dc6fccc016b2208e374af13d50ca61c9ffaaea9a021c73a732df79",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/config/default.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/config/default.json"
+    ]
+  },
+  {
+    "sha256": "79d9749bbc72a456cb1a6a3d90ad49db966231594932b488fa1cd6fae07d04c7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/config.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/config.py"
+    ]
+  },
+  {
+    "sha256": "c45ce1af08343c7fafb3beb5822346c536c03db4a16acd486ecc18b18c7fea8c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/folderitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/folderitem.py"
+    ]
+  },
+  {
+    "sha256": "8bd2829ca0256bbdb00e0e6c9f34ae7bca9def91d952e0b9edd4237d75395d95",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/library.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/library.py"
+    ]
+  },
+  {
+    "sha256": "9bfdc499216fa78cd4243076c5a5d5a0d4b41bb664826ed62b43487684a6f082",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/libraryitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/libraryitem.py"
+    ]
+  },
+  {
+    "sha256": "5edc679e1216131b2835a1aa0cae813c360a47896e2f9bb9f41e39af6d512bb8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/librarywindow.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/librarywindow.py"
+    ]
+  },
+  {
+    "sha256": "b6b4496dbe95851d1562661d7b44e06d367123544676396441fdf958848cd325",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/main.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/main.py"
+    ]
+  },
+  {
+    "sha256": "a11130ede83f85d946b1929cf3fd20ade692a48f4d9cc9f0b22a15163ba09ead",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/css/default.css",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/css/default.css"
+    ]
+  },
+  {
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/LICENSE.txt",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/LICENSE.txt"
+    ]
+  },
+  {
+    "sha256": "1b43de2449d39b65ff6f63315d4afda585f72fbbec2e3d9a56f59de6c75149d3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-Bold.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-Bold.ttf"
+    ]
+  },
+  {
+    "sha256": "3575d2afaaad69970380237a5d6357b6db241f53b77607482eaf9f299b8c07ec",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-BoldItalic.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-BoldItalic.ttf"
+    ]
+  },
+  {
+    "sha256": "395f150240d43dff8baea6586baf5665337de57b8204a501fbd6148b2fe165b7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-ExtraBold.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-ExtraBold.ttf"
+    ]
+  },
+  {
+    "sha256": "d5de39bcdd010089d9db8dd1aebaefaf9e691bf9a49282ff43e1d1869b417892",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-ExtraBoldItalic.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-ExtraBoldItalic.ttf"
+    ]
+  },
+  {
+    "sha256": "6cb918a707a06c4f98221d09344af4b98c9cb6184b13309a579caf0418d5eb74",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-Italic.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-Italic.ttf"
+    ]
+  },
+  {
+    "sha256": "1c8d3cc6810ecd3623ebff7d2c3db1a44024260c5ae662f8166d69b9425828ed",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-Light.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-Light.ttf"
+    ]
+  },
+  {
+    "sha256": "fda70df85987b394ff384b899703bc0e55ac7bdba94d06f47462e155cf0c0350",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-LightItalic.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-LightItalic.ttf"
+    ]
+  },
+  {
+    "sha256": "13c03e22a633919beb2847c58c8285fb8a735ee97097d7c48fd403f8294b05f8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-Regular.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-Regular.ttf"
+    ]
+  },
+  {
+    "sha256": "b4c2050b25d3d296d5cf58589ca00816dc72df42262c2f629d5c6a984a161aa4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-SemiBold.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-SemiBold.ttf"
+    ]
+  },
+  {
+    "sha256": "a8f2af8e79f46686b1cfcfb3a1fd53e94e88308d7c6ee7f85c733f4796fcc3a0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/fonts/OpenSans-SemiBoldItalic.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/fonts/OpenSans-SemiBoldItalic.ttf"
+    ]
+  },
+  {
+    "sha256": "6b7b32a7cb7e9facf88e59da709ab8216cc9e17b7b2f1322871d7630b61ec543",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/add.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/add.png"
+    ]
+  },
+  {
+    "sha256": "43a76577fa555f3e59d396fd349e2336c40457dbcbeb183b0ce57a35bcd20ffd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/add_28.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/add_28.png"
+    ]
+  },
+  {
+    "sha256": "a52a8ffbc9f60989ef0f9ac3dee1d8bf8f847c331bf71e42d01a96bc74013b46",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/archive.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/archive.svg"
+    ]
+  },
+  {
+    "sha256": "24177a7659f0e1630ca9b003b0cac6e6e5d724bea284ca4fedcecc8fc79af210",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/asset.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/asset.svg"
+    ]
+  },
+  {
+    "sha256": "f3262b293a78574cfa2141dac892092a74beae5ba011603a92798255e43052e4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/assets.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/assets.svg"
+    ]
+  },
+  {
+    "sha256": "6209a62caac27ec664c1d7721e8c54dadda2dac65c725e659226358957b0ca19",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/book.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/book.svg"
+    ]
+  },
+  {
+    "sha256": "7fafda745ffc45dc2a6a9df43b1e4c166d9c705cf59ebc8ec77b05efc3dc6c29",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/branch_closed_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/branch_closed_black.png"
+    ]
+  },
+  {
+    "sha256": "f7dd074db5f6ea92d30d6c61433b21667cbe49beff4eb0f05208bbc05f96dc81",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/branch_closed_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/branch_closed_white.png"
+    ]
+  },
+  {
+    "sha256": "2d9c05549948cabe6feb36b934e30e7cc3d40b98829ceb16c8abc7a61240fb95",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/branch_open_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/branch_open_black.png"
+    ]
+  },
+  {
+    "sha256": "633b69da863c8dd903c645d976592c71aab433858a18326b6cee5752d614ee2e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/branch_open_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/branch_open_white.png"
+    ]
+  },
+  {
+    "sha256": "5714ad409a144845d4402bafcb1ad7124592d12b5e0c11f1dbb9a2c67596a723",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/camera-alt.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/camera-alt.svg"
+    ]
+  },
+  {
+    "sha256": "4ab474ce93145ac113381b1aa37d2e0c3ec861d689be28761d0eaabf7313cd9f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/camera.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/camera.svg"
+    ]
+  },
+  {
+    "sha256": "40cd72420065f1a44a42a3f14dd2a14dc1cbce24c43f01b33e89670376c3a9e9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/cancel.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/cancel.png"
+    ]
+  },
+  {
+    "sha256": "4f73088b0e9ecb91172a832197594a169ede1c6be2b0a54e57392ac3f6245149",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/caret-down.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/caret-down.svg"
+    ]
+  },
+  {
+    "sha256": "77b9be038597376a746349b37d507beb3fa1eb56b909d6c169829459202a4633",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/caret-right.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/caret-right.svg"
+    ]
+  },
+  {
+    "sha256": "a9629ac8b2ba365a630219f09c4924172ab84800f18a3f1291f7cf3180cd72e7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/character.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/character.svg"
+    ]
+  },
+  {
+    "sha256": "e10f741f73658a4870339a792124f2476a6ceb1dbbf6f779019c827125ba0954",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/check_box_checked_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/check_box_checked_black.png"
+    ]
+  },
+  {
+    "sha256": "260e21fa44fe461047a56e4fa0b465076cace44e1089021f96c09d9f5760042c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/check_box_checked_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/check_box_checked_white.png"
+    ]
+  },
+  {
+    "sha256": "7d5d307369e5b44e4e617d014610ba164581c6b7dd5b55990f01ca73dae86568",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/check_box_unchecked_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/check_box_unchecked_black.png"
+    ]
+  },
+  {
+    "sha256": "bfd2d7b4f7064ef22882efd36edec6bad6740b6a5103618b744977c7f47b08a7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/check_box_unchecked_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/check_box_unchecked_white.png"
+    ]
+  },
+  {
+    "sha256": "c414691948b08ea8e3a2074dc9b1ce64ce8822934ca8e57b35b1f5184023e5fb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/circle.png",
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/radio_button_checked_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/circle.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/radio_button_checked_white.png"
+    ]
+  },
+  {
+    "sha256": "1f36e6941ccb13967f486c99c13a0f063555582dfbe58d08a788e0186633be08",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/circle.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/circle.svg"
+    ]
+  },
+  {
+    "sha256": "11637384309fc7511b4dc1abc51b1b0e59592dc6adb6f51e19978714af039c51",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/cloud.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/cloud.svg"
+    ]
+  },
+  {
+    "sha256": "08497d4a67d8f5df5fa891c7db3d4739a50be90f3c480f0c481e0fe1c84898e2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/cog.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/cog.png"
+    ]
+  },
+  {
+    "sha256": "e7700004ee35e5580e78e1a68961cac99c28e63645254454e96471d9def11afd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/critical.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/critical.png"
+    ]
+  },
+  {
+    "sha256": "e5d65c4bf8d462d3a877308b3e95a326ffcb58549685060dcd4b9384f5b6e605",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/cross.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/cross.png"
+    ]
+  },
+  {
+    "sha256": "9bc341f3727fc445e12d3b1e488fe81b32c3ca0e6b1f07ca58a633839034c967",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/database.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/database.svg"
+    ]
+  },
+  {
+    "sha256": "348d23570f7fa40078f1a5de83883f38dff0a2132096a9f1aa2e797282f8e4f2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/delete.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/delete.png"
+    ]
+  },
+  {
+    "sha256": "d50480f253ca56e1a8a5cec5c45c9ed303b5e6f71b09648f0b3daa1e4746b13a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/drop_arrow_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/drop_arrow_black.png"
+    ]
+  },
+  {
+    "sha256": "a8a7cebd20bccf3f941f41a60d997ce5c82480df3bdf0fdebdb41b55dcf26208",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/drop_arrow_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/drop_arrow_white.png"
+    ]
+  },
+  {
+    "sha256": "1fd88e3dadb552fa0f5a0cb0e1b9ad55624c2c4a134f10bc8cb9e227cfd5b161",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/environment.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/environment.svg"
+    ]
+  },
+  {
+    "sha256": "c8e5ed779f8b7941d5d6e73f241ecda5d29b14445b9dd5546ef402ba1edfe088",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/error.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/error.png"
+    ]
+  },
+  {
+    "sha256": "0a30fe9f64cdb4d1f31d5a73d5c3d320fb21e832044e451fb03402df731544fe",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/expand.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/expand.svg"
+    ]
+  },
+  {
+    "sha256": "57f8c2f08c45c8508f7e93743d7bae3c092e0d48bff765a5f2d0ac0c2f8e7c7d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/face.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/face.svg"
+    ]
+  },
+  {
+    "sha256": "b504d8a763386ac788238811c5a1b2fd317d407de05b56eb57cbb5d782d05953",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/favorite.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/favorite.svg"
+    ]
+  },
+  {
+    "sha256": "ad87a1be830f915680eea354e539f36504555bd8d6e8e73f65878d80d06bb867",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/file-alt.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/file-alt.svg"
+    ]
+  },
+  {
+    "sha256": "508a280008b18b0ee15127de3eed4dfb2092ee18d14cab5653ba584624ed8670",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/file.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/file.svg"
+    ]
+  },
+  {
+    "sha256": "215f53e9b813065abf61bab93c6ea660cc0069bb0320e8e2e6b74622252e4e33",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/filter.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/filter.png"
+    ]
+  },
+  {
+    "sha256": "9daa580e54338bff8fb9cc033780a3e70792c598e06085cf000e2c7ee0c01466",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/folder.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/folder.svg"
+    ]
+  },
+  {
+    "sha256": "127b1d13561c067c2c2dc02b34615a555423bef8d00c68b635916779b35fe17e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/folder_collapsed.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/folder_collapsed.png"
+    ]
+  },
+  {
+    "sha256": "c6940eadc563d3e04348d23c2ca17990eef4f83195cf20245877ef6a29f08650",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/folder_expanded.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/folder_expanded.png"
+    ]
+  },
+  {
+    "sha256": "2c4fbfe91bca61f44a127aed4541acef580fb093d71e515dee7c3848c41d8251",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/folder_item.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/folder_item.png"
+    ]
+  },
+  {
+    "sha256": "aab15b3552863bb18ed899b8a2092835720cb30fe0d3af69746053398fd25f7c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/folder_open.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/folder_open.png"
+    ]
+  },
+  {
+    "sha256": "0921a260c6853e7449fe057f16e9bd766be22af9710c3da601ede00b0ff6fa48",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/folder_open.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/folder_open.svg"
+    ]
+  },
+  {
+    "sha256": "d13428f35f026bb638b92b2f42ec17a65a8ecd81f4d6e289115d8d5cc893c42d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/globe.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/globe.svg"
+    ]
+  },
+  {
+    "sha256": "6df28a7582e730124df0faeee7638565ed6275821d42156a795e8479116ea21a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/groupby.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/groupby.png"
+    ]
+  },
+  {
+    "sha256": "c03e655409fa04010429757eac9b37efebb4663329b83bd4bba71ecd41de1716",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/hand.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/hand.svg"
+    ]
+  },
+  {
+    "sha256": "71d27a898b2c06f202427a52f23c299ca6bd2be6c65b6e4f9d49c264d9796840",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/header.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/header.png"
+    ]
+  },
+  {
+    "sha256": "b051348e7d86704aee33afc57d0de7275a43b55582c46c1d361bac1e076ce5f3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/icon.png",
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/logo.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/icon.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/logo.png"
+    ]
+  },
+  {
+    "sha256": "fccfdaf1d96225ad792a62b1f2f4fae79b59aa4e21a216b8e56cd1fb415a6a88",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/image.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/image.png"
+    ]
+  },
+  {
+    "sha256": "0af7eabd37feb2c48c96e7fa56ac13cc10d6a53307b5adfec809ed3c0a960460",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/inbox.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/inbox.svg"
+    ]
+  },
+  {
+    "sha256": "2815970ee35ffc05af25f63955b509ceb36254445883a16667c4489dc3079392",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/info.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/info.png"
+    ]
+  },
+  {
+    "sha256": "004d2bd7ded1867a8b96147c03c8bf3cdc29c608a221664ba67cb37cb5ed7923",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/layers.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/layers.svg"
+    ]
+  },
+  {
+    "sha256": "c82a7e0a362ab6ae87652a0406b299d638c61c94d7d2af77e6e11becc156dcd2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/lock.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/lock.svg"
+    ]
+  },
+  {
+    "sha256": "8d137c0767cab7101f5ff56c0746c8bd06ce4f186d00fc7b09566705eed7ea46",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/logo_high.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/logo_high.png"
+    ]
+  },
+  {
+    "sha256": "aec62a01d23b0e0e46dd7a59a9f9ee72a3ab8ec7db7683451d784d6bb09e8994",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/preview_placeholder.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/preview_placeholder.png"
+    ]
+  },
+  {
+    "sha256": "e40ca9f530b0052ce03dcefa1ed0a85bc76900acda0a1d6a55d4c9b8caf306e3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/question.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/question.png"
+    ]
+  },
+  {
+    "sha256": "d1359c2ef8e35c05cdd3fe52276039fe49ed04773dc9d7547688a3103e547a05",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/radio_button_checked_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/radio_button_checked_black.png"
+    ]
+  },
+  {
+    "sha256": "bd23fb39f3ce43ffc6ed1543776f887fe7d4bef9cec72a6f64f835cdf66a737b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/radio_button_unchecked_black.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/radio_button_unchecked_black.png"
+    ]
+  },
+  {
+    "sha256": "d642cf470d3aa8a1dd9cce394db02ca2082ad2b40e2115e6e47fb396e567d99d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/radio_button_unchecked_white.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/radio_button_unchecked_white.png"
+    ]
+  },
+  {
+    "sha256": "15dfcc339c2ae21ce4bb2dd1ba2ec2fb70934a81ab38b48d51a84ed0e742c19a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/search.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/search.png"
+    ]
+  },
+  {
+    "sha256": "b7464915119a64389b063ea769eb254743cee851ed3469a51d75713698b03675",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/search.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/search.svg"
+    ]
+  },
+  {
+    "sha256": "ec4ec00f09dcc9103b621cef2243ebfcc716b56307078e2646dd15f45fb3f99a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/settings.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/settings.png"
+    ]
+  },
+  {
+    "sha256": "08d0a218d8e65b1f95404a0320e23ad583dbc461dc2d39f37a6602ac71ca0263",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/share.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/share.svg"
+    ]
+  },
+  {
+    "sha256": "a151fdbfdb25c00522a8fbf8096a17d0571d5caf37ec957f0ddc53e685f7b43d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/shot.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/shot.svg"
+    ]
+  },
+  {
+    "sha256": "b833ad626383cb6bcb68d97f27a5fbf1cfed0f380413e4d156e4fb5deacc7184",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/sortby.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/sortby.png"
+    ]
+  },
+  {
+    "sha256": "0dbebb6e7f4ebd9a643e83d7181e240e310219fa74f99c31b9ae7bfb7c38de2d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/sync.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/sync.png"
+    ]
+  },
+  {
+    "sha256": "a57f07e720343535da95df8e60e3d07a9d22f5d4225674dd0063450e6d5f3650",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/tag.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/tag.png"
+    ]
+  },
+  {
+    "sha256": "5df33b084206d7f0750aa3b87cc1377927bb68ca2521d4a9109002aa99773cfa",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/thumbnail.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/thumbnail.png"
+    ]
+  },
+  {
+    "sha256": "480d5ae001ebd24c916f6d127249564e4949ae719257920d4a70b55d05ed0424",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/thumbnail_solid.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/thumbnail_solid.png"
+    ]
+  },
+  {
+    "sha256": "ad3578aa20307041d2d0ff3aef1bdfba0a5352ce298f96e3dd9a9192079bc6cf",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/times.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/times.svg"
+    ]
+  },
+  {
+    "sha256": "bb2a39c45383143d32bf837bec511f213fbd4ea171f3b9f991e7db2a6ac15de0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/trash.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/trash.svg"
+    ]
+  },
+  {
+    "sha256": "e4dcc96e0f3e7283166cb9b6cb47ffa96d9fae55c2001825e17a151db35d1b75",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/tree.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/tree.svg"
+    ]
+  },
+  {
+    "sha256": "882441b5453d61d492bd76c8101b6f83884902ee7a86741d33f94ef682e35f76",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/user.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/user.svg"
+    ]
+  },
+  {
+    "sha256": "08e5e7e9025474d3a27bb6cf6ba4821751047b662c5b2d1a140b5af4dd1e7066",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/users.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/users.svg"
+    ]
+  },
+  {
+    "sha256": "dd65ecf6c37e78b6ef257003c45e861ccd7daf5c5c05e9c7ddee71d61776185f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/vehicle.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/vehicle.svg"
+    ]
+  },
+  {
+    "sha256": "d247fc561fcf5d0aa60f2efb5d89e5e2304d750e4185c3da9fe447f84cb15313",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/video.svg",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/video.svg"
+    ]
+  },
+  {
+    "sha256": "2429716acabb873fe2beb453a672e644a3aafb9a8d9af0fcffc66651257bd034",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/view_all.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/view_all.png"
+    ]
+  },
+  {
+    "sha256": "4078df0e32a6618dba163c16198ed00d60361b189b4d6e6d68099b36fba83872",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/view_compact.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/view_compact.png"
+    ]
+  },
+  {
+    "sha256": "68912445485109c467962c4f2642b7fbd895f48da7f4054a7daf40c5cee9dde8",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/view_settings.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/view_settings.png"
+    ]
+  },
+  {
+    "sha256": "ead5fca8b18ab5e9bb8ba8e15ebcfde075fb8b22c0da32ab45230b36c8969600",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource/icons/warning.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource/icons/warning.png"
+    ]
+  },
+  {
+    "sha256": "35a38877421d3ad4883e841f1cba66b6f5eeb7c804725f91504c7acd8facf7c7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/resource.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/resource.py"
+    ]
+  },
+  {
+    "sha256": "d0b16ac1873a6d748b6a275d041fbbcec7ab761c9e393f91ca982a3c40fef02d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/utils.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/utils.py"
+    ]
+  },
+  {
+    "sha256": "de298f48af77a93892403c16e22205e5567c6da1c16428b289c7d31b5f17def1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/PlaceholderWidget.ui",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/PlaceholderWidget.ui"
+    ]
+  },
+  {
+    "sha256": "a9b2ac0b6fcbb0830b737cd87554fe04532b84804ff3047c4278cef254f6332c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/PreviewWidget.ui",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/PreviewWidget.ui"
+    ]
+  },
+  {
+    "sha256": "89aae032d11f14812bedecb21fd1d39edfe1bd4613d3611307466b5b8b1f5d84",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/__init__.py"
+    ]
+  },
+  {
+    "sha256": "d7bbf0efb74e1c64f0099189426145e1827fc8b394eed1c55395902ef6d283fc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/colorpicker.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/colorpicker.py"
+    ]
+  },
+  {
+    "sha256": "bad21e470eb4255eb5fdc947c4ef6fa31c676c811395a7815273e4298184e194",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/fieldwidgets.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/fieldwidgets.py"
+    ]
+  },
+  {
+    "sha256": "dd3ef49d1122f853901e6d1c34ef398cdc8dd9bc117483659a9694f2561c2ff9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/filterbymenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/filterbymenu.py"
+    ]
+  },
+  {
+    "sha256": "35061f966eb03994690426418675440ead00addc0fe59c2de6c1b2e9d45156f1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/formwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/formwidget.py"
+    ]
+  },
+  {
+    "sha256": "b475e06bc1c4ab5c1cc23961a25451d98f4ebf3c9c5de3aac175b9678f8806e9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/groupboxwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/groupboxwidget.py"
+    ]
+  },
+  {
+    "sha256": "0df4d1c99ce3e2a0ce02ff31f305cfe3e64d82cc42202be6169cfb5d70b29435",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/groupbymenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/groupbymenu.py"
+    ]
+  },
+  {
+    "sha256": "3946f26d9d44dc05db4acc68e8268673622849736e2127c27de375d0ca8779dd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/iconpicker.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/iconpicker.py"
+    ]
+  },
+  {
+    "sha256": "c4ce2cc2a765d67e119ee1527794b6da9a76e4caf36b405da4e9ae85fb4632b3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/__init__.py"
+    ]
+  },
+  {
+    "sha256": "d06f02bb4206a2c8bd7f7d8b17eed0ed9efd2fc50620b1c9fd69dd8a151d7f65",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/groupitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/groupitem.py"
+    ]
+  },
+  {
+    "sha256": "8cff816d15fffcf74d2ec1c8b8a72606c3ecfd02109d92095e3972adb129afcf",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/item.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/item.py"
+    ]
+  },
+  {
+    "sha256": "b9af71de9306f708326e068559310a76d29c9ae8e41aee5e5e34a2442ae5296b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/itemdelegate.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/itemdelegate.py"
+    ]
+  },
+  {
+    "sha256": "e5ddef391265f455403f42c6741c18fbf6460c0deef0bfadf35a943bc26ecb50",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/itemswidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/itemswidget.py"
+    ]
+  },
+  {
+    "sha256": "11775b97aa71237eeaafce474291e8c4885c1a3784bda33dc8c3871727048a47",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/itemviewmixin.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/itemviewmixin.py"
+    ]
+  },
+  {
+    "sha256": "0c430541fceb087086674c71b4e4f1c22f9f93b23d65138769650ed2620f4122",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/listview.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/listview.py"
+    ]
+  },
+  {
+    "sha256": "90be32f059f0d5b944ad2abc715ef524c9ef981f33b941616fa14f298316d675",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/itemswidget/treewidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/itemswidget/treewidget.py"
+    ]
+  },
+  {
+    "sha256": "c8c25f6e2250b53360b49f959525202dbc92142468d8c45ef3c397a20d98bdd7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/librariesmenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/librariesmenu.py"
+    ]
+  },
+  {
+    "sha256": "bcdfa8bf4b8b67ee90ad61324bdaa9f7568494592b520d38963a7a9d09d13836",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/lightbox.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/lightbox.py"
+    ]
+  },
+  {
+    "sha256": "2e1f609df3b09d6acdf18a63705bef5dde84c17b900a04d503d49dcd9273dac5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/lineedit.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/lineedit.py"
+    ]
+  },
+  {
+    "sha256": "31539a68eea87c5aaca899db81621150ae735768eb98ae96a2d4fb6d1fee6997",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/menubarwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/menubarwidget.py"
+    ]
+  },
+  {
+    "sha256": "8eeb999cc71900d2d00c668a2fa587a33c7d300f7288e3d4c81e2bc785cc0780",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/messagebox.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/messagebox.py"
+    ]
+  },
+  {
+    "sha256": "64340c7e469dbc4c75394328ee5179d67688ed536b4018a16b093789835e7044",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/placeholderwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/placeholderwidget.py"
+    ]
+  },
+  {
+    "sha256": "e9c138fa2e2b1ddbf3cfe4535c83cbab75ffe5dd34a8c8ec0e263056564ee0d3",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/previewwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/previewwidget.py"
+    ]
+  },
+  {
+    "sha256": "ba559acb07b53cf2f0b2379a68da597db9c5e79ba4566648d0690c7f64d57766",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/searchwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/searchwidget.py"
+    ]
+  },
+  {
+    "sha256": "683cbb3a6c41fb811363281bc0a14e804821483c5a622530f2489a5bfc5dbb78",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/separatoraction.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/separatoraction.py"
+    ]
+  },
+  {
+    "sha256": "8a9c1d0eb9815068159994df5ec464b78d7c733efc94af488202931d44e9cdff",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/sequencewidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/sequencewidget.py"
+    ]
+  },
+  {
+    "sha256": "e1129f311ba8cfabbbc5ce840adbdc370544788290ead66072e771817534af85",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/settings.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/settings.py"
+    ]
+  },
+  {
+    "sha256": "c8b9ef4d3f00d479fa77794cc828d4451a0a0d2337a86b3ea3ab812cf770af7f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/sidebarwidget/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/sidebarwidget/__init__.py"
+    ]
+  },
+  {
+    "sha256": "aa373839f633af86230a1b3695d44e78089dfdf0435212de9721e55dc7e6c8a0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/sidebarwidget/sidebarwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/sidebarwidget/sidebarwidget.py"
+    ]
+  },
+  {
+    "sha256": "a80b75ed265f8c5cef50953faf940c0317bdf57d973d43c88455d7e4f06998d5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/sidebarwidget/sidebarwidgetitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/sidebarwidget/sidebarwidgetitem.py"
+    ]
+  },
+  {
+    "sha256": "0ed73c2d5dc5d3052136020885580e6d1e8f62858c209a03010a073b1089b388",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/slideraction.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/slideraction.py"
+    ]
+  },
+  {
+    "sha256": "2a2e1300b0fcfdce024b7cdc1808638527c53ec4bb407afaccead373c99c6de2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/sortbymenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/sortbymenu.py"
+    ]
+  },
+  {
+    "sha256": "c78f0a1ef154a90b9fd7a445cd0a31811d9bc4d0a91f8b6a6d67157dc53381fa",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/statuswidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/statuswidget.py"
+    ]
+  },
+  {
+    "sha256": "131ac8f00e82955ce7045cfcba4b0672f4f3685ace90b2e205858409a41f5d29",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/themesmenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/themesmenu.py"
+    ]
+  },
+  {
+    "sha256": "6b833b8a8797d0bc8a6e7b7f2878667997ecb56a42aacb8ea3d9d16cf852eda2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrary/widgets/toastwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrary/widgets/toastwidget.py"
+    ]
+  },
+  {
+    "sha256": "d86dbfc5b5cffd04bc58ae58d565a1f491220fe18afcaebcb4b32c9e53f6788a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/BaseLoadWidget.ui",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/BaseLoadWidget.ui"
+    ]
+  },
+  {
+    "sha256": "d9a51677ee8f1416491dc9f5a6a10cb852315b4398bce0fb2c6b3afd8831a23f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/BaseSaveWidget.ui",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/BaseSaveWidget.ui"
+    ]
+  },
+  {
+    "sha256": "5671bb76d465e15e45dbc21b55f4ffa635a2647b951b199969ee5f87cd184247",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/README.md",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/README.md"
+    ]
+  },
+  {
+    "sha256": "083219e38007c423f6cc85fd42856855357326ce3d930ffe03e17576cc12a993",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/animitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/animitem.py"
+    ]
+  },
+  {
+    "sha256": "730b4777afa5aec29ab5a4416e7e53557e8c29062e216e7542839b75321b2ec5",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/baseitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/baseitem.py"
+    ]
+  },
+  {
+    "sha256": "388fff12bf56a1e765a6f9e6de569476245689bf2d2d1b20fcf9a26a7af59759",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/baseloadwidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/baseloadwidget.py"
+    ]
+  },
+  {
+    "sha256": "abb883c1bdcd9f0cf468d47147ecdc3fbd66a4b176ac7d62691e0ef157a8d27c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/basesavewidget.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/basesavewidget.py"
+    ]
+  },
+  {
+    "sha256": "a480d3dd93991a3b1c0d24805367c051a68721a60545a189219d28914eea76f1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/exampleitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/exampleitem.py"
+    ]
+  },
+  {
+    "sha256": "b7e75b0a78bfd43ecafa39e44a34263b23d34329ce0ff2ae452dad20ed74a5fd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/animation.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/animation.png"
+    ]
+  },
+  {
+    "sha256": "5f67a1ee32791dddd920cd5f2ffff51121b86c24f81357d3043e4dcc6249eee6",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/arrow.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/arrow.png"
+    ]
+  },
+  {
+    "sha256": "0d30b8ed1e10c9100205ba2730414f9d01f555b3b6ede52da49c4b4b0865d401",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/file.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/file.png"
+    ]
+  },
+  {
+    "sha256": "f1e156f0cd8131c70683f04053ba48614b34790b8edced3fa8e1f0bad54e20eb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/insert.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/insert.png"
+    ]
+  },
+  {
+    "sha256": "bb6b526be60deef19cbbcb33b2b4754576a2ccebd0f93850d41f40d0277d497f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/insertConnect.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/insertConnect.png"
+    ]
+  },
+  {
+    "sha256": "82e4730803a0f688c595789daefa54d2cfb4d489259c3d83968a653f4392cb39",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/merge.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/merge.png"
+    ]
+  },
+  {
+    "sha256": "4b20a4410061a03f953047796d9d9beb3637de5c7e0998cb432e498c9184992a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/mergeConnect.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/mergeConnect.png"
+    ]
+  },
+  {
+    "sha256": "9488ad67ad720bb9c4b664b9485edeb59c9167ec09a7d5ffaf9655863427c5ad",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/mirrortable.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/mirrortable.png"
+    ]
+  },
+  {
+    "sha256": "b7776c61f0f81f054c261c043e80d16293b48f86eafe3406d853376fa8eaf3da",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/pose.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/pose.png"
+    ]
+  },
+  {
+    "sha256": "78beeaa4250d76e1b4845a69e23a5556894957a89dba12b2cf5fa33b09318e3a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/replace.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/replace.png"
+    ]
+  },
+  {
+    "sha256": "69ac94fdd3b54b5adf510795300b0aede1060657c82f323129043ff7fd1fd7cc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/replaceCompletely.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/replaceCompletely.png"
+    ]
+  },
+  {
+    "sha256": "5e9960902742230beb6376a935234c72881247d68482dabdc686f672cba1b6c4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/replaceConnect.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/replaceConnect.png"
+    ]
+  },
+  {
+    "sha256": "74fc987644dfa73a433299f9d813edfe40049bcb9b76308510dfde7132020550",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/selectionSet.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/selectionSet.png"
+    ]
+  },
+  {
+    "sha256": "19b2f750126f5bfd6c8014a1bb20ee5e38f4761bcd0fa2ccf48754b9626586a7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/icons/selectionSet2.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/icons/selectionSet2.png"
+    ]
+  },
+  {
+    "sha256": "536d3c5e44e7aaa00eb1d5243226a17521453ed4fb0b54d73af3d0f3953a8889",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/mayafileitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/mayafileitem.py"
+    ]
+  },
+  {
+    "sha256": "0320d5616448b681eed7711bb6cee2834f55368bda14ad8a4fe3ff4a01460ea1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/mayalibrarywindow.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/mayalibrarywindow.py"
+    ]
+  },
+  {
+    "sha256": "9b25dd7ec46a23f034668be56b8d70274b52c14c71e45842facdfec842dc11a4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/mirroritem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/mirroritem.py"
+    ]
+  },
+  {
+    "sha256": "5630dfb346e4b898c16da9887a98684f4de1e1b1c0fa086a4ea1bb54bf47e8d4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/poseitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/poseitem.py"
+    ]
+  },
+  {
+    "sha256": "994e08fac42af88028cda0234c841778684e12288c5d0a354d26b7afcd9d5c0a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/setsitem.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/setsitem.py"
+    ]
+  },
+  {
+    "sha256": "383c6bac59b34192ff8084f92cc7d0edbaa1ddda5b84324cccf2aa28b9836c8f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiolibrarymaya/setsmenu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiolibrarymaya/setsmenu.py"
+    ]
+  },
+  {
+    "sha256": "0f06d1a4e5a3b59d55bb2266e93544d33130ab73ca9af14ca15501c555d6925a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/__init__.py"
+    ]
+  },
+  {
+    "sha256": "3a244ebee33a19ae9a539e87445f984f2fb58aa5ebd17d39703939d1d84ef273",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/color.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/color.py"
+    ]
+  },
+  {
+    "sha256": "a6a1969e86978817714313fcd2146adc6d9ae5b650439dee6aa894b5c6f44a77",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/decorators.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/decorators.py"
+    ]
+  },
+  {
+    "sha256": "13f7bd37e4928cf97fe402d02c65e026ba7c6263fbcce4e08268f1c87a6d4047",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/icon.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/icon.py"
+    ]
+  },
+  {
+    "sha256": "fe3470ca972bc54cb9e0c5643424670e8ccf92142f7c503abf0ead0c08956296",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/imagesequence.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/imagesequence.py"
+    ]
+  },
+  {
+    "sha256": "1e0f532b8a682f75a20f4e9eda03609cfbc99159540de440a643ff202bf6d2ba",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/menu.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/menu.py"
+    ]
+  },
+  {
+    "sha256": "082413ae2c871621914cd7d6f8b5b7ecefdb274c5d51459e8d8d138d3d352d0b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/pixmap.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/pixmap.py"
+    ]
+  },
+  {
+    "sha256": "98b3b120e0f14e82ed6f8de07909d870489b6c96cbaa419fe48e358ded117c8f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/stylesheet.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/stylesheet.py"
+    ]
+  },
+  {
+    "sha256": "15a6c76b3c59ed007e860da73367eb557fc2a2a7f2119e426ec329a2a3670ced",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studioqt/utils.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studioqt/utils.py"
+    ]
+  },
+  {
+    "sha256": "6c968262715bfa4fd250ee9aa2a30e40fd690da72e02fd1c6e9cea62a516b295",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiovendor/Qt.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiovendor/Qt.py"
+    ]
+  },
+  {
+    "sha256": "a7ced117e59e5b6a90a47e53a4de2d0a3b07689b5f7903817926ec08630cdd6e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/studiovendor/six.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/studiovendor/six.py"
+    ]
+  },
+  {
+    "sha256": "4b5e08925553c5d14f72c5fcb35a983f9d056e356e2806b3eb78dc83d55bef3b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/scripts/xmlrpc/client.py",
+      "MST5_2022_07_29_11_03_06/resource/scripts/xmlrpc/server.py"
+    ]
+  },
+  {
+    "sha256": "58bf0ad9626d9ac8eda1c41345b548f87e793ddb6f709defe62d72a6c46703a0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/icons/cp_bool.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/icons/cp_curve_bool.png"
+    ]
+  },
+  {
+    "sha256": "97a2cf59353695454d78cc7837c223e1d90e03e1edf55de37573e7bc470d3c2c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/CreasePlusNodes.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/CreasePlus/CreasePlusNodes.py"
+    ]
+  },
+  {
+    "sha256": "dcd2e87e38f14ac591e9a283fdfc41d244a467d1aece33d0af65d890610ae95a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_0CE47.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_50450.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "91cd815a8ddb449132f421e997364427f114a61bbdf85bc530ce735a42124cf6",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_1R390.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_AG834.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_4T7A1.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_8GTAG.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_RDU7C.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "9161880fc603660c698244fff5888763ab57105d3a6a503ddf26be2c83943ed9",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_41T97.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_P4877.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_RDA8T.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_ERG90.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "57aa209f76dbf115cd5896b2c240725c91ed014181ab91d9f8b8f5d975dad0e2",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_4TEDA.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_TD4TU.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_U2D9E.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_118P5.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_2HEAG.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "2424b6da98571a09f3589cd813fd5c9e1a3160a174bb9c951dbdf16fbc37febb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_7ACTD.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_22THT.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "a7c7a44b15e728e59b85b64fcb40ddbdbb6c74d53747b025f4a64a932a55a5bd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_APE20.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_1PHU7.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "1e0e64d5d82a4a35d32d233e527c3952a6ce05c2c3c5dd029bdca87be813f1d1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_CH1AD.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_R7U8C.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "d1a922072e2085ddefd410171370a8bb20a5007816f5209809574a457dd8e2fc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_D2HA1.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_48929.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "35e66355d28f10e0c8ddcfc8798a3d79cd7ee65449b11025596ee5bd06bdbf78",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_DD598.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_CD2AR.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "ce2f0db6a6394c617e2149bec70f5c781418a6e45a31071f21a0d1918ebab309",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_G213P.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_042T3.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "aac755d819a323dd8aeb6b26ebfbe157463b4afef2354272258348d90bb1f783",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_G2D95.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_T3U7E.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "7c7465e85f60f01e3a6862200c305d425acf48859027c8f842b17ecd109466a1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_GT2HH.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_5009D.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "79d4022d25834711af2a170cabdc04d0a66fa5a4feded24bb5e6f4351112681b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_P0GUH.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_8D35R.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "736e5f59ce5b372b4d8493bd935604a5672f7500514d5302712832a9c6e08673",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_REEUP.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_4413R.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_PDCT8.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "068fa4363ae24b10b83ba9832ddd2d4c46cbc46d0f53053258c1618eb31000d0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_RG93D.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_EDHCE.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "fb7c2ea98642b9df5bc90e34fcd6ecf74c277b86a55186d26af014ecaafe3917",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Blend_T70AD.EdgeCache",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/AMT Mesh Blend/EdgeCache/Float_3C50D.EdgeCache"
+    ]
+  },
+  {
+    "sha256": "cd89526524a051c1446c57c8eb201560a7d19006a4b3829ff3ca07ba7d8c4743",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/PoleVector.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/box1.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/footbox.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/hula.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/options.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/pin.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/pin1.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaAutoControlRig/Controls/icons/pin2.png"
+    ]
+  },
+  {
+    "sha256": "90b5347dd19b5b5051697c06c28653c2a878ac7936224a8e2cf098ffa7224dd0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/UI/__init__.pyc",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/__init__.pyc"
+    ]
+  },
+  {
+    "sha256": "6f2a458f292c15dbf73a2cbb4bbfc6157b608252ba705ba9b14a094ae1727857",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/UVCheckerPattern_1K.tga",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/allUVs/UVCheckerMap18-1024.png"
+    ]
+  },
+  {
+    "sha256": "ddc86a700f53944a46d1ed56cc8396a66d95309559d9d194af67856a7875ee2d",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/face/weights/EyeBorderLfDnSurface.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/face/weights/EyeBorderRtDnSurface.json"
+    ]
+  },
+  {
+    "sha256": "e9b9f986abdfd87df10dc097bdc463f85a327b3336bd4b4142cf0345afcf2df7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/face/weights/LipDnSurface.json",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/face/weights/LipUpSurface.json"
+    ]
+  },
+  {
+    "sha256": "baf44ce81636cc927fc27768437e5da853bac699e8aaf832d042f0dfed29b4b4",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/fonts/Roboto-Bold.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_toolbox/fonts/Roboto-Bold.ttf"
+    ]
+  },
+  {
+    "sha256": "8aaf23ac2ee9b3ef1b61c2390b3e6e02c0aa6a409d591c7fd7f3d4d7cf51e00b",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/fonts/Roboto-Italic.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_toolbox/fonts/Roboto-Italic.ttf"
+    ]
+  },
+  {
+    "sha256": "017c0be9aaa6d0359737e1fa762ad304c0e0107927faff5a6c1f415c7f5244ed",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/fonts/Roboto-Regular.ttf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_toolbox/fonts/Roboto-Regular.ttf"
+    ]
+  },
+  {
+    "sha256": "ff67be77774fd22f6bca28b84b7244456ff090afda9bf0822ae1d2b30ed9e8bb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/gsCurveToolsIcon_reset.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mac/gsCurveToolsIcon_reset.png"
+    ]
+  },
+  {
+    "sha256": "b31d3f8b137b5a654bccb7a93da32a2a0e25a0cee82279809419d42394a58bae",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/gsCurveToolsIcon_reset_legacy.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mac/gsCurveToolsIcon_reset_legacy.png"
+    ]
+  },
+  {
+    "sha256": "c6bc42019370e1b94bb036b0b705666c675671d5ec869cddc53b10431d44d5e7",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/gsCurveToolsIcon_stop.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mac/gsCurveToolsIcon_stop.png"
+    ]
+  },
+  {
+    "sha256": "5567c3868e5e818bd385326cfdcafe96736eb7334366e5000ebe88da3ae40604",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/gsCurveToolsIcon_stop_legacy.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mac/gsCurveToolsIcon_stop_legacy.png"
+    ]
+  },
+  {
+    "sha256": "470c68b627786ecb79e6da462cda36266adf49d3d7a8254fc331bbcb5a051c4a",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/gsCurveToolsIcon_ui.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mac/gsCurveToolsIcon_ui.png"
+    ]
+  },
+  {
+    "sha256": "3d69611caabb9c2c31fb51a53dcf6d913ff11c36693e17aef8b116960e92edcc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/gsCurveToolsIcon_ui_legacy.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mac/gsCurveToolsIcon_ui_legacy.png"
+    ]
+  },
+  {
+    "sha256": "c2345b15262a4c3eca159cc99f0a07d9d687dbc5aa494c21f082cf85d6c8e62e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/marking.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_toolbox/icons/marking.png"
+    ]
+  },
+  {
+    "sha256": "01a76732165c74977aa70b72b44874dced6f32d1d4c01bc7699ebe709a25fdca",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_curvetools/icons/mod.png",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/gs_toolbox/icons/mod.png"
+    ]
+  },
+  {
+    "sha256": "ea34561d6c3bd61b8091a66973d5f0578c1f55bb3781a338053aa56f7dd05e26",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/hmScripts/AETemplates/AEhmFillNodeTemplate.mel",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/hmScripts/AETemplates/NOUSE_AEhmFillNodeTemplate.mel"
+    ]
+  },
+  {
+    "sha256": "45b7468b1024ce5176cacec09160a963889f356020f98c7d45a18e4f1d0d4c3f",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/hmScripts/AETemplates/AEhmSplitNodeTemplate.mel",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/hmScripts/AETemplates/NOUSE_AEhmSplitNodeTemplate.mel"
+    ]
+  },
+  {
+    "sha256": "a17d8901eb50a4041a51a3a0ffb3b0b98396a14114afcaf72ec887c9e4f2129c",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ngSkinTools/license/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ngSkinTools/ui/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ngSkinTools/ui/components/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ngSkinTools/ui/utilities/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ngSkinTools/utilities/__init__.py"
+    ]
+  },
+  {
+    "sha256": "aa0b8916a5f2792fe7dd7d738174ee320cc4195a11897a32c7f9a35a5c3ba7bd",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinMagic.ui",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinMagic_eng.ui"
+    ]
+  },
+  {
+    "sha256": "3cbe6430a638f65118d599d63cfbb15ae28697a25bbc8247d9825f50797a7cb0",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/ControlSlider/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/SkinWeightsEditor/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/SmoothBrush/__init__.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/__init__.py"
+    ]
+  },
+  {
+    "sha256": "79c0b49b69ff7ff89cb8d24ebccd0946512ea3afc48e0cfedb78d27f12db1a59",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/springMagic.py",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py"
+    ]
+  },
+  {
+    "sha256": "7b281a3337236d60d7fac14f74d460bd013147d26d7a2b1462f927566bcde3ea",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/springMagic.ui",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/springMagic_chn.ui"
+    ]
+  },
+  {
+    "sha256": "8c23ef6f920de023d2f82ec2e8fd7c1f75177db5e87711d47c2854b8e27bb0dc",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/data/摄像机抖动工具.inf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/data/增加骨骼段数大法.inf"
+    ]
+  },
+  {
+    "sha256": "5e3139df23a3518f41cd426903d83b0beda8a4dc21324408b43e8dc79320cd66",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/data/武器刀光拖尾移植版.inf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/武器刀光拖尾移植版.inf"
+    ]
+  },
+  {
+    "sha256": "09b41249f48a0ad98527abeda717f763b48320a12c7e8ad4c446b371e38851de",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/data/JT_Controller_Tools_Ver_2.0.inf",
+      "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/data/blendDivider_ver_1.0.inf"
+    ]
+  },
+  {
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2011 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2011.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2011 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2011.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2011 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2011.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2011 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2011.mll"
+    ]
+  },
+  {
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2012 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2012.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2012 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2012.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2012 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2012.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2012 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2012.mll"
+    ]
+  },
+  {
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2013 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2013.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2013 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2013.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2013 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2013.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2013 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2013.mll"
+    ]
+  },
+  {
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2014 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2014.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2014 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2014.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2014 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2014.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2014 x64.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2014.mll"
+    ]
+  },
+  {
+    "sha256": "d400dbe95376b99190875e470db20f305139ad927776321288a349ef00a18414",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2015.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2015.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2015.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2015.mll"
+    ]
+  },
+  {
+    "sha256": "30abe445a6ab8b13329d941f16c3e1e7622c135acb20c11f08f1d8e313b53fa1",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2016.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2016.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2016.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2016.mll"
+    ]
+  },
+  {
+    "sha256": "fedbbc764bc44ceb75315dfe9f08f4b239eb02ba1a199e7eb815be83805a8989",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2017.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2017.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2017.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2017.mll"
+    ]
+  },
+  {
+    "sha256": "f8ebe3d0cfca46b986893770ff1b325b889fb19edfe022396d97f7e606778b77",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2018.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2018.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2018.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2018.mll"
+    ]
+  },
+  {
+    "sha256": "af1d0490848b94febab653168b35814c779ba8ba958cf34e8367e81739b4a369",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2019.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2019.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2019.mll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2019.mll"
+    ]
+  },
+  {
+    "sha256": "2bc7a8a2c25194fc15a9de6b75f24b12b7d052b6e42400cbf742c0aaaf86e338",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/tjh_Arnold_AOV_creator.dll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_Arnold_AOV_creator.dll"
+    ]
+  },
+  {
+    "sha256": "ac41ab19afe1340b9e3e0dbaff8f964a8dfdd99908ee2f0434d7919b681f0cdb",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/tjh_batch_attr_set.dll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_batch_attr_set.dll"
+    ]
+  },
+  {
+    "sha256": "b2b942d01c79db58927fee020f6ee71acd65237127ee767fb78e68b9f1cfb0ef",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/tjh_cut_tool.dll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_cut_tool.dll"
+    ]
+  },
+  {
+    "sha256": "87e1f19b06be540f0434bee6736b169dda2d3e0bc6bba0801d336af392bdbd68",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/tjh_lost_textures_finder.dll",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_lost_textures_finder.dll"
+    ]
+  },
+  {
+    "sha256": "206901159f2e4d5c0329aa965b344905095358a311cde52520aa9624aae0aa00",
+    "paths": [
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_lost_textures_finder_xpm_myphoto.xpm",
+      "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_scene_package_xpm_myphoto.xpm"
+    ]
+  }
+]

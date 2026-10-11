@@ -1,0 +1,24 @@
+{
+  "stage": "development",
+  "target_maya": "2025",
+  "source_total": 225,
+  "source_logic_read_full": 12,
+  "source_entry_read": 5,
+  "implemented_actions": 8,
+  "verified_actions": 8,
+  "covered_sources": 8,
+  "active_batch": "002-rename-and-controller-shapes",
+  "next_step": "Read full rename/controller libraries; implement next related group; integrate Chinese PySide6 UI",
+  "batches": [
+    {
+      "id": "001-general-utilities",
+      "status": "scene-validated",
+      "actions": 8,
+      "mapped_sources": 8,
+      "checks": 11,
+      "report": "reports/validation/batch001.json"
+    }
+  ],
+  "remaining_unmapped_sources": 217,
+  "ui_integrated_actions": 0
+}

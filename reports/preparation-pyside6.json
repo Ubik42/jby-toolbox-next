@@ -1,0 +1,13 @@
+{
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "executable": "C:\\Program Files\\Autodesk\\Maya2025\\bin\\mayapy.exe",
+  "binding": "PySide6",
+  "pyside": "6.5.3",
+  "qt": "6.5.3",
+  "shiboken": "6.5.3",
+  "project_python_files_parsed": 13,
+  "registry_checks": "pass",
+  "qt_bridge": "pass",
+  "scene_initialized": false,
+  "tool_functionality_validated": false
+}

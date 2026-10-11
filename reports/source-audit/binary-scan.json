@@ -1,0 +1,2473 @@
+[
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/plug-ins/CharcoalEditor2.mll",
+    "size": 1483264,
+    "sha256": "fefb6ffec386c689ca68e45378981f024eda6621f11196ba2f67acf7b766a95f",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaUI.dll",
+      "Qt5Core.dll",
+      "Qt5Gui.dll",
+      "Qt5Widgets.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/plug-ins/translate.dll",
+    "size": 40929280,
+    "sha256": "296dfbfbc207826522bb7a41eb42a5629472c4b8f95fcdd8f8271d6e1bc01497",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "AVICAP32.dll",
+      "D3D9.DLL",
+      "DSOUND.DLL",
+      "DXGI.DLL",
+      "GDI32.dll",
+      "IMM32.dll",
+      "KERNEL32.dll",
+      "OLEAUT32.dll",
+      "OPENGL32.DLL",
+      "PSAPI.DLL",
+      "SHCORE.DLL",
+      "SHELL32.dll",
+      "SHLWAPI.dll",
+      "Secur32.dll",
+      "USER32.DLL",
+      "USER32.dll",
+      "VERSION.dll",
+      "WINMM.dll",
+      "WS2_32.dll",
+      "d3d11.dll",
+      "d3d11_1sdklayers.dll",
+      "d3d9.dll",
+      "dxgi.dll",
+      "dxva2.dll",
+      "imm32.dll",
+      "kernel32.dll",
+      "libbluray.dll",
+      "libx265.dll",
+      "libx265_main10.dll",
+      "libx265_main12.dll",
+      "msvcrt.dll",
+      "nvEncodeAPI64.dll",
+      "nvcuda.dll",
+      "nvcuvid.dll",
+      "ole32.dll",
+      "psapi.dll",
+      "shfolder.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/KSN.pyd",
+    "size": 4327,
+    "sha256": "4241cd12d73f1391c4e6cefb95ea292d8ce3d8627b262101835c354b73e56f20",
+    "first_16_bytes_hex": "504b030414000100080038844853a7ac",
+    "container": "zip",
+    "container_entries": [
+      {
+        "path": "core.m",
+        "size": 15049,
+        "encrypted": true
+      }
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/MES.pyd",
+    "size": 2030,
+    "sha256": "c12183ef9d1ccb51c14e0065c37f6c79cbdf31ea51e9b78ecb506c181448df63",
+    "first_16_bytes_hex": "504b030414000100080057941253c944",
+    "container": "zip",
+    "container_entries": [
+      {
+        "path": "core.m",
+        "size": 6018,
+        "encrypted": true
+      }
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/MST5.pyd",
+    "size": 32876,
+    "sha256": "fcb3f0ecf686a3a23a0f541b749c59430da729b757b1f002cfe4643d9a2a1658",
+    "first_16_bytes_hex": "504b03041400010008008ab4dc5449c0",
+    "container": "zip",
+    "container_entries": [
+      {
+        "path": "core.m",
+        "size": 156675,
+        "encrypted": true
+      }
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/netifaces.pyd",
+    "size": 21504,
+    "sha256": "b54c1f9818cad0f02a407efcbe861b59b2727983f0a33dc0b32af4b3a20ad962",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "WS2_32.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "iphlpapi.dll",
+      "python27.dll",
+      "ws2_32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/distlib/t32.exe",
+    "size": 96768,
+    "sha256": "352df104254095ddf925514d99bfb5411c95b5386e90caf06557979f82e16844",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "SHLWAPI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/distlib/t64.exe",
+    "size": 105984,
+    "sha256": "a00a877acefcad45953343ad56a22152f7aaba5fcf2a10215d84169d47fbcd1d",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "SHLWAPI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/distlib/w32.exe",
+    "size": 90112,
+    "sha256": "949b6765d794c53656c9afc45b90d9a2cfcae6bb30444086b29225f19242217b",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "SHLWAPI.dll",
+      "user32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/pip/_vendor/distlib/w64.exe",
+    "size": 99840,
+    "sha256": "d1a473a0dd813bd3565b810dcb8ff8bc7907478a994c564d55200925894e0d32",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "SHLWAPI.dll",
+      "user32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/pycpuid/_pycpuid.pyd",
+    "size": 9728,
+    "sha256": "f1861c65db3fda1a05ccb05832a0e2ab6db4f264a47dc7d11448ca31f0baaf1f",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/cli-32.exe",
+    "size": 65536,
+    "sha256": "75f12ea2f30d9c0d872dade345f30f562e6d93847b6a509ba53beec6d0b2c346",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/cli-64.exe",
+    "size": 74752,
+    "sha256": "28b001bb9a72ae7a24242bfab248d767a1ac5dec981c672a3944f7a072375e9a",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/cli.exe",
+    "size": 65536,
+    "sha256": "75f12ea2f30d9c0d872dade345f30f562e6d93847b6a509ba53beec6d0b2c346",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/gui-32.exe",
+    "size": 65536,
+    "sha256": "5c1af46c7300e87a73dacf6cf41ce397e3f05df6bd9c7e227b4ac59f85769160",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/gui-64.exe",
+    "size": 75264,
+    "sha256": "69828c857d4824b9f850b1e0597d2c134c91114b7a0774c41dffe33b0eb23721",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/setuptools/gui.exe",
+    "size": 65536,
+    "sha256": "5c1af46c7300e87a73dacf6cf41ce397e3f05df6bd9c7e227b4ac59f85769160",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/sys.dll",
+    "size": 736,
+    "sha256": "69ee4c3a0d9f655dd06a17e71113fb67bc15f85a78b465abfd712f0327d7ab7e",
+    "first_16_bytes_hex": "c49c2c4d8827f9f2e85b0787d9a0a7fd"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/scripts/toolkit_system.pyd",
+    "size": 49152,
+    "sha256": "e96d6955f33f59da107a5e560391749c4aef4b30452e0ee1596127781754c1d8",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "mscoree.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/ChSolver.dll",
+    "size": 270848,
+    "sha256": "f6ba11f388fbc2f7ecc91b9f92cfac85896996ee2610d7df3c577d62abaca1da",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ChSolver.dll",
+      "KERNEL32.dll",
+      "MSVCR90.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/Qt5Core.dll",
+    "size": 5568512,
+    "sha256": "0863213800019dbeedd8548f57c5a04d51545ec1235a275e48d95c3b1af197f6",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "MPR.dll",
+      "MSVCP120.dll",
+      "MSVCR120.dll",
+      "Qt5Core.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/Qt5Gui.dll",
+    "size": 6011904,
+    "sha256": "b2f2b83b73898a1349e865387c5ac6bcfcb3b60262d86756fcaa719e11764962",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "GDI32.dll",
+      "KERNEL32.dll",
+      "MSVCP120.dll",
+      "MSVCR120.dll",
+      "Qt5Core.dll",
+      "Qt5Gui.dll",
+      "USER32.dll",
+      "ole32.dll",
+      "opengl32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/Qt5Network.dll",
+    "size": 1074176,
+    "sha256": "297ecc4e61422947cbce8810198d47618f45823fff3912eac674bb3ff78a6a24",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "CRYPT32.dll",
+      "DNSAPI.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "MSVCP120.dll",
+      "MSVCR120.dll",
+      "Qt5Core.dll",
+      "Qt5Network.dll",
+      "WS2_32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/Qt5OpenGL.dll",
+    "size": 322560,
+    "sha256": "21d3d73e118a1d052fbe6177690b3c5e34d4267457f57d021a3fb63ecce712eb",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "MSVCP120.dll",
+      "MSVCR120.dll",
+      "Qt5Core.dll",
+      "Qt5Gui.dll",
+      "Qt5OpenGL.dll",
+      "Qt5Widgets.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/Qt5Widgets.dll",
+    "size": 5526528,
+    "sha256": "ea7a2da56cb649c31553c4afcc5410e6485df53ef87e72fe2a34acd926076495",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "GDI32.dll",
+      "KERNEL32.dll",
+      "MSVCP120.dll",
+      "MSVCR120.dll",
+      "Qt5Core.dll",
+      "Qt5Gui.dll",
+      "Qt5Widgets.dll",
+      "SHELL32.dll",
+      "USER32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/libfbxsdk.dll",
+    "size": 8486872,
+    "sha256": "acb1c0bde1d4ace0fd230f78d3f67fdd055e4f82f3ce7d599a21bafa677a3fcf",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "libfbxsdk.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/platforms/qwindows.dll",
+    "size": 1236992,
+    "sha256": "4a596c28d3e058f8c39a452affb64e9e69be970db4a51eb4b9c86b31972490b3",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "GDI32.dll",
+      "IMM32.dll",
+      "KERNEL32.dll",
+      "MSVCP120.dll",
+      "MSVCR120.dll",
+      "OLEAUT32.dll",
+      "Qt5Core.dll",
+      "Qt5Gui.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "User32.dll",
+      "WINMM.dll",
+      "d3dcompiler_4x.dll",
+      "dwrite.dll",
+      "non-opengl32.dll",
+      "ole32.dll",
+      "opengl32.dll",
+      "opengl32sw.dll",
+      "qwindows.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/xrLicenseManager.exe",
+    "size": 4402176,
+    "sha256": "a74a48fd967ae66452a177053124cb6384f5c05d0c3b4522f6f0727f8be4ae12",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "MSVCP90.dll",
+      "MSVCR90.dll",
+      "OPENGL32.dll",
+      "PSAPI.DLL",
+      "Qt5Core.dll",
+      "Qt5Gui.dll",
+      "Qt5Network.dll",
+      "Qt5OpenGL.dll",
+      "Qt5Widgets.dll",
+      "SHELL32.dll",
+      "USER32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/xremesh.exe",
+    "size": 8192,
+    "sha256": "e90b9e21950e5e1b94e8076a5ef219a3d7a4bbbf351faec0c1a51888bb3d3766",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "MSVCR90.dll",
+      "xremeshlib.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/QuadRemesher/xremeshlib.dll",
+    "size": 8281600,
+    "sha256": "0514b9d9e25d2308314cae7dc8511b1516a1c4d6a51b24f9098541ad24d3738b",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "ChSolver.dll",
+      "ElmerMaxBridge.dll",
+      "GLU32.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "MSVCP90.dll",
+      "MSVCR90.dll",
+      "OPENGL32.dll",
+      "PSAPI.DLL",
+      "Qt5Core.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "ZFileUtils.dll",
+      "ZFileUtils64.dll",
+      "libfbxsdk.dll",
+      "xremeshlib.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/dll/linux/hmUtility32.so",
+    "size": 7084,
+    "sha256": "0fef58e9dea5c60eda851c53f8b08ea0ce50fb550fbbdebe2cbcd46176f1c60b",
+    "first_16_bytes_hex": "7f454c46010101000000000000000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/dll/linux/hmUtility64.so",
+    "size": 8264,
+    "sha256": "4f3d6a1e6a40a4ca89f5bda8250c37d0869d4620cb1e6282d0d147513ca224fd",
+    "first_16_bytes_hex": "7f454c46020101000000000000000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/dll/osx/hmUtility32.dylib",
+    "size": 18752,
+    "sha256": "f88691f9982fd86f2e46594d174cc1067c72c1c5079944fe148fac1a6280dd98",
+    "first_16_bytes_hex": "cefaedfe070000000300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/dll/osx/hmUtility64.dylib",
+    "size": 18832,
+    "sha256": "6d5eb0b3a8f8f8f2bbe17d735460d0c68622f76cd6b24eafc48356563b7047fb",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/dll/win/hmUtility32.dll",
+    "size": 9216,
+    "sha256": "92f6313ceb7d75e96b8a80f9dcf3a573bc5e6b549d038edd90f0b475fc6ffb6b",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "hmUtility32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/dll/win/hmUtility64.dll",
+    "size": 11776,
+    "sha256": "42ab5ab47f449ee71272f246a408c55a28026eaf064658e927fabfb1bd07c992",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "hmUtility64.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2017/SHAPESBrush.mll",
+    "size": 364032,
+    "sha256": "bd7e053adb4b40c851c070b2fd3ef4d82b672a1cbdeb63e68fdfd86adec183ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2017/ngSkinTools.mll",
+    "size": 1791488,
+    "sha256": "4699d6d3eaec229147d42074e916de5b46d25c4f5bef207e87ae6343f1e7b82c",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.DLL",
+      "ADVAPI32.dll",
+      "API_1LNM.DLL",
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.DLL",
+      "KERNEL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "WSOCK32.DLL",
+      "advapi32.DLL",
+      "advapi32.dll",
+      "kernel32.dll",
+      "setupapi.DLL",
+      "user32.dll",
+      "wfapi.dll",
+      "wtsapi32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2018/SHAPESBrush.mll",
+    "size": 374784,
+    "sha256": "dcce77b2365d641c627113c3b7dbc14583e15ffed8edc18f17ba16ed3ab22efd",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2018/ngSkinTools.mll",
+    "size": 708096,
+    "sha256": "820dc816332e42ba36fa359dc3f9f11b9da26503ea74de80c52a2be6193508c7",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2019/SHAPESBrush.mll",
+    "size": 374784,
+    "sha256": "f5cdb3a4acdb3658d2fbd469f1d9461d153da0a923f1966326fad70f79d407a7",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2019/ngSkinTools.mll",
+    "size": 708096,
+    "sha256": "c14dfa7cac6a84b28cdeff87a4719394af41f91cb04d1cd06a0c5ab467853a2d",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2020/SHAPESBrush.mll",
+    "size": 259584,
+    "sha256": "b2b21ccc1ae557805dc49307e7e84c2dad4afb0f925081e8ea984f97bafbab8a",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2020/ngSkinTools.mll",
+    "size": 634880,
+    "sha256": "e74fc1f7232173cade8e3a8f1cd88fa29f48734be0003505327f4a1e5a632648",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/2022/SHAPESBrush.mll",
+    "size": 259584,
+    "sha256": "0eb231018e3c5f640fe737300b761a921932b893a33b103433dc00a0a2a8956f",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/hmTools_2017.mll",
+    "size": 1986048,
+    "sha256": "424856e9216bf5a7f0ce71bd09c8f376211f37c6c83c72b0f1e135aa80783090",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OLEAUT32.dll",
+      "OpenMaya.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/hmTools_2018.mll",
+    "size": 2065920,
+    "sha256": "18bfae648b471fa5ffe18e036d51cd2a5960c9c6835d99e2d2e5acb7dddee84d",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OLEAUT32.dll",
+      "OpenMaya.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/hmTools_2019.mll",
+    "size": 1998848,
+    "sha256": "96ba873a52941337c5bf8d9cf497c3b63e92eb47030aa90b2a866990f4042016",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OLEAUT32.dll",
+      "OpenMaya.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/hmTools_2020.mll",
+    "size": 2063872,
+    "sha256": "561f9cca5d719ea2889e372cd5d3a652fd0f459a12d6a967f87ccb44e384f7ad",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "Foundation.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "OLEAUT32.dll",
+      "OpenMaya.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziRail_2018.mll",
+    "size": 474112,
+    "sha256": "85489a753820774fd6c5e185135b2809ac605187b4da5ab49f5e530c162f94c8",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziRail_2019.mll",
+    "size": 474624,
+    "sha256": "7663cd823010538c7636e2fb6595ca25c14025bb02952571137f8fa085ea6e62",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziRail_2020.mll",
+    "size": 462848,
+    "sha256": "d760d55f17c883903777609afbdfe99e4856e1dc9f85112c2751d21cd80c76b7",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziSpread_2017.mll",
+    "size": 45568,
+    "sha256": "8554135c2738f9e618fd2cc648a6d1a44e5bf425fe2132369a227ece31e5a2d1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziSpread_2018.mll",
+    "size": 50688,
+    "sha256": "e1ca3549a94e58821b3c11591d1778e37ed7d59ed9c625d97d7984576f07666f",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziSpread_2019.mll",
+    "size": 50688,
+    "sha256": "d20d468820b159a92e96a99268467b2feaea90aabb42aef0fd1f753014117f19",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziSpread_2020.mll",
+    "size": 49664,
+    "sha256": "87a9ff9ca32b0f71fdd3adf31f3aabbc81baf3f306c36893e534ede1e1f0215f",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziWireframeViewport_2018.mll",
+    "size": 65024,
+    "sha256": "b7298cee8554c71c2d7e6a1c1a3d9644600f06952c32ab55a8010507cc8c8c68",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziWireframeViewport_2019.mll",
+    "size": 65024,
+    "sha256": "c2732e040e41c0398fa55af2c3682093ba75257b8b87dd11c7733bf105b9dd1a",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/plug-ins/ziWireframeViewport_2020.mll",
+    "size": 65024,
+    "sha256": "5ab9937bea7f6a12a830858f02a4219b6981f447296941e1503781d8e3f1e155",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/Mtor_icons.pyd",
+    "size": 38400,
+    "sha256": "f65c3416eed4fd00397028728a3640eb133a2bf017a545bca51c96fc1c17805f",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/UI/rezom_about_ui.pyd",
+    "size": 74752,
+    "sha256": "cfbf846b4aefd7ae90030785f3c04fd106f822f0afb29e7ca2e3624f0414a262",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/UI/rezom_general_ui.pyd",
+    "size": 107008,
+    "sha256": "94fa9ca39c58a476322db0b65fce3ba529e492a00d4afc2170c786e4754b80ac",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/UI/rezom_preferences_ui.pyd",
+    "size": 88576,
+    "sha256": "67aaf06a810b1d515ac63f577bea7e2315ac81617db67e3ddb48843932b923e1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/UI/rezom_ui.pyd",
+    "size": 143360,
+    "sha256": "95697d996e40d019199efdd576a35424a86e5cf04ad9cc5a3f16027f1968a9d4",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/about.pyd",
+    "size": 54272,
+    "sha256": "7fddf72517369cbfd816ea1aba5a03c5c25823ea418635115c397d1bebb9113a",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/general.pyd",
+    "size": 122880,
+    "sha256": "3507d1c781d1f643a23cf5e6ca379ed9e27dc625d33f152b5b8536a72a9bb2be",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/language.pyd",
+    "size": 114688,
+    "sha256": "2fcb2835924d232e3f6576fa658db8b1ee78d876e0a8e4d4be3dac3913e27056",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/mainwindow.pyd",
+    "size": 428032,
+    "sha256": "7383b875f113ec4e68e14794f3b03dfd5852dbd9d630d661eb5c7f5d845797d3",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/mtorCore.pyd",
+    "size": 431104,
+    "sha256": "b709a370340bd9efb4f0fbf116051b71f80fd5c30eb1c8508be371d923109582",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/scripts/mtor27/preferences.pyd",
+    "size": 84480,
+    "sha256": "effe88f535994d4e57d52652e6aa2e6834dde308dc369a19f41e720bf36249b9",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/site-packages/FbxCtrl/FbxCtrl_Maya_Py27.pyd",
+    "size": 224768,
+    "sha256": "e46f853f7a0cbdf5fc93d273b2f1ae64fe1ef736f00eb348c73e1f24f401f308",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "libfbxsdk.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/site-packages/FbxCtrl/FbxCtrl_Maya_Py37.pyd",
+    "size": 225280,
+    "sha256": "6d9b0e1d4b3bd18c469834ec856955fc94c5469d61374422a81f3b7ecbd1977e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "libfbxsdk.dll",
+      "python37.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/site-packages/FbxCtrl/FbxCtrl_Maya_Py39.pyd",
+    "size": 225280,
+    "sha256": "f80fd9e9495e8b880af70b07fe6def743a735392e06a07f6669ab5656559d155",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "libfbxsdk.dll",
+      "python39.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/MayaToRizomUV/site-packages/FbxCtrl/libfbxsdk.dll",
+    "size": 9938944,
+    "sha256": "a3bf4af3769dde936e4369086aa1b1dbb76d6a2febb9b5adc6c2a300c7afaf11",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "libfbxsdk.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ngSkinTools/tools/rlmhostid.exe",
+    "size": 1163776,
+    "sha256": "86f6380df24f868e65a5f54bdc2ec98e9cad7b0e541fa0535d44c6a1f06f0eeb",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.DLL",
+      "ADVAPI32.dll",
+      "API_1LNM.DLL",
+      "IPHLPAPI.DLL",
+      "KERNEL32.DLL",
+      "KERNEL32.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "WSOCK32.DLL",
+      "advapi32.DLL",
+      "advapi32.dll",
+      "kernel32.dll",
+      "setupapi.DLL",
+      "user32.dll",
+      "wfapi.dll",
+      "wtsapi32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2012x64/SkinCommands.mll",
+    "size": 68096,
+    "sha256": "44b10b007c167b2e80e1aa3760ba5f5604a3c24a523a6aa3d76fe02ae795a265",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2013x64/SkinCommands.mll",
+    "size": 68096,
+    "sha256": "81aadc48f3a6c22ca952ebc11e294cb2d5268c2b1fedf1b7ad43041d41762c62",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2014x64/SkinCommands.mll",
+    "size": 69120,
+    "sha256": "b291cd75ff521376d878f8cd526b70e9e7c8f89b000be7af9d0a6c00121eebb9",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2015x64/SkinCommands.bundle",
+    "size": 139312,
+    "sha256": "981698abb2a8f99b1abe96fa5a8dd3709be5231acadfd8b0af06f079561a395e",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2015x64/SkinCommands.mll",
+    "size": 69120,
+    "sha256": "d0395b49c4d136ad756860daf6edba91ff0562f57d5868dca0c88e6b6dfa0bea",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2016.5x64/SkinCommands.bundle",
+    "size": 158560,
+    "sha256": "2263aff1fa1c739dc0d880009aa4eba9e2f2d8257d4541d4a351df6020533e06",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2016.5x64/SkinCommands.mll",
+    "size": 74240,
+    "sha256": "e7bc7f92ee3d0155c36aa4d9e5d99800ee4b64a3920c6648ea4418a163f611c4",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2016x64/SkinCommands.bundle",
+    "size": 158456,
+    "sha256": "55cad9fe59bac506ce661af1c583eb40051a41ebb5923ff7b3c917f7a5712481",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2016x64/SkinCommands.mll",
+    "size": 73728,
+    "sha256": "84fb98be97bde60addf03f360a061a7dc0c69ce249ff7dfc4f73fa75095ecc58",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2017x64/SkinCommands.bundle",
+    "size": 158688,
+    "sha256": "c15ddc03428f966907ce1188b407c286983ee4452f9ceeffa2ed92ea5198ca42",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2017x64/SkinCommands.mll",
+    "size": 74240,
+    "sha256": "8b8f644668915a0eed7a4f05c8f31171021916898153511e51abf85e11ac57d1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2018x64/SkinCommands.bundle",
+    "size": 178476,
+    "sha256": "8bd07e62d6b84fa30a7116d491dcdb55018c4378640725a3e45e7f1fe2f6eb2e",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2018x64/SkinCommands.mll",
+    "size": 81408,
+    "sha256": "5cd3b365a9f57ba9d13957064848560f0a0fa35da5eaed0ecbf0091a7e81e1b0",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2019x64/SkinCommands.bundle",
+    "size": 175168,
+    "sha256": "7247fd5e44f5eb2c9d262aac13cdcbf584b9980ccf418e193c2448fd389e10bd",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2019x64/SkinCommands.mll",
+    "size": 81408,
+    "sha256": "852a73f458fd97cc4a7e21b90e06d367a3d7ba3de10a2373673d90c2f3e2abf4",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OPENGL32.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "OpenMayaRender.dll",
+      "OpenMayaUI.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2020x64/SkinCommands.bundle",
+    "size": 193836,
+    "sha256": "3fffc4aab09310ac75126036c50d6ee74c5d9a0e996f961add3ba95dbc8e7689",
+    "first_16_bytes_hex": "cffaedfe070000010300000006000000"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/plugin/x64/2020x64/SkinCommands.mll",
+    "size": 42496,
+    "sha256": "ff1fa3194c396f6cc14fdd1181f1a84178e5e303160938c70d568d6c3d60b155",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "OpenMayaAnim.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/Everything.exe",
+    "size": 1347840,
+    "sha256": "efe161fb1d27d808fd178ba3bd5a03091af87b93519410d8ba75c7538daa91cb",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "COMCTL32.dll",
+      "GDI32.dll",
+      "IMM32.dll",
+      "KERNEL32.dll",
+      "SHELL32.dll",
+      "SHLWAPI.dll",
+      "USER32.dll",
+      "WS2_32.dll",
+      "advapi32.dll",
+      "avicap32.dll",
+      "comdlg32.dll",
+      "gdi32.dll",
+      "kernel32.dll",
+      "mpr.dll",
+      "msvfw32.dll",
+      "ntdll.dll",
+      "ole32.dll",
+      "oleacc.dll",
+      "oledlg.dll",
+      "query.dll",
+      "rasapi32.dll",
+      "secur32.dll",
+      "security.dll",
+      "sensapi.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "unicows.dll",
+      "urlmon.dll",
+      "user32.dll",
+      "uxtheme.dll",
+      "version.dll",
+      "winmm.dll",
+      "ws2_32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/ScreenToGif 2.3.exe",
+    "size": 2497024,
+    "sha256": "f133d5bb5e308daa011650370db5a1b07088572b0da0a1cc36a9870243883bac",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "avifil32.dll",
+      "dwmapi.dll",
+      "gdi32.dll",
+      "kernel32.dll",
+      "mscoree.dll",
+      "ole32.dll",
+      "quartz.dll",
+      "shell32.dll",
+      "user32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/clickcharts.exe",
+    "size": 1345024,
+    "sha256": "88fe492f0655ae6e969fa65cfab53fcb6ff04e3577aa7fe53891466288b2c6f6",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "advapi32.dll",
+      "comctl32.dll",
+      "comdlg32.dll",
+      "gdi32.dll",
+      "gdiplus.dll",
+      "iphlpapi.dll",
+      "kernel32.dll",
+      "msimg32.dll",
+      "netapi32.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "shell32.dll",
+      "shlwapi.dll",
+      "user32.dll",
+      "wininet.dll",
+      "ws2_32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/close_Update_Win10.exe",
+    "size": 827048,
+    "sha256": "15d11801dc9e4c7ebe6b4a8b013a0d226ed91e182742c9ba7085bd3051883087",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "COMCTL32.dll",
+      "COMDLG32.dll",
+      "GDI32.dll",
+      "ICMP.DLL",
+      "KERNEL32.dll",
+      "MPR.dll",
+      "OLEAUT32.dll",
+      "PSAPI.DLL",
+      "SHELL32.dll",
+      "USER32.DLL",
+      "USER32.dll",
+      "USERENV.dll",
+      "VERSION.dll",
+      "WININET.dll",
+      "WINMM.dll",
+      "WSOCK32.dll",
+      "advapi32.dll",
+      "kernel32.dll",
+      "ole32.dll",
+      "uxtheme.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/dphook.dll",
+    "size": 4608,
+    "sha256": "a5630e75eb5a39560abfadf7fca3bafa031daecc3328b7b9cfe5d78176b0333d",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "USER32.dll",
+      "dphook.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/langChinese.dll",
+    "size": 5120,
+    "sha256": "921f05b927445e87c89c22593f2615a495a6f889f8c4fc1e3112adc147cf3913",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "KERNEL32.DLL"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/文件误删找回神器-7Data.exe",
+    "size": 2024396,
+    "sha256": "61ebe54d6ae83b1a52f74c5b2ac2d069404955e0ed4aacdcfdb6fc832d730319",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "COMCTL32.dll",
+      "GDI32.dll",
+      "KERNEL32.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "VERSION.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具火绒版.exe",
+    "size": 549648,
+    "sha256": "d2ed3716c42a54dcec818e2804cab7c7de7e66a171f1f077b23db5dbdc62f47c",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "COMCTL32.dll",
+      "GDI32.dll",
+      "KERNEL32.DLL",
+      "OLEAUT32.dll",
+      "SHELL32.dll",
+      "SHLWAPI.dll",
+      "USER32.dll",
+      "dbghelp.dll",
+      "gdiplus.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/窗口置顶神器.exe",
+    "size": 62464,
+    "sha256": "053ab611c9ee79821e03b9113614562d630a6aa627ce580a28b1993baeec58a2",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "COMCTL32.dll",
+      "GDI32.dll",
+      "KERNEL32.DLL",
+      "SHELL32.dll",
+      "USER32.dll",
+      "comdlg32.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/键盘显示CastOW.exe",
+    "size": 118784,
+    "sha256": "2038206a6600a6a294e00a9c9a0e57824d737a3b688977b373d5b961bc38c878",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x86",
+    "dll_string_candidates": [
+      "COMCTL32.dll",
+      "COMDLG32.dll",
+      "GDI32.dll",
+      "KERNEL32.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "gdiplus.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2011 x64.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2011.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2012 x64.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2012.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2013 x64.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2013.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2014 x64.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2014.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2015.mll",
+    "size": 25088,
+    "sha256": "d400dbe95376b99190875e470db20f305139ad927776321288a349ef00a18414",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2016.mll",
+    "size": 25088,
+    "sha256": "30abe445a6ab8b13329d941f16c3e1e7622c135acb20c11f08f1d8e313b53fa1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2017.mll",
+    "size": 25088,
+    "sha256": "fedbbc764bc44ceb75315dfe9f08f4b239eb02ba1a199e7eb815be83805a8989",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2018.mll",
+    "size": 26112,
+    "sha256": "f8ebe3d0cfca46b986893770ff1b325b889fb19edfe022396d97f7e606778b77",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/linkDll_2019.mll",
+    "size": 28160,
+    "sha256": "af1d0490848b94febab653168b35814c779ba8ba958cf34e8367e81739b4a369",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_Arnold_AOV_creator/lib/tjh_Arnold_AOV_creator.dll",
+    "size": 87268,
+    "sha256": "2bc7a8a2c25194fc15a9de6b75f24b12b7d052b6e42400cbf742c0aaaf86e338",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2011 x64.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2011.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2012 x64.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2012.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2013 x64.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2013.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2014 x64.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2014.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2015.mll",
+    "size": 25088,
+    "sha256": "d400dbe95376b99190875e470db20f305139ad927776321288a349ef00a18414",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2016.mll",
+    "size": 25088,
+    "sha256": "30abe445a6ab8b13329d941f16c3e1e7622c135acb20c11f08f1d8e313b53fa1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2017.mll",
+    "size": 25088,
+    "sha256": "fedbbc764bc44ceb75315dfe9f08f4b239eb02ba1a199e7eb815be83805a8989",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2018.mll",
+    "size": 26112,
+    "sha256": "f8ebe3d0cfca46b986893770ff1b325b889fb19edfe022396d97f7e606778b77",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/linkDll_2019.mll",
+    "size": 28160,
+    "sha256": "af1d0490848b94febab653168b35814c779ba8ba958cf34e8367e81739b4a369",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_batch_attr_set/lib/tjh_batch_attr_set.dll",
+    "size": 175181,
+    "sha256": "ac41ab19afe1340b9e3e0dbaff8f964a8dfdd99908ee2f0434d7919b681f0cdb",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2011 x64.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2011.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2012 x64.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2012.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2013 x64.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2013.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2014 x64.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2014.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2015.mll",
+    "size": 25088,
+    "sha256": "d400dbe95376b99190875e470db20f305139ad927776321288a349ef00a18414",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2016.mll",
+    "size": 25088,
+    "sha256": "30abe445a6ab8b13329d941f16c3e1e7622c135acb20c11f08f1d8e313b53fa1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2017.mll",
+    "size": 25088,
+    "sha256": "fedbbc764bc44ceb75315dfe9f08f4b239eb02ba1a199e7eb815be83805a8989",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2018.mll",
+    "size": 26112,
+    "sha256": "f8ebe3d0cfca46b986893770ff1b325b889fb19edfe022396d97f7e606778b77",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/linkDll_2019.mll",
+    "size": 28160,
+    "sha256": "af1d0490848b94febab653168b35814c779ba8ba958cf34e8367e81739b4a369",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_cut_tool_Main/lib/tjh_cut_tool.dll",
+    "size": 256781,
+    "sha256": "b2b942d01c79db58927fee020f6ee71acd65237127ee767fb78e68b9f1cfb0ef",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2011 x64.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2011.mll",
+    "size": 25088,
+    "sha256": "b7feac4dce98c8931a37581365cf73b57f1461a0847c1bc41df468e58a9d9662",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2012 x64.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2012.mll",
+    "size": 25088,
+    "sha256": "957732bbc3ac4a03114fe8d0607460753201406db45c3bad60954c538385a26e",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2013 x64.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2013.mll",
+    "size": 25088,
+    "sha256": "fb8615d1ff4ea67fe8d56561181f5dd571a6a396f651f10b3665afa5d6b12772",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2014 x64.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2014.mll",
+    "size": 25088,
+    "sha256": "23df111e445b97140e5333d4720af3fcd001d2bd0b03ca6118f66a06f44d87ef",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2015.mll",
+    "size": 25088,
+    "sha256": "d400dbe95376b99190875e470db20f305139ad927776321288a349ef00a18414",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2016.mll",
+    "size": 25088,
+    "sha256": "30abe445a6ab8b13329d941f16c3e1e7622c135acb20c11f08f1d8e313b53fa1",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "FOUNDATION.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2017.mll",
+    "size": 25088,
+    "sha256": "fedbbc764bc44ceb75315dfe9f08f4b239eb02ba1a199e7eb815be83805a8989",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2018.mll",
+    "size": 26112,
+    "sha256": "f8ebe3d0cfca46b986893770ff1b325b889fb19edfe022396d97f7e606778b77",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP110.dll",
+      "MSVCR110.dll",
+      "OpenMaya.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/linkDll_2019.mll",
+    "size": 28160,
+    "sha256": "af1d0490848b94febab653168b35814c779ba8ba958cf34e8367e81739b4a369",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "Foundation.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OpenMaya.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/plug-ins/tjh_lost_textures_finder/lib/tjh_lost_textures_finder.dll",
+    "size": 516398,
+    "sha256": "87e1f19b06be540f0434bee6736b169dda2d3e0bc6bba0801d336af392bdbd68",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/fbx.pyd",
+    "size": 8800768,
+    "sha256": "0ce50a509f7362fd9712326a6ca12a3d547808d5fecf846d4f712aa441abe009",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/fbxsip.pyd",
+    "size": 108032,
+    "sha256": "d63e3cf3701c35dbcb37bb4c088b1784aaa5ceb65f0b7841cf925d100dc7e794",
+    "first_16_bytes_hex": "4d5a90000300000004000000ffff0000",
+    "machine": "x64",
+    "dll_string_candidates": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "python27.dll"
+    ]
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_Arnold_AOV_creator.dll",
+    "size": 87268,
+    "sha256": "2bc7a8a2c25194fc15a9de6b75f24b12b7d052b6e42400cbf742c0aaaf86e338",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_batch_attr_set.dll",
+    "size": 175181,
+    "sha256": "ac41ab19afe1340b9e3e0dbaff8f964a8dfdd99908ee2f0434d7919b681f0cdb",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_cut_tool.dll",
+    "size": 256781,
+    "sha256": "b2b942d01c79db58927fee020f6ee71acd65237127ee767fb78e68b9f1cfb0ef",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  },
+  {
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/MST_DATA/scripts/tjh_lost_textures_finder.dll",
+    "size": 516398,
+    "sha256": "87e1f19b06be540f0434bee6736b169dda2d3e0bc6bba0801d336af392bdbd68",
+    "first_16_bytes_hex": "7469616e636746696c65486561646572"
+  }
+]
