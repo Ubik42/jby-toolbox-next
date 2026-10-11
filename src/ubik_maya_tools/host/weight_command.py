@@ -20,20 +20,23 @@ class SetSkinWeights(om.MPxCommand):
             self.undoIt()
             raise
     def apply(self,values):
-        from maya import cmds
-        joints=[p.fullPathName() for p in self.fn.influenceObjects()]
-        painted=cmds.ls(cmds.listConnections(self.fn.name()+'.paintTrans',source=True,destination=False) or [],long=True) or []
-        if len(painted)==1 and painted[0] in joints:
-            index=joints.index(painted[0]); weights=[values[i] for i in range(index,len(values),len(joints))]
-            if self.vertices is not None:
-                from ubik_maya_tools.host.skin_weights import skin_data
-                full=skin_data(self.fn.name(),self.path.fullPathName())[-1]
-                column=[full[i] for i in range(index,len(full),len(joints))]
-                for vertex,value in zip(self.vertices,weights): column[vertex]=value
-                weights=column
-            data=om.MFnDoubleArrayData().create(weights)
-            self.fn.findPlug('paintWeights',False).setMObject(data)
-        self.fn.setWeights(self.path,self.component,self.indices,values,False)
+        hilite=om.MGlobal.getHiliteList()
+        try:
+            from maya import cmds
+            joints=[p.fullPathName() for p in self.fn.influenceObjects()]
+            painted=cmds.ls(cmds.listConnections(self.fn.name()+'.paintTrans',source=True,destination=False) or [],long=True) or []
+            if len(painted)==1 and painted[0] in joints:
+                index=joints.index(painted[0]); weights=[values[i] for i in range(index,len(values),len(joints))]
+                if self.vertices is not None:
+                    from ubik_maya_tools.host.skin_weights import skin_data
+                    full=skin_data(self.fn.name(),self.path.fullPathName())[-1]
+                    column=[full[i] for i in range(index,len(full),len(joints))]
+                    for vertex,value in zip(self.vertices,weights): column[vertex]=value
+                    weights=column
+                data=om.MFnDoubleArrayData().create(weights)
+                self.fn.findPlug('paintWeights',False).setMObject(data)
+            self.fn.setWeights(self.path,self.component,self.indices,values,False)
+        finally:om.MGlobal.setHiliteList(hilite)
     def redoIt(self):
         self.apply(self.new)
         if self.new_blend is not None:self.fn.setBlendWeights(self.path,self.component,self.new_blend)

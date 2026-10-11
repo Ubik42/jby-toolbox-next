@@ -1,0 +1,122 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "cleanup": "All probes and harness attempts wrote reports and used Maya quit; no forced process stop in this batch",
+  "pid_reuse": true,
+  "attempts": [
+    {
+      "pid": 26404,
+      "name": "native-context-probe",
+      "status": "passed",
+      "evidence": "Selected native smooth; original unchanged vertices"
+    },
+    {
+      "pid": 46540,
+      "name": "native-context-undo-probe",
+      "status": "passed",
+      "evidence": "Native context deletion and original direct flood Undo/Redo"
+    },
+    {
+      "pid": 36184,
+      "name": "first-production-probe",
+      "status": "failed",
+      "evidence": "Python doubleArray argument syntax corrected before replacing direct workflow"
+    },
+    {
+      "pid": 10440,
+      "name": "direct-original-state-restoration-probe",
+      "status": "failed",
+      "evidence": "Restored paint cache caused native Redo to return original weights; replaced original floods with temporary native compute and MPx weight commit"
+    },
+    {
+      "pid": 40220,
+      "name": "temporary-compute-probe",
+      "status": "passed",
+      "evidence": "Original MPx weight commit Undo/Redo"
+    },
+    {
+      "pid": 43868,
+      "name": "full-harness-1",
+      "status": "failed",
+      "evidence": "Unnormalized source parity; temporary normalize mode set to zero during original array initialization"
+    },
+    {
+      "pid": 17488,
+      "name": "full-harness-2",
+      "status": "failed",
+      "evidence": "Test restored vertex selection after creating animation driver"
+    },
+    {
+      "pid": 35100,
+      "name": "full-harness-3",
+      "status": "failed",
+      "evidence": "Test used valid native additive operator instead of add"
+    },
+    {
+      "pid": 7284,
+      "name": "full-harness-4",
+      "status": "failed",
+      "evidence": "Highlight membership comparison changed from ordered list to sorted list"
+    },
+    {
+      "pid": 12168,
+      "name": "full-harness-5",
+      "status": "failed",
+      "evidence": "Actual highlight restoration issue"
+    },
+    {
+      "pid": 28420,
+      "name": "full-harness-6",
+      "status": "failed",
+      "evidence": "Selection restoration control alone did not restore highlight"
+    },
+    {
+      "pid": 19520,
+      "name": "full-harness-7",
+      "status": "failed",
+      "evidence": "Highlight API restoration still ran before scene modified-state command"
+    },
+    {
+      "pid": 26564,
+      "name": "highlight-trace-1",
+      "status": "passed",
+      "evidence": "Localized highlight loss to temporary computation cleanup"
+    },
+    {
+      "pid": 35584,
+      "name": "highlight-trace-2",
+      "status": "passed",
+      "evidence": "Restoring highlight after scene modified-state command preserves user state"
+    },
+    {
+      "pid": 26404,
+      "name": "full-harness-8-reused-pid",
+      "status": "failed",
+      "evidence": "Native influence query changed absolute path to unique short path"
+    },
+    {
+      "pid": 38124,
+      "name": "paint-property-trace",
+      "status": "passed",
+      "evidence": "Opacity radius operator identical; influence remains same node with alternate path representation"
+    },
+    {
+      "pid": 13988,
+      "name": "full-harness-9",
+      "status": "failed",
+      "evidence": "Test restored vertex selection after remove/add influence native setup"
+    },
+    {
+      "pid": 5840,
+      "name": "full-harness-10",
+      "status": "failed",
+      "evidence": "Duplicate input names were silently deduplicated by resolver; changed to resolve each name then reject duplicate identities"
+    },
+    {
+      "pid": 18356,
+      "name": "full-harness-11",
+      "status": "passed",
+      "evidence": "17 native scene groups and 5 workbench groups"
+    }
+  ]
+}

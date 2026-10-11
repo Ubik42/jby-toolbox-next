@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all134-native-form-parameter-help-source-registration",
+    "native-workbench-default-smooth-button-selected-result-rows-and-undo-redo",
+    "influence-list-loader-order-repeat-strength-widgets-native-result",
+    "respect-lock-checkbox-native-feedback-and-empty-selection-error",
+    "narrow-layout-and-hidden-native-smooth-numeric-result-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

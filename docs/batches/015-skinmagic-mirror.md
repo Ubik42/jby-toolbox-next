@@ -18,6 +18,8 @@
 
 工作台报告位于 `reports/validation/ui015-mirror.json`。工作台检查使用 Maya 2025 内真实 PySide6 表单与按钮。当前设备只有主屏，检查使用隐藏 Qt 部件渲染。开发者没有把这项检查记录为可见窗口中的鼠标操作。
 
-先前十八组权重编辑检查、十九组文件与选择检查、十二组贝塞尔权重检查已重新运行并通过。skinMagic 仍属于部分覆盖来源。原生绘制放松、重新蒙皮、旧 VertexWeight 文件兼容、颜色代理、LoD、接缝模型、绑定辅助、动画转换、烘焙和姿态工具仍需继续。
+先前十八组权重编辑检查、十九组文件与选择检查、十二组贝塞尔权重检查已重新运行并通过。skinMagic 仍属于部分覆盖来源。重新蒙皮、旧 VertexWeight 文件兼容、颜色代理、LoD、接缝模型、绑定辅助、动画转换、烘焙和姿态工具仍需继续。
 
 命令参数依据 [Maya 2025 copySkinWeights 文档](https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Tech-Docs/Commands/copySkinWeights.html)。影响物与混合权重接口依据 [MFnSkinCluster 文档](https://help.autodesk.com/cloudhelp/2025/ENU/MAYA-API-REF/cpp_ref/class_m_fn_skin_cluster.html)。
+
+第四轮已经完成原生笔刷平滑。工具通过临时模型计算，并用原模型权重撤销命令提交，支持次数、强度、影响物顺序和保留锁定权重选项。详情见 [原生权重平滑](015-skinmagic-native-smoothing.md)。

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "passed": [
+    "selected-native-flood-parity-unselected-rows-retained-owned-context-node-cleanup-undo-redo",
+    "whole-mesh-three-skinning-methods-native-parity-blend-and-settings-retained",
+    "explicit-influence-order-three-iterations-fractional-strength-native-parity",
+    "raw-source-selected-normalization-native-parity-original-normalize-setting-and-undo",
+    "source-compatible-temporary-unlock-original-lock-restored-undo-redo",
+    "respect-lock-option-preserves-locked-influence-native-parity",
+    "unchanged-locked-lock-attribute-respect-mode-allowed-default-override-preflight-reject",
+    "animated-parent-posed-joints-current-time-preserved-real-deformation-undo-redo",
+    "existing-user-paint-context-properties-target-live-cache-component-mode-hilite-and-undo-redo",
+    "sparse-logical-influence-indices-native-order-parity",
+    "source-alphabetical-default-influence-order-differs-from-physical-order-native-parity",
+    "native-maintain-maximum-influences-setting-parity",
+    "user-namespace-retained-unique-computation-namespace-cleaned",
+    "weight-cache-node-lock-and-instance-preflight-no-scene-change",
+    "after-first-native-flood-failure-cleanup-original-weights-and-existing-undo-history-retained",
+    "after-original-commit-failure-atomic-weight-lock-and-cache-rollback",
+    "invalid-arguments-reject-unselected-locked-weight-row-allowed"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

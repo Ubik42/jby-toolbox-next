@@ -205,8 +205,7 @@
       "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
     ],
     "remaining_workflows": [
-      "native-paint-context-relaxWeight_2 smoothing",
-      "reSkin rebind preserving vertex weights",
+      "reSkin selected-vertex automatic rebinding to recorded joints",
       "legacy PyMEL pickle VertexWeight file compatibility",
       "owned vertex-color weight proxy",
       "LoD influence remap and merge",
@@ -475,7 +474,8 @@
     ],
     "additional_logic_records": [
       "docs/batches/015-skinmagic-files-and-selection.md",
-      "docs/batches/015-skinmagic-mirror.md"
+      "docs/batches/015-skinmagic-mirror.md",
+      "docs/batches/015-skinmagic-native-smoothing.md"
     ]
   },
   {

@@ -71,7 +71,7 @@ def _edit(label,transform,nodes=None):
     return _apply_plans(label,_rows(nodes),lambda row,joints,locks,shape,vertex:transform(row,joints,locks))
 
 
-def _apply_plans(label,plans,transform,blend_weights=None):
+def _apply_plans(label,plans,transform,blend_weights=None,restore_selection=True):
     cmds=commands()
     for shape,vertices,skin,fn,joints,rows in plans:
         parent=cmds.listRelatives(shape,parent=True,fullPath=True)[0]
@@ -92,7 +92,7 @@ def _apply_plans(label,plans,transform,blend_weights=None):
             rows[i]=updated
         validate_weight_plugs(fn,range(len(joints)),len(vertices),vertices)
         if blend_weights is not None:validate_blend_plugs(fn,vertices)
-    with atomic_undo_group(label):
+    with atomic_undo_group(label,restore_selection=restore_selection):
         for shape,vertices,skin,fn,joints,rows in plans:
             if blend_weights is None:write_weights(skin,shape,[v for row in rows for v in row],vertices)
             else:write_weights(skin,shape,[v for row in rows for v in row],vertices,blend_weights[shape])

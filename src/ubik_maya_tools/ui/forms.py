@@ -580,3 +580,7 @@ SOURCES.update({key:'Yanbin Bai · skinMagic 30700（2017）；独立实现文�
 FORMS['weight.mirror']=[('plane','绑定空间的世界镜像平面','choice','YZ',[('YZ 平面 · 反转 X','YZ'),('XZ 平面 · 反转 Y','XZ'),('XY 平面 · 反转 Z','XY')]),('direction','复制方向','choice','positive_to_negative',[('正侧到负侧','positive_to_negative'),('负侧到正侧','negative_to_positive')]),('selected_only','仅处理所选顶点','bool',False),('mirror_blend','同时镜像双四元数混合权重','bool',True)]
 HELP['weight.mirror']='用户选择一个蒙皮模型或其顶点。工具在临时绑定姿态中调用 Maya 原生镜像，再写回原蒙皮。工具保留原场景的姿态、时间、选择、骨骼锁定和蒙皮设置。默认处理整个模型；用户勾选局部选项后，工具只写入所选顶点。工具保留完整精度，也支持双四元数混合权重。锁定的目标权重会阻止写入。'
 SOURCES['weight.mirror']='Yanbin Bai · skinMagic 30700，源码 2463–2561 行；独立实现临时绑定姿态、局部写入与完整撤销；源工具使用 Maya 原生镜像命令'
+
+FORMS['weight.smooth']=[('influences','平滑影响骨骼（可留空）','nodes','','留空采用所选顶点中的正权重影响物，并按名称排序；填写列表后，工具按列表顺序平滑'),('iterations','平滑次数','int',1,1,100),('strength','平滑强度','float',1.,.001,1.),('respect_locks','保持已锁定骨骼的权重','bool',False)]
+HELP['weight.smooth']='用户选择一个蒙皮模型或其顶点。工具依次对影响骨骼执行 Maya 原生笔刷平滑，并只处理所选顶点。默认流程与源工具一致，会临时解锁需要平滑的骨骼；工具完成后恢复原锁定。用户勾选锁定选项后，已锁定骨骼的权重保持原值。工具还会恢复原工具、选择模式、绘制骨骼和蒙皮设置，整次操作可以撤销。'
+SOURCES['weight.smooth']='Yanbin Bai · skinMagic 30700，源码 2894–2970 行；Maya 原生平滑填充；独立绘制上下文与状态恢复'
