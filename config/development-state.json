@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 21,
+  "source_logic_read_full": 28,
   "source_entry_read": 4,
-  "implemented_actions": 20,
-  "verified_actions": 20,
-  "covered_sources": 19,
-  "active_batch": "005-skinning-and-weight-transfer",
-  "next_step": "Read related skin tools and implement existing read sources 974df7fe071b and 917316625e67; validate influence matching, unbound-target binding, numeric weight and deformation results, Undo and UI",
+  "implemented_actions": 26,
+  "verified_actions": 26,
+  "covered_sources": 27,
+  "active_batch": "006-fk-single-joint-skin-rig",
+  "next_step": "Implement fully read FK single-joint skin system ff5c04928bf5; validate tangent-driven skin joints, CV clusters, FK poses, branch behavior, Undo and UI",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -49,8 +49,18 @@
       "report": "reports/validation/batch004.json",
       "ui_report": "reports/validation/ui004.json",
       "gesture_report": "reports/validation/gesture004.json"
+    },
+    {
+      "id": "005-skinning-and-weight-transfer",
+      "status": "scene-and-gui-validated",
+      "actions": 6,
+      "mapped_sources": 8,
+      "scene_checks": 7,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch005.json",
+      "ui_report": "reports/validation/ui005.json"
     }
   ],
-  "remaining_unmapped_sources": 206,
-  "ui_integrated_actions": 20
+  "remaining_unmapped_sources": 198,
+  "ui_integrated_actions": 26
 }

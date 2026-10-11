@@ -56,7 +56,7 @@ def plug_edit_reason(plug):
 
 
 @contextmanager
-def undo_group(name):
+def undo_group(name,restore_selection=True):
     cmds = commands()
     selection = cmds.ls(selection=True, long=True) or []
     identities = []
@@ -80,18 +80,19 @@ def undo_group(name):
                 renamed = cmds.ls(uuid, long=True) if uuid else []
                 if renamed and cmds.objExists(renamed[0] + suffix):
                     remaining.append(renamed[0] + suffix)
-            cmds.select(remaining, replace=True) if remaining else cmds.select(clear=True)
+            if restore_selection:
+                cmds.select(remaining, replace=True) if remaining else cmds.select(clear=True)
         finally:
             cmds.undoInfo(closeChunk=True)
 
 
 @contextmanager
-def atomic_undo_group(name):
+def atomic_undo_group(name,restore_selection=True):
     """Undo only this invocation if a Maya write fails after preflight."""
     cmds = commands()
     unique_name = name + ' [' + uuid_module.uuid4().hex[:8] + ']'
     try:
-        with undo_group(unique_name):
+        with undo_group(unique_name,restore_selection=restore_selection):
             yield
     except Exception:
         if not cmds.undoInfo(query=True, undoQueueEmpty=True) and cmds.undoInfo(query=True, undoName=True) == unique_name:

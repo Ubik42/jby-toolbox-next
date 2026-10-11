@@ -2,7 +2,7 @@
 
 本工程持续迁移劲爆羊工具盒 4.3.18 的绑定与通用工具。用户已将主要支持版本确定为 **Maya 2025**，工程使用宿主 Python 3.11、PySide6 与 shiboken6。
 
-长期目标位于 [GOAL.md](GOAL.md)。当前批次状态以 [config/development-state.json](config/development-state.json) 为准。工程共跟踪 225 项来源候选。前四批累计实现 20 个参数化工具，覆盖 19 项来源。工具已经通过 Maya 2025 的实际场景与 Undo 检查。中文 PySide6 工作台已经接入全部 20 个工具，并完成真实 GUI 检查。绘制关节流程还通过了原生视图中的笔刷输入检查。
+长期目标位于 [GOAL.md](GOAL.md)。当前批次状态以 [config/development-state.json](config/development-state.json) 为准。工程共跟踪 225 项来源候选。前五批累计实现 26 个参数化工具，覆盖 27 项来源。工具已经通过 Maya 2025 的实际场景与 Undo 检查。中文 PySide6 工作台已经接入全部 26 个工具，并完成真实 GUI 检查。绘制关节流程还通过了原生视图中的笔刷输入检查。
 
 - [迁移计划](docs/MIGRATION_PLAN.md)
 - [社区重构核对](docs/COMMUNITY_RESEARCH.md)
@@ -10,6 +10,7 @@
 - [第二批逻辑与界面](docs/batches/002-rename-and-controller-shapes.md)
 - [第三批 FK 与骨骼工具](docs/batches/003-fk-and-joint-tools.md)
 - [第四批表面附着与绘制关节](docs/batches/004-attachments-and-drawn-joints.md)
+- [第五批蒙皮复制与变形权重](docs/batches/005-skinning-and-weight-transfer.md)
 - [来源清单](reports/source-audit/tool-catalog.md)
 - [原包调研](docs/RESEARCH.md)：其中 Maya 2024 环境记录属于准备阶段历史。
 
@@ -17,6 +18,6 @@
 
 开发者可以将本工程 src 目录加入 Maya Python 路径，再运行 `from ubik_maya_tools.ui.window import show; show()` 打开工作台。安装与卸载入口将在后续批次提供。
 
-工程下一批将处理蒙皮复制与权重操作。工程随后将继续完成复杂绑定、动画、模型与场景操作，并持续保存 Maya 2025 的真实验证结果。
+工程下一批将处理 FK 单关节蒙皮系统。工程随后将继续完成复杂绑定、动画、模型与场景操作，并持续保存 Maya 2025 的真实验证结果。
 
 已迁移来源与新入口的对应关系位于 config/migration-map.json。source-audit 的清单保存原始调查结果；持续开发状态以 development-state.json 与 migration-map.json 为准。

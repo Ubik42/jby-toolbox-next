@@ -1,5 +1,16 @@
 """Chinese parameter definitions for explicit, verified tool functions."""
 FORMS = {
+    'skin.copy': [('source','来源蒙皮模型','source','','留空时使用当前选择中的第一个模型'),
+                  ('descendants','包含目标子层级','bool',True),('bind_missing','绑定未蒙皮目标','bool',True),
+                  ('association','骨骼匹配方式','choice','name',[('名称优先，距离补充','name'),('按影响骨骼顺序','oneToOne'),('仅按最近骨骼','closestJoint'),('标签优先，距离补充','label')]),
+                  ('surface','表面匹配方式','choice','closestPoint',[('最近表面点','closestPoint'),('最近模型点','closestComponent'),('射线投射','rayCast')])],
+    'cluster.falloff': [('mesh','变形模型','source','','载入模型，再选择一个或多个簇控制节点'),('radius','影响半径','float',0.5,0.001,100000.0),('mouth','嘴巴模式 · 沿拓扑扩展','bool',False)],
+    'cluster.mirror': [('mesh','变形模型','source','','载入模型，再选择簇控制节点'),('axis','世界镜像轴','choice','X',[('X','X'),('Y','Y'),('Z','Z')]),
+                       ('direction','复制方向','choice','positive_to_negative',[('正侧到负侧','positive_to_negative'),('负侧到正侧','negative_to_positive')])],
+    'cluster.copy': [('mesh','变形模型','source','',''),('source','来源簇','source','','可以指定控制节点或 cluster 节点'),('target','目标簇','source','',''),
+                     ('mirror','镜像后拷贝','bool',True),('axis','世界镜像轴','choice','X',[('X','X'),('Y','Y'),('Z','Z')])],
+    'cluster.paint': [('mesh','变形模型','source','',''),('deformer','变形簇','source','','留空使用当前选择')],
+    'wire.paint': [('mesh','变形模型','source','',''),('deformer','变形曲线','source','','留空使用当前选择')],
     'attachment.rivet': [('u','边间 U 比例','float',0.5,0.0,1.0),('v','边上 V 比例','float',0.5,0.0,1.0),('name','附着点名称','text','rivet','')],
     'attachment.tracking_joints': [('radius','关节半径','float',1.0,0.001,1000.0),('prefix','骨骼名称前缀','text','track_joint',''),
                                  ('uv_set','UV 集名称','text','','留空使用当前 UV 集')],
@@ -49,6 +60,12 @@ FORMS = {
 }
 
 HELP = {
+    'skin.copy': '工具会把来源权重复制到目标模型或组。工具可以为未蒙皮目标绑定来源骨骼。默认按名称匹配骨骼，目标已有的锁定权重会在执行前报出。',
+    'cluster.falloff': '工具会按簇控制点到模型点的距离设置平滑衰减。嘴巴模式会沿连接的拓扑扩展成员区域，避免影响邻近的独立表面。',
+    'cluster.mirror': '工具会把来源一侧的簇权重复制到世界原点另一侧的最近模型点。中心线与来源一侧的权重保持原值。',
+    'cluster.copy': '工具会拷贝两个簇在同一模型上的权重。镜像模式会沿指定世界轴反射来源位置，并清零目标模型上的旧权重。',
+    'cluster.paint': '工具会保留已有簇权重，并把未加入的模型点以零权重加入成员集，再打开 Maya 原生权重笔刷。',
+    'wire.paint': '工具会保留已有线变形权重，并把未加入的模型点以零权重加入成员集，再打开 Maya 原生权重笔刷。',
     'attachment.rivet': '用户应选择同一模型的两条边，或一个曲面参数点。附着点的位置与朝向会随来源变形更新。曲面点直接使用所选参数。',
     'attachment.tracking_joints': '工具会为选中的模型顶点建立跟踪骨骼。顶点需要有效 UV；工具会报告具有多组 UV 的接缝点。',
     'attachment.follicle': '工具会为目标物体建立表面毛囊与父约束。保持原位置会保留初始变换；关闭此项会把物体移到表面，并保留初始朝向。',
@@ -72,6 +89,12 @@ HELP = {
 }
 
 SOURCES = {
+    'skin.copy': '劲爆羊／大肥羊／Animate8 · 三个蒙皮权重复制来源',
+    'cluster.falloff': '老船／Animate8 · 编辑簇权重工具',
+    'cluster.mirror': '老船／Animate8 · 镜像簇权重工具',
+    'cluster.copy': '老船／Animate8 · 拷贝簇权重工具',
+    'cluster.paint': '老船／Animate8 · MAYA 簇权重绘制工具',
+    'wire.paint': '老船／Animate8 · 线变形权重绘制工具',
     'attachment.rivet': '劲爆羊工具盒 · Rivet 20070620',
     'attachment.tracking_joints': '大肥羊 · 批量建立跟踪骨骼',
     'attachment.follicle': '老船／Animate8 · 毛囊附着绑定工具',

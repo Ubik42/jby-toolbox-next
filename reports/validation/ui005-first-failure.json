@@ -1,0 +1,9 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "failed",
+  "passed": [
+    "all-26-forms-and-registered-entrypoints",
+    "skin-copy-button-bind-missing-and-undo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui005.py\", line 53, in run\n    assert window.status.text().startswith('执行完成'),window.status.text()\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 执行完成 · 1 项已处理，0 项已跳过。\n"
+}

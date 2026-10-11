@@ -8,11 +8,43 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "0a1a7d0bac1e",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/拷贝蒙皮权重工具.mel",
+    "sha256": "95705e4836f97b0d69a984b1d475fb4e9777564569501bc95e87f2b69a0bd614",
+    "logic_read_full": true,
+    "source_lines": 52,
+    "implementation_status": "mapped"
+  },
+  {
     "source_id": "0e364c97a9b3",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节绘制工具.mel",
     "sha256": "e1c94dd02a08cccf5ac113c5182bb6b3ee339c6251fb51b66f227fe8e2fe1e07",
     "logic_read_full": true,
     "source_lines": 90,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "21ba5372b843",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形权重绘制工具.mel",
+    "sha256": "5dd6eae6009e06d81d822831d563cf4a7b89bccbcd88b3957b6af70e320b85ee",
+    "logic_read_full": true,
+    "source_lines": 83,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "2ba4eb41a84b",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/镜像簇权重工具.mel",
+    "sha256": "7c499a544f673a2940529bfb184cb476680cd4d719b5d09f9c4ad266dc1bb40e",
+    "logic_read_full": true,
+    "source_lines": 130,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "2f0d19ae39b4",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/编辑簇权重工具.mel",
+    "sha256": "35d1c6f2553333901bd7fd2fc96f43cdfa3805eff66af1e92e9061f2c65c3c7a",
+    "logic_read_full": true,
+    "source_lines": 225,
     "implementation_status": "mapped"
   },
   {
@@ -79,6 +111,14 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "7c6134ff2415",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel",
+    "sha256": "f45b2f5c28f3f8def113ba81b1c70f44e37eb6dd0f17182909b9205c024fb473",
+    "logic_read_full": true,
+    "source_lines": 167,
+    "implementation_status": "mapped"
+  },
+  {
     "source_id": "8f6eb45d35aa",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节显示模式工具.mel",
     "sha256": "7f74eb12fdad95e92c2ce438dcc192e99460113d419791cd6ae38b371d06a815",
@@ -92,7 +132,7 @@
     "sha256": "2ce41e8830b8152c526ae73a9782a92f190b806015741410709854c966f44fbb",
     "logic_read_full": true,
     "source_lines": 81,
-    "implementation_status": "read-pending-implementation"
+    "implementation_status": "mapped"
   },
   {
     "source_id": "974df7fe071b",
@@ -100,7 +140,7 @@
     "sha256": "e1b21e7e1970a54940668a04d5cd0c42377341bdfeaa488367930be1f049156f",
     "logic_read_full": true,
     "source_lines": 46,
-    "implementation_status": "read-pending-implementation"
+    "implementation_status": "mapped"
   },
   {
     "source_id": "9b0d2c638b43",
@@ -116,6 +156,14 @@
     "sha256": "22338c5a1a072f20f056216e0971dbc44b4f75dee8de456fcf65b5bc46efd4ea",
     "logic_read_full": true,
     "source_lines": 175,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "aad16d661ee9",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/拷贝簇权重工具.mel",
+    "sha256": "115a373561e51d8a10c51c35b32d2a3d0d8abf2a6b6047c206c8c0e1466d96bd",
+    "logic_read_full": true,
+    "source_lines": 122,
     "implementation_status": "mapped"
   },
   {
@@ -167,11 +215,19 @@
     "implementation_status": "mapped"
   },
   {
-    "source_id": "7c6134ff2415",
-    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel",
-    "sha256": "f45b2f5c28f3f8def113ba81b1c70f44e37eb6dd0f17182909b9205c024fb473",
+    "source_id": "f7c7081b728c",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA簇权重绘制工具.mel",
+    "sha256": "1e3dd88381938f8e16d9753db37b24267d7369e1c8d1e6237677d0be5cd79dd8",
     "logic_read_full": true,
-    "source_lines": 167,
+    "source_lines": 71,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "ff5c04928bf5",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/FK单关节蒙皮绑定工具.mel",
+    "sha256": "fce8e83bdcd5acc6100d35094dd2248a14385be95276efdd9068e244a4cc6f96",
+    "logic_read_full": true,
+    "source_lines": 164,
+    "implementation_status": "read-pending-implementation"
   }
 ]

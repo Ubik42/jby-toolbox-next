@@ -30,10 +30,20 @@ def builtin_registry():
         ('attachment.rivet', 'Rivet 表面附着', '附着', 'attachments', 'create_rivet', 'b0cf50ccb9e2'),
         ('attachment.tracking_joints', '表面跟踪骨骼', '附着', 'attachments', 'tracking_joints', '6ad59aa3b024'),
         ('attachment.follicle', '毛囊附着物体', '附着', 'attachments', 'attach_follicles', '7c6134ff2415'),
+        ('skin.copy', '批量复制蒙皮权重', '蒙皮', 'skinning', 'copy_skin_weights', '917316625e67'),
+        ('cluster.falloff', '簇距离衰减权重', '变形器', 'deformers', 'edit_cluster_falloff', '2f0d19ae39b4'),
+        ('cluster.mirror', '镜像簇权重', '变形器', 'deformers', 'mirror_cluster_weights', '2ba4eb41a84b'),
+        ('cluster.copy', '拷贝簇权重', '变形器', 'deformers', 'copy_cluster_weights', 'aad16d661ee9'),
     ):
         registry.register(ToolSpec(tool_id, label, category,
                           f'ubik_maya_tools.features.{module}:{function}',
-                          (source_id, '6eee680f3809') if tool_id=='curve.rebuild_joints' else (source_id,), status='ready'))
+                          (source_id, '6eee680f3809') if tool_id=='curve.rebuild_joints' else
+                          (source_id,'974df7fe071b','0a1a7d0bac1e') if tool_id=='skin.copy' else (source_id,), status='ready'))
     registry.register(ToolSpec('joint.draw','绘制关节链','骨骼',
                       'ubik_maya_tools.host.drawing:DrawJointSession',('0e364c97a9b3',),status='ready'))
+    for tool_id,label,function,source_id in (
+        ('cluster.paint','绘制簇权重','paint_cluster_weights','f7c7081b728c'),
+        ('wire.paint','绘制线变形权重','paint_wire_weights','21ba5372b843'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.host.painting:'+function,(source_id,),status='ready'))
     return registry

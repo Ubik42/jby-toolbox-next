@@ -1,0 +1,10 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "failed",
+  "passed": [
+    "all-26-forms-and-registered-entrypoints",
+    "skin-copy-button-bind-missing-and-undo",
+    "falloff-mirror-copy-buttons-and-undo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui005.py\", line 62, in run\n    assert 'sourceCluster.weights' in token,token\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: []\n"
+}

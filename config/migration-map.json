@@ -434,5 +434,173 @@
       "Animate8 attribution and source use conditions retained"
     ],
     "native_gesture_report": "reports/validation/gesture004.json"
+  },
+  {
+    "source_id": "974df7fe071b",
+    "source_name": "批量复制蒙皮权重",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量复制蒙皮权重.mel",
+    "source_sha256": "e1b21e7e1970a54940668a04d5cd0c42377341bdfeaa488367930be1f049156f",
+    "new_tool_id": "skin.copy",
+    "entrypoint": "ubik_maya_tools.features.skinning:copy_skin_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "No complete license declaration in this source copy"
+    ]
+  },
+  {
+    "source_id": "917316625e67",
+    "source_name": "新复制权重大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/新复制权重大法.py",
+    "source_sha256": "2ce41e8830b8152c526ae73a9782a92f190b806015741410709854c966f44fbb",
+    "new_tool_id": "skin.copy",
+    "entrypoint": "ubik_maya_tools.features.skinning:copy_skin_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "No complete license declaration in this source copy"
+    ]
+  },
+  {
+    "source_id": "0a1a7d0bac1e",
+    "source_name": "拷贝蒙皮权重工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/拷贝蒙皮权重工具.mel",
+    "source_sha256": "95705e4836f97b0d69a984b1d475fb4e9777564569501bc95e87f2b69a0bd614",
+    "new_tool_id": "skin.copy",
+    "entrypoint": "ubik_maya_tools.features.skinning:copy_skin_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
+  },
+  {
+    "source_id": "2f0d19ae39b4",
+    "source_name": "编辑簇权重工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/编辑簇权重工具.mel",
+    "source_sha256": "35d1c6f2553333901bd7fd2fc96f43cdfa3805eff66af1e92e9061f2c65c3c7a",
+    "new_tool_id": "cluster.falloff",
+    "entrypoint": "ubik_maya_tools.features.deformers:edit_cluster_falloff",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
+  },
+  {
+    "source_id": "2ba4eb41a84b",
+    "source_name": "镜像簇权重工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/镜像簇权重工具.mel",
+    "source_sha256": "7c499a544f673a2940529bfb184cb476680cd4d719b5d09f9c4ad266dc1bb40e",
+    "new_tool_id": "cluster.mirror",
+    "entrypoint": "ubik_maya_tools.features.deformers:mirror_cluster_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
+  },
+  {
+    "source_id": "aad16d661ee9",
+    "source_name": "拷贝簇权重工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/拷贝簇权重工具.mel",
+    "source_sha256": "115a373561e51d8a10c51c35b32d2a3d0d8abf2a6b6047c206c8c0e1466d96bd",
+    "new_tool_id": "cluster.copy",
+    "entrypoint": "ubik_maya_tools.features.deformers:copy_cluster_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
+  },
+  {
+    "source_id": "f7c7081b728c",
+    "source_name": "MAYA簇权重绘制工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA簇权重绘制工具.mel",
+    "source_sha256": "1e3dd88381938f8e16d9753db37b24267d7369e1c8d1e6237677d0be5cd79dd8",
+    "new_tool_id": "cluster.paint",
+    "entrypoint": "ubik_maya_tools.host.painting:paint_cluster_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
+  },
+  {
+    "source_id": "21ba5372b843",
+    "source_name": "线变形权重绘制工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形权重绘制工具.mel",
+    "source_sha256": "5dd6eae6009e06d81d822831d563cf4a7b89bccbcd88b3957b6af70e320b85ee",
+    "new_tool_id": "wire.paint",
+    "entrypoint": "ubik_maya_tools.host.painting:paint_wire_weights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "005-skinning-and-weight-transfer",
+    "validation_report": "reports/validation/batch005.json",
+    "ui_validation_report": "reports/validation/ui005.json",
+    "logic_record": "docs/batches/005-skinning-and-weight-transfer.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
   }
 ]

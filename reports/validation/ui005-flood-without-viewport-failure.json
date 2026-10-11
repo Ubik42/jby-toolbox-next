@@ -1,0 +1,17 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "failed",
+  "passed": [
+    "all-26-forms-and-registered-entrypoints",
+    "skin-copy-button-bind-missing-and-undo",
+    "falloff-mirror-copy-buttons-and-undo"
+  ],
+  "cluster_paint_diagnostic": {
+    "selection": [
+      "|weightSurface"
+    ],
+    "context": "artAttrContext",
+    "attrSelected": "cluster.sourceCluster.weights"
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui005.py\", line 68, in run\n    assert all(abs(w-.35)<1e-5 for w in _weights(cluster,shape)[1])\nAssertionError\n"
+}
