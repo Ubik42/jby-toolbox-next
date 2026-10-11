@@ -1,26 +1,24 @@
 {
   "status": "passed",
-  "syntax_checked_files": 50,
-  "resolved_tools": 99,
-  "forms": 99,
+  "syntax_checked_files": 51,
+  "resolved_tools": 100,
+  "forms": 100,
   "source_hashes_checked": 1,
   "coverage_rows": 225,
-  "covered_sources": 54,
-  "partially_covered_sources": 1,
+  "covered_sources": 55,
+  "partially_covered_sources": 0,
   "fully_read_sources": 55,
   "reading_index_rows": 55,
-  "mapping_rows": 112,
+  "mapping_rows": 113,
   "mapped_source_ids": 55,
-  "batch_new_actions": 23,
-  "batch_mapped_actions": 24,
-  "batch_scene_groups": 55,
-  "batch_ui_groups": 21,
+  "batch_new_actions": 24,
+  "batch_mapped_actions": 25,
+  "batch_scene_groups": 74,
+  "batch_ui_groups": 27,
   "gui_process_ids": [
-    11976,
-    30144
+    41588,
+    15364
   ],
   "gui_process_exited": true,
-  "jt_remaining_workflows": [
-    "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-  ]
+  "jt_remaining_workflows": []
 }

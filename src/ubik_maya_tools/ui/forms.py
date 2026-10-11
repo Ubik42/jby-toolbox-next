@@ -422,6 +422,14 @@ SOURCES['controller.color']+='；BB 控制器颜色操作复用此入口'
 
 _jt_channels=('channels','本地通道名','words','translateX translateY translateZ rotateX rotateY rotateZ scaleX scaleY scaleZ','用户可以删去不需要的轴，或加入 visibility')
 _jt_edit_record=('record','形状编辑记录（可留空）','source','','场景只有一组编辑记录时可以留空')
+FORMS['jt.mirror']=[('roots','完整绑定根组（可留空）','nodes','','用户可以载入多个根组，或使用当前选择'),
+    ('plane','世界镜像平面','choice','YZ',[('YZ 平面：翻转 X','YZ'),('XZ 平面：翻转 Y','XZ'),('XY 平面：翻转 Z','XY')]),
+    ('direction','权重方向与左右命名','choice','positive_to_negative',[('正侧到负侧；L → R','positive_to_negative'),('负侧到正侧；R → L','negative_to_positive')]),
+    ('skin','镜像权重的模型（可留空）','source','','用户载入一个已有蒙皮的模型'),
+    ('bind_joints','指定绑定骨骼（可留空）','nodes','','工具默认寻找参与目标蒙皮或名称包含 bind 的复制骨骼'),
+    ('search','自定义名称查找（可留空）','text','','留空时工具转换完整的 l、r、L、R 名称段'),
+    ('replacement','自定义名称替换','text','','用户填写与查找文本对应的替换文本'),
+    ('prefix','镜像分组前缀','text','jt_mirror','')]
 FORMS['jt.ribbon']=[('mode','输入方式','choice','auto',[('自动识别选择；空选择创建平面','auto'),('曲线','curve'),('已有 NURBS 曲面','surface'),('空场景平面','empty')]),
     ('source','来源曲线或曲面（可留空）','source','','用户可以载入一个来源，或使用当前选择'),
     ('bind_count','绑定骨骼数量','int',6,2,1000),('driver_count','驱动骨骼数量','int',3,2,1000),
@@ -449,6 +457,7 @@ FORMS['jt.edit_start']=[]
 FORMS['jt.edit_step']=[_jt_edit_record,('direction','切换方向','choice','next',[('下一个控制器','next'),('上一个控制器','previous')])]
 FORMS['jt.edit_finish']=[_jt_edit_record]
 HELP.update({
+    'jt.mirror':'用户载入完整绑定根组。多个独立控制和骨骼根组可以一起载入。工具复制整个输入图，并在世界原点的指定平面建立镜像。新分组保留负缩放，控制器和动画可以独立编辑。用户载入已有蒙皮模型后，工具会加入复制的绑定骨骼，再把指定来源侧的权重镜像到另一侧。原节点保留名称。名字只转换完整左右标记；用户也可以填写自定义替换文本。',
     'jt.ribbon':'用户载入一条曲线或一个未蒙皮的 NURBS 曲面，也可以直接创建平面。工具创建驱动骨骼、原生蒙皮、毛囊和绑定骨骼。已有曲面会进入新层级；曲线默认保留原几何，工具使用独立中心曲线。关闭保留选项会删除来源曲线。父骨架选项把绑定骨骼放到指定关节下面，并让整个带子跟随父骨架。已有曲面沿原 U 方向布置骨骼。',
     'jt.create':'用户选择关节或变换对象。工具创建分组、隐藏定位器和圆环或 NURBS 球控制器。父子方式改变目标父级；约束方式保留目标父级。本地通道方式保留目标初始姿势，再连接指定通道。只分组方式创建可见定位器。',
     'jt.joints':'用户选择控制器。工具创建独立的分组、隐藏定位器和骨骼，并连接控制器的指定本地通道。骨骼不依赖控制器世界矩阵，适合驱动带表面跟随补偿的角色模型。',

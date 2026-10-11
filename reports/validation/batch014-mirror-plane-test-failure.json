@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "three-world-planes-live-copied-input-graph-side-names-source-pose-complete-undo-redo",
+    "parented-source-with-nonuniform-scale-offset-preserves-local-channels-world-reflection",
+    "copied-animation-time-evaluation-and-independent-key-edit",
+    "whole-jt-ribbon-copied-native-skin-follicles-independent-control-real-bind-motion",
+    "whole-jt-ribbon-parent-skeleton-matrix-driven-bind-joints-and-independent-control"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-mirror.py\", line 60, in <module>\n    assert max(abs(a-b) for a,b in zip(actual,expected))<1e-4,(plane,actual,expected,cmds.xform(r.root,q=True,ws=True,matrix=True),cmds.xform(r.node_map[ribbon.joints[3]],q=True,ws=True,matrix=True))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('XZ', [-5.449999994039535, -0.20000000298023224, 0.25], [5.449999994039535, 0.20000000298023224, 0.25], [-1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0], [-1.0, 1.2246467991473532e-16, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 1.2246467991473532e-16, 1.0, 0.0, 0.0, -5.6, 0.0, 1.3877787807814457e-17, 1.0])\n"
+}

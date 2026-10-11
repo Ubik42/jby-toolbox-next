@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "three-world-planes-live-copied-input-graph-side-names-source-pose-complete-undo-redo",
+    "parented-source-with-nonuniform-scale-offset-preserves-local-channels-world-reflection",
+    "copied-animation-time-evaluation-and-independent-key-edit",
+    "whole-jt-ribbon-copied-native-skin-follicles-independent-control-real-bind-motion",
+    "whole-jt-ribbon-parent-skeleton-matrix-driven-bind-joints-and-independent-control"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-mirror.py\", line 53, in <module>\n    r=mirror_jt_rig(nodes=[root]);cmds.setAttr(r.node_map[control]+'.translateY',2);equal(pos(r.node_map[bone]),[-3,2,0]);equal(pos(bone),[3,0,0]);cmds.setAttr(r.node_map[control]+'.scale',2,2,2);equal(cmds.xform(r.node_map[bone],q=True,ws=True,s=True),[2,2,2])\n                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-mirror.py\", line 13, in equal\n    def equal(a,b):assert max(abs(x-y) for x,y in zip(a,b))<1e-4,(a,b)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([2.0, 2.0, -2.0], [2, 2, 2])\n"
+}

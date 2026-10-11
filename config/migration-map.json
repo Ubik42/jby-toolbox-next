@@ -2319,10 +2319,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:create_jt_controls",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2335,7 +2333,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2347,10 +2345,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:create_joints_under_controls",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2363,7 +2359,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2375,10 +2371,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:create_curve_joint_controls",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2391,7 +2385,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2403,10 +2397,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:connect_controller_channels",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2419,7 +2411,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2431,10 +2423,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:split_controller_connection",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2447,7 +2437,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2459,10 +2449,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:follow_skin_compensated",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2475,7 +2463,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2487,10 +2475,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:set_jt_shape_color",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2503,7 +2489,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2515,10 +2501,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:start_controller_edit",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2531,7 +2515,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2543,10 +2527,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:step_controller_edit",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2559,7 +2541,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2571,10 +2553,8 @@
     "entrypoint": "ubik_maya_tools.features.jt_controllers:finish_controller_edit",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
     "scene_validated_maya": [
       "2025"
     ],
@@ -2587,7 +2567,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   },
   {
@@ -2599,7 +2579,7 @@
     "entrypoint": "ubik_maya_tools.features.jt_ribbon:create_jt_ribbon",
     "logic_read": true,
     "logic_implemented": true,
-    "source_implementation_complete": false,
+    "source_implementation_complete": true,
     "scene_validated_maya": [
       "2025"
     ],
@@ -2611,11 +2591,35 @@
     ],
     "ui_validation_report": "reports/validation/ui014-ribbon.json",
     "logic_record": "docs/batches/014-jt-ribbon.md",
-    "source_remaining_workflows": [
-      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
-    ],
+    "source_remaining_workflows": [],
     "source_license_notes": [
-      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.mirror",
+    "entrypoint": "ubik_maya_tools.features.jt_mirror:mirror_jt_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-mirror.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-mirror-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-mirror.json",
+    "logic_record": "docs/batches/014-jt-rig-mirror.md",
+    "source_implementation_complete": true,
+    "source_remaining_workflows": [],
+    "source_license_notes": [
+      "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
   }
 ]

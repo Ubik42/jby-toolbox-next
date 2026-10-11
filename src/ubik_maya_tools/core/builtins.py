@@ -159,4 +159,5 @@ def builtin_registry():
     ):
         registry.register(ToolSpec(tool_id,label,'控制器','ubik_maya_tools.features.jt_controllers:'+function,('9ccd0726928f',),status='ready'))
     registry.register(ToolSpec('jt.ribbon','创建 JT Ribbon 绑定','绑定','ubik_maya_tools.features.jt_ribbon:create_jt_ribbon',('9ccd0726928f',),status='ready'))
+    registry.register(ToolSpec('jt.mirror','镜像 JT 整套绑定与权重','绑定','ubik_maya_tools.features.jt_mirror:mirror_jt_rig',('9ccd0726928f',),status='ready'))
     return registry

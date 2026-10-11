@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "three-world-planes-live-copied-input-graph-side-names-source-pose-complete-undo-redo",
+    "parented-source-with-nonuniform-scale-offset-preserves-local-channels-world-reflection",
+    "copied-animation-time-evaluation-and-independent-key-edit",
+    "whole-jt-ribbon-copied-native-skin-follicles-independent-control-real-bind-motion",
+    "whole-jt-ribbon-parent-skeleton-matrix-driven-bind-joints-and-independent-control"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-mirror.py\", line 57, in <module>\n    for p,v in zip(old,newcvs):equal(pos(v),reflected(p,'YZ'))\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-mirror.py\", line 13, in equal\n    def equal(a,b):assert max(abs(x-y) for x,y in zip(a,b))<1e-4,(a,b)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([-5.449999994039535, 0.20000000298023224, -0.25], [-5.449999994039535, -0.20000000298023224, 0.25])\n"
+}

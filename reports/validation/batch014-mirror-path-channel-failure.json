@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "multiple-selected-roots-shared-copied-utility-and-external-input-dag-independent-motion",
+    "upstream-dag-parent-chain-with-unselected-sibling-correspondence",
+    "copied-standard-skin-history-normalized-global-reflection-no-double-transform-real-mesh-motion"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-mirror-environment.py\", line 39, in <module>\n    newcurve=r.node_map['|l_path'];cmds.xform(newcurve+'.cv[2]',os=True,t=(4,0,8));assert pos(r.node_map[j.joints[1]])[2]>pos(j.joints[1])[2],(pos(r.node_map[j.joints[1]]),pos(j.joints[1]),newcurve)\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([-4.0, 0.0, 1.0], [4.0, 0.0, 1.0], '|jt_mirror_rig|jt_mirror_input_03|r_path')\n"
+}

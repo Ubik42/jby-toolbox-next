@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 55,
   "source_entry_read": 2,
-  "implemented_actions": 99,
-  "verified_actions": 99,
-  "covered_sources": 54,
+  "implemented_actions": 100,
+  "verified_actions": 100,
+  "covered_sources": 55,
   "active_batch": "014-controller-libraries",
-  "next_step": "Implement JT whole-rig input-graph mirror, three mirror planes, name conversion, added influences and actual skin-weight mirror; keep JT partial until validated; then fully read and migrate KK and mz",
+  "next_step": "Fully read KK controller tool 2086 lines and migrate its shape, hierarchy, naming, color, locking and editing workflows; then fully read and migrate mz controller creator 3400 lines",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -223,8 +223,8 @@
     {
       "id": "014-controller-libraries",
       "status": "in-progress",
-      "actions": 23,
-      "mapped_sources": 1,
+      "actions": 24,
+      "mapped_sources": 2,
       "fully_read_sources": 2,
       "source_ids": [
         "36640bee7f95",
@@ -233,41 +233,45 @@
         "64e2a8805552"
       ],
       "logic_record": "docs/batches/014-controller-libraries.md",
-      "mapped_actions": 24,
+      "mapped_actions": 25,
       "source_lines": 1956,
-      "scene_checks": 55,
-      "ui_check_groups": 21,
+      "scene_checks": 74,
+      "ui_check_groups": 27,
       "reports": [
         "reports/validation/batch014-bb.json",
         "reports/validation/batch014-bb-environment.json",
         "reports/validation/batch014-jt.json",
         "reports/validation/batch014-jt-environment.json",
         "reports/validation/batch014-ribbon.json",
-        "reports/validation/batch014-ribbon-environment.json"
+        "reports/validation/batch014-ribbon-environment.json",
+        "reports/validation/batch014-mirror.json",
+        "reports/validation/batch014-mirror-environment.json"
       ],
       "ui_reports": [
         "reports/validation/ui014-bb.json",
         "reports/validation/ui014-jt.json",
-        "reports/validation/ui014-ribbon.json"
+        "reports/validation/ui014-ribbon.json",
+        "reports/validation/ui014-mirror.json"
       ],
       "reading_report": "reports/source-audit/batch014-reading.json",
       "additional_logic_records": [
         "docs/batches/014-bb-controller-workflows.md",
         "docs/batches/014-jt-controller-workflows.md",
-        "docs/batches/014-jt-ribbon.md"
+        "docs/batches/014-jt-ribbon.md",
+        "docs/batches/014-jt-rig-mirror.md"
       ],
-      "partially_mapped_sources": 1
+      "partially_mapped_sources": 0
     }
   ],
-  "remaining_unmapped_sources": 171,
-  "ui_integrated_actions": 99,
+  "remaining_unmapped_sources": 170,
+  "ui_integrated_actions": 100,
   "current_batch_progress": {
     "id": "014-controller-libraries",
     "status": "in-progress",
     "fully_read_sources": 2,
     "source_lines": 1956,
-    "ready_actions_added": 23,
-    "source_coverage_added": 1,
+    "ready_actions_added": 24,
+    "source_coverage_added": 2,
     "source_ids": [
       "36640bee7f95",
       "9ccd0726928f",
@@ -275,17 +279,15 @@
       "64e2a8805552"
     ],
     "validated_source_ids": [
-      "36640bee7f95"
+      "36640bee7f95",
+      "9ccd0726928f"
     ],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Implement and validate JT whole-rig graph and skin-weight mirror",
       "Fully read and migrate KK controllers",
       "Fully read and migrate mz controller creator"
     ],
-    "partially_implemented_source_ids": [
-      "9ccd0726928f"
-    ]
+    "partially_implemented_source_ids": []
   },
-  "partially_covered_sources": 1
+  "partially_covered_sources": 0
 }
