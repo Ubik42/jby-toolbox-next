@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "resolved_tools": 140,
+  "forms": 140,
+  "new_actions": 3,
+  "batch_actions": 24,
+  "mapping_rows": 153,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 14,
+  "gui_scene_groups": 2,
+  "gui_groups": 5,
+  "previous_regression_groups": 67,
+  "previous_regression_reports": {
+    "reports/validation/batch015-weights.json": 18,
+    "reports/validation/batch015-files.json": 19,
+    "reports/validation/batch015-mirror.json": 18,
+    "reports/validation/batch007.json": 12
+  },
+  "batch_scene_groups": 112,
+  "batch_gui_groups": 37,
+  "gui_attempt_process_ids": [
+    45612
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Continue skinMagic LoD influence remap and merge workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code"
+}

@@ -592,3 +592,10 @@ HELP['weight.hold_rebind']='用户选择骨骼，或者在参数中载入列表�
 HELP['weight.rebind']='用户选择一个蒙皮模型或该模型的顶点。工具使用指定骨骼对临时模型自动绑定，再按原蒙皮设置写回目标顶点。工具保留未选顶点权重、模型姿态、蒙皮设置和双四元数混合权重。默认使用并保留场景骨骼记录。用户可以在完成后清除记录，也可以关闭新增影响骨骼。工具会阻止改变已锁定骨骼的权重，整次操作支持撤销。'
 HELP['weight.clear_rebind']='工具清除当前场景的自动重新绑定骨骼记录。用户可以通过撤销恢复记录。'
 for key in ('weight.hold_rebind','weight.rebind','weight.clear_rebind'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 1188–1260 行；独立实现骨骼记录、原生自动绑定、完整精度局部写回和整次撤销'
+
+for key in ('weight.color_create','weight.color_update'):
+    FORMS[key]=[('influence','显示权重的骨骼','source','','用户需要载入目标蒙皮的一个影响骨骼'),('normal_offset','代理沿法线的偏移','float',-.03,-1000.,1000.,4)]
+    HELP[key]='用户选择一个蒙皮模型或该模型的顶点，再载入一个影响骨骼。独立颜色代理会跟随原模型变形，并实时显示该骨骼的权重。原模型显示为线框。用户可以更换显示骨骼和法线偏移。权重从白色零权重、蓝色低权重过渡到黄色和红色高权重。工具保留原模型的顶点颜色、权重和动画姿态。操作支持撤销。'
+FORMS['weight.color_clear']=[('all_proxies','清除当前场景的全部颜色代理','bool',False)]
+HELP['weight.color_clear']='工具清除所选模型的颜色代理，并恢复创建前的显示设置。用户勾选全部清除后，工具会处理当前场景中本工具创建的全部颜色代理。工具按记录的节点身份进行清理，操作支持撤销。'
+for key in ('weight.color_create','weight.color_update','weight.color_clear'):SOURCES[key]='Yanbin Bai · skinMagic 30700，源码 1457–1709 行；独立实现实时网格与权重颜色代理、原显示设置恢复及撤销'

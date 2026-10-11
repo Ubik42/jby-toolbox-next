@@ -206,7 +206,6 @@
     ],
     "remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "owned vertex-color weight proxy",
       "LoD influence remap and merge",
       "gore seam meshes",
       "bindSkinPlus presets",
@@ -475,7 +474,8 @@
       "docs/batches/015-skinmagic-files-and-selection.md",
       "docs/batches/015-skinmagic-mirror.md",
       "docs/batches/015-skinmagic-native-smoothing.md",
-      "docs/batches/015-skinmagic-rebinding.md"
+      "docs/batches/015-skinmagic-rebinding.md",
+      "docs/batches/015-skinmagic-color-proxy.md"
     ]
   },
   {

@@ -1,0 +1,12 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "attempts": [
+    {
+      "pid": 45612,
+      "status": "passed",
+      "passed_groups": 2,
+      "error": null
+    }
+  ]
+}

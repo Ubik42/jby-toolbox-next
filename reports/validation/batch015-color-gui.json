@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "real-native-skin-paint-flood-live-proxy-color-and-undo-redo",
+    "gui-animated-current-shape-offset-and-original-display-restoration"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

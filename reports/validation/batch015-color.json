@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "passed": [
+    "source-gradient-normal-offset-reference-display-unchanged-weights-create-undo-redo",
+    "live-direct-original-weight-edit-and-undo-redo-color-updates",
+    "live-joint-deformation-mesh-parent-transform-and-update-influence-offset-undo-redo",
+    "owned-proxy-clear-restore-original-display-undo-redo",
+    "preexisting-original-color-set-and-display-overrides-preserved",
+    "sparse-logical-influence-identity-and-renamed-mesh-joint-cleanup",
+    "live-custom-node-and-owned-record-scene-save-reopen",
+    "user-namespace-retained-and-world-root-owned-transform",
+    "invalid-influence-offset-missing-proxy-lock-and-instance-preflight",
+    "duplicate-create-and-owned-record-lock-foreign-descendant-clear-rejections",
+    "real-connection-create-failure-atomic-owned-node-cleanup",
+    "update-after-real-reconnection-failure-atomic-original-color-restoration",
+    "foreign-output-connection-cleanup-reject-and-unrelated-user-node-preserved",
+    "all-clear-orphaned-source-proxy-and-two-step-original-delete-undo"
+  ],
+  "legacy_executed": false
+}

@@ -211,4 +211,9 @@ def builtin_registry():
         ('weight.rebind','按骨骼自动重新绑定所选顶点','rebind_selected_weights'),
         ('weight.clear_rebind','清除自动重新绑定骨骼记录','clear_rebind_joints'),
     ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.skin_rebinding:'+function,('47347b6fa191',),status='ready'))
+    for tool_id,label,function in (
+        ('weight.color_create','创建实时权重颜色代理','create_weight_color_proxy'),
+        ('weight.color_update','更新颜色代理的显示骨骼','update_weight_color_proxy'),
+        ('weight.color_clear','清除权重颜色代理','clear_weight_color_proxy'),
+    ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.weight_color_proxy:'+function,('47347b6fa191',),status='ready'))
     return registry
