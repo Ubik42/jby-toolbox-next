@@ -732,3 +732,13 @@ HELP['spring.controller_bind']='用户按骨链顺序选择至少两个控制器
 HELP['spring.controller_inspect']='用户可以检查场景全部代理绑定，或选择控制器、代理骨骼、绑定组进行检查。结果列出控制器、代理骨骼和参考动画范围。工具通过节点身份识别改名后的对象，并核对所有权、层级和连接。'
 HELP['spring.controller_clear']='用户选择控制器、代理骨骼或绑定组。工具将当前结果采样后烘焙到独立动画层，再恢复原连接并移除自身创建的代理节点。动画层在范围外权重为零，原动画继续生效。关闭保留结果时，工具直接恢复原动画。关闭独立动画层时，原输入需要是普通关键帧或固定数值。其他对象或连接加入代理节点后，用户需要先移出这些对象或恢复连接。操作支持整次撤销。'
 for key in ('spring.controller_bind','spring.controller_inspect','spring.controller_clear'):SOURCES[key]='Yanbin Bai · springMagic 30400（2021），源码797–853行；独立实现参考动画代理骨链、矩阵转换、连接恢复、身份记录与范围内结果烘焙'
+
+FORMS['spring.pose_reset']=[('mode','姿态处理方式','choice','rotate',[('仅清零当前旋转','rotate'),('按原工具清零旋转与骨骼方向','legacy'),('沿首骨段拉直骨链','straight')]),('hierarchy','处理所选骨骼及其子骨骼','bool',False),('key_pose','在当前帧设置关键帧','bool',False)]
+FORMS['spring.bind_pose']=[('pose','绑定姿态节点（空白自动查找）','source',''),('global_pose','恢复世界绑定位置','bool',True),('key_pose','在当前帧设置关键帧','bool',False)]
+FORMS['workbench.script_editor']=[('dock','停靠到Maya右侧','bool',True)]
+HELP['spring.pose_reset']='用户选择骨骼。仅清零当前旋转会保留jointOrient和rotateAxis。原工具模式会同时清零旋转、jointOrient和rotateAxis，并改变骨骼方向。拉直模式沿每条所选链的首骨段方向排列后续骨段，同时保留骨骼方向设置。用户可以处理子骨骼，或在当前帧设置关键帧。普通动画曲线需要开启关键帧选项，约束和动画层需要先使用独立代理。整批操作支持撤销。'
+HELP['spring.bind_pose']='用户选择骨骼或蒙皮模型。工具查找场景已有的绑定姿态，恢复该记录中的全部对象。多个姿态对应同一对象时，用户需要指定姿态节点。恢复世界绑定位置会使用记录中的世界变换；关闭后，工具恢复本地姿态并保留外部父对象运动。对象带有偏移矩阵输入时，用户需要关闭世界位置恢复。普通动画曲线需要启用当前帧关键帧选项。工具检查全部目标的锁定与连接，并支持整批撤销。'
+HELP['workbench.script_editor']='工具打开Maya自带的脚本编辑器，或将原生面板停靠到右侧。工具保留已有的脚本页和文字。用户可以重复显示编辑器，并在停靠与浮动之间切换。该操作需要Maya图形界面。'
+SOURCES['spring.pose_reset']='Yanbin Bai · springMagic 30400，源码1112–1136行；skinMagic的springStraightCmd调用相同流程。新实现保留明确的原方向清零模式，并提供保留方向的旋转清零与骨链拉直。'
+SOURCES['spring.bind_pose']='Yanbin Bai · springMagic 30400，源码1109–1136行；原GoToBindPose对应Maya2025原生dagPose恢复。skinMagic的springSetCmd调用相同流程。'
+SOURCES['workbench.script_editor']='Yanbin Bai · springMagic源码302–310行与skinMagic的dockScriptEditorCmd；新实现使用Maya2025原生ScriptEditor面板和workspaceControl，保留已有编辑内容。'

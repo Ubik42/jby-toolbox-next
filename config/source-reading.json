@@ -205,8 +205,6 @@
       "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
     ],
     "remaining_workflows": [
-      "stable native Maya2025 Script Editor interface",
-      "remaining spring pose workflows in separate source 429adebfd36c",
       "additional renderer-specific validation requires compatible plugins"
     ],
     "resources": [
@@ -485,7 +483,7 @@
     "spring_interface_trace": {
       "report": "reports/source-audit/skinmagic-spring-dependency.json",
       "separate_source_id": "429adebfd36c",
-      "status": "separate-source-fully-read-environment-solver-and-controller-workflows-partially-implemented"
+      "status": "separate-source-fully-read-completely-scene-and-gui-validated"
     },
     "callback_coverage_report": "reports/source-audit/skinmagic-callback-coverage.json",
     "all_control_coverage_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
@@ -1014,16 +1012,12 @@
     "reading_method": "complete-static-numbered-reading-and-XML-callback-audit",
     "logic_record": "docs/batches/016-springmagic-environment.md",
     "structure_audit": "reports/source-audit/springmagic-reading.json",
-    "implementation_status": "partially-mapped",
+    "implementation_status": "fully-mapped-scene-and-gui-validated",
     "source_author": "Yanbin Bai",
     "source_license_notes": [
       "springMagic 30400; Feb2021; no explicit open source license in header; independent Python implementation"
     ],
-    "remaining_workflows": [
-      "bind pose and straight pose",
-      "map shared bake/pose workflows and verify spring UI behavior",
-      "shared native Script Editor interface"
-    ],
+    "remaining_workflows": [],
     "resources": [
       {
         "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/springMagic.ui",
@@ -1198,7 +1192,9 @@
     ],
     "additional_logic_records": [
       "docs/batches/016-springmagic-bone-solver.md",
-      "docs/batches/016-springmagic-controller-binding.md"
-    ]
+      "docs/batches/016-springmagic-controller-binding.md",
+      "docs/batches/016-springmagic-pose-editor-completion.md"
+    ],
+    "function_coverage_report": "reports/source-audit/springmagic-function-coverage.json"
   }
 ]

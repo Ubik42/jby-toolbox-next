@@ -204,7 +204,7 @@ def builtin_registry():
         ('weight.select_vertices','扩展收缩与波纹顶点选择','weight_selection','select_weight_vertices'),
         ('weight.select_influences','选择蒙皮影响骨骼','weight_selection','select_skin_influences'),
     ):
-        registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
+        registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191','429adebfd36c') if tool_id in {'animation.bake','pose.copy','pose.paste'} else ('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('weight.mirror','按绑定姿态镜像全部或局部蒙皮','蒙皮','ubik_maya_tools.features.skin_mirror:mirror_skin_weights',('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('weight.smooth','用原生笔刷平滑顶点权重','蒙皮','ubik_maya_tools.features.skin_smoothing:smooth_skin_weights',('47347b6fa191',),status='ready'))
     for tool_id,label,function in (
@@ -236,7 +236,7 @@ def builtin_registry():
         ('skin.seam_clear','清除接缝模型记录','skin_seams','clear_seam_targets'),
         ('skin.seam_inspect','检查接缝来源与目标','skin_seams','inspect_seam_targets'),
         ('skin.seam_make','批量绑定接缝模型','skin_seams','make_seam_skin'),
-    ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
+    ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191','429adebfd36c') if tool_id in {'animation.bake','pose.copy','pose.paste'} else ('47347b6fa191',),status='ready'))
     for tool_id,label,module,function in (
         ('animation.deformer_sequence','变形模型转逐帧形状动画','animation_capture','deformer_sequence'),
         ('animation.bake','烘焙所选对象动画','animation_capture','bake_animation'),
@@ -246,7 +246,7 @@ def builtin_registry():
         ('pose.clear','清除姿态记录','pose_clipboard','clear_pose'),
         ('pose.save','保存姿态文件','pose_clipboard','save_pose'),
         ('pose.load','载入姿态文件','pose_clipboard','load_pose'),
-    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191','429adebfd36c') if tool_id in {'animation.bake','pose.copy','pose.paste'} else ('47347b6fa191',),status='ready'))
     for tool_id,label,function in (
         ('joint.scale_positions','缩放骨骼本地位置','scale_joint_positions'),
         ('joint.inspect_custom','检查骨骼自定义属性','inspect_joint_attributes'),
@@ -257,7 +257,7 @@ def builtin_registry():
         ('mesh.prepare','整理模型法线与历史','prepare_meshes'),
         ('scene.clean_unused_materials','清理未使用材质网络','clean_unused_materials'),
     ):registry.register(ToolSpec(tool_id,label,'场景','ubik_maya_tools.features.scene_preparation:'+function,('47347b6fa191',),status='ready'))
-    registry.register(ToolSpec('workbench.shelf','安装查看或移除工具架快捷入口','场景','ubik_maya_tools.features.workbench_shelf:manage_workbench_shelf',('47347b6fa191',),status='ready'))
+    registry.register(ToolSpec('workbench.shelf','安装查看或移除工具架快捷入口','场景','ubik_maya_tools.features.workbench_shelf:manage_workbench_shelf',('47347b6fa191','429adebfd36c'),status='ready'))
     registry.register(ToolSpec('weight.clean_unused','清理模型零权重影响对象','蒙皮','ubik_maya_tools.features.skin_inspection:clean_unused_influences',('47347b6fa191',),status='ready'))
     registry.register(ToolSpec('mesh.vertex_display','设置模型顶点显示大小','场景','ubik_maya_tools.features.skin_inspection:set_vertex_display',('47347b6fa191',),status='ready'))
     for tool_id,label,function in (
@@ -266,8 +266,11 @@ def builtin_registry():
         ('spring.plane','创建弹簧碰撞平面','create_spring_plane'),
         ('spring.environment','检查弹簧风力与碰撞对象','inspect_spring_environment'),
         ('spring.environment_remove','移除弹簧风力与碰撞对象','remove_spring_environment'),
-    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_environment:'+function,('429adebfd36c',),status='ready'))
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_environment:'+function,('429adebfd36c','47347b6fa191'),status='ready'))
     for tool_id,label,function in (('spring.controller_bind','创建控制器弹簧代理绑定','bind_spring_controllers'),('spring.controller_inspect','检查控制器弹簧代理绑定','inspect_spring_controller_bindings'),('spring.controller_clear','烘焙或恢复控制器并解除弹簧绑定','clear_spring_controller_bindings')):
-        registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_controllers:'+function,('429adebfd36c',),status='ready'))
-    registry.register(ToolSpec('spring.bake','计算并烘焙骨链弹簧动画','动画','ubik_maya_tools.features.spring_solver:bake_spring_chain',('429adebfd36c',),status='ready'))
+        registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_controllers:'+function,('429adebfd36c','47347b6fa191'),status='ready'))
+    registry.register(ToolSpec('spring.bake','计算并烘焙骨链弹簧动画','动画','ubik_maya_tools.features.spring_solver:bake_spring_chain',('429adebfd36c','47347b6fa191'),status='ready'))
+    registry.register(ToolSpec('spring.pose_reset','清零骨骼姿态或拉直骨链','动画','ubik_maya_tools.features.spring_poses:reset_spring_pose',('429adebfd36c','47347b6fa191'),status='ready'))
+    registry.register(ToolSpec('spring.bind_pose','恢复骨骼绑定姿态','动画','ubik_maya_tools.features.spring_poses:restore_spring_bind_pose',('429adebfd36c','47347b6fa191'),status='ready'))
+    registry.register(ToolSpec('workbench.script_editor','打开或停靠Maya脚本编辑器','场景','ubik_maya_tools.host.script_editor:open_script_editor',('429adebfd36c','47347b6fa191'),status='ready'))
     return registry

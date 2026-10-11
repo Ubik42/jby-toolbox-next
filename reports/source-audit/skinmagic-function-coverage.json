@@ -10,12 +10,10 @@
     "administrative-scope-decision": 15,
     "mapped-action": 48,
     "mapped-display-controls": 7,
-    "mapped-implementation": 93,
+    "mapped-implementation": 103,
     "mapped-parameter-loader": 4,
     "mapped-ui-control": 13,
-    "mapped-ui-helper": 17,
-    "pending-host-interface": 1,
-    "pending-separate-source": 13,
+    "mapped-ui-helper": 21,
     "source-incomplete-unused-entry": 1,
     "superseded-in-source": 2
   },
@@ -1169,30 +1167,49 @@
       "start_line": 488,
       "end_line": 490,
       "body_sha256": "d7005bdf55db239bdcee29fb266e72564eae6826a8d5b904a86f0fb8d2ffdbd0",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bind_pose"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
     },
     {
       "name": "springStraightCmd",
       "start_line": 491,
       "end_line": 493,
       "body_sha256": "da406910244774d48b80377e0e03eb2728762f794fe1bbdf204353b0042a6624",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.pose_reset"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
     },
     {
       "name": "springApplyCmd",
       "start_line": 494,
       "end_line": 496,
       "body_sha256": "af915f764d7926c45aec9542127c3f04051958b80775f6dbc55af941901707d2",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
     },
     {
       "name": "springCopyCmd",
@@ -1239,100 +1256,164 @@
       "start_line": 509,
       "end_line": 511,
       "body_sha256": "99e07f4545573818a15245ec53d857fa480f57582e792fbd5eac95f24bb54037",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
     },
     {
       "name": "springChangeCmd",
       "start_line": 512,
       "end_line": 514,
       "body_sha256": "8ebf8d89267c22374c034aaa22a12eee1189ad90c962a3811be986116d156c93",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
     },
     {
       "name": "springTensionChangeCmd",
       "start_line": 515,
       "end_line": 517,
       "body_sha256": "2936d8031f6bf6343fa975167ee2d8aeb7e6905a6256ca660a26edff9455f606",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
     },
     {
       "name": "springSubDivChangeCmd",
       "start_line": 518,
       "end_line": 521,
       "body_sha256": "a4ecef0d407b2231934f5b94e338147a45cb6db287e5462efcff39a36cfd7741",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
     },
     {
       "name": "springAddWindCmd",
       "start_line": 522,
       "end_line": 524,
       "body_sha256": "45e675779cdd14346eedb3206ebdf98b2e185cd4d600d7b1c06f56cff921b598",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.wind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
     },
     {
       "name": "springAddBodyCmd",
       "start_line": 525,
       "end_line": 527,
       "body_sha256": "1464aaa35658ad31063d84e47fe747f8e079f407d5a7098631d29960ffdadeae",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
     },
     {
       "name": "springRemoveBodyCmd",
       "start_line": 528,
       "end_line": 530,
       "body_sha256": "b5b6cb6a96260c067139a93528f4b85aa8c20c955e786312cade66498ea8b142",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
     },
     {
       "name": "springClearBodyCmd",
       "start_line": 531,
       "end_line": 533,
       "body_sha256": "f8e0c2f145b14d7bf1f275c432c4b559770cac97537c18c93191df14d30c2698",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
     },
     {
       "name": "springBindControllerCmd",
       "start_line": 534,
       "end_line": 536,
       "body_sha256": "dcaeb70536d5f3348085deea35e93285d1ad684e1aaaf0ed53d3a516895173d9",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_bind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
     },
     {
       "name": "springClearBindCmd",
       "start_line": 537,
       "end_line": 539,
       "body_sha256": "3f6d487041b6a1bd23e8987ed9c0852734743dec9663ea305fd9b165d8f9eb78",
-      "kind": "pending-separate-source",
-      "new_tools": [],
-      "note": "SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
     },
     {
       "name": "goShelfCmd",
@@ -1444,10 +1525,16 @@
       "start_line": 591,
       "end_line": 604,
       "body_sha256": "761c97a6f4e0d3867584b28cd3ea324760ebb3e410a8caca6a20b26772850318",
-      "kind": "pending-host-interface",
-      "new_tools": [],
-      "note": "Unused native Script Editor docking helper deletes its named window before docking it; XML has no matching callback. A stable Maya2025 editor entry remains to implement.",
-      "validation_reports": []
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.script_editor"
+      ],
+      "note": "Native editor widgets are retained across workspace docking and floating; source window deletion is removed.",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
     },
     {
       "name": "updatePageCmd",
@@ -3555,8 +3642,6 @@
     }
   ],
   "remaining": [
-    "native Script Editor entry",
-    "spring solver in separate source 429adebfd36c",
     "renderer-specific validation with compatible plugins"
   ],
   "source_implementation_complete": false

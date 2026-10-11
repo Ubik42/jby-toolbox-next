@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "passed": [
+    "rotation-zero-preserves-joint-orient-rotate-axis-and-native-undo-redo",
+    "explicit-original-rotation-joint-orient-and-rotate-axis-reset-with-undo",
+    "actual-bone-chain-line-endpoint-parity-with-rotation-offsets-and-complete-uuid-undo-redo",
+    "native-stored-skin-bind-pose-world-matrices-and-full-uuid-undo-redo",
+    "bind-pose-discovery-from-selected-skinned-mesh",
+    "animated-bind-pose-explicit-key-output-preserves-original-curves-and-undo",
+    "locked-channel-missing-pose-and-branch-preflight-with-no-scene-write",
+    "shared-original-local-translation-rotation-copy-paste-and-undo",
+    "shared-native-bake-with-range-and-existing-constraint-retained",
+    "rotation-pose-key-option-preserves-other-keyframes-and-undo",
+    "meter-radian-arbitrary-world-direction-chain-straightening",
+    "restored-bind-pose-returns-actual-skinned-mesh-vertices-to-bind-shape",
+    "explicit-bind-pose-world-versus-local-restoration-after-external-reparent",
+    "injected-mid-straightening-failure-restores-original-bones-and-owned-calculation-nodes",
+    "injected-bind-pose-key-failure-restores-disconnected-source-curves-and-transform-state",
+    "real-referenced-skeleton-pose-restoration-reset-and-native-undo-reference-edits",
+    "unused-locked-tip-rotation-is-preserved-during-chain-straightening",
+    "global-bind-pose-preflights-external-ancestors-that-native-restore-may-move"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-standalone"
+}

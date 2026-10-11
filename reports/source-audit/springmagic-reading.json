@@ -528,6 +528,30 @@
   "implemented_workflows": [
     {
       "lines": [
+        302,
+        310,
+        1109,
+        1136,
+        1582,
+        1622
+      ],
+      "new_tools": [
+        "spring.pose_reset",
+        "spring.bind_pose",
+        "workbench.script_editor",
+        "animation.bake",
+        "pose.copy",
+        "pose.paste",
+        "workbench.shelf"
+      ],
+      "reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/batch016-poses-gui.json",
+        "reports/validation/ui016-poses.json"
+      ]
+    },
+    {
+      "lines": [
         797,
         853
       ],
@@ -582,29 +606,7 @@
       ]
     }
   ],
-  "remaining_workflows": [
-    {
-      "lines": [
-        1109,
-        1136
-      ],
-      "name": "bind pose and straight pose"
-    },
-    {
-      "lines": [
-        1582,
-        1622
-      ],
-      "name": "map shared bake/pose workflows and verify spring UI behavior"
-    },
-    {
-      "lines": [
-        302,
-        310
-      ],
-      "name": "shared native Script Editor interface"
-    }
-  ],
+  "remaining_workflows": [],
   "source_defects": [
     {
       "lines": [
@@ -663,5 +665,5 @@
   "author": "Yanbin Bai",
   "version": 30400,
   "license_status": "no-explicit-open-source-license-in-header",
-  "source_implementation_complete": false
+  "source_implementation_complete": true
 }

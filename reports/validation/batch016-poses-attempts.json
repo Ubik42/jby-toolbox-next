@@ -1,0 +1,118 @@
+{
+  "status": "passed-final-attempt",
+  "standalone_initial_attempts": [
+    {
+      "status": "failed",
+      "passed": [],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-poses.py\", line 26, in <module>\n    j=fixture();cmds.setAttr(j[1]+'.jointOrientY',25);cmds.setAttr(j[1]+'.rotateAxisX',15);cmds.setAttr(j[1]+'.rotateZ',35);before=ids();r=reset_spring_pose(nodes=[j[1]]);assert cmds.getAttr(j[1]+'.rz')==0 and cmds.getAttr(j[1]+'.jointOrientY')==25 and cmds.getAttr(j[1]+'.rotateAxisX')==15;cmds.undo();assert ids()==before and cmds.getAttr(j[1]+'.rz')==35;cmds.redo();report['passed'].append('rotation-zero-preserves-joint-orient-rotate-axis-and-native-undo-redo')\n                                                                                                                                                                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "rotation-zero-preserves-joint-orient-rotate-axis-and-native-undo-redo",
+        "explicit-original-rotation-joint-orient-and-rotate-axis-reset-with-undo"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-poses.py\", line 28, in <module>\n    j=fixture();cmds.setAttr(j[1]+'.rz',40);cmds.setAttr(j[2]+'.rz',-60);cmds.setAttr(j[2]+'.jointOrientY',15);cmds.setAttr(j[2]+'.rotateAxisX',12);before=[matrix(n) for n in j];beforeids=ids();r=reset_spring_pose(mode='straight',hierarchy=True,nodes=[j[0]])\n                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_poses.py\", line 62, in reset_spring_pose\n    _put(target,add(base,mul(directions[n],length(sub(endpoint,base)))));_aim(clone,[target],[1.],aim,localup,up,state['rotateAxis']);values=cmds.getAttr(clone+'.rotate')[0];_write_values(n,attrs,values,key_pose);result.changed.append(n)\n                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 87, in _aim\n    cmds=commands();constraint=cmds.aimConstraint(*(args+[proxy]),aimVector=_axis(aim,list(rotate_axis)),upVector=_axis(local_up,list(rotate_axis)),worldUpType='vector',worldUpVector=up)[0]\n                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 28, in _axis\n    def _axis(p,m):return unit(sub(_point(p,m),_point((0,0,0),m)))\n                                   ^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 24, in _point\n    return tuple(om.MPoint(*p)*om.MMatrix(m))[:3]\n                               ^^^^^^^^^^^^^\nValueError: MMatrix : no matching constructor found.\n"
+    }
+  ],
+  "gui_initial_attempts": [
+    {
+      "status": "failed",
+      "passed": [],
+      "legacy_executed": false,
+      "host": "Maya2025-GUI",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui016-poses.py\", line 38, in run\n    j=fixture();cmds.setAttr(j[1]+'.jointOrientY',20);cmds.setAttr(j[1]+'.rotateAxisX',12);cmds.setAttr(j[1]+'.rz',35);cmds.select(j[1]);choose('spring.pose_reset');before=ids();click();assert abs(cmds.getAttr(j[1]+'.rz'))<1e-9 and math.isclose(cmds.getAttr(j[1]+'.jointOrientY'),20);window.undo();assert ids()==before and math.isclose(cmds.getAttr(j[1]+'.rz'),35);cmds.redo();ui['passed'].append('native-rotation-zero-form-preserves-orientation-and-undo-redo');report['passed'].append('native-pose-reset-preserves-bind-orientation-and-full-uuid-undo-redo')\n                                                                                                                                                                                                                                                                                                                 ^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "status": "failed",
+      "passed": [],
+      "legacy_executed": false,
+      "host": "Maya2025-GUI",
+      "undo_name_before": "selectionMaskResetAll",
+      "undo_status": "Maya 已撤销上一个操作。",
+      "uuid_added_after_undo": {},
+      "uuid_missing_after_undo": [],
+      "rotation_after_undo": 0.0,
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui016-poses.py\", line 38, in run\n    j=fixture();cmds.setAttr(j[1]+'.jointOrientY',20);cmds.setAttr(j[1]+'.rotateAxisX',12);cmds.setAttr(j[1]+'.rz',35);cmds.select(j[1]);choose('spring.pose_reset');before=ids();click();assert abs(cmds.getAttr(j[1]+'.rz'))<1e-9 and math.isclose(cmds.getAttr(j[1]+'.jointOrientY'),20);report['undo_name_before']=cmds.undoInfo(q=True,undoName=True);window.undo();report['undo_status']=window.status.text();report['uuid_added_after_undo']={uid:cmds.ls(uid,long=True) for uid in ids()-before};report['uuid_missing_after_undo']=list(before-ids());report['rotation_after_undo']=cmds.getAttr(j[1]+'.rz');assert ids()==before and math.isclose(cmds.getAttr(j[1]+'.rz'),35);cmds.redo();ui['passed'].append('native-rotation-zero-form-preserves-orientation-and-undo-redo');report['passed'].append('native-pose-reset-preserves-bind-orientation-and-full-uuid-undo-redo')\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "status": "failed",
+      "passed": [],
+      "legacy_executed": false,
+      "host": "Maya2025-GUI",
+      "undo_name_before": "rendererSceneOpenedCallback",
+      "undo_status": "Maya 已撤销上一个操作。",
+      "uuid_added_after_undo": {},
+      "uuid_missing_after_undo": [],
+      "rotation_after_undo": 0.0,
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui016-poses.py\", line 38, in run\n    j=fixture();cmds.setAttr(j[1]+'.jointOrientY',20);cmds.setAttr(j[1]+'.rotateAxisX',12);cmds.setAttr(j[1]+'.rz',35);cmds.select(j[1]);choose('spring.pose_reset');before=ids();click();assert abs(cmds.getAttr(j[1]+'.rz'))<1e-9 and math.isclose(cmds.getAttr(j[1]+'.jointOrientY'),20);report['undo_name_before']=cmds.undoInfo(q=True,undoName=True);window.undo();report['undo_status']=window.status.text();report['uuid_added_after_undo']={uid:cmds.ls(uid,long=True) for uid in ids()-before};report['uuid_missing_after_undo']=list(before-ids());report['rotation_after_undo']=cmds.getAttr(j[1]+'.rz');assert ids()==before and math.isclose(cmds.getAttr(j[1]+'.rz'),35);cmds.redo();ui['passed'].append('native-rotation-zero-form-preserves-orientation-and-undo-redo');report['passed'].append('native-pose-reset-preserves-bind-orientation-and-full-uuid-undo-redo')\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "native-pose-reset-preserves-bind-orientation-and-full-uuid-undo-redo",
+        "native-actual-bone-endpoints-straighten-through-form",
+        "native-bind-pose-restores-actual-skin-vertices-through-form",
+        "native-shared-local-pose-copy-paste-through-existing-entry",
+        "native-shared-bake-writes-frame-samples-through-existing-entry",
+        "native-editor-retains-executer-identity-and-text-through-dock-float-close-reopen"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-GUI",
+      "undo_name_before": "清零骨骼姿态或拉直骨链 [fc3eb184]",
+      "undo_status": "Maya 已撤销上一个操作。",
+      "uuid_added_after_undo": {},
+      "uuid_missing_after_undo": [],
+      "rotation_after_undo": 35.0,
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui016-poses.py\", line 70, in run_checks\n    cmds.cmdScrollFieldExecuter(python_ex,e=True,text='import maya.cmds as cmds\\ncmds.setAttr(\"editorProof.proof\",17.0)');cmds.cmdScrollFieldExecuter(python_ex,e=True,execute=True);assert cmds.getAttr(proof+'.proof')==17.\n                                                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    }
+  ],
+  "editor_initial_attempts": [
+    {
+      "status": "failed",
+      "steps": [
+        "floating",
+        "docked"
+      ],
+      "controls": "scriptEditorPanel1Window|scriptEditorPanel1",
+      "executers": [
+        "cmdScrollFieldExecuter2",
+        "cmdScrollFieldExecuter1"
+      ],
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/work/editor_probe.py\", line 11, in run\n    open_script_editor(dock=True);r['steps'].append('docked');assert cmds.cmdScrollFieldExecuter(ex,q=True,text=True)=='// preserved buffer';open_script_editor(dock=True);r['steps'].append('repeat');open_script_editor(dock=False);r['steps'].append('float again');assert cmds.cmdScrollFieldExecuter(ex,q=True,text=True)=='// preserved buffer';r['status']='passed'\n                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: 找不到对象“cmdScrollFieldExecuter2”。\n\n"
+    },
+    {
+      "status": "failed",
+      "steps": [],
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/work/editor_probe.py\", line 15, in run\n    wrap_instance(OpenMayaUI.MQtUtil.mainWindow()).hide();open_script_editor(dock=False);r['steps'].append('floating');r['controls']=cmds.scriptedPanel('scriptEditorPanel1',q=True,control=True);r['executers']=cmds.lsUI(type='cmdScrollFieldExecuter');ex=r['executers'][0];cmds.cmdScrollFieldExecuter(ex,e=True,text='// preserved buffer')\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\host\\script_editor.py\", line 18, in open_script_editor\n    detach_script_editor(show=True);return CaptureResult(message='工具已显示浮动脚本编辑器，已有内容保留。')\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\host\\script_editor.py\", line 49, in detach_script_editor\n    if not shiboken.isValid(widget) or not shiboken.isValid(parent):raise RuntimeError('原生编辑器窗口已被删除，工具无法恢复原容器。')\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: 原生编辑器窗口已被删除，工具无法恢复原容器。\n"
+    }
+  ],
+  "fixes": [
+    "Use tolerances for native angle conversion values.",
+    "Convert rotateAxis to an internal-radian matrix before native aim vector compensation.",
+    "Retain native editor Qt controls in one workspace instead of rebuilding scriptedPanel controls.",
+    "Return fixture preparation to the Maya event loop before testing Undo; native NewSceneOpened callbacks remain enabled.",
+    "Use native executeAll and return to the GUI event loop before checking Python/MEL execution results."
+  ],
+  "final_reports": [
+    "reports/validation/batch016-poses.json",
+    "reports/validation/batch016-poses-gui.json",
+    "reports/validation/ui016-poses.json"
+  ],
+  "gui_pids": [
+    23396,
+    7088,
+    40436,
+    12744,
+    41340,
+    5584,
+    46052,
+    43688,
+    10944
+  ],
+  "gui_processes_exited": true
+}

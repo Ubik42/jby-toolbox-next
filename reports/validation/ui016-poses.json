@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "passed": [
+    "all188-native-form-parameter-help-source-and-callable-registration",
+    "native-rotation-zero-form-preserves-orientation-and-undo-redo",
+    "native-explicit-original-orientation-reset-choice",
+    "native-geometric-chain-straightening-and-hierarchy-option",
+    "native-bind-pose-discovery-from-mesh-and-real-deformation-restoration",
+    "native-explicit-pose-source-and-current-frame-key-options",
+    "native-shared-copy-and-paste-pose-workflow",
+    "native-shared-animation-bake-range-form",
+    "native-floating-script-editor-opens-existing-maya-panel",
+    "native-workspace-docking-preserves-all-original-executer-controls-and-buffers",
+    "native-editor-repeat-close-reopen-and-float-switch-with-no-scene-mutation",
+    "native-docked-editor-python-and-mel-execution-and-script-undo",
+    "native-editor-and-pose-form-hidden-widget-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

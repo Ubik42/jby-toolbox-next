@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 59,
   "source_entry_read": 1,
-  "implemented_actions": 185,
-  "verified_actions": 185,
-  "covered_sources": 57,
-  "active_batch": "016-springmagic",
-  "next_step": "Implement springMagic bind/straight pose workflows, map shared bake/pose actions, and finish stable native Script Editor interface; continue full source coverage",
+  "implemented_actions": 188,
+  "verified_actions": 188,
+  "covered_sources": 58,
+  "active_batch": "017-animation-editing",
+  "next_step": "Batch017 animation editing: fully read CurveFilter, animation frame offsets, constraint management, reParentPro and foot placement sources; implement related workflows and continue remaining source coverage",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -410,64 +410,67 @@
     },
     {
       "id": "016-springmagic",
-      "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 9,
-      "newly_added_actions": 9,
-      "reused_actions": 0,
+      "status": "scene-and-gui-validated",
+      "actions": 16,
+      "newly_added_actions": 12,
+      "reused_actions": 4,
       "mapped_sources": 1,
       "fully_read_sources": 1,
       "source_ids": [
         "429adebfd36c"
       ],
       "source_lines": 1632,
-      "scene_checks": 79,
-      "ui_check_groups": 25,
+      "scene_checks": 104,
+      "ui_check_groups": 38,
       "reports": [
         "reports/validation/batch016-environment.json",
         "reports/validation/batch016-environment-gui.json",
         "reports/validation/batch016-solver.json",
         "reports/validation/batch016-solver-gui.json",
         "reports/validation/batch016-controllers.json",
-        "reports/validation/batch016-controllers-gui.json"
+        "reports/validation/batch016-controllers-gui.json",
+        "reports/validation/batch016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
       ],
       "ui_reports": [
         "reports/validation/ui016-environment.json",
         "reports/validation/ui016-solver.json",
-        "reports/validation/ui016-controllers.json"
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/ui016-poses.json"
       ],
       "reading_report": "reports/source-audit/springmagic-reading.json",
       "logic_record": "docs/batches/016-springmagic-environment.md",
-      "partially_mapped_sources": 1,
+      "partially_mapped_sources": 0,
       "rerun_scene_checks": 17,
       "additional_logic_records": [
         "docs/batches/016-springmagic-bone-solver.md",
-        "docs/batches/016-springmagic-controller-binding.md"
-      ]
+        "docs/batches/016-springmagic-controller-binding.md",
+        "docs/batches/016-springmagic-pose-editor-completion.md"
+      ],
+      "fully_mapped_sources": 1,
+      "function_audit_report": "reports/source-audit/springmagic-function-coverage.json"
     }
   ],
   "remaining_unmapped_sources": 166,
-  "ui_integrated_actions": 185,
+  "ui_integrated_actions": 188,
   "current_batch_progress": {
-    "id": "016-springmagic",
-    "status": "in-progress-partially-scene-and-gui-validated",
-    "fully_read_sources": 1,
-    "source_lines": 1632,
-    "ready_actions_added": 9,
-    "source_coverage_added": 0,
+    "id": "017-animation-editing",
+    "status": "queued-for-full-reading",
     "source_ids": [
-      "429adebfd36c"
+      "f59bc558d337",
+      "14e584c4840a",
+      "4360df10e52e",
+      "8bee2fc3bc40",
+      "fb49bea0a26f"
     ],
-    "validated_source_ids": [],
-    "partially_implemented_source_ids": [
-      "429adebfd36c"
-    ],
+    "fully_read_sources": 0,
+    "ready_actions_added": 0,
+    "source_coverage_added": 0,
     "remaining": [
-      "bind pose and straight pose",
-      "map shared bake/pose workflows and verify spring UI behavior",
-      "shared native Script Editor interface"
-    ],
-    "reused_ready_actions": 0
+      "full actual source reading and dependent implementation tracing",
+      "animation editing workflows and real Maya2025 scene/UI validation"
+    ]
   },
-  "partially_covered_sources": 2,
-  "remaining_not_fully_covered_sources": 168
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 167
 }

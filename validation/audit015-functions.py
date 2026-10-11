@@ -49,9 +49,11 @@ bind('copyVertexWeight m_getClosestVtx copyClosestVtx','weight.hold_sources weig
 bind('bakeAnim','animation.bake');bind('copyBonePose springCopyCmd','pose.copy');bind('pasteBonePose springPasteCmd','pose.paste','Later springPasteCmd declaration replaces earlier pass stub; pose functions already have real scene validation.')
 bind('limitTextEditValue','weight.set','Native typed/ranged fields replace string-to-number clamping.','mapped-ui-helper')
 bind('showSpam find_between checkUpdate applyLanguage detectMayaLanguage vimeoCmd springWebCmd','', 'Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.','administrative-scope-decision')
-bind('springSetCmd springStraightCmd springApplyCmd springTwistChangeCmd springChangeCmd springTensionChangeCmd springSubDivChangeCmd springAddWindCmd springAddBodyCmd springRemoveBodyCmd springClearBodyCmd springBindControllerCmd springClearBindCmd','', 'SkinMagic omits the solver functions and spring UI objects. Separate source 429adebfd36c contains the implementation and remains pending full migration.','pending-separate-source')
+bind('springSetCmd','spring.bind_pose');bind('springStraightCmd','spring.pose_reset');bind('springApplyCmd','spring.bake')
+bind('springTwistChangeCmd springChangeCmd springTensionChangeCmd springSubDivChangeCmd','spring.bake','Typed/ranged native fields replace source parsing and empty subdivision callback.','mapped-ui-helper')
+bind('springAddWindCmd','spring.wind');bind('springAddBodyCmd','spring.capsules');bind('springRemoveBodyCmd springClearBodyCmd','spring.environment_remove');bind('springBindControllerCmd','spring.controller_bind');bind('springClearBindCmd','spring.controller_clear')
 bind('loopSelectionCmd','','The wrapper calls loopSelection, which is neither defined nor imported in this file; XML has no matching control. The five working native selection modes are mapped separately.','source-incomplete-unused-entry')
-bind('dockScriptEditorCmd','','Unused native Script Editor docking helper deletes its named window before docking it; XML has no matching callback. A stable Maya2025 editor entry remains to implement.','pending-host-interface')
+bind('dockScriptEditorCmd','workbench.script_editor','Native editor widgets are retained across workspace docking and floating; source window deletion is removed.')
 source_map=[e for e in read('config/migration-map.json') if e['source_id']==structure['source_id']]
 tool_reports={}
 for e in source_map:
@@ -76,6 +78,6 @@ assert len(rows)==214
 counts={kind:sum(row['kind']==kind for row in rows) for kind in sorted({r['kind'] for r in rows})}
 audit=dict(source_id=structure['source_id'],source_path=structure['path'],source_sha256=structure['sha256'],source_lines=4438,legacy_executed=False,declaration_count=214,unique_function_names=len({r['name'] for r in rows}),declaration_counts_by_kind=counts,functions=rows,xml_callback_audit='reports/source-audit/skinmagic-ui-control-coverage.json',
  top_level_operations=[dict(lines=[1,251],behavior='imports, constants, source paths and startup configuration',replacement='project config, registry and native host adapter'),dict(lines=[904,1054],behavior='native loadUI and globally owned control initialization',replacement='ui/window.py and typed forms'),dict(lines=[1140,1140],behavior='automatic remote update/banner read',replacement='administrative scope decision; author references retained'),dict(lines=[4420,4438],behavior='global UI/selection/scene script jobs and startup priority',replacement='window-owned API callbacks and priority leases')],
- remaining=['native Script Editor entry','spring solver in separate source 429adebfd36c','renderer-specific validation with compatible plugins'],source_implementation_complete=False)
+ remaining=['renderer-specific validation with compatible plugins'],source_implementation_complete=False)
 (ROOT/'reports/source-audit/skinmagic-function-coverage.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps(dict(declarations=214,counts=counts)))

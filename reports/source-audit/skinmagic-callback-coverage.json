@@ -914,16 +914,6 @@
   "function_audit_report": "reports/source-audit/skinmagic-function-coverage.json",
   "remaining_workflows": [
     {
-      "name": "native Script Editor interface",
-      "status": "pending",
-      "reason": "The full function audit found the dormant dockScriptEditorCmd helper; a stable Maya2025 entry remains to implement."
-    },
-    {
-      "name": "spring solver in separate source 429adebfd36c",
-      "status": "partially-implemented-environment-and-bone-solver",
-      "reason": "Separate springMagic source is fully read; Five environment workflows, one bone solver and three controller binding workflows are verified; pose and native editor workflows remain pending."
-    },
-    {
       "name": "renderer-specific materials",
       "status": "pending-compatible-plugin",
       "reason": "Native Maya2025 lookdevKit nodes are verified; compatible Arnold and other renderer plugins are unavailable in this installation."
