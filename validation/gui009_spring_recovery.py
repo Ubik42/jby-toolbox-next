@@ -116,8 +116,14 @@ def run():
         for i,c in enumerate(result.fk_controls[0]):
             cmds.setAttr(c+'.rotate',25 if i%2==0 else 0,15 if i%2==1 else 0,[15,-20,10,5][i],type='double3')
             if i<3: cmds.setAttr(c+'.length',[1.3,.8,1.1][i])
+        root=result.bind_joints[0][0]; rotation=cmds.getAttr(root+'.rotate')[0]
+        for src in cmds.listConnections(root+'.rotate',source=True,destination=False,plugs=True) or []: cmds.disconnectAttr(src,root+'.rotate')
+        compose=cmds.createNode('composeMatrix',name='foreignRotation'); cmds.setAttr(compose+'.inputRotate',*rotation,type='double3')
+        decompose=cmds.createNode('decomposeMatrix',name='foreignRotationResult'); cmds.connectAttr(compose+'.outputMatrix',decompose+'.inputMatrix')
+        cmds.connectAttr(decompose+'.outputRotate',root+'.rotate')
+        report['fixture']='bind-root-rotation-overridden-by-foreign-driver'
         before=pose(); controls=result.fk_controls[0]+result.ik_controls+result.pole_controls+result.ik_joints[0]+result.handles
-        attrs=['translate','rotate','length','length0','length1','length2','strech','shortLimit','preferredAngle','ikBlend']
+        attrs=['translate','rotate','length','length0','length1','length2','strech','shortLimit','preferredAngle','ikBlend','springRestPoleVector']
         values={c+'.'+a:cmds.getAttr(c+'.'+a) for c in controls for a in attrs if cmds.objExists(c+'.'+a)}
         manager=IKFKEvents().start()
         cmds.createNode('transform',name='recoveryUndoMarker')

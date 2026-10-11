@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "explicit-restores-pose-preferences-rest-vector-and-controls",
+    "callback-restores-pose-preferences-rest-vector-and-controls"
+  ],
+  "reasons": [
+    "当前求解器尚未保持该姿态，世界矩阵最大误差为 0.039271217。本次切换已撤销。",
+    "当前求解器尚未保持该姿态，世界矩阵最大误差为 0.039271217。本次切换已撤销。"
+  ]
+}

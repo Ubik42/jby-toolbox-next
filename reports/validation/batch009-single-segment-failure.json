@@ -1,0 +1,29 @@
+{
+  "status": "failed",
+  "cases": [
+    {
+      "name": "one-segment-FK",
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch009_controls.py\", line 33, in <module>\n    switch_ikfk(result.metadata[0],'ik')\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\ikfk_match.py\", line 193, in switch_ikfk\n    if error>1e-4: raise ValueError(f'当前求解器尚未保持该姿态，世界矩阵最大误差为 {error:.8g}。本次切换已撤销。')\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 当前求解器尚未保持该姿态，世界矩阵最大误差为 2。本次切换已撤销。\n"
+    },
+    {
+      "name": "ten-segment-spring",
+      "status": "passed",
+      "matrix_error": 2.379311165867648e-07
+    },
+    {
+      "name": "pole-twist",
+      "status": "passed",
+      "matrix_error": 1.5402141007037073e-08
+    },
+    {
+      "name": "changing-master-scale",
+      "status": "passed",
+      "matrix_error": 1.0667622341031802e-09
+    },
+    {
+      "name": "invalid-range-branch-radius-preserve-scene-and-undo",
+      "status": "passed"
+    }
+  ]
+}

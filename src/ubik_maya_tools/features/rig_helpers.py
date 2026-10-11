@@ -15,19 +15,19 @@ class RigResult(OperationResult):
     attributes: list[str] = field(default_factory=list)
 
 
-def _transforms(nodes=None):
+def _transforms(nodes=None,allow_referenced=False):
     cmds=commands(); targets=resolve_nodes(nodes)
     for node in targets:
-        if not cmds.objectType(node,isAType='transform') or node_edit_reason(node):
+        if not cmds.objectType(node,isAType='transform') or node_edit_reason(node,allow_referenced=allow_referenced):
             raise ValueError(f'请选择可编辑的变换节点：{node}')
         if len(cmds.ls(cmds.ls(node,uuid=True)[0],long=True))!=1:
             raise ValueError(f'节点存在多个实例路径：{node}')
     return targets
 
 
-def _check(node,attributes):
+def _check(node,attributes,allow_referenced=False):
     for attr in attributes:
-        reason=plug_edit_reason(node+'.'+attr)
+        reason=plug_edit_reason(node+'.'+attr,allow_referenced=allow_referenced)
         if reason: raise ValueError(f'{node}.{attr}：{reason}')
 
 

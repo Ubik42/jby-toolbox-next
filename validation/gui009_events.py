@@ -37,6 +37,8 @@ def undo_check():
 def selection_check():
     try:
         assert cmds.getAttr(result.switch_controls[0]+'.ikfk')==0; near_pose()
+        from ubik_maya_tools.features.ikfk import role_nodes
+        assert cmds.ls(selection=True,long=True)==role_nodes(result.metadata[0],'autoControl')
         report['passed'].append('dedicated-control-selection-auto-toggles-and-matches')
         owned=manager.jobs+[v[0] for v in manager.attribute_jobs.values()]; manager.close()
         assert all(not cmds.scriptJob(exists=j) for j in owned); assert cmds.scriptJob(exists=unrelated)

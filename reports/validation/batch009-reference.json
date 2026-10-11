@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "editable-reference-controls-keyed-IK-to-FK",
+    "reference-match-undo-redo",
+    "reference-edits-and-animation-reopen-with-pose",
+    "locked-reference-plug-rejected-before-new-nodes"
+  ]
+}

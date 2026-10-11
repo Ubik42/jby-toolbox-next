@@ -34,20 +34,20 @@ def resolve_nodes(nodes=None, descendants=False):
     return list(dict.fromkeys(result))
 
 
-def node_edit_reason(node, allow_locked=False):
+def node_edit_reason(node, allow_locked=False, allow_referenced=False):
     cmds = commands()
-    if cmds.referenceQuery(node, isNodeReferenced=True):
+    if not allow_referenced and cmds.referenceQuery(node, isNodeReferenced=True):
         return '节点来自引用文件。'
     if not allow_locked and any(cmds.lockNode(node, query=True, lock=True) or []):
         return '节点已锁定。'
     return None
 
 
-def plug_edit_reason(plug):
+def plug_edit_reason(plug,allow_referenced=False):
     cmds = commands()
     if not cmds.objExists(plug):
         return '属性不存在。'
-    reason = node_edit_reason(plug.split('.', 1)[0])
+    reason = node_edit_reason(plug.split('.', 1)[0],allow_referenced=allow_referenced)
     if reason:
         return reason
     if not cmds.getAttr(plug, settable=True):

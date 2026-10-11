@@ -8,7 +8,7 @@
   "verified_actions": 36,
   "covered_sources": 37,
   "active_batch": "009-ik-fk-switch-system",
-  "next_step": "Correct spatial spring IK matching; broaden scaling/twist/error checks; integrate IK FK UI and owned session services",
+  "next_step": "Integrate IK FK generation, matching configuration and switching forms; validate full native UI and owned session service lifecycle",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -96,7 +96,7 @@
   "ui_integrated_actions": 36,
   "current_batch_progress": {
     "id": "009-ik-fk-switch-system",
-    "status": "keyed-poses-environment-and-recovery-probe",
+    "status": "spring-spatial-reference-and-full-range-validated",
     "fully_read_sources": 2,
     "source_lines": 1276,
     "ready_actions_added": 0,
@@ -108,9 +108,8 @@
     ],
     "limited_validation": "reports/validation/batch009-build-probe.json",
     "remaining": [
-      "Spatial spring IK matching on 3-5 segments",
-      "Additional master-scale, twist and error-input cases",
-      "UI integration and full native GUI with session service lifecycle"
+      "Unified UI forms and real GUI button workflows",
+      "Owned session service lifecycle and scene persistence integration"
     ],
     "numeric_reports": [
       "reports/validation/batch009-build-probe.json",
@@ -119,7 +118,10 @@
       "reports/validation/batch009-multisegment.json",
       "reports/validation/batch009-keys.json",
       "reports/validation/batch009-environment.json",
-      "reports/validation/batch009-external.json"
+      "reports/validation/batch009-external.json",
+      "reports/validation/batch009-reference.json",
+      "reports/validation/batch009-controls.json",
+      "reports/validation/batch009-failure-restore.json"
     ],
     "event_probe": "reports/validation/ui009-events.json",
     "recovery_reports": [

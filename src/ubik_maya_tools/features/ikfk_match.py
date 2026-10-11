@@ -4,8 +4,17 @@ import math
 from contextlib import contextmanager
 
 from ..host.scene import OperationResult,atomic_undo_group,commands,node_edit_reason,resolve_nodes
-from .rig_helpers import _check,_transforms
+from .rig_helpers import _check as _rig_check,_transforms as _rig_transforms
 from .ikfk import _message,_position,pole_position,role_nodes
+
+
+def _check(node,attributes):
+    # Animation commands create ordinary Maya reference edits on editable plugs.
+    _rig_check(node,attributes,allow_referenced=True)
+
+
+def _transforms(nodes):
+    return _rig_transforms(nodes,allow_referenced=True)
 
 
 def resolve_rig(controller=''):
@@ -31,7 +40,7 @@ def configure_ikfk_matching(controller='',ik_control='',pole_control='',fk_contr
         if len(joints)!=len(fk_controls) or len(joints)<2 or any(cmds.nodeType(j)!='joint' for j in joints): raise ValueError('FK 控制器与绑定关节应按同一顺序输入，数量应一致。')
         if cmds.attributeQuery('ubikIKFK',node=controller,exists=True): raise ValueError('控制器已经关联其他系统。')
         meta=None
-    if node_edit_reason(controller): raise ValueError('切换控制器不可编辑。')
+    if node_edit_reason(controller,allow_referenced=True): raise ValueError('切换控制器不可编辑。')
     _check(controller,[attribute]); plug=controller+'.'+attribute
     if cmds.getAttr(plug,type=True) not in {'double','float','long','short'}: raise ValueError('切换属性应为数值属性。')
     if cmds.attributeQuery('ikfkSwitch',node=controller,exists=True): raise ValueError('控制器已有无缝切换设置。')
@@ -92,6 +101,7 @@ def _job_transaction(meta,controller,attribute,controls,ik,pole):
     handles=role_nodes(meta,'handle') if cmds.attributeQuery('handle',node=meta,exists=True) else []
     joints=role_nodes(meta,'ik') if cmds.attributeQuery('ik',node=meta,exists=True) else []
     for joint in joints: plugs.extend(joint+'.'+a for a in ['rotate','preferredAngle'])
+    plugs.extend(h+'.springRestPoleVector' for h in handles if cmds.objExists(h+'.springRestPoleVector'))
     plugs.extend(h+'.ikBlend' for h in handles)
     values=[(p,cmds.getAttr(p),cmds.getAttr(p,type=True)) for p in dict.fromkeys(plugs)]
     try: yield
@@ -137,7 +147,7 @@ def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
     with (_job_transaction(meta,controller,settings['attribute'],controls,ik,pole) if _compress_job else atomic_undo_group('无缝切换 IK/FK')):
         snapshots=[]
         for matrix in matrices:
-            snapshot=cmds.createNode('transform',name='IKFKPoseSnapshot'); cmds.xform(snapshot,worldSpace=True,matrix=matrix); snapshots.append(snapshot)
+            snapshot=cmds.createNode('transform',name='IKFKPoseSnapshot',skipSelect=True); cmds.xform(snapshot,worldSpace=True,matrix=matrix); snapshots.append(snapshot)
         try:
             if mode=='fk':
                 for i,(control,snapshot) in enumerate(zip(controls,snapshots)):
@@ -159,19 +169,24 @@ def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
                         for joint,bound in zip(ik_joints[:-1],joints[:-1]):
                             _set_joint_world_rotation(joint,cmds.xform(bound,q=True,ws=True,matrix=True))
                             cmds.setAttr(joint+'.preferredAngle',*cmds.getAttr(joint+'.rotate')[0],type='double3')
+                        if rig_settings['spring']:
+                            cmds.setAttr(handle+'.springRestPoleVector',*cmds.getAttr(handle+'.poleVector')[0],type='double3')
                         cmds.setAttr(handle+'.ikBlend',1)
                 changed.extend([ik,pole])
             cmds.setAttr(plug,settings['ik_value'] if mode=='ik' else settings['fk_value'])
-            if own_rig and mode=='ik' and len(joints)>2 and not ik_pose_matches:
+            if own_rig and mode=='ik' and len(joints)>1 and not ik_pose_matches:
                 # RP's cached reference plane can differ from the new preferred
                 # pose. Rotate the pole by the measured root rotation difference.
                 from maya.api import OpenMaya as om
-                actual=om.MTransformationMatrix(om.MMatrix(cmds.xform(joints[0],q=True,ws=True,matrix=True))).rotation(asQuaternion=True).asMatrix()
                 desired=om.MTransformationMatrix(om.MMatrix(original_pose[0])).rotation(asQuaternion=True).asMatrix()
-                delta=actual.inverse()*desired
-                root=om.MVector(*points[0]); offset=om.MVector(*_position(pole))-root
-                target=offset*delta+root
-                cmds.xform(pole,worldSpace=True,translation=list(target))
+                for _ in range(12):
+                    error=max(abs(a-b) for joint,matrix in zip(joints,original_pose) for a,b in zip(cmds.xform(joint,q=True,ws=True,matrix=True),matrix))
+                    if error<1e-5: break
+                    actual=om.MTransformationMatrix(om.MMatrix(cmds.xform(joints[0],q=True,ws=True,matrix=True))).rotation(asQuaternion=True).asMatrix()
+                    delta=actual.inverse()*desired
+                    root=om.MVector(*points[0]); offset=om.MVector(*_position(pole))-root
+                    target=offset*delta+root
+                    cmds.xform(pole,worldSpace=True,translation=list(target))
             enum=0 if mode=='ik' else 1
             if cmds.getAttr(controller+'.ikfkSwitch')!=enum: cmds.setAttr(controller+'.ikfkSwitch',enum)
             error=max(abs(a-b) for joint,matrix in zip(joints,original_pose) for a,b in zip(cmds.xform(joint,q=True,ws=True,matrix=True),matrix))
@@ -188,6 +203,8 @@ def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
                     cmds.setKeyframe(control,attribute=attrs)
                 if own_rig and mode=='ik' and len(joints)>3:
                     for joint in role_nodes(meta,'ik')[:-1]: cmds.setKeyframe(joint,attribute=['preferredAngle'+axis for axis in 'XYZ'])
+                    if rig_settings['spring']:
+                        cmds.setKeyframe(role_nodes(meta,'handle')[0],attribute=['springRestPoleVector'+str(i) for i in range(3)])
                 cmds.setKeyframe(controller,attribute=[settings['attribute'],'ikfkSwitch'])
                 cmds.keyTangent(controller,attribute=[settings['attribute'],'ikfkSwitch'],outTangentType='step')
         finally: cmds.delete(snapshots)

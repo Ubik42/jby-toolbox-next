@@ -3,6 +3,8 @@
   "cases": [
     {
       "segments": 2,
+      "spring": false,
+      "spatial": false,
       "status": "passed",
       "pose_errors": {
         "1": 1.5402141007037073e-08,
@@ -12,10 +14,23 @@
     },
     {
       "segments": 3,
+      "spring": false,
+      "spatial": false,
       "status": "passed",
       "pose_errors": {
         "1": 1.7247998584934976e-08,
-        "20": 4.44188053005945e-08
+        "20": 4.44188054116168e-08
+      },
+      "undo_redo": true
+    },
+    {
+      "segments": 3,
+      "spring": true,
+      "spatial": true,
+      "status": "passed",
+      "pose_errors": {
+        "1": 9.37927535638039e-08,
+        "20": 1.0794109939205043e-07
       },
       "undo_redo": true
     }
@@ -23,12 +38,13 @@
   "undo_diagnostics": [
     {
       "segments": 2,
-      "undo_name": "无缝切换 IK/FK [9d4b6e33]",
+      "spring": false,
+      "undo_name": "无缝切换 IK/FK [8f71d9da]",
       "keys_before": [
         10.0,
         10.0
       ],
-      "redo_name": "无缝切换 IK/FK [9d4b6e33]",
+      "redo_name": "无缝切换 IK/FK [8f71d9da]",
       "after_redo": 10.0,
       "keys_after_redo": [
         10.0,
@@ -37,12 +53,28 @@
     },
     {
       "segments": 3,
-      "undo_name": "无缝切换 IK/FK [2bc7a05f]",
+      "spring": false,
+      "undo_name": "无缝切换 IK/FK [f8ec9056]",
       "keys_before": [
         10.0,
         10.0
       ],
-      "redo_name": "无缝切换 IK/FK [2bc7a05f]",
+      "redo_name": "无缝切换 IK/FK [f8ec9056]",
+      "after_redo": 10.0,
+      "keys_after_redo": [
+        10.0,
+        10.0
+      ]
+    },
+    {
+      "segments": 3,
+      "spring": true,
+      "undo_name": "无缝切换 IK/FK [a71a0169]",
+      "keys_before": [
+        10.0,
+        10.0
+      ],
+      "redo_name": "无缝切换 IK/FK [a71a0169]",
       "after_redo": 10.0,
       "keys_after_redo": [
         10.0,
