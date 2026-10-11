@@ -50,7 +50,7 @@ try:
         if counter[0]==2:raise RuntimeError('injected second shape failure')
         return original(*args,**kwargs)
     cmds.curve=inject
-    try:fails(lambda:create_kk_controller(1,nodes=[]))
+    try:fails(lambda:create_kk_controller(1,path_mode='multiple_shapes',nodes=[]))
     finally:cmds.curve=original
     assert ids()==before
     report['passed'].append('mid-shape-write-failure-full-rollback-no-temp-transform-or-curve')

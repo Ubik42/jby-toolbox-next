@@ -1,0 +1,12 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-28-shapes-both-group-modes-native-degree-one-curves-no-history-origin-full-undo-redo",
+    "native-multi-target-average-rotation-position-both-group-modes-root-color-locks-zeroed-child-selection-restored",
+    "namespace-joint-orient-locked-attribute-and-node-read-only-target-pose-source-preserved",
+    "size-cv-scale-large-hemisphere-upper-only-four-arrow-dome-negative-depth",
+    "referenced-transform-read-only-target-creation-and-full-undo"
+  ],
+  "source_contour_parity": "pending-independent-rebuild-review",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-kk-create.py\", line 53, in <module>\n    try:fails(lambda:create_kk_controller(1,nodes=[]))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-kk-create.py\", line 19, in fails\n    else:raise AssertionError('Expected error')\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Expected error\n"
+}

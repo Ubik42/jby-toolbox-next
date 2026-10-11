@@ -22,10 +22,15 @@ class KKResult(OperationResult):
 
 
 def create_kk_controller(shape=1, name='kk_control', upper_group=True, size=1., color=15,
-                         locked_channels='', nodes=None):
+                         locked_channels='', path_mode='single_trace', nodes=None):
     """Create one independent preset at the native average parent-constraint pose."""
-    from .kk_shapes import preset, knots
+    from .kk_shapes import preset, knots, ENDPOINT_CLOSED
     paths = preset(shape)
+    if path_mode not in ('single_trace', 'multiple_shapes'):
+        raise ValueError('曲线路径方式应为单条连续曲线或多条形状。')
+    if path_mode == 'single_trace':
+        from .curve_trace import single_trace
+        paths = [single_trace(paths, closed=shape in ENDPOINT_CLOSED)]
     name_value(name)
     if isinstance(size, bool) or not isinstance(size, (int, float)) or not math.isfinite(size) or size <= 0:
         raise ValueError('控制器尺寸倍率应为有限正数。')

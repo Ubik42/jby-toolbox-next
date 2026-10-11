@@ -496,3 +496,5 @@ HELP.update({
 SOURCES.update({key: 'Karim Kashefy · kk_controllers 1.8；已完整读取源码；编辑与滑块流程独立实现；原文件没有明确的开源许可' for key in FORMS if key.startswith('kk.')})
 from ..features.kk_shapes import LABELS as _KK_LABELS
 FORMS['kk.create'][0][4].extend((f'{i:02d} · {label}', i) for i, label in enumerate(_KK_LABELS, 1))
+FORMS['kk.create'].append(('path_mode', '曲线路径方式', 'choice', 'single_trace', [('单条连续曲线', 'single_trace'), ('保留多条形状', 'multiple_shapes')]))
+HELP['kk.create'] += ' 默认单条连续曲线会连通各组边线，并沿已有边线补足连续追踪。新点序与原始手工点序仍在核对。'

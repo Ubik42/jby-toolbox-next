@@ -8,7 +8,7 @@
   "verified_actions": 108,
   "covered_sources": 55,
   "active_batch": "014-controller-libraries",
-  "next_step": "Continue KK source fidelity: refine cap 08, hand 10 and foot 15, review all 28 shape differences, and restore single-stroke/curve-sampling behavior; then fully read and migrate mz controller creator 3400 lines",
+  "next_step": "Continue KK source fidelity: remaining hand 10, arc arrows 04, curved cross 17, foot 15, six-axis arrows 11 and legacy CV traversal/parameter correspondences; then fully read and migrate mz controller creator 3400 lines",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -235,8 +235,8 @@
       "logic_record": "docs/batches/014-controller-libraries.md",
       "mapped_actions": 33,
       "source_lines": 4042,
-      "scene_checks": 97,
-      "ui_check_groups": 39,
+      "scene_checks": 101,
+      "ui_check_groups": 40,
       "reports": [
         "reports/validation/batch014-bb.json",
         "reports/validation/batch014-bb-environment.json",
@@ -248,7 +248,8 @@
         "reports/validation/batch014-mirror-environment.json",
         "reports/validation/batch014-kk.json",
         "reports/validation/batch014-kk-environment.json",
-        "reports/validation/batch014-kk-create.json"
+        "reports/validation/batch014-kk-create.json",
+        "reports/validation/batch014-kk-trace.json"
       ],
       "ui_reports": [
         "reports/validation/ui014-bb.json",
@@ -266,7 +267,8 @@
         "docs/batches/014-jt-rig-mirror.md",
         "docs/batches/014-kk-controller-reading.md",
         "docs/batches/014-kk-controller-editing.md",
-        "docs/batches/014-kk-controller-creation.md"
+        "docs/batches/014-kk-controller-creation.md",
+        "docs/batches/014-kk-single-trace.md"
       ],
       "partially_mapped_sources": 1
     }
@@ -292,8 +294,8 @@
     ],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Refine independent contours against source: cap 08, hand 10, foot 15; review all 28 geometric differences",
-      "Restore or establish equivalent single-stroke organization, point order and curve-sampling parameter behavior for multi-path presets",
+      "Refine remaining source geometry differences, priority hand 10, arc arrows 04, curved cross 17, foot 15 and six-axis arrows 11",
+      "Reconcile legacy CV traversal order and old parameter-to-position correspondences; native single-curve topology and parameter conventions now validated",
       "Fully read and migrate mz controller creator"
     ],
     "partially_implemented_source_ids": [

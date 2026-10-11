@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "syntax_checked_files": 53,
+  "syntax_checked_files": 54,
   "resolved_tools": 108,
   "forms": 108,
   "coverage_rows": 225,
@@ -12,17 +12,17 @@
   "mapped_source_ids": 56,
   "batch_new_actions": 32,
   "batch_mapped_actions": 33,
-  "batch_scene_groups": 97,
-  "batch_ui_groups": 39,
+  "batch_scene_groups": 101,
+  "batch_ui_groups": 40,
   "gui_process_ids": [
-    24648,
-    19444
+    45912
   ],
   "gui_process_exited": true,
+  "kk_single_curve_native_topology": "passed-all-28",
   "kk_geometry_status": "review-pending",
+  "kk_max_normalized_sampled_deviation": 0.046020526720510074,
   "kk_remaining_workflows": [
-    "Refine independent contours against source: cap 08, hand 10, foot 15; review all 28 geometric differences",
-    "Restore or establish equivalent single-stroke organization, point order and curve-sampling parameter behavior for multi-path presets"
-  ],
-  "numeric_text_visibility": "passed-two-digit-31"
+    "Refine remaining source geometry differences, priority hand 10, arc arrows 04, curved cross 17, foot 15 and six-axis arrows 11",
+    "Reconcile legacy CV traversal order and old parameter-to-position correspondences; native single-curve topology and parameter conventions now validated"
+  ]
 }

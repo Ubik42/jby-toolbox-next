@@ -4,18 +4,22 @@
   "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
   "source_executed": false,
   "priority_contours": [
-    8,
     10,
-    15
+    4,
+    17,
+    15,
+    11
   ],
-  "sampling_topology_review_pending": true,
+  "single_curve_endpoint_flags_match": true,
+  "sampling_order_review_pending": true,
   "shapes": [
     {
       "shape": 1,
       "label": "立方体",
       "source_points": 17,
-      "new_points": 18,
-      "new_paths": 6,
+      "new_points": 16,
+      "new_paths": 1,
+      "procedural_parts": 6,
       "source_bounds": [
         [
           -1.0,
@@ -44,6 +48,21 @@
           1.0
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.0,
+      "normalized_sampled_deviation": 0.0,
+      "mean_sampled_deviation": 0.0,
+      "worst_source_sample": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "worst_new_sample": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
@@ -52,6 +71,7 @@
       "source_points": 13,
       "new_points": 13,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -4.0,
@@ -80,14 +100,30 @@
           1.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 0.008615742317989538,
+      "normalized_sampled_deviation": 0.001190747427535412,
+      "mean_sampled_deviation": 0.0022387941457229403,
+      "worst_source_sample": [
+        -2.457426,
+        0.0,
+        0.09563129999999997
+      ],
+      "worst_new_sample": [
+        -2.3600000000000003,
+        0.0,
+        -0.28
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 3,
       "label": "圆弧空间旋转箭头",
       "source_points": 44,
-      "new_points": 45,
-      "new_paths": 7,
+      "new_points": 37,
+      "new_paths": 1,
+      "procedural_parts": 3,
       "source_bounds": [
         [
           -2.999992,
@@ -108,13 +144,28 @@
           3.0
         ],
         [
-          -0.59,
-          0.59
+          -0.593,
+          0.593
         ],
         [
           -3.0,
-          3.59
+          3.593
         ]
+      ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.01303360241747204,
+      "normalized_sampled_deviation": 0.0019769050311101355,
+      "mean_sampled_deviation": 0.004439794442332381,
+      "worst_source_sample": [
+        -1.387964,
+        0.0,
+        -2.656114
+      ],
+      "worst_new_sample": [
+        1.1480502970952688,
+        0.0,
+        2.7716385975338604
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -122,8 +173,9 @@
       "shape": 4,
       "label": "四分之一圆弧双箭头",
       "source_points": 32,
-      "new_points": 45,
-      "new_paths": 13,
+      "new_points": 35,
+      "new_paths": 1,
+      "procedural_parts": 13,
       "source_bounds": [
         [
           -3.925376,
@@ -152,14 +204,30 @@
           1.93
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.24326499999999962,
+      "normalized_sampled_deviation": 0.04153862204780201,
+      "mean_sampled_deviation": 0.09766377754597833,
+      "worst_source_sample": [
+        -3.448095,
+        -0.23864000000000005,
+        0.305307
+      ],
+      "worst_new_sample": [
+        -3.9299999999999997,
+        5.551115123125783e-17,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 5,
       "label": "双向空间箭头",
       "source_points": 24,
-      "new_points": 32,
-      "new_paths": 12,
+      "new_points": 25,
+      "new_paths": 1,
+      "procedural_parts": 12,
       "source_bounds": [
         [
           -7.007384,
@@ -188,14 +256,30 @@
           0.5
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.3896505142907423,
+      "normalized_sampled_deviation": 0.027802851555640617,
+      "mean_sampled_deviation": 0.15204863970359722,
+      "worst_source_sample": [
+        -5.7068448,
+        -0.4,
+        0.4
+      ],
+      "worst_new_sample": [
+        5.704,
+        -7.347880794884119e-17,
+        -0.4
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 6,
       "label": "球体与六轴尖刺",
       "source_points": 70,
-      "new_points": 63,
-      "new_paths": 9,
+      "new_points": 73,
+      "new_paths": 1,
+      "procedural_parts": 9,
       "source_bounds": [
         [
           -2.0,
@@ -223,6 +307,21 @@
           -2.0,
           2.0
         ]
+      ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.0010924226931428881,
+      "normalized_sampled_deviation": 0.00027310567328572204,
+      "mean_sampled_deviation": 0.0007252677515682815,
+      "worst_source_sample": [
+        0.0,
+        -0.383101,
+        0.924889
+      ],
+      "worst_new_sample": [
+        0.30614674589207197,
+        0.0,
+        -0.9391036260090293
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -231,7 +330,8 @@
       "label": "楔形箭头",
       "source_points": 8,
       "new_points": 9,
-      "new_paths": 2,
+      "new_paths": 1,
+      "procedural_parts": 2,
       "source_bounds": [
         [
           -2.0,
@@ -260,14 +360,30 @@
           1.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 2.220446049250313e-16,
+      "normalized_sampled_deviation": 7.401486830834377e-17,
+      "mean_sampled_deviation": 3.96508223080413e-17,
+      "worst_source_sample": [
+        -0.8,
+        0.0,
+        0.4
+      ],
+      "worst_new_sample": [
+        -0.8,
+        -0.4,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 8,
       "label": "弯曲帽形轮廓",
       "source_points": 56,
-      "new_points": 58,
-      "new_paths": 2,
+      "new_points": 65,
+      "new_paths": 1,
+      "procedural_parts": 2,
       "source_bounds": [
         [
           -0.934487,
@@ -296,6 +412,21 @@
           1.994
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.025957100091107313,
+      "normalized_sampled_deviation": 0.006509581662773851,
+      "mean_sampled_deviation": 0.010672033908514338,
+      "worst_source_sample": [
+        0.763591,
+        0.814992,
+        1.445765
+      ],
+      "worst_new_sample": [
+        -0.7475885875215827,
+        0.7852050048837592,
+        1.4443660494569253
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
@@ -304,6 +435,7 @@
       "source_points": 11,
       "new_points": 11,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -5.0,
@@ -332,14 +464,30 @@
           2.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 4.440892098500626e-16,
+      "normalized_sampled_deviation": 4.4408920985006264e-17,
+      "mean_sampled_deviation": 6.100779649701301e-17,
+      "worst_source_sample": [
+        -0.6000000000000001,
+        0.0,
+        -1.0
+      ],
+      "worst_new_sample": [
+        -0.6000000000000001,
+        0.0,
+        1.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 10,
       "label": "手掌",
       "source_points": 82,
-      "new_points": 56,
+      "new_points": 123,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -4.025921,
@@ -356,17 +504,32 @@
       ],
       "new_bounds": [
         [
-          -4.0,
-          2.9
+          -4.0767999999999995,
+          2.94
         ],
         [
-          -2.6,
-          5.2
+          -2.59,
+          5.18
         ],
         [
           0.0,
           0.0
         ]
+      ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 0.3575038348724348,
+      "normalized_sampled_deviation": 0.046020526720510074,
+      "mean_sampled_deviation": 0.0914836753119416,
+      "worst_source_sample": [
+        -0.497941,
+        2.074195,
+        0.0
+      ],
+      "worst_new_sample": [
+        2.4274594907407407,
+        0.6926851851851852,
+        0.0
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -374,8 +537,9 @@
       "shape": 11,
       "label": "六轴空间箭头",
       "source_points": 60,
-      "new_points": 96,
-      "new_paths": 36,
+      "new_points": 83,
+      "new_paths": 1,
+      "procedural_parts": 36,
       "source_bounds": [
         [
           -3.272918,
@@ -403,6 +567,21 @@
           -3.27,
           3.27
         ]
+      ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.2131985081360812,
+      "normalized_sampled_deviation": 0.03257009618574025,
+      "mean_sampled_deviation": 0.036166682635435224,
+      "worst_source_sample": [
+        0.1461784,
+        0.0,
+        -1.882503
+      ],
+      "worst_new_sample": [
+        0.0,
+        0.0,
+        -2.352
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -410,8 +589,9 @@
       "shape": 12,
       "label": "小球体",
       "source_points": 53,
-      "new_points": 51,
-      "new_paths": 3,
+      "new_points": 57,
+      "new_paths": 1,
+      "procedural_parts": 3,
       "source_bounds": [
         [
           -1.0,
@@ -439,6 +619,21 @@
           -1.0,
           1.0
         ]
+      ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 3.741558042240206e-07,
+      "normalized_sampled_deviation": 1.870779021120103e-07,
+      "mean_sampled_deviation": 2.067858948690997e-07,
+      "worst_source_sample": [
+        0.0,
+        0.382683,
+        -0.92388
+      ],
+      "worst_new_sample": [
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -448,6 +643,7 @@
       "source_points": 25,
       "new_points": 26,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -5.0,
@@ -476,14 +672,30 @@
           5.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 3.1401849173675503e-16,
+      "normalized_sampled_deviation": 3.14018491736755e-17,
+      "mean_sampled_deviation": 3.773393864886448e-17,
+      "worst_source_sample": [
+        -4.6,
+        0.0,
+        -0.4
+      ],
+      "worst_new_sample": [
+        4.6,
+        0.0,
+        0.3999999999999999
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 14,
       "label": "大半球",
       "source_points": 91,
-      "new_points": 83,
-      "new_paths": 3,
+      "new_points": 101,
+      "new_paths": 1,
+      "procedural_parts": 3,
       "source_bounds": [
         [
           -6.283766,
@@ -512,14 +724,30 @@
           6.284
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.00690216077744619,
+      "normalized_sampled_deviation": 0.0005492057452048811,
+      "mean_sampled_deviation": 0.004055329181779019,
+      "worst_source_sample": [
+        5.6682559999999995,
+        2.6678648,
+        0.0
+      ],
+      "worst_new_sample": [
+        5.599084997999704,
+        2.8528763003633117,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 15,
       "label": "脚掌笼",
       "source_points": 70,
-      "new_points": 87,
-      "new_paths": 3,
+      "new_points": 125,
+      "new_paths": 1,
+      "procedural_parts": 3,
       "source_bounds": [
         [
           -0.846144,
@@ -536,17 +764,32 @@
       ],
       "new_bounds": [
         [
-          -0.7747535055501358,
-          0.7747535055501359
+          -0.8471822198438059,
+          0.8471822198438059
         ],
         [
           0.0,
-          1.2
+          1.195
         ],
         [
           -2.12,
-          2.18
+          2.183
         ]
+      ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.15653498474642147,
+      "normalized_sampled_deviation": 0.03637765668850034,
+      "mean_sampled_deviation": 0.033295961348486974,
+      "worst_source_sample": [
+        -0.636496,
+        0.0,
+        1.679268
+      ],
+      "worst_new_sample": [
+        -0.49592599206805976,
+        0.0,
+        1.609556939997686
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -554,8 +797,9 @@
       "shape": 16,
       "label": "眼睛与瞳孔",
       "source_points": 57,
-      "new_points": 66,
-      "new_paths": 2,
+      "new_points": 67,
+      "new_paths": 1,
+      "procedural_parts": 2,
       "source_bounds": [
         [
           -2.513058,
@@ -584,6 +828,21 @@
           0.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 0.08293020054696369,
+      "normalized_sampled_deviation": 0.016504524264052585,
+      "mean_sampled_deviation": 0.018191122477763333,
+      "worst_source_sample": [
+        -1.82693,
+        0.391554,
+        0.0
+      ],
+      "worst_new_sample": [
+        -1.8573999999999997,
+        0.4712413061365115,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
@@ -592,6 +851,7 @@
       "source_points": 73,
       "new_points": 101,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -8.70951,
@@ -620,14 +880,30 @@
           -0.15483582246701566
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 0.6603088279835703,
+      "normalized_sampled_deviation": 0.03790734656620007,
+      "mean_sampled_deviation": 0.1337432541591967,
+      "worst_source_sample": [
+        1.9645608,
+        8.3289952,
+        -6.1941974
+      ],
+      "worst_new_sample": [
+        8.2925,
+        1.2275,
+        -5.9988205128505925
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 18,
       "label": "分区圆环与轴向箭头",
       "source_points": 38,
-      "new_points": 41,
-      "new_paths": 11,
+      "new_points": 39,
+      "new_paths": 1,
+      "procedural_parts": 15,
       "source_bounds": [
         [
           -9.99923,
@@ -656,14 +932,30 @@
           10.0
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.010856543511866419,
+      "normalized_sampled_deviation": 0.0003877336968523721,
+      "mean_sampled_deviation": 0.0026956453167367523,
+      "worst_source_sample": [
+        3.822719,
+        0.0,
+        -9.228749
+      ],
+      "worst_new_sample": [
+        3.8268343236509,
+        0.0,
+        -9.238795325112866
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 19,
       "label": "钥匙",
       "source_points": 60,
-      "new_points": 60,
-      "new_paths": 3,
+      "new_points": 91,
+      "new_paths": 1,
+      "procedural_parts": 3,
       "source_bounds": [
         [
           -3.358018,
@@ -692,14 +984,30 @@
           0.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 0.4991952426575617,
+      "normalized_sampled_deviation": 0.02703349475733994,
+      "mean_sampled_deviation": 0.01816175673199766,
+      "worst_source_sample": [
+        -2.963694,
+        8.850319,
+        0.0
+      ],
+      "worst_new_sample": [
+        -6.15385016571545e-16,
+        4.9,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 20,
       "label": "圆环与长箭头",
       "source_points": 30,
-      "new_points": 31,
-      "new_paths": 2,
+      "new_points": 30,
+      "new_paths": 1,
+      "procedural_parts": 2,
       "source_bounds": [
         [
           -4.00003,
@@ -728,14 +1036,30 @@
           0.0
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.003644140219312696,
+      "normalized_sampled_deviation": 0.00010122603284810307,
+      "mean_sampled_deviation": 0.001989300763311905,
+      "worst_source_sample": [
+        1.8054872,
+        3.540744,
+        0.0
+      ],
+      "worst_new_sample": [
+        2.0000000000000004,
+        3.4641016151377544,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 21,
       "label": "圆环与长柄",
       "source_points": 26,
-      "new_points": 27,
-      "new_paths": 2,
+      "new_points": 26,
+      "new_paths": 1,
+      "procedural_parts": 2,
       "source_bounds": [
         [
           -1.444594,
@@ -764,14 +1088,30 @@
           0.0
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.0020566534072195353,
+      "normalized_sampled_deviation": 0.00015818897077999117,
+      "mean_sampled_deviation": 0.0012278894410800516,
+      "worst_source_sample": [
+        0.6520442,
+        12.835386399999999,
+        0.0
+      ],
+      "worst_new_sample": [
+        -0.37399352017314264,
+        12.952762818987704,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 22,
       "label": "星形环与长柄",
       "source_points": 26,
-      "new_points": 27,
-      "new_paths": 2,
+      "new_points": 26,
+      "new_paths": 1,
+      "procedural_parts": 2,
       "source_bounds": [
         [
           -1.398115,
@@ -800,6 +1140,21 @@
           0.0
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.36780960162518544,
+      "normalized_sampled_deviation": 0.02843917991101858,
+      "mean_sampled_deviation": 0.15846517483068545,
+      "worst_source_sample": [
+        -1.024621,
+        12.559704,
+        0.0
+      ],
+      "worst_new_sample": [
+        8.326672684688674e-17,
+        12.98,
+        0.0
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
@@ -808,6 +1163,7 @@
       "source_points": 13,
       "new_points": 14,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -6.4,
@@ -835,6 +1191,21 @@
           0.0,
           0.0
         ]
+      ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 4.440892098500626e-16,
+      "normalized_sampled_deviation": 3.469446951953614e-17,
+      "mean_sampled_deviation": 4.7445428402784465e-17,
+      "worst_source_sample": [
+        -6.4,
+        0.96,
+        0.0
+      ],
+      "worst_new_sample": [
+        6.4,
+        -0.96,
+        0.0
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
@@ -842,8 +1213,9 @@
       "shape": 24,
       "label": "方锥",
       "source_points": 13,
-      "new_points": 13,
-      "new_paths": 5,
+      "new_points": 11,
+      "new_paths": 1,
+      "procedural_parts": 5,
       "source_bounds": [
         [
           -2.0,
@@ -872,14 +1244,30 @@
           2.0
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 9.42055475210265e-16,
+      "normalized_sampled_deviation": 1.1775693440128312e-16,
+      "mean_sampled_deviation": 1.2499180726051142e-16,
+      "worst_source_sample": [
+        1.6,
+        1.6,
+        1.6
+      ],
+      "worst_new_sample": [
+        1.6,
+        1.6,
+        -1.6
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 25,
       "label": "三轴箭头与方框",
       "source_points": 63,
-      "new_points": 74,
-      "new_paths": 25,
+      "new_points": 68,
+      "new_paths": 1,
+      "procedural_parts": 25,
       "source_bounds": [
         [
           -1.411065,
@@ -908,14 +1296,30 @@
           27.75
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.5831138040267856,
+      "normalized_sampled_deviation": 0.019995880350405726,
+      "mean_sampled_deviation": 0.048811159474314844,
+      "worst_source_sample": [
+        0.0,
+        1.128852,
+        23.6117592
+      ],
+      "worst_new_sample": [
+        0.5644000000000001,
+        0.9775694757918743,
+        23.613999999999997
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 26,
       "label": "倾斜八向箭头",
       "source_points": 61,
-      "new_points": 64,
-      "new_paths": 14,
+      "new_points": 62,
+      "new_paths": 1,
+      "procedural_parts": 18,
       "source_bounds": [
         [
           -6.22254,
@@ -944,6 +1348,21 @@
           16.625
         ]
       ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.0006833480288626681,
+      "normalized_sampled_deviation": 4.110345045996888e-05,
+      "mean_sampled_deviation": 0.00025410750276753827,
+      "worst_source_sample": [
+        2.973726,
+        -3.4262740000000003,
+        4.525483
+      ],
+      "worst_new_sample": [
+        2.6339727599198888,
+        -3.765343609818366,
+        4.525
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
@@ -952,6 +1371,7 @@
       "source_points": 42,
       "new_points": 54,
       "new_paths": 1,
+      "procedural_parts": 1,
       "source_bounds": [
         [
           -10.117476,
@@ -980,14 +1400,30 @@
           8.0
         ]
       ],
+      "source_endpoint_closed": true,
+      "new_endpoint_closed": true,
+      "max_sampled_deviation": 0.07570085035227055,
+      "normalized_sampled_deviation": 0.004178318839583532,
+      "mean_sampled_deviation": 0.023567044680694694,
+      "worst_source_sample": [
+        7.2412246,
+        0.0,
+        -3.2253287999999998
+      ],
+      "worst_new_sample": [
+        7.391036260090294,
+        0.0,
+        -3.0614674589207183
+      ],
       "contour_status": "independent-rebuild-visual-review-pending"
     },
     {
       "shape": 28,
       "label": "圆柱笼",
       "source_points": 56,
-      "new_points": 58,
-      "new_paths": 6,
+      "new_points": 66,
+      "new_paths": 1,
+      "procedural_parts": 6,
       "source_bounds": [
         [
           -6.000046,
@@ -1015,6 +1451,21 @@
           -6.0,
           6.0
         ]
+      ],
+      "source_endpoint_closed": false,
+      "new_endpoint_closed": false,
+      "max_sampled_deviation": 0.005468030010554167,
+      "normalized_sampled_deviation": 0.00045566567410934577,
+      "mean_sampled_deviation": 0.0032411676588429204,
+      "worst_source_sample": [
+        -2.708244,
+        6.0,
+        -5.3111062
+      ],
+      "worst_new_sample": [
+        -3.0000000000000027,
+        6.0,
+        -5.196152422706631
       ],
       "contour_status": "independent-rebuild-visual-review-pending"
     }

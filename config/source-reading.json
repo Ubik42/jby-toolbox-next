@@ -417,12 +417,13 @@
       ]
     ],
     "remaining_workflows": [
-      "Refine independent contours against source: cap 08, hand 10, foot 15; review all 28 geometric differences",
-      "Restore or establish equivalent single-stroke organization, point order and curve-sampling parameter behavior for multi-path presets"
+      "Refine remaining source geometry differences, priority hand 10, arc arrows 04, curved cross 17, foot 15 and six-axis arrows 11",
+      "Reconcile legacy CV traversal order and old parameter-to-position correspondences; native single-curve topology and parameter conventions now validated"
     ],
     "implementation_record": "docs/batches/014-kk-controller-editing.md",
     "creation_record": "docs/batches/014-kk-controller-creation.md",
-    "shape_geometry_report": "reports/source-audit/kk-shape-geometry.json"
+    "shape_geometry_report": "reports/source-audit/kk-shape-geometry.json",
+    "single_trace_record": "docs/batches/014-kk-single-trace.md"
   },
   {
     "source_id": "b42b68baedef",

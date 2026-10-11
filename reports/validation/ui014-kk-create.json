@@ -3,6 +3,7 @@
   "passed": [
     "all-108-form-registration-defaults-source-help",
     "28-shape-choice-values-both-upper-group-checkbox-modes-56-real-create-button-and-undo",
+    "single-trace-default-and-explicit-multiple-shape-choice-five-cases-and-undo",
     "multiple-target-selection-average-pose-custom-name-size-root-color-channel-fields-and-undo",
     "created-hand-real-freeze-mirror-combine-buttons-chained-workflow-and-undo",
     "invalid-name-error-no-write-narrow-layout-two-digit-numeric-text-visible-native-widget-render"
