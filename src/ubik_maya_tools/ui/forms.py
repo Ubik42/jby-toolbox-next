@@ -695,3 +695,13 @@ HELP['workbench.shelf']='用户可以把工作台入口加入当前或指定工�
 SOURCES['workbench.shelf']='Yanbin Bai · skinMagic 30700，源码 3934–3937 行；独立实现 Python 3 工作台快捷入口、身份识别与移除'
 
 HELP['scene.clean_unused_materials'] += ' 工具按当前已加载插件的节点分类识别材质、贴图和运算节点。'
+
+FORMS['weight.clean_unused']=[]
+FORMS['mesh.vertex_display']=[('size','顶点显示大小','float',3.,.1,100.,2),('visible','显示模型顶点','bool',True)]
+HELP['weight.clean_unused']='用户选择蒙皮模型或其顶点。工具读取整张模型，并从蒙皮中移除所有顶点上权重均为零的影响对象。工具保留骨架节点、原权重数值、混合权重和实际变形。锁定或引用影响会保留。全零模型会保留一个影响对象。多个模型共同参与一次撤销。'
+HELP['mesh.vertex_display']='用户选择模型或顶点，再设置显示大小和是否显示顶点。工具使用 Maya 原生模型显示设置，并保留模型位置、历史和权重。多个模型共同参与一次撤销。'
+SOURCES['weight.clean_unused']='Yanbin Bai · skinMagic 30700，源码 644–645、4273–4274 行；独立实现整张模型的零权重影响清理与完整撤销'
+SOURCES['mesh.vertex_display']='Yanbin Bai · skinMagic 30700，源码 343–344、379–380、1264–1265、2192–2194 行；使用 Maya 原生模型显示设置'
+
+FORMS['weight.inspect']=[('positive_only','仅显示非零权重影响','bool',False),('influences','只显示指定影响（可留空）','nodes','','用户可以载入骨骼选择，或留空显示全部影响'),('name_filter','影响名称包含（可留空）','text','','工具按名称筛选，忽略大小写')]
+HELP['weight.inspect'] += ' 用户可以显示零权重影响，按指定对象或名称筛选，也可以隐藏零权重行。筛选只改变结果显示。顶点总和和非零影响数仍来自完整权重。'

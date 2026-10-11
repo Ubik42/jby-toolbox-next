@@ -63,8 +63,17 @@ def _result(plans,message='',changed=False):
     return result
 
 
-def inspect_weights(nodes=None):
-    return _result(_rows(nodes),'工具已读取每个顶点的完整权重。')
+def inspect_weights(nodes=None,positive_only=False,influences=None,name_filter=''):
+    result=_result(_rows(nodes),'工具已读取每个顶点的完整权重。')
+    wanted=set(resolve_nodes(influences)) if influences else set()
+    available={j for data in result.weights.values() for j in data['influences']}
+    if wanted-available:raise ValueError('用户指定的对象不在所选模型的影响列表中。')
+    query=str(name_filter).casefold()
+    for data in result.weights.values():
+        data['influences']={j:w for j,w in data['influences'].items() if (not wanted or j in wanted) and (not query or query in j.casefold()) and (not positive_only or w>0.)}
+        data['locked']=[j for j in data['locked'] if j in data['influences']]
+    if positive_only or wanted or query:result.message='工具已筛选显示的影响对象。顶点总和与非零影响数仍按完整权重计算，场景数据保持原值。'
+    return result
 
 
 def _edit(label,transform,nodes=None):

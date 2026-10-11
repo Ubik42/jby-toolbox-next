@@ -3098,8 +3098,17 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-inspection.json",
+      "reports/validation/batch015-inspection-gui.json",
+      "reports/validation/ui015-inspection.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-inspection-and-callback-audit.md"
     ]
   },
   {
@@ -3124,7 +3133,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3150,7 +3160,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3176,7 +3187,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3202,7 +3214,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3228,7 +3241,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3254,7 +3268,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3280,7 +3295,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3306,7 +3322,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3339,7 +3356,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3372,7 +3390,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3405,7 +3424,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3431,7 +3451,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3457,7 +3478,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3483,7 +3505,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3509,7 +3532,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3535,7 +3559,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3561,7 +3586,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3588,7 +3614,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3615,7 +3642,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3642,7 +3670,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3669,7 +3698,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3696,7 +3726,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3723,7 +3754,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3750,7 +3782,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3777,7 +3810,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3804,7 +3838,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3831,7 +3866,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3858,7 +3894,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3885,7 +3922,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3912,7 +3950,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3939,7 +3978,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3974,7 +4014,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4001,7 +4042,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4028,7 +4070,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4055,7 +4098,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4082,7 +4126,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4109,7 +4154,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4136,7 +4182,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4163,7 +4210,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -4198,7 +4246,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4225,7 +4274,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4252,7 +4302,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4279,7 +4330,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4306,7 +4358,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4333,7 +4386,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4360,7 +4414,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4387,7 +4442,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4414,7 +4470,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4441,7 +4498,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4468,7 +4526,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4495,7 +4554,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4522,7 +4582,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4549,7 +4610,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4576,7 +4638,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4603,7 +4666,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -4637,7 +4701,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4664,7 +4729,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4690,7 +4756,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4716,7 +4783,68 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.clean_unused",
+    "entrypoint": "ubik_maya_tools.features.skin_inspection:clean_unused_influences",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-inspection.json",
+    "ui_validation_report": "reports/validation/ui015-inspection.json",
+    "additional_validation_reports": [
+      "reports/validation/batch015-inspection-gui.json"
+    ],
+    "logic_record": "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
+    "source_license_notes": [
+      "Yanbin Bai; no explicit open source license; independently implemented whole-mesh zero influence removal and shape display settings"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "mesh.vertex_display",
+    "entrypoint": "ubik_maya_tools.features.skin_inspection:set_vertex_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-inspection.json",
+    "ui_validation_report": "reports/validation/ui015-inspection.json",
+    "additional_validation_reports": [
+      "reports/validation/batch015-inspection-gui.json"
+    ],
+    "logic_record": "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
+    "source_license_notes": [
+      "Yanbin Bai; no explicit open source license; independently implemented whole-mesh zero influence removal and shape display settings"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   }

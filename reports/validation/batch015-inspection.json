@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "whole-mesh-zero-removal-raw-mass-physical-logical-indices-skeleton-dq-uuid-undo-redo",
+    "selected-vertex-reads-all-vertices-and-retains-locked-zero-plus-elsewhere-nonzero",
+    "all-zero-model-retains-one-influence-and-complete-undo",
+    "posed-raw-weight-and-blended-skin-world-deformation-preserved",
+    "second-model-failure-restores-influence-layout-weights-dq-and-all-node-identities",
+    "paint-cache-weight-plug-and-explicit-shape-instance-preflight",
+    "native-polyOptions-selected-model-display-size-visibility-weights-and-undo-redo",
+    "invalid-size-locked-model-preflight-and-unskinned-mesh-display-support",
+    "registered-zero-influence-display-positive-and-explicit-name-filters-retain-complete-totals-and-scene"
+  ],
+  "legacy_executed": false
+}

@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 58,
   "source_entry_read": 1,
-  "implemented_actions": 174,
-  "verified_actions": 174,
+  "implemented_actions": 176,
+  "verified_actions": 176,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Audit all skinMagic callbacks and workflow coverage; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer-specific runtime checks when compatible plugins are available",
+  "next_step": "Implement audited skinMagic automatic selection/scene refresh and influence-list interaction; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -280,7 +280,7 @@
     {
       "id": "015-skinning-workflows",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 60,
+      "actions": 62,
       "mapped_sources": 1,
       "fully_read_sources": 1,
       "source_ids": [
@@ -310,7 +310,9 @@
         "reports/validation/batch015-legacy-file.json",
         "reports/validation/batch015-cleanup.json",
         "reports/validation/batch015-cleanup-gui.json",
-        "reports/validation/batch015-shelf-render.json"
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
       ],
       "ui_reports": [
         "reports/validation/ui015-weights.json",
@@ -326,12 +328,13 @@
         "reports/validation/ui015-rename-copy.json",
         "reports/validation/ui015-legacy-file.json",
         "reports/validation/ui015-cleanup.json",
-        "reports/validation/ui015-shelf-render.json"
+        "reports/validation/ui015-shelf-render.json",
+        "reports/validation/ui015-inspection.json"
       ],
       "source_lines": 4438,
       "entry_only_sources": 1,
-      "scene_checks": 227,
-      "ui_check_groups": 78,
+      "scene_checks": 237,
+      "ui_check_groups": 82,
       "regression_checks": 12,
       "regression_reports": [
         "reports/validation/batch007.json"
@@ -352,16 +355,17 @@
         "docs/batches/015-skinmagic-rename-and-transfer.md",
         "docs/batches/015-skinmagic-legacy-vertex-files.md",
         "docs/batches/015-skinmagic-optional-cleanup.md",
-        "docs/batches/015-skinmagic-shelf-and-render-nodes.md"
+        "docs/batches/015-skinmagic-shelf-and-render-nodes.md",
+        "docs/batches/015-skinmagic-inspection-and-callback-audit.md"
       ],
-      "rerun_scene_checks": 167,
+      "rerun_scene_checks": 187,
       "additional_regression_scene_checks": 2,
       "uuid_rerun_reports": [
         "reports/validation/batch015-seams.json",
         "reports/validation/batch015-animation.json"
       ],
       "reused_actions": 2,
-      "newly_added_actions": 58,
+      "newly_added_actions": 60,
       "rename_copy_regression_reports": [
         "reports/validation/batch002.json",
         "reports/validation/batch005.json"
@@ -380,18 +384,23 @@
       "shelf_render_regression_reports": [
         "reports/validation/batch015-preparation.json",
         "reports/validation/batch015-cleanup.json"
-      ]
+      ],
+      "inspection_regression_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/batch015-lod-paint-regression.json"
+      ],
+      "callback_audit_report": "reports/source-audit/skinmagic-callback-coverage.json"
     }
   ],
   "remaining_unmapped_sources": 167,
-  "ui_integrated_actions": 174,
+  "ui_integrated_actions": 176,
   "current_batch_progress": {
     "id": "015-skinning-workflows",
     "status": "in-progress-partially-scene-and-gui-validated",
     "fully_read_sources": 1,
     "source_lines": 4438,
     "entry_only_sources": 1,
-    "ready_actions_added": 58,
+    "ready_actions_added": 60,
     "source_coverage_added": 0,
     "source_ids": [
       "47347b6fa191",
@@ -402,9 +411,10 @@
       "47347b6fa191"
     ],
     "remaining": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins",
-      "Audit all skinMagic callbacks and workflow coverage; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer-specific runtime checks when compatible plugins are available"
+      "Implement audited skinMagic automatic selection/scene refresh and influence-list interaction; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins"
     ],
     "reused_ready_actions": 2
   },

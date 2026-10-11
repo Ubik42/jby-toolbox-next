@@ -205,7 +205,8 @@
       "Yanbin Bai; skinMagic 30700; Oct2017; no explicit open source license in header; independent new implementation; full precision preserved; locked influences honored instead of temporarily overridden"
     ],
     "remaining_workflows": [
-      "complete skinMagic callback and workflow coverage audit",
+      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
+      "influence-list joint-selection/color-display interaction and vertex-selection priority",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "resources": [
@@ -476,13 +477,15 @@
       "docs/batches/015-skinmagic-rename-and-transfer.md",
       "docs/batches/015-skinmagic-legacy-vertex-files.md",
       "docs/batches/015-skinmagic-optional-cleanup.md",
-      "docs/batches/015-skinmagic-shelf-and-render-nodes.md"
+      "docs/batches/015-skinmagic-shelf-and-render-nodes.md",
+      "docs/batches/015-skinmagic-inspection-and-callback-audit.md"
     ],
     "spring_interface_trace": {
       "report": "reports/source-audit/skinmagic-spring-dependency.json",
       "separate_source_id": "429adebfd36c",
       "status": "located-not-migrated"
-    }
+    },
+    "callback_coverage_report": "reports/source-audit/skinmagic-callback-coverage.json"
   },
   {
     "source_id": "489ec9201e93",
