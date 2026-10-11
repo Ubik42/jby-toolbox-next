@@ -348,5 +348,91 @@
       "Open native orient joint settings"
     ],
     "coverage": "main-curve-to-joint-workflow"
+  },
+  {
+    "source_id": "b0cf50ccb9e2",
+    "source_name": "创建Rivet",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/创建Rivet.mel",
+    "source_sha256": "16436fc20c6b371466d6f7ad90e4a442c99e3d4be66e26a5c2b378946bbde8fc",
+    "new_tool_id": "attachment.rivet",
+    "entrypoint": "ubik_maya_tools.features.attachments:create_rivet",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "004-attachments-and-drawn-joints",
+    "validation_report": "reports/validation/batch004.json",
+    "ui_validation_report": "reports/validation/ui004.json",
+    "logic_record": "docs/batches/004-attachments-and-drawn-joints.md",
+    "source_license_notes": [
+      "Original copy has no complete license declaration; provenance retained"
+    ]
+  },
+  {
+    "source_id": "6ad59aa3b024",
+    "source_name": "批量建立跟踪骨骼",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel",
+    "source_sha256": "b7891af95ff393c1c119345427ff55d9c9cd81ae92f30913c3d57fcbc7bf29bb",
+    "new_tool_id": "attachment.tracking_joints",
+    "entrypoint": "ubik_maya_tools.features.attachments:tracking_joints",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "004-attachments-and-drawn-joints",
+    "validation_report": "reports/validation/batch004.json",
+    "ui_validation_report": "reports/validation/ui004.json",
+    "logic_record": "docs/batches/004-attachments-and-drawn-joints.md",
+    "source_license_notes": [
+      "Original copy has no complete license declaration; provenance retained"
+    ],
+    "host_dependency_checked": "Maya2025/scripts/others/doCreatePointOnPolyConstraintArgList.mel"
+  },
+  {
+    "source_id": "7c6134ff2415",
+    "source_name": "毛囊附着绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel",
+    "source_sha256": "f45b2f5c28f3f8def113ba81b1c70f44e37eb6dd0f17182909b9205c024fb473",
+    "new_tool_id": "attachment.follicle",
+    "entrypoint": "ubik_maya_tools.features.attachments:attach_follicles",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "004-attachments-and-drawn-joints",
+    "validation_report": "reports/validation/batch004.json",
+    "ui_validation_report": "reports/validation/ui004.json",
+    "logic_record": "docs/batches/004-attachments-and-drawn-joints.md",
+    "source_license_notes": [
+      "Animate8 attribution and source use conditions retained"
+    ]
+  },
+  {
+    "source_id": "0e364c97a9b3",
+    "source_name": "关节绘制工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节绘制工具.mel",
+    "source_sha256": "e1c94dd02a08cccf5ac113c5182bb6b3ee339c6251fb51b66f227fe8e2fe1e07",
+    "new_tool_id": "joint.draw",
+    "entrypoint": "ubik_maya_tools.host.drawing:DrawJointSession",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "004-attachments-and-drawn-joints",
+    "validation_report": "reports/validation/ui004.json",
+    "ui_validation_report": "reports/validation/ui004.json",
+    "logic_record": "docs/batches/004-attachments-and-drawn-joints.md",
+    "source_license_notes": [
+      "Animate8 attribution and source use conditions retained"
+    ],
+    "native_gesture_report": "reports/validation/gesture004.json"
   }
 ]

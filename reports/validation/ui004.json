@@ -1,0 +1,13 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "passed",
+  "passed": [
+    "all-20-form-defaults-and-labels",
+    "rivet-tracking-follicle-buttons-and-undo",
+    "pencil-context-deferred-curve-conversion-joint-endpoints-source-deletion-existing-curves-preserved",
+    "drawing-one-undo-restores-source-without-repeat-conversion",
+    "optional-source-retention-explicit-stop-and-tool-change-job-cleanup",
+    "new-scene-stops-owned-drawing-session",
+    "window-close-clears-jobs-and-leaves-later-curves-untouched"
+  ]
+}

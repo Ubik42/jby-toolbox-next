@@ -1,0 +1,11 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "failed",
+  "passed": [
+    "all-20-form-defaults-and-labels",
+    "rivet-tracking-follicle-buttons-and-undo",
+    "pencil-context-deferred-curve-conversion-joint-endpoints-source-deletion-existing-curves-preserved",
+    "drawing-one-undo-restores-source-without-repeat-conversion"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui004.py\", line 27, in guarded\n    try: fn()\n         ^^^^\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui004.py\", line 102, in check_context_stop\n    assert all(not cmds.scriptJob(exists=j) for j in job_ids)\nAssertionError\n"
+}

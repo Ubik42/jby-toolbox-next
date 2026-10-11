@@ -27,8 +27,13 @@ def builtin_registry():
         ('joint.mirror', '镜像骨骼', '骨骼', 'joints', 'mirror_joints', '9b0d2c638b43'),
         ('joint.from_curve', '曲线生成骨骼', '骨骼', 'joints', 'joints_from_curve', '426b7d6e22ea'),
         ('curve.rebuild_joints', '重建骨骼曲线', '骨骼', 'joints', 'rebuild_joint_curve', '426b7d6e22ea'),
+        ('attachment.rivet', 'Rivet 表面附着', '附着', 'attachments', 'create_rivet', 'b0cf50ccb9e2'),
+        ('attachment.tracking_joints', '表面跟踪骨骼', '附着', 'attachments', 'tracking_joints', '6ad59aa3b024'),
+        ('attachment.follicle', '毛囊附着物体', '附着', 'attachments', 'attach_follicles', '7c6134ff2415'),
     ):
         registry.register(ToolSpec(tool_id, label, category,
                           f'ubik_maya_tools.features.{module}:{function}',
                           (source_id, '6eee680f3809') if tool_id=='curve.rebuild_joints' else (source_id,), status='ready'))
+    registry.register(ToolSpec('joint.draw','绘制关节链','骨骼',
+                      'ubik_maya_tools.host.drawing:DrawJointSession',('0e364c97a9b3',),status='ready'))
     return registry

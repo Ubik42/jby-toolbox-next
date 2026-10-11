@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 20,
+  "source_logic_read_full": 21,
   "source_entry_read": 4,
-  "implemented_actions": 16,
-  "verified_actions": 16,
-  "covered_sources": 15,
-  "active_batch": "004-attachments-and-drawn-joints",
-  "next_step": "Implement read Rivet b0cf50ccb9e2 and tracking joints 6ad59aa3b024; complete curve drawing session 0e364c97a9b3 with owned event cleanup; validate deformation and GUI lifecycle",
+  "implemented_actions": 20,
+  "verified_actions": 20,
+  "covered_sources": 19,
+  "active_batch": "005-skinning-and-weight-transfer",
+  "next_step": "Read related skin tools and implement existing read sources 974df7fe071b and 917316625e67; validate influence matching, unbound-target binding, numeric weight and deformation results, Undo and UI",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -37,8 +37,20 @@
       "ui_check_groups": 4,
       "report": "reports/validation/batch003.json",
       "ui_report": "reports/validation/ui003.json"
+    },
+    {
+      "id": "004-attachments-and-drawn-joints",
+      "status": "scene-gui-and-native-gesture-validated",
+      "actions": 4,
+      "mapped_sources": 4,
+      "scene_checks": 6,
+      "ui_check_groups": 7,
+      "native_gesture_checks": 1,
+      "report": "reports/validation/batch004.json",
+      "ui_report": "reports/validation/ui004.json",
+      "gesture_report": "reports/validation/gesture004.json"
     }
   ],
-  "remaining_unmapped_sources": 210,
-  "ui_integrated_actions": 16
+  "remaining_unmapped_sources": 206,
+  "ui_integrated_actions": 20
 }

@@ -1,0 +1,31 @@
+{
+  "mode": "Maya 2025 owned viewport / synthetic Qt mouse events",
+  "status": "passed",
+  "widgets": [
+    {
+      "class": "QmayaGLWidget",
+      "name": "",
+      "width": 696,
+      "height": 433
+    }
+  ],
+  "context": "pencilContext",
+  "event_widget": {
+    "class": "QmayaGLWidget",
+    "name": ""
+  },
+  "joints": [
+    "|draw_joint_01",
+    "|draw_joint_01|draw_joint_02",
+    "|draw_joint_01|draw_joint_02|draw_joint_03",
+    "|draw_joint_01|draw_joint_02|draw_joint_03|draw_joint_04",
+    "|draw_joint_01|draw_joint_02|draw_joint_03|draw_joint_04|draw_joint_05",
+    "|draw_joint_01|draw_joint_02|draw_joint_03|draw_joint_04|draw_joint_05|draw_joint_06"
+  ],
+  "curves": [
+    "|curve1|curveShape1"
+  ],
+  "passed": [
+    "native-pencil-viewport-press-drag-release-creates-curve-and-six-joints"
+  ]
+}

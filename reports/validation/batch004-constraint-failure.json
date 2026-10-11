@@ -1,0 +1,6 @@
+{
+  "batch": "004-attachments-and-drawn-joints",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch004.py\", line 112, in main\n    report['passed'],report['scenes']=run(cmds); report['status']='passed'\n                                      ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch004.py\", line 56, in run\n    result=tracking_joints(radius=.5)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\attachments.py\", line 147, in tracking_joints\n    cmds.setAttr(constraint+'.target[0].targetU',u); cmds.setAttr(constraint+'.target[0].targetV',v)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: setAttr: 属性“track_joint_01_surfaceConstraint.target[0].targetU”已锁定或已连接，无法修改。\n\n"
+}

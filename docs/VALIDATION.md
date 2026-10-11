@@ -8,7 +8,9 @@
 
 第三批新增 5 个工具，并通过 8 组骨骼场景检查。报告为 reports/validation/batch003.json。真实 GUI 已检查全部 16 个表单和新增工具的执行与撤销；报告为 reports/validation/ui003.json。首次失败证据保存在 batch003-first-failure.json 与 batch003-arc-failure.json。修正后的结果已经通过。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。19 个工程 Python 文件通过语法检查。
+第四批新增 4 个工具，并通过 6 组表面附着场景检查、7 组真实 GUI 检查和原生笔刷输入检查。报告为 reports/validation/batch004.json、ui004.json 与 gesture004.json。检查覆盖表面变形、来源变换、其他 UV 集、曲面参数范围、保持偏移、撤销和绘制事件清理。原生笔刷检查通过局部 Qt 事件完成按下、拖动、释放，并核对生成曲线与骨骼的端点。截图与实际场景已保存。
+
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。21 个工程 Python 文件通过语法检查；20 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 

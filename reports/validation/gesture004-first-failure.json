@@ -1,0 +1,1364 @@
+{
+  "mode": "Maya 2025 owned viewport / synthetic Qt mouse events",
+  "status": "failed",
+  "widgets": [
+    {
+      "class": "QmayaLayoutWidget",
+      "name": "modelPanel5",
+      "width": 696,
+      "height": 462
+    },
+    {
+      "class": "QmayaLayoutWidget",
+      "name": "modelEditorIconBar",
+      "width": 696,
+      "height": 28
+    },
+    {
+      "class": "QadskFrameLayoutHeader",
+      "name": "mayaLayoutInternalWidget",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QadskFrameLayoutFrame",
+      "name": "mayaLayoutInternalWidget",
+      "width": 696,
+      "height": 28
+    },
+    {
+      "class": "QWidget",
+      "name": "flowLayout7",
+      "width": 696,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton50",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout92",
+      "width": 203,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "CameraBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "popupMenu108",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "LockCameraBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "CameraAEBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "BookmarkBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "popupMenu106",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "PanZoomBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "popupMenu107",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "BluePencilBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "ImageplaneBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "popupMenu109",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton51",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout93",
+      "width": 203,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "GridBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "popupMenu110",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "FilmGateBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "ResolutionGateBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "GateMaskBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "FieldChartBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "SafeActionBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "SafeTitleBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton52",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout94",
+      "width": 203,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "WireframeBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "ShadedBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "UseDefaultMaterialBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "WireframeOnShadedBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "TexturedBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "LightBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "ShadowsBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton53",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout95",
+      "width": 116,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "SSAOBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "MBBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "MSAABtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "DOFBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton54",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout96",
+      "width": 29,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "IsolateSelectedBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "popupMenu111",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton55",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout97",
+      "width": 87,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "XRayBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "XRayActiveComponentsBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextCheckBox",
+      "name": "XRayJointsBtn",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "iconTextButton56",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 13,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 9,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "formLayout98",
+      "width": 528,
+      "height": 28
+    },
+    {
+      "class": "QWidget",
+      "name": "modelPanelExposureGroup",
+      "width": 90,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "modelEditorExposureIcon",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaFloatField",
+      "name": "modelEditorExposureField",
+      "width": 60,
+      "height": 24
+    },
+    {
+      "class": "QRubberBand",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "modelPanelGammaGroup",
+      "width": 90,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextButton",
+      "name": "modelEditorGammaIcon",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaFloatField",
+      "name": "modelEditorGammaField",
+      "width": 60,
+      "height": 24
+    },
+    {
+      "class": "QRubberBand",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "modelPanelViewTransformGroup",
+      "width": 345,
+      "height": 28
+    },
+    {
+      "class": "QmayaSymbolCheckBox",
+      "name": "modelEditorEnableButton",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QmayaIconTextControl",
+      "name": "",
+      "width": 28,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaOptionMenu",
+      "name": "modelEditorTransformSelOptionMenu",
+      "width": 315,
+      "height": 28
+    },
+    {
+      "class": "QLabel",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QComboBoxPrivateContainer",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QComboBoxListView",
+      "name": "",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "class": "QWidget",
+      "name": "qt_scrollarea_viewport",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "class": "QWidget",
+      "name": "qt_scrollarea_hcontainer",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QScrollBar",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "qt_scrollarea_vcontainer",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QScrollBar",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "modelEditorTransformSelOptionMenu",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QStackedWidget",
+      "name": "modelPanel5",
+      "width": 696,
+      "height": 433
+    },
+    {
+      "class": "QmayaGLWidget",
+      "name": "",
+      "width": 696,
+      "height": 433
+    },
+    {
+      "class": "QRubberBand",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "modelPanel5ObjectPop",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "modelPanel5ConvertPop",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "modelPanel5CommandPop",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmayaPopupMenu",
+      "name": "modelPanel5ToolOptionsPop",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QmodelPanelMenuBar",
+      "name": "modelPanel5",
+      "width": 698,
+      "height": 34
+    },
+    {
+      "class": "QToolButton",
+      "name": "qt_menubar_ext_button",
+      "width": 18,
+      "height": 28
+    },
+    {
+      "class": "QMenu",
+      "name": "View",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "menu31",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "menu32",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "menu33",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "menu34",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "HelpMenu",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "menuItem511",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QWidget",
+      "name": "",
+      "width": 100,
+      "height": 30
+    },
+    {
+      "class": "QMenu",
+      "name": "",
+      "width": 100,
+      "height": 30
+    }
+  ],
+  "context": "pencilContext",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gesture004.py\", line 29, in guarded\n    try: fn()\n         ^^^^\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gesture004.py\", line 58, in <lambda>\n    later(lambda:stroke(0),600)\n                 ^^^^^^^^^\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gesture004.py\", line 62, in stroke\n    w,h=viewport.width(),viewport.height()\n        ^^^^^^^^^^^^^^^^\nRuntimeError: Internal C++ object (PySide6.QtWidgets.QWidget) already deleted.\n"
+}

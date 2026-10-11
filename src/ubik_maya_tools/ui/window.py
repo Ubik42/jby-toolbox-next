@@ -22,6 +22,7 @@ QPushButton:hover { background: #53657b; }
 QPushButton:focus { border: 2px solid #ffcf58; }
 QPushButton#apply { background: #ffcf58; color: #252b35; border: none; font-weight: 700; }
 QPushButton#apply:hover { background: #ffdf88; }
+QPushButton#apply:disabled { background: #303641; color: #788495; }
 QPushButton:disabled { background: #303641; color: #788495; border-color: #404854; }
 QListWidget { background: #242e3b; border: none; border-radius: 6px; outline: none; }
 QListWidget::item { padding: 11px 12px; border-left: 3px solid transparent; }
@@ -48,6 +49,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.widgets = {}
         self.current_tool_id = None
         self.rename_plan = None
+        self.drawing_session = None
         self._selection = None
         central = QtWidgets.QWidget()
         self.setCentralWidget(central)
@@ -115,6 +117,10 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.preview = QtWidgets.QPushButton('预览名称')
         self.preview.clicked.connect(self.preview_names)
         actions.addWidget(self.preview)
+        self.drawing_stop=QtWidgets.QPushButton('停止绘制')
+        self.drawing_stop.clicked.connect(self.stop_drawing)
+        self.drawing_stop.hide()
+        actions.addWidget(self.drawing_stop)
         self.apply = QtWidgets.QPushButton('执行工具')
         self.apply.setObjectName('apply')
         self.apply.clicked.connect(self.execute)
@@ -169,6 +175,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         if self.tools.count():
             self.tools.setCurrentRow(row)
         else:
+            self.stop_drawing()
+            self.drawing_stop.hide()
             self.current_tool_id = None
             self.title.setText('没有匹配的工具')
             self.help.setText('请调整搜索文字或分类。')
@@ -190,6 +198,7 @@ class ToolWindow(QtWidgets.QMainWindow):
     def _tool_changed(self, current, previous):
         if not current:
             return
+        self.stop_drawing()
         self.current_tool_id = current.data(QtCore.Qt.ItemDataRole.UserRole)
         self.rename_plan = None
         spec = next(s for s in self.registry.list_tools() if s.id==self.current_tool_id)
@@ -249,8 +258,10 @@ class ToolWindow(QtWidgets.QMainWindow):
             form.addRow(empty)
         self.scroll.setWidget(container)
         is_rename = spec.id=='name.rename'
+        self.drawing_stop.setVisible(spec.id=='joint.draw')
+        self.drawing_stop.setEnabled(False)
         self.preview.setVisible(is_rename)
-        self.apply.setText('应用名称' if is_rename else '执行工具')
+        self.apply.setText('应用名称' if is_rename else '开始绘制' if spec.id=='joint.draw' else '执行工具')
         self.apply.setEnabled(not is_rename)
 
     def invalidate_preview(self, *args):
@@ -260,6 +271,9 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def refresh_selection(self):
         from maya import cmds
+        if self.current_tool_id=='joint.draw' and self.drawing_session and not self.drawing_session.active:
+            self.apply.setEnabled(True)
+            self.drawing_stop.setEnabled(False)
         selection = cmds.ls(selection=True,long=True,objectsOnly=True) or []
         if selection != self._selection:
             self.invalidate_preview()
@@ -311,7 +325,15 @@ class ToolWindow(QtWidgets.QMainWindow):
         if not self.current_tool_id:
             return
         try:
-            if self.current_tool_id=='name.rename':
+            if self.current_tool_id=='joint.draw':
+                self.stop_drawing()
+                factory=self.registry.resolve('joint.draw')
+                self.drawing_session=factory(self,on_result=self.drawing_result,on_error=self.show_error,options_provider=self.parameters,**self.parameters())
+                self.drawing_session.start()
+                self.apply.setEnabled(False); self.drawing_stop.setEnabled(True)
+                self.status.setText('绘制已开始。请在 Maya 视图中绘制曲线，再释放鼠标。')
+                return
+            elif self.current_tool_id=='name.rename':
                 from ..features.rename import apply_rename
                 result=apply_rename(self.rename_plan)
             else:
@@ -343,6 +365,23 @@ class ToolWindow(QtWidgets.QMainWindow):
         item.setToolTip(1,value)
         self.result.addTopLevelItem(item)
 
+    def stop_drawing(self):
+        if self.drawing_session:
+            self.drawing_session.stop()
+            self.drawing_session.deleteLater()
+            self.drawing_session=None
+        if hasattr(self,'drawing_stop'): self.drawing_stop.setEnabled(False)
+        if self.current_tool_id=='joint.draw':
+            self.apply.setEnabled(True)
+            self.status.setText('绘制已停止，事件已清理。')
+
+    def drawing_result(self,result):
+        self.result.clear()
+        for node in result.changed: self.add_result(node.rsplit('|',1)[-1],'已生成',node)
+        self.status.setText(f'本次绘制已生成 {len(result.changed)} 个关节。用户可以继续绘制，或点击停止。')
+        try: self._save_log(result)
+        except OSError: self.status.setText(self.status.text()+' 日志保存失败。')
+
     def undo(self):
         try:
             from maya import cmds
@@ -366,6 +405,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             stream.write(json.dumps(row,ensure_ascii=False)+'\n')
 
     def closeEvent(self,event):
+        self.stop_drawing()
         self.selection_timer.stop()
         super().closeEvent(event)
 

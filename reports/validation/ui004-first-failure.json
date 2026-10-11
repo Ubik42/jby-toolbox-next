@@ -1,0 +1,9 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "failed",
+  "passed": [
+    "all-20-form-defaults-and-labels",
+    "rivet-tracking-follicle-buttons-and-undo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui004.py\", line 27, in guarded\n    try: fn()\n         ^^^^\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui004.py\", line 61, in setup\n    assert window.drawing_session.active,window.status.text()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'active'\n"
+}

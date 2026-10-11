@@ -13,7 +13,7 @@
     "sha256": "e1c94dd02a08cccf5ac113c5182bb6b3ee339c6251fb51b66f227fe8e2fe1e07",
     "logic_read_full": true,
     "source_lines": 90,
-    "implementation_status": "read-pending-implementation"
+    "implementation_status": "mapped"
   },
   {
     "source_id": "3df506b0afb6",
@@ -45,7 +45,7 @@
     "sha256": "b7891af95ff393c1c119345427ff55d9c9cd81ae92f30913c3d57fcbc7bf29bb",
     "logic_read_full": true,
     "source_lines": 48,
-    "implementation_status": "read-pending-implementation"
+    "implementation_status": "mapped"
   },
   {
     "source_id": "6eee680f3809",
@@ -124,7 +124,7 @@
     "sha256": "16436fc20c6b371466d6f7ad90e4a442c99e3d4be66e26a5c2b378946bbde8fc",
     "logic_read_full": true,
     "source_lines": 120,
-    "implementation_status": "read-pending-implementation"
+    "implementation_status": "mapped"
   },
   {
     "source_id": "b42b68baedef",
@@ -164,6 +164,14 @@
     "sha256": "fa9ba6a85f7c19166dabef53c9c75ffdf8bd0e84dc897cc830c772962e162dea",
     "logic_read_full": true,
     "source_lines": 57,
+    "implementation_status": "mapped"
+  },
+  {
+    "source_id": "7c6134ff2415",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel",
+    "sha256": "f45b2f5c28f3f8def113ba81b1c70f44e37eb6dd0f17182909b9205c024fb473",
+    "logic_read_full": true,
+    "source_lines": 167,
     "implementation_status": "mapped"
   }
 ]

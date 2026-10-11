@@ -1,5 +1,12 @@
 """Chinese parameter definitions for explicit, verified tool functions."""
 FORMS = {
+    'attachment.rivet': [('u','边间 U 比例','float',0.5,0.0,1.0),('v','边上 V 比例','float',0.5,0.0,1.0),('name','附着点名称','text','rivet','')],
+    'attachment.tracking_joints': [('radius','关节半径','float',1.0,0.001,1000.0),('prefix','骨骼名称前缀','text','track_joint',''),
+                                 ('uv_set','UV 集名称','text','','留空使用当前 UV 集')],
+    'attachment.follicle': [('source','附着模型','source','','载入来源模型，再选择要附着的物体'),('keep_position','保持物体原位置','bool',True),
+                            ('uv_set','UV 集名称','text','','留空使用当前 UV 集')],
+    'joint.draw': [('segments','骨骼段数','int',10,1,1000),('prefix','名称前缀','text','draw_joint',''),
+                    ('radius','关节半径','float',1.0,0.001,1000.0),('delete_curve','生成后删除绘制曲线','bool',True)],
     'rig.fk': [('radius','控制器半径','float',1.0,0.001,1000.0),
                ('hierarchy','控制整个子层级','bool',False), ('include_ends','包含末端关节','bool',False),
                ('master_rotation','添加整链旋转与显示属性','bool',True)],
@@ -42,6 +49,10 @@ FORMS = {
 }
 
 HELP = {
+    'attachment.rivet': '用户应选择同一模型的两条边，或一个曲面参数点。附着点的位置与朝向会随来源变形更新。曲面点直接使用所选参数。',
+    'attachment.tracking_joints': '工具会为选中的模型顶点建立跟踪骨骼。顶点需要有效 UV；工具会报告具有多组 UV 的接缝点。',
+    'attachment.follicle': '工具会为目标物体建立表面毛囊与父约束。保持原位置会保留初始变换；关闭此项会把物体移到表面，并保留初始朝向。',
+    'joint.draw': '用户点击开始后，可以在 Maya 视图中绘制曲线。工具会在鼠标释放且曲线稳定后生成骨骼链。停止、切换工具、换场景或关闭工作台会清理绘制事件。',
     'rig.fk': '工具会创建两层偏移组和 FK 控制器。层级模式会连接控制器父子关系；整链属性位于最后一个控制器。已有驱动的关节会在创建前报出。',
     'joint.insert': '工具会在选中关节与其唯一直接子关节之间均匀插段。工具保留原子关节的世界变换。用户应在蒙皮与约束前完成骨架编辑。',
     'joint.mirror': '工具会镜像选中的关节子树，并合并重复的子层级选择。Maya 会为已有同名节点生成可用名称。',
@@ -61,6 +72,10 @@ HELP = {
 }
 
 SOURCES = {
+    'attachment.rivet': '劲爆羊工具盒 · Rivet 20070620',
+    'attachment.tracking_joints': '大肥羊 · 批量建立跟踪骨骼',
+    'attachment.follicle': '老船／Animate8 · 毛囊附着绑定工具',
+    'joint.draw': '老船／Animate8 · 关节绘制工具',
     'rig.fk': '老船／Animate8 · 关节 FK 控制绑定工具',
     'joint.insert': '大肥羊 · 增加骨骼段数大法',
     'joint.mirror': '老船／Animate8 · 批量镜像关节工具',

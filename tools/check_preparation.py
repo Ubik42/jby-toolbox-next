@@ -35,9 +35,13 @@ def main():
     else:
         raise AssertionError('Duplicate registration was accepted')
     assert QAction and QActionGroup and QShortcut
+    from ubik_maya_tools.core.builtins import builtin_registry
+    builtins=builtin_registry()
+    for ready in builtins.list_tools():
+        assert callable(builtins.resolve(ready.id)), ready.id
     assert qt_enum('WindowType', 'Window') is not None
     result = describe_runtime()
-    result.update(project_python_files_parsed=parsed, registry_checks='pass', qt_bridge='pass',
+    result.update(project_python_files_parsed=parsed, ready_entrypoints_resolved=len(builtins.list_tools()), registry_checks='pass', qt_bridge='pass',
                   scene_initialized=False, tool_functionality_validated=False)
     filename = 'preparation-' + result['binding'].lower() + '.json'
     target = ROOT / 'reports' / filename

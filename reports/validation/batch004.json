@@ -1,0 +1,18 @@
+{
+  "batch": "004-attachments-and-drawn-joints",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "edge-rivet-scaled-rotated-source-frame-deformation-selection-and-undo",
+    "nurbs-parameter-rivet-world-surface-and-cv-deformation",
+    "uv-vertex-tracking-joints-live-deformation-radius-selection-and-undo",
+    "mesh-follicle-closest-world-point-maintain-offset-snap-source-motion-no-cycles-and-undo",
+    "nurbs-follicle-nearest-point-and-live-surface-deformation",
+    "different-mesh-edges-source-cycle-missing-uv-locked-target-and-instance-preflight"
+  ],
+  "scenes": {
+    "rivet": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch004-rivet.ma",
+    "tracking-joints": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch004-tracking-joints.ma",
+    "follicle": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch004-follicle.ma"
+  }
+}
