@@ -208,7 +208,6 @@
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "partial world-plane skin mirror",
       "owned vertex-color weight proxy",
       "LoD influence remap and merge",
       "gore seam meshes",
@@ -475,7 +474,8 @@
       }
     ],
     "additional_logic_records": [
-      "docs/batches/015-skinmagic-files-and-selection.md"
+      "docs/batches/015-skinmagic-files-and-selection.md",
+      "docs/batches/015-skinmagic-mirror.md"
     ]
   },
   {

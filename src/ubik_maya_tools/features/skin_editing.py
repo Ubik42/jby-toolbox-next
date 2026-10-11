@@ -6,7 +6,7 @@ import re
 
 from ..core.weight_edit import number,normalize
 from ..host.scene import OperationResult,atomic_undo_group,commands,node_edit_reason,resolve_nodes
-from ..host.skin_weights import skin_data,validate_weight_plugs,write_weights
+from ..host.skin_weights import skin_data,validate_weight_plugs,validate_blend_plugs,write_weights
 from .attachments import surface_shape
 from .skinning import skin_cluster
 
@@ -71,7 +71,7 @@ def _edit(label,transform,nodes=None):
     return _apply_plans(label,_rows(nodes),lambda row,joints,locks,shape,vertex:transform(row,joints,locks))
 
 
-def _apply_plans(label,plans,transform):
+def _apply_plans(label,plans,transform,blend_weights=None):
     cmds=commands()
     for shape,vertices,skin,fn,joints,rows in plans:
         parent=cmds.listRelatives(shape,parent=True,fullPath=True)[0]
@@ -91,9 +91,11 @@ def _apply_plans(label,plans,transform):
                     if column in locks: raise ValueError('用户需要先解除目标骨骼的权重锁定。')
             rows[i]=updated
         validate_weight_plugs(fn,range(len(joints)),len(vertices),vertices)
+        if blend_weights is not None:validate_blend_plugs(fn,vertices)
     with atomic_undo_group(label):
         for shape,vertices,skin,fn,joints,rows in plans:
-            write_weights(skin,shape,[v for row in rows for v in row],vertices)
+            if blend_weights is None:write_weights(skin,shape,[v for row in rows for v in row],vertices)
+            else:write_weights(skin,shape,[v for row in rows for v in row],vertices,blend_weights[shape])
     return _result(plans,'工具已写入所选顶点，其他顶点保持原值。',True)
 
 

@@ -6,10 +6,15 @@ def maya_useNewAPI(): pass
 class SetSkinWeights(om.MPxCommand):
     def doIt(self,args):
         from ubik_maya_tools.host.skin_weights import take_request,skin_data
-        skin,shape,values,self.vertices=take_request(args.asString(0))
+        skin,shape,values,self.vertices,blend=take_request(args.asString(0))
         self.fn,self.path,self.component,influences,old=skin_data(skin,shape,self.vertices)
         if len(old)!=len(values): raise ValueError('权重数组与当前模型不匹配。')
         self.indices=om.MIntArray(range(len(influences))); self.old=om.MDoubleArray(old); self.new=om.MDoubleArray(values)
+        self.old_blend=self.new_blend=None
+        if blend is not None:
+            self.old_blend=self.fn.getBlendWeights(self.path,self.component)
+            if len(blend)!=len(self.old_blend):raise ValueError('双四元数混合权重数组与模型顶点不匹配。')
+            self.new_blend=om.MDoubleArray(blend)
         try: self.redoIt()
         except Exception:
             self.undoIt()
@@ -29,8 +34,12 @@ class SetSkinWeights(om.MPxCommand):
             data=om.MFnDoubleArrayData().create(weights)
             self.fn.findPlug('paintWeights',False).setMObject(data)
         self.fn.setWeights(self.path,self.component,self.indices,values,False)
-    def redoIt(self): self.apply(self.new)
-    def undoIt(self): self.apply(self.old)
+    def redoIt(self):
+        self.apply(self.new)
+        if self.new_blend is not None:self.fn.setBlendWeights(self.path,self.component,self.new_blend)
+    def undoIt(self):
+        self.apply(self.old)
+        if self.old_blend is not None:self.fn.setBlendWeights(self.path,self.component,self.old_blend)
     def isUndoable(self): return True
 
 def initializePlugin(obj): om.MFnPlugin(obj,'Ubik','1.0','Any').registerCommand('ubikSetSkinWeights',SetSkinWeights)

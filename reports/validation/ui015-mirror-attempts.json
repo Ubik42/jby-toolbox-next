@@ -1,0 +1,23 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "attempts": [
+    {
+      "pid": 20788,
+      "status": "setup-failed",
+      "reason": "Test generator read UTF-8 source using local GBK default; MEL was not created; corrected explicit UTF-8 before next launch",
+      "cleanup": "CloseMainWindow returned false; verified executable and task-specific command line then stopped owned process"
+    },
+    {
+      "pid": 10260,
+      "status": "test-assertion-failed",
+      "reason": "Result view has both changed-item summary rows and numeric weight rows; expected two rows corrected to four, including two blend children",
+      "cleanup": "finish closed tool window and Maya exited"
+    },
+    {
+      "pid": 16280,
+      "status": "passed",
+      "cleanup": "finish closed tool window and Maya exited"
+    }
+  ]
+}

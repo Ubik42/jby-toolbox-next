@@ -577,3 +577,6 @@ HELP.update({
     'weight.select_influences':'工具选择当前蒙皮的全部影响骨骼。用户勾选非零选项后，工具只选择所选顶点中具有正权重的骨骼。',
 })
 SOURCES.update({key:'Yanbin Bai · skinMagic 30700（2017）；独立实现文件、来源缓存与选择流程；新 JSON 格式保留完整精度，旧 pickle 格式仍待兼容处理' for key in ('weight.export','weight.import','weight.file_info','weight.hold_sources','weight.nearest','weight.clear_sources','weight.select_vertices','weight.select_influences')})
+FORMS['weight.mirror']=[('plane','绑定空间的世界镜像平面','choice','YZ',[('YZ 平面 · 反转 X','YZ'),('XZ 平面 · 反转 Y','XZ'),('XY 平面 · 反转 Z','XY')]),('direction','复制方向','choice','positive_to_negative',[('正侧到负侧','positive_to_negative'),('负侧到正侧','negative_to_positive')]),('selected_only','仅处理所选顶点','bool',False),('mirror_blend','同时镜像双四元数混合权重','bool',True)]
+HELP['weight.mirror']='用户选择一个蒙皮模型或其顶点。工具在临时绑定姿态中调用 Maya 原生镜像，再写回原蒙皮。工具保留原场景的姿态、时间、选择、骨骼锁定和蒙皮设置。默认处理整个模型；用户勾选局部选项后，工具只写入所选顶点。工具保留完整精度，也支持双四元数混合权重。锁定的目标权重会阻止写入。'
+SOURCES['weight.mirror']='Yanbin Bai · skinMagic 30700，源码 2463–2561 行；独立实现临时绑定姿态、局部写入与完整撤销；源工具使用 Maya 原生镜像命令'

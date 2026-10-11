@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 58,
   "source_entry_read": 1,
-  "implemented_actions": 132,
-  "verified_actions": 132,
+  "implemented_actions": 133,
+  "verified_actions": 133,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Continue skinMagic native paint-context smoothing and bind-space partial mirror, then reSkin, color proxy and LoD workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code",
+  "next_step": "Continue skinMagic native paint-context smoothing, then reSkin, color proxy and LoD workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -280,7 +280,7 @@
     {
       "id": "015-skinning-workflows",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 16,
+      "actions": 17,
       "mapped_sources": 1,
       "fully_read_sources": 1,
       "source_ids": [
@@ -289,16 +289,18 @@
       ],
       "reports": [
         "reports/validation/batch015-weights.json",
-        "reports/validation/batch015-files.json"
+        "reports/validation/batch015-files.json",
+        "reports/validation/batch015-mirror.json"
       ],
       "ui_reports": [
         "reports/validation/ui015-weights.json",
-        "reports/validation/ui015-files.json"
+        "reports/validation/ui015-files.json",
+        "reports/validation/ui015-mirror.json"
       ],
       "source_lines": 4438,
       "entry_only_sources": 1,
-      "scene_checks": 37,
-      "ui_check_groups": 17,
+      "scene_checks": 55,
+      "ui_check_groups": 22,
       "regression_checks": 12,
       "regression_reports": [
         "reports/validation/batch007.json"
@@ -307,20 +309,21 @@
       "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
       "partially_mapped_sources": 1,
       "additional_logic_records": [
-        "docs/batches/015-skinmagic-files-and-selection.md"
+        "docs/batches/015-skinmagic-files-and-selection.md",
+        "docs/batches/015-skinmagic-mirror.md"
       ],
-      "rerun_scene_checks": 18
+      "rerun_scene_checks": 37
     }
   ],
   "remaining_unmapped_sources": 167,
-  "ui_integrated_actions": 132,
+  "ui_integrated_actions": 133,
   "current_batch_progress": {
     "id": "015-skinning-workflows",
     "status": "in-progress-partially-scene-and-gui-validated",
     "fully_read_sources": 1,
     "source_lines": 4438,
     "entry_only_sources": 1,
-    "ready_actions_added": 16,
+    "ready_actions_added": 17,
     "source_coverage_added": 0,
     "source_ids": [
       "47347b6fa191",
@@ -334,7 +337,6 @@
       "native-paint-context-relaxWeight_2 smoothing",
       "reSkin rebind preserving vertex weights",
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "partial world-plane skin mirror",
       "owned vertex-color weight proxy",
       "LoD influence remap and merge",
       "gore seam meshes",
@@ -344,7 +346,7 @@
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "Continue skinMagic native paint-context smoothing and bind-space partial mirror, then reSkin, color proxy and LoD workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code"
+      "Continue skinMagic native paint-context smoothing, then reSkin, color proxy and LoD workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code"
     ]
   },
   "partially_covered_sources": 1,

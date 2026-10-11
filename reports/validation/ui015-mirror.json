@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all133-native-forms-parameters-help-source-registration",
+    "six-native-plane-direction-widget-button-results-and-workbench-undo-redo",
+    "partial-toggle-selected-row-tree-blend-child-pose-time-selection-and-workbench-undo",
+    "blend-toggle-preserves-existing-values-and-locked-target-feedback-no-mutation",
+    "empty-selection-feedback-narrow-layout-and-hidden-native-mirror-result-render"
+  ],
+  "source_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

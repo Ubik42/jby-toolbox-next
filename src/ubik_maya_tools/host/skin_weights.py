@@ -26,11 +26,19 @@ def validate_weight_plugs(fn,indices,vertex_count,vertices=None):
             plug=array.elementByLogicalIndex(i)
             if plug.isLocked or plug.isDestination: raise ValueError('骨骼权重属性已锁定或带有输入。')
 
-def write_weights(skin,shape,values,vertices=None):
+def validate_blend_plugs(fn,vertices):
+    root=fn.findPlug('blendWeights',False)
+    if root.isLocked or root.isDestination:raise ValueError('双四元数混合权重列表已锁定或带有输入。')
+    for vertex in vertices:
+        plug=root.elementByLogicalIndex(vertex)
+        if plug.isLocked or plug.isDestination:raise ValueError('顶点双四元数混合权重已锁定或带有输入。')
+
+
+def write_weights(skin,shape,values,vertices=None,blend_weights=None):
     cmds=commands(); path=Path(__file__).with_name('weight_command.py')
     if not cmds.pluginInfo(str(path),query=True,loaded=True): cmds.loadPlugin(str(path),quiet=True)
     if not cmds.pluginInfo(str(path),query=True,loaded=True) or not hasattr(cmds,'ubikSetSkinWeights'):
         raise RuntimeError('Maya 未加载本工程的权重撤销插件。用户需要检查插件安全提示，并将本工程 host 目录加入受信任插件位置。')
-    key=uuid.uuid4().hex; _requests[key]=(skin,shape,list(values),None if vertices is None else list(vertices))
+    key=uuid.uuid4().hex; _requests[key]=(skin,shape,list(values),None if vertices is None else list(vertices),None if blend_weights is None else list(blend_weights))
     try: cmds.ubikSetSkinWeights(key)
     finally: _requests.pop(key,None)

@@ -466,6 +466,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             for joint,value in data['influences'].items():
                 child=QtWidgets.QTreeWidgetItem([joint.rsplit('|',1)[-1],format(value,'.17g')+(' · 已锁定' if joint in data['locked'] else '')])
                 child.setToolTip(0,joint);item.addChild(child)
+            if 'blend' in data:item.addChild(QtWidgets.QTreeWidgetItem(['双四元数混合权重',format(data['blend'],'.17g')]))
             self.result.addTopLevelItem(item)
             if len(weights)<=12:item.setExpanded(True)
 
