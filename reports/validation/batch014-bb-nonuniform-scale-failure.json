@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb-environment.py\", line 22, in <module>\n    equal(cmds.xform(n,q=True,ws=True,t=True),cmds.xform(last,q=True,ws=True,t=True));equal(cmds.xform(n,q=True,ws=True,s=True),cmds.xform(last,q=True,ws=True,s=True))\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb-environment.py\", line 12, in equal\n    def equal(a,b):assert max(abs(x-y) for x,y in zip(a,b))<1e-5,(a,b)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([1.7709353630626, 2.7228547120664657, 6.689340941444402], [2.4, 2.4000000000000004, 5.6])\n"
+}

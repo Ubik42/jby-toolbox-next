@@ -17,7 +17,7 @@ def builtin_registry():
     for tool_id, label, category, function, source_id in declarations:
         registry.register(ToolSpec(tool_id, label, category,
                           'ubik_maya_tools.features.general:' + function,
-                          (source_id,'c40979e6dfe2') if tool_id=='controller.color' else (source_id,), status='ready'))
+                          (source_id,'c40979e6dfe2','36640bee7f95') if tool_id=='controller.color' else (source_id,), status='ready'))
     for tool_id, label, category, module, function, source_id in (
         ('rig.ik_control','创建 IK 控制器','绑定','rig_helpers','create_ik_controls','489ec9201e93'),
         ('rig.single_ik','单段双控制器 IK','绑定','rig_helpers','create_single_ik','166f0f92fb80'),
@@ -130,4 +130,19 @@ def builtin_registry():
         ('corrective.weight','设置无驱动修型权重','set_corrective_weight'),
     ):
         registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.corrective_shapes:'+function,('d637f4463cae',),status='ready'))
+    for tool_id,label,function in (
+        ('controller.create_library','创建多层形状控制器','create_controllers'),
+        ('controller.preset_shape','替换控制器预设形状','replace_preset_shapes'),
+        ('controller.transform_shape','旋转缩放控制器形状','transform_preset_shapes'),
+        ('controller.add_pivots','添加可移动控制器轴心','add_controller_pivots'),
+        ('controller.pivot_visibility','设置控制器轴心显示','set_pivot_visibility'),
+        ('controller.add_joint','添加控制器骨骼','add_controller_joints'),
+        ('controller.driver_group','添加控制器驱动组','add_controller_driver_groups'),
+        ('controller.rotate_order','修改控制器层级旋转顺序','set_controller_rotate_order'),
+        ('controller.offset_group','为物体创建偏移组','group_controller_objects'),
+        ('controller.combine_shapes','合并控制器曲线形状','combine_controller_shapes'),
+        ('controller.basic','创建基础控制层级','create_basic_controls'),
+        ('controller.reference','创建控制器参考定位器','create_controller_reference'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'控制器','ubik_maya_tools.features.controller_library:'+function,('36640bee7f95',),status='ready'))
     return registry

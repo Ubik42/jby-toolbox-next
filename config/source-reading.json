@@ -563,5 +563,17 @@
     "source_license_notes": [
       "LaoChuan / Animate8 localized an unnamed foreign author; learning, research and personal use statement; commercial use requires authorization; retain attribution; independently implemented using current Maya host inversion and projected mirror displacement"
     ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "logic_read_full": true,
+    "source_lines": 712,
+    "implementation_status": "mapped",
+    "source_author": "LiuBen",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
   }
 ]

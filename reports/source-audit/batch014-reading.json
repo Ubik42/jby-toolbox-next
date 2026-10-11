@@ -1,0 +1,68 @@
+{
+  "status": "in-progress",
+  "source_ids": [
+    "36640bee7f95",
+    "9ccd0726928f",
+    "b305c24b58c2",
+    "64e2a8805552"
+  ],
+  "fully_read_sources": 1,
+  "fully_read_lines": 712,
+  "implemented_sources": [
+    "36640bee7f95"
+  ],
+  "read_unimplemented_sources": [],
+  "files": [
+    {
+      "source_id": "36640bee7f95",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+      "sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+      "lines": 712,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          712
+        ]
+      ]
+    }
+  ],
+  "partial_sources": [
+    {
+      "source_id": "9ccd0726928f",
+      "read_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "status": "header-preview-only"
+    },
+    {
+      "source_id": "b305c24b58c2",
+      "read_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "status": "header-preview-only"
+    },
+    {
+      "source_id": "64e2a8805552",
+      "read_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "status": "header-preview-only"
+    }
+  ],
+  "remaining_full_read_sources": [
+    "9ccd0726928f",
+    "b305c24b58c2",
+    "64e2a8805552"
+  ]
+}

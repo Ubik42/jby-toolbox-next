@@ -376,3 +376,46 @@ HELP.update({
 })
 SOURCES.update({key:'Animate8 · 老船 · 蒙皮修型工具；原文件声明限学习与个人创作，商用需授权；原始海外作者未注明；新流程使用 Maya 自带 invertShape 与独立镜像算法'
     for key in ('corrective.sculpt','corrective.restore_pose','corrective.generate','corrective.key','corrective.weight')})
+
+_controller_style=('style','控制器形状','choice','cube',list(zip(
+    ['球','立方体','金字塔','菱形','圆柱','圆环','方块','三角','单箭头','双箭头','双箭头圆','四箭头圆','十字','90 度弧箭头','270 度弧箭头','轴线'],
+    ['sphere','cube','pyramid','diamond','cylinder','circle','square','triangle','arrow','double_arrow','two_arrow_circle','four_arrow_circle','cross','arc90','arc270','locator'])))
+_controller_shape_transform=[('size','形状大小比例','float',1.,.001,10000),
+    ('axis','形状旋转轴','choice','X',[('X 轴','X'),('Y 轴','Y'),('Z 轴','Z')]),('angle','形状旋转角度','float',0.,-36000,36000)]
+_controller_order=('rotate_order','旋转顺序','choice','xyz',[(x,x) for x in ('xyz','yzx','zxy','xzy','yxz','zyx')])
+_controller_joint_mode=('mode','骨骼连接方式','choice','parent',[('控制器子骨骼','parent'),('独立骨骼与约束','constraint')])
+FORMS['controller.create_library']=[('name','名称前缀','text','control',''),_controller_style,
+    ('layers','层级后缀','words','CtrlEnv CtrlExp CtrlDrv CtrlP Ctrl CtrlS','用户用空格分隔名称；Ctrl 前方应保留偏移组'),
+    ('start','开始编号','int',1,0,1000000),('color','颜色索引','int',5,0,31)]+_controller_shape_transform+[
+    _controller_order,('pivots','添加可移动轴心','bool',True),('geo_vis','添加 geoVis 属性','bool',False),
+    ('process','所选对象处理方式','choice','none',[('对齐控制器','none'),('约束所选对象','constraint'),('单关节蒙皮所选模型','skin')]),
+    ('add_joint','同时添加骨骼','bool',False),('joint_mode','骨骼连接方式','choice','parent',[('控制器子骨骼','parent'),('独立骨骼与约束','constraint')]),
+    ('driver_group','同时创建驱动组','bool',False)]
+FORMS['controller.preset_shape']=[_controller_style]+_controller_shape_transform
+FORMS['controller.transform_shape']=_controller_shape_transform
+FORMS['controller.add_pivots']=[]
+FORMS['controller.pivot_visibility']=[('visible','显示可移动轴心','bool',True)]
+FORMS['controller.add_joint']=[_controller_joint_mode]
+FORMS['controller.driver_group']=[]
+FORMS['controller.rotate_order']=[_controller_order]
+FORMS['controller.offset_group']=[('suffix','偏移组名称后缀','text','_Grp','')]
+FORMS['controller.combine_shapes']=[]
+FORMS['controller.basic']=[('name','名称前缀','text','asset','')]
+FORMS['controller.reference']=[('name','定位器名称','text','Reference','')]
+HELP.update({
+    'controller.create_library':'用户选择需要对齐的对象。工具为每个对象创建独立控制层级；用户没有选择时，工具在原点创建一套。层级后缀应包含一个 Ctrl。约束模式驱动所选对象，蒙皮模式为未蒙皮模型建立单关节绑定。geoVis 是供用户连接的显示属性。形状旋转与大小写入曲线，控制器变换保持零值。',
+    'controller.preset_shape':'用户选择已有曲线控制器，再选择预设形状。工具保留控制器变换、通道连接和原形状显示属性。几何依赖或自定义形状属性需要用户先处理。',
+    'controller.transform_shape':'用户选择控制器。工具围绕控制器本地原点旋转和缩放曲线 CV。控制器位置、旋转、缩放和场景连接保持原值。',
+    'controller.add_pivots':'用户选择控制器或偏移组。工具添加轴心曲线，轴心平移驱动对象的旋转与缩放轴心。已有本工程轴心会被复用。对象的显示通道会锁定，pivots 属性控制轴心显示。',
+    'controller.pivot_visibility':'用户选择带可移动轴心的控制器或偏移组。工具修改所选对象的 pivots 属性。',
+    'controller.add_joint':'用户选择本工程创建的控制器或层级。工具把关节放在末级变换下，或创建独立关节并通过矩阵驱动变换。矩阵驱动会传递非均匀缩放和剪切。',
+    'controller.driver_group':'用户选择本工程创建的控制器或层级。工具在首级偏移组下创建末级变换的跟随组。用户可以把其他对象连接到该组。',
+    'controller.rotate_order':'用户选择本工程创建的控制器或层级。工具修改同一记录中的全部层级旋转顺序，并保留当前姿势。带输入连接的旋转需要用户先处理。',
+    'controller.offset_group':'用户选择对象。工具在每个对象上方创建偏移组，保留原父级与世界变换。对象有锁定或输入连接的变换时，工具会提示用户先处理。',
+    'controller.combine_shapes':'用户按顺序选择控制器，第一个控制器接收其他控制器的曲线形状。工具保留来源形状的局部坐标，并删除来源变换。来源对象应没有子层级、自定义属性或场景连接。',
+    'controller.basic':'工具创建定位、移动和主控制器，以及 NoTransform 与 Geometry 组。所有节点使用名称前缀，用户可以重复创建多套。Geometry 保留原工具的独立层级，用户可以按需要连接主控制器。',
+    'controller.reference':'工具在世界原点创建 Maya 原生定位器，供用户对齐与摆放控制器。',
+})
+SOURCES.update({key:'LiuBen · BB 控制器创建工具 · 2016–2020；原文件未附开放源码许可；新形状使用独立几何构造'
+    for key in FORMS if key.startswith('controller.') and key not in ('controller.color','controller.select_children','controller.scale_shape','controller.replace_shape')})
+SOURCES['controller.color']+='；BB 控制器颜色操作复用此入口'

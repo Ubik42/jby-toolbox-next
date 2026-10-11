@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "sixteen-independent-presets-valid-curves-native-cubic-circle-shape-rotation-scale-and-zero-control-transforms",
+    "six-layer-aligned-controller-optional-attributes-pivots-joint-driver-metadata-and-complete-uuid-undo-redo",
+    "movable-pivot-drives-both-pivots-visibility-and-idempotent-pivot-add",
+    "aligned-parent-and-scale-constraint-real-target-motion-with-original-parent-preserved",
+    "single-joint-bind-with-independent-constrained-joint-real-mesh-deformation-and-complete-create-undo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb.py\", line 39, in <module>\n    scene();a=cmds.createNode('transform',name='a');b=cmds.createNode('transform',name='b');r=c.create_controllers(name='many',nodes=[a,b],start=99,pivots=False);assert [x.rsplit('|',1)[-1] for x in r.controls]==['many99_Ctrl','many100_Ctrl']\n                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

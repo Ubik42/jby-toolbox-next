@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "passed": [
+    "constrained-world-joint-and-sibling-driver-group-follow-transformed-nonuniform-scaled-root"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb-environment.py\", line 24, in <module>\n    scene();a=c._make('pivotTest','square');cmds.xform(a,t=(3,4,5),ro=(13,27,41),s=(1.2,.8,1.4));cmds.xform(a,os=True,pivots=(.3,.5,.7));before=matrix(a);r=c.add_controller_pivots(nodes=[a]);equal(matrix(a),before);equal(cmds.getAttr(r.controls[0]+'.translate')[0],(.3,.5,.7));cmds.undo();equal(matrix(a),before)\n                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\controller_library.py\", line 95, in add_controller_pivots\n    for n in targets:_pivot_preflight(n)\n                     ^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\controller_library.py\", line 75, in _pivot_preflight\n    if max(abs(a-b) for a,b in zip(rotate,scale))>1e-6:raise ValueError('旋转轴心与缩放轴心不同，请先把它们设为相同位置。')\n                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 旋转轴心与缩放轴心不同，请先把它们设为相同位置。\n"
+}

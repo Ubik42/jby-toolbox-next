@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "constrained-world-joint-and-sibling-driver-group-follow-transformed-nonuniform-scaled-root",
+    "existing-nonzero-distinct-pivots-preserve-posed-control-matrix-and-relative-offset-connected-pivot-protection",
+    "replacement-retains-connected-shape-display-control-channel-driver-and-protects-custom-shape-data",
+    "instanced-geometry-and-referenced-transform-pivot-replacement-and-driven-target-preflight"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb-environment.py\", line 35, in <module>\n    scene();cmds.namespace(add='ns');cmds.namespace(set='ns');r=c.create_basic_controls('ns:asset');r2=c.create_controllers(name='ns:asset',nodes=[],pivots=True,add_joint=True,driver_group=True);assert all('ns:' in n for n in r.controls+r2.controls+r2.joints);cmds.namespace(set=':');ctrl=cmds.rename(r2.controls[0],'ns:renamed');last=_role(r2.metadata[0],'last')[0];cmds.setAttr(ctrl+'.translateX',4);equal(cmds.xform(r2.joints[0],q=True,ws=True,t=True),(4,0,0));before=set(cmds.ls(uuid=True));fails(lambda:c.add_controller_driver_groups(nodes=[ctrl]));assert set(cmds.ls(uuid=True))==before\n                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 没有与名称匹配的对象: |ns:asset_CtrlEnv|ns:asset_CtrlExp|ns:asset_CtrlDrv|ns:asset_CtrlP|ns:asset_Ctrl|ns:asset_CtrlS|ns:asset_joint\n"
+}

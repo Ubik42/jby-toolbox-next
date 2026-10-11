@@ -1997,5 +1997,317 @@
     "source_license_notes": [
       "LaoChuan / Animate8 localized an unnamed foreign author; learning, research and personal use statement; commercial use requires authorization; retain attribution; independently implemented using current Maya host inversion and projected mirror displacement"
     ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.color",
+    "entrypoint": "ubik_maya_tools.features.general:set_controller_color",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.create_library",
+    "entrypoint": "ubik_maya_tools.features.controller_library:create_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.preset_shape",
+    "entrypoint": "ubik_maya_tools.features.controller_library:replace_preset_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.transform_shape",
+    "entrypoint": "ubik_maya_tools.features.controller_library:transform_preset_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.add_pivots",
+    "entrypoint": "ubik_maya_tools.features.controller_library:add_controller_pivots",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.pivot_visibility",
+    "entrypoint": "ubik_maya_tools.features.controller_library:set_pivot_visibility",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.add_joint",
+    "entrypoint": "ubik_maya_tools.features.controller_library:add_controller_joints",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.driver_group",
+    "entrypoint": "ubik_maya_tools.features.controller_library:add_controller_driver_groups",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.rotate_order",
+    "entrypoint": "ubik_maya_tools.features.controller_library:set_controller_rotate_order",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.offset_group",
+    "entrypoint": "ubik_maya_tools.features.controller_library:group_controller_objects",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.combine_shapes",
+    "entrypoint": "ubik_maya_tools.features.controller_library:combine_controller_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.basic",
+    "entrypoint": "ubik_maya_tools.features.controller_library:create_basic_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
+  },
+  {
+    "source_id": "36640bee7f95",
+    "source_name": "BB控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+    "source_sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+    "new_tool_id": "controller.reference",
+    "entrypoint": "ubik_maya_tools.features.controller_library:create_controller_reference",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-bb.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-bb-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-bb.json",
+    "logic_record": "docs/batches/014-bb-controller-workflows.md",
+    "source_license_notes": [
+      "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
+    ]
   }
 ]

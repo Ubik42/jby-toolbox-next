@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 53,
+  "source_logic_read_full": 54,
   "source_entry_read": 2,
-  "implemented_actions": 76,
-  "verified_actions": 76,
-  "covered_sources": 53,
+  "implemented_actions": 88,
+  "verified_actions": 88,
+  "covered_sources": 54,
   "active_batch": "014-controller-libraries",
-  "next_step": "Fully read BB, JT, KK and mz controller libraries, record actual shape and creation workflows and licensing, then implement native Maya 2025 workflows with Undo and Chinese forms",
+  "next_step": "Fully read JT Controller Tools 2.0 (1244 lines), trace actual controller and editing workflows and dependencies, implement Maya 2025 native operations; continue KK and mz afterward",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -222,40 +222,57 @@
     },
     {
       "id": "014-controller-libraries",
-      "status": "planned",
-      "actions": 0,
-      "mapped_sources": 0,
-      "fully_read_sources": 0,
+      "status": "in-progress",
+      "actions": 12,
+      "mapped_sources": 1,
+      "fully_read_sources": 1,
       "source_ids": [
         "36640bee7f95",
         "9ccd0726928f",
         "b305c24b58c2",
         "64e2a8805552"
       ],
-      "logic_record": "docs/batches/014-controller-libraries.md"
+      "logic_record": "docs/batches/014-controller-libraries.md",
+      "mapped_actions": 13,
+      "source_lines": 712,
+      "scene_checks": 20,
+      "ui_check_groups": 8,
+      "reports": [
+        "reports/validation/batch014-bb.json",
+        "reports/validation/batch014-bb-environment.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui014-bb.json"
+      ],
+      "reading_report": "reports/source-audit/batch014-reading.json",
+      "additional_logic_records": [
+        "docs/batches/014-bb-controller-workflows.md"
+      ]
     }
   ],
-  "remaining_unmapped_sources": 172,
-  "ui_integrated_actions": 76,
+  "remaining_unmapped_sources": 171,
+  "ui_integrated_actions": 88,
   "current_batch_progress": {
     "id": "014-controller-libraries",
-    "status": "planned",
-    "fully_read_sources": 0,
-    "source_lines": 0,
-    "ready_actions_added": 0,
-    "source_coverage_added": 0,
+    "status": "in-progress",
+    "fully_read_sources": 1,
+    "source_lines": 712,
+    "ready_actions_added": 12,
+    "source_coverage_added": 1,
     "source_ids": [
       "36640bee7f95",
       "9ccd0726928f",
       "b305c24b58c2",
       "64e2a8805552"
     ],
-    "validated_source_ids": [],
+    "validated_source_ids": [
+      "36640bee7f95"
+    ],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Read all four actual controller implementations and dependencies",
-      "Record shape, hierarchy, alignment, naming, color and editing workflows with licensing",
-      "Implement related complete workflows and validate actual Maya results, Undo and Chinese workbench"
+      "Fully read and migrate JT Controller Tools 2.0",
+      "Fully read and migrate KK controllers",
+      "Fully read and migrate mz controller creator"
     ]
   }
 }

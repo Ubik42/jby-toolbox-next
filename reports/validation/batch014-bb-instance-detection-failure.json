@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "constrained-world-joint-and-sibling-driver-group-follow-transformed-nonuniform-scaled-root",
+    "existing-nonzero-distinct-pivots-preserve-posed-control-matrix-and-relative-offset-connected-pivot-protection",
+    "replacement-retains-connected-shape-display-control-channel-driver-and-protects-custom-shape-data"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb-environment.py\", line 32, in <module>\n    scene();a=c._make('instance','square');other=cmds.instance(a)[0];fails(lambda:c.transform_preset_shapes(nodes=[a]));fails(lambda:c.add_controller_pivots(nodes=[a]));cmds.delete(other)\n                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb-environment.py\", line 18, in fails\n    else:raise AssertionError('Expected failure')\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Expected failure\n"
+}

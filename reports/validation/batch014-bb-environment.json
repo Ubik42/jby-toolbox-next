@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "constrained-world-joint-and-sibling-driver-group-follow-transformed-nonuniform-scaled-root",
+    "existing-nonzero-distinct-pivots-preserve-posed-control-matrix-and-relative-offset-connected-pivot-protection",
+    "replacement-retains-connected-shape-display-control-channel-driver-and-protects-custom-shape-data",
+    "instanced-geometry-and-referenced-transform-pivot-replacement-and-driven-target-preflight",
+    "namespaced-basic-hierarchy-rig-pivots-joints-driver-and-post-rename-message-resolution"
+  ]
+}

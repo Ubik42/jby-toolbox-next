@@ -1,0 +1,13 @@
+{
+  "status": "failed",
+  "passed": [
+    "sixteen-independent-presets-valid-curves-native-cubic-circle-shape-rotation-scale-and-zero-control-transforms",
+    "six-layer-aligned-controller-optional-attributes-pivots-joint-driver-metadata-and-complete-uuid-undo-redo",
+    "movable-pivot-drives-both-pivots-visibility-and-idempotent-pivot-add",
+    "aligned-parent-and-scale-constraint-real-target-motion-with-original-parent-preserved",
+    "single-joint-bind-with-independent-constrained-joint-real-mesh-deformation-and-complete-create-undo",
+    "batch-numbering-width-expansion-custom-two-layer-chain-and-namespaced-current-namespace-independence",
+    "all-shape-cvs-local-rotation-scale-original-world-transform-undo-preset-replacement-and-existing-color-preservation"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-bb.py\", line 49, in <module>\n    scene();r=c.create_controllers(nodes=[],pivots=False);control=r.controls[0];joint=c.add_controller_joints(nodes=[control]).joints[0];driver=c.add_controller_driver_groups(nodes=[control]).groups[0];cmds.setAttr(control+'.translate',2,3,4);equal(cmds.xform(joint,q=True,ws=True,t=True),(2,3,4));equal(cmds.xform(driver,q=True,ws=True,t=True),(2,3,4));cmds.setAttr(control+'.scale',2,2,2);equal(cmds.xform(driver,q=True,ws=True,s=True),(2,2,2));fails(lambda:c.add_controller_joints(nodes=[control]));fails(lambda:c.add_controller_driver_groups(nodes=[control]));assert not cmds.cycleCheck(all=True,list=True)\n                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\controller_library.py\", line 119, in add_controller_joints\n    cmds=commands();records=list(dict.fromkeys(_record(n) for n in _transforms(nodes)));out=[]\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\controller_library.py\", line 119, in <genexpr>\n    cmds=commands();records=list(dict.fromkeys(_record(n) for n in _transforms(nodes)));out=[]\n                                               ^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\controller_library.py\", line 108, in _record\n    if len(records)!=1:raise ValueError('请选择本工程创建的控制器或它的层级。')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 请选择本工程创建的控制器或它的层级。\n"
+}
