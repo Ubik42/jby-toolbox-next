@@ -1,27 +1,26 @@
 {
   "status": "passed",
-  "syntax_checked_files": 52,
-  "resolved_tools": 107,
-  "forms": 107,
+  "syntax_checked_files": 53,
+  "resolved_tools": 108,
+  "forms": 108,
   "coverage_rows": 225,
   "fully_read_sources": 56,
   "covered_sources": 55,
   "partially_covered_sources": 1,
   "reading_index_rows": 56,
-  "mapping_rows": 120,
+  "mapping_rows": 121,
   "mapped_source_ids": 56,
-  "batch_new_actions": 31,
-  "batch_mapped_actions": 32,
-  "batch_scene_groups": 90,
-  "batch_ui_groups": 34,
+  "batch_new_actions": 32,
+  "batch_mapped_actions": 33,
+  "batch_scene_groups": 97,
+  "batch_ui_groups": 39,
   "gui_process_ids": [
-    43780
+    24648
   ],
   "gui_process_exited": true,
+  "kk_geometry_status": "review-pending",
   "kk_remaining_workflows": [
-    "28 independent curve presets",
-    "create one control at average selected target pose",
-    "optional upper group and zeroed control",
-    "creation-time root color and channel settings"
+    "Refine independent contours against source: cap 08, hand 10, foot 15; review all 28 geometric differences",
+    "Restore or establish equivalent single-stroke organization, point order and curve-sampling parameter behavior for multi-path presets"
   ]
 }

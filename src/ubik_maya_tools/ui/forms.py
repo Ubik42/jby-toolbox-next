@@ -207,6 +207,7 @@ SOURCES.update({
 })
 
 FORMS.update({
+    'kk.create': [('shape', '独立重建形状', 'choice', 1, []), ('name', '控制器名称', 'text', 'kk_control', ''), ('upper_group', '创建上层定位组', 'bool', True), ('size', '原始尺寸倍率', 'float', 1., .001, 10000.), ('color', '根节点 Maya 颜色索引', 'int', 15, 0, 31), ('locked_channels', '根节点锁定并隐藏的通道', 'text', '', '用户填写 tx ty tz rx ry rz sx sy sz v；留空时十个标准通道均可编辑')],
     'curve.spring_vertical': [('radius','弹簧半径','float',1.0,.001,10000),
         ('speed','旋转速度','float',1.0,.001,1000),('growth','竖直增长速度','float',1.0,.001,1000),
         ('samples','曲线采样数','int',200,8,1000),('start_frame','开始帧','float',1.0,-100000,100000),
@@ -218,6 +219,7 @@ FORMS.update({
     'curve.spring_freeze': [],
 })
 HELP.update({
+    'kk.create': '工具创建一个控制器。用户选择多个对象时，工具使用原生临时父约束计算平均位置和旋转。没有选择时，控制器位于原点。上层组开启时，控制器本地变换归零，定位、颜色和通道设置应用到组。28 种形状通过独立几何公式重建，原始曲线的手工轮廓与采样点仍在对照核验中。',
     'curve.spring_vertical':'工具创建从原点生长的竖直弹簧曲线。控制器的 radius、speed 和 growth 属性分别设置半径、旋转速度和高度增长速度。开始帧与结束帧限制生长时间。曲线使用固定数量的线性采样点；较快的旋转速度需要更多采样点。用户拖动时间轴时，曲线会直接计算当前形状。',
     'curve.spring_path':'工具沿路径长度生成弹簧。控制器的 radius 与 speed 属性设置半径与绕路径旋转的速度。用户修改路径形状或变换时，弹簧会更新。工具以世界 Y 方向确定路径朝向。路径切线接近世界 Y 方向时，Maya 的朝向求解可能出现翻转。较快的旋转速度需要更多采样点。',
     'curve.spring_freeze':'用户应选择本工程生成的弹簧曲线或其控制器。工具固定当前弹簧形状并移除其生成节点。已有曲线点控制器与变形器会继续作用于曲线。用户可以撤销这次操作，恢复实时生成。',
@@ -492,3 +494,5 @@ HELP.update({
     'kk.slider': '工具创建矩形边框和圆形手柄。手柄只能在边框宽度与高度范围内移动。宽度为零时锁定水平移动，高度为零时锁定竖直移动。两个值都为零时，工具创建固定手柄。',
 })
 SOURCES.update({key: 'Karim Kashefy · kk_controllers 1.8；已完整读取源码；编辑与滑块流程独立实现；原文件没有明确的开源许可' for key in FORMS if key.startswith('kk.')})
+from ..features.kk_shapes import LABELS as _KK_LABELS
+FORMS['kk.create'][0][4].extend((f'{i:02d} · {label}', i) for i, label in enumerate(_KK_LABELS, 1))

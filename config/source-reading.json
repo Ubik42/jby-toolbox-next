@@ -417,12 +417,12 @@
       ]
     ],
     "remaining_workflows": [
-      "28 independent curve presets",
-      "create one control at average selected target pose",
-      "optional upper group and zeroed control",
-      "creation-time root color and channel settings"
+      "Refine independent contours against source: cap 08, hand 10, foot 15; review all 28 geometric differences",
+      "Restore or establish equivalent single-stroke organization, point order and curve-sampling parameter behavior for multi-path presets"
     ],
-    "implementation_record": "docs/batches/014-kk-controller-editing.md"
+    "implementation_record": "docs/batches/014-kk-controller-editing.md",
+    "creation_record": "docs/batches/014-kk-controller-creation.md",
+    "shape_geometry_report": "reports/source-audit/kk-shape-geometry.json"
   },
   {
     "source_id": "b42b68baedef",

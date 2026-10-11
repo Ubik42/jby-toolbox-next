@@ -1,0 +1,1022 @@
+{
+  "status": "review-pending",
+  "source_id": "b305c24b58c2",
+  "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+  "source_executed": false,
+  "priority_contours": [
+    8,
+    10,
+    15
+  ],
+  "sampling_topology_review_pending": true,
+  "shapes": [
+    {
+      "shape": 1,
+      "label": "立方体",
+      "source_points": 17,
+      "new_points": 18,
+      "new_paths": 6,
+      "source_bounds": [
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 2,
+      "label": "单向平面箭头",
+      "source_points": 13,
+      "new_points": 13,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -4.0,
+          3.235575
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -4.0,
+          3.24
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 3,
+      "label": "圆弧空间旋转箭头",
+      "source_points": 44,
+      "new_points": 45,
+      "new_paths": 7,
+      "source_bounds": [
+        [
+          -2.999992,
+          2.999999
+        ],
+        [
+          -0.592945,
+          0.592945
+        ],
+        [
+          -2.999988,
+          3.592945
+        ]
+      ],
+      "new_bounds": [
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -0.59,
+          0.59
+        ],
+        [
+          -3.0,
+          3.59
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 4,
+      "label": "四分之一圆弧双箭头",
+      "source_points": 32,
+      "new_points": 45,
+      "new_paths": 13,
+      "source_bounds": [
+        [
+          -3.925376,
+          1.930981
+        ],
+        [
+          -0.23864,
+          0.23864
+        ],
+        [
+          -3.925376,
+          1.930981
+        ]
+      ],
+      "new_bounds": [
+        [
+          -3.9299999999999997,
+          1.93
+        ],
+        [
+          -0.24,
+          0.24
+        ],
+        [
+          -3.9299999999999997,
+          1.93
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 5,
+      "label": "双向空间箭头",
+      "source_points": 24,
+      "new_points": 32,
+      "new_paths": 12,
+      "source_bounds": [
+        [
+          -7.007384,
+          7.007384
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "new_bounds": [
+        [
+          -7.0,
+          7.0
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 6,
+      "label": "球体与六轴尖刺",
+      "source_points": 70,
+      "new_points": 63,
+      "new_paths": 9,
+      "source_bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 7,
+      "label": "楔形箭头",
+      "source_points": 8,
+      "new_points": 9,
+      "new_paths": 2,
+      "source_bounds": [
+        [
+          -2.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -2.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 8,
+      "label": "弯曲帽形轮廓",
+      "source_points": 56,
+      "new_points": 58,
+      "new_paths": 2,
+      "source_bounds": [
+        [
+          -0.934487,
+          0.934487
+        ],
+        [
+          0.297318,
+          2.208513
+        ],
+        [
+          -1.993747,
+          1.993775
+        ]
+      ],
+      "new_bounds": [
+        [
+          -0.935,
+          0.935
+        ],
+        [
+          0.29700000000000004,
+          2.2110000000000003
+        ],
+        [
+          -1.994,
+          1.994
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 9,
+      "label": "双向平面箭头",
+      "source_points": 11,
+      "new_points": 11,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -5.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -5.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 10,
+      "label": "手掌",
+      "source_points": 82,
+      "new_points": 56,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -4.025921,
+          2.961806
+        ],
+        [
+          -2.585124,
+          5.183232
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -4.0,
+          2.9
+        ],
+        [
+          -2.6,
+          5.2
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 11,
+      "label": "六轴空间箭头",
+      "source_points": 60,
+      "new_points": 96,
+      "new_paths": 36,
+      "source_bounds": [
+        [
+          -3.272918,
+          3.272918
+        ],
+        [
+          -3.272918,
+          3.272918
+        ],
+        [
+          -3.272918,
+          3.272918
+        ]
+      ],
+      "new_bounds": [
+        [
+          -3.27,
+          3.27
+        ],
+        [
+          -3.27,
+          3.27
+        ],
+        [
+          -3.27,
+          3.27
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 12,
+      "label": "小球体",
+      "source_points": 53,
+      "new_points": 51,
+      "new_paths": 3,
+      "source_bounds": [
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ],
+        [
+          -1.0,
+          1.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 13,
+      "label": "四向平面箭头",
+      "source_points": 25,
+      "new_points": 26,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -5.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -5.0,
+          5.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -5.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -5.0,
+          5.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 14,
+      "label": "大半球",
+      "source_points": 91,
+      "new_points": 83,
+      "new_paths": 3,
+      "source_bounds": [
+        [
+          -6.283766,
+          6.283766
+        ],
+        [
+          0.0,
+          6.283766
+        ],
+        [
+          -6.283764,
+          6.283766
+        ]
+      ],
+      "new_bounds": [
+        [
+          -6.284,
+          6.284
+        ],
+        [
+          0.0,
+          6.284
+        ],
+        [
+          -6.284,
+          6.284
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 15,
+      "label": "脚掌笼",
+      "source_points": 70,
+      "new_points": 87,
+      "new_paths": 3,
+      "source_bounds": [
+        [
+          -0.846144,
+          0.846144
+        ],
+        [
+          0.0,
+          1.195249
+        ],
+        [
+          -2.120128,
+          2.182925
+        ]
+      ],
+      "new_bounds": [
+        [
+          -0.7747535055501358,
+          0.7747535055501359
+        ],
+        [
+          0.0,
+          1.2
+        ],
+        [
+          -2.12,
+          2.18
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 16,
+      "label": "眼睛与瞳孔",
+      "source_points": 57,
+      "new_points": 66,
+      "new_paths": 2,
+      "source_bounds": [
+        [
+          -2.513058,
+          2.511637
+        ],
+        [
+          -1.191489,
+          1.191496
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -2.51,
+          2.51
+        ],
+        [
+          -1.19,
+          1.19
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 17,
+      "label": "弯曲四向箭头",
+      "source_points": 73,
+      "new_points": 101,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -8.70951,
+          8.70951
+        ],
+        [
+          -8.70951,
+          8.70951
+        ],
+        [
+          -8.113749,
+          -0.153032
+        ]
+      ],
+      "new_bounds": [
+        [
+          -8.71,
+          8.71
+        ],
+        [
+          -8.71,
+          8.71
+        ],
+        [
+          -8.125804990106511,
+          -0.15483582246701566
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 18,
+      "label": "分区圆环与轴向箭头",
+      "source_points": 38,
+      "new_points": 41,
+      "new_paths": 11,
+      "source_bounds": [
+        [
+          -9.99923,
+          9.99923
+        ],
+        [
+          0.0,
+          28.0
+        ],
+        [
+          -10.0,
+          9.999226
+        ]
+      ],
+      "new_bounds": [
+        [
+          -10.0,
+          10.0
+        ],
+        [
+          0.0,
+          28.0
+        ],
+        [
+          -10.0,
+          10.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 19,
+      "label": "钥匙",
+      "source_points": 60,
+      "new_points": 60,
+      "new_paths": 3,
+      "source_bounds": [
+        [
+          -3.358018,
+          3.358018
+        ],
+        [
+          -8.720681,
+          9.745124
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -3.35,
+          3.35
+        ],
+        [
+          -8.72,
+          9.74
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 20,
+      "label": "圆环与长箭头",
+      "source_points": 30,
+      "new_points": 31,
+      "new_paths": 2,
+      "source_bounds": [
+        [
+          -4.00003,
+          4.00003
+        ],
+        [
+          -4.00003,
+          32.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -4.0,
+          4.0
+        ],
+        [
+          -4.0,
+          32.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 21,
+      "label": "圆环与长柄",
+      "source_points": 26,
+      "new_points": 27,
+      "new_paths": 2,
+      "source_bounds": [
+        [
+          -1.444594,
+          1.444594
+        ],
+        [
+          0.0,
+          13.001244
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -1.445,
+          1.445
+        ],
+        [
+          0.0,
+          13.002
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 22,
+      "label": "星形环与长柄",
+      "source_points": 26,
+      "new_points": 27,
+      "new_paths": 2,
+      "source_bounds": [
+        [
+          -1.398115,
+          1.398115
+        ],
+        [
+          0.0,
+          12.9332
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -1.445,
+          1.445
+        ],
+        [
+          0.0,
+          12.98
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 23,
+      "label": "宽十字",
+      "source_points": 13,
+      "new_points": 14,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -6.4,
+          6.4
+        ],
+        [
+          -6.4,
+          6.4
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -6.4,
+          6.4
+        ],
+        [
+          -6.4,
+          6.4
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 24,
+      "label": "方锥",
+      "source_points": 13,
+      "new_points": 13,
+      "new_paths": 5,
+      "source_bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          0.0,
+          8.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "new_bounds": [
+        [
+          -2.0,
+          2.0
+        ],
+        [
+          0.0,
+          8.0
+        ],
+        [
+          -2.0,
+          2.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 25,
+      "label": "三轴箭头与方框",
+      "source_points": 63,
+      "new_points": 74,
+      "new_paths": 25,
+      "source_bounds": [
+        [
+          -1.411065,
+          27.750632
+        ],
+        [
+          -1.411065,
+          27.750632
+        ],
+        [
+          -1.222019,
+          27.750632
+        ]
+      ],
+      "new_bounds": [
+        [
+          -1.411,
+          27.75
+        ],
+        [
+          -1.411,
+          27.75
+        ],
+        [
+          -1.2219618447398428,
+          27.75
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 26,
+      "label": "倾斜八向箭头",
+      "source_points": 61,
+      "new_points": 64,
+      "new_paths": 14,
+      "source_bounds": [
+        [
+          -6.22254,
+          6.22254
+        ],
+        [
+          -6.22254,
+          6.22254
+        ],
+        [
+          0.0,
+          16.625077
+        ]
+      ],
+      "new_bounds": [
+        [
+          -6.223,
+          6.223
+        ],
+        [
+          -6.223,
+          6.223
+        ],
+        [
+          0.0,
+          16.625
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 27,
+      "label": "带宽旋转箭头",
+      "source_points": 42,
+      "new_points": 54,
+      "new_paths": 1,
+      "source_bounds": [
+        [
+          -10.117476,
+          8.000062
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -8.0,
+          8.000062
+        ]
+      ],
+      "new_bounds": [
+        [
+          -10.12,
+          8.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -8.0,
+          8.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    },
+    {
+      "shape": 28,
+      "label": "圆柱笼",
+      "source_points": 56,
+      "new_points": 58,
+      "new_paths": 6,
+      "source_bounds": [
+        [
+          -6.000046,
+          6.000046
+        ],
+        [
+          0.0,
+          6.0
+        ],
+        [
+          -6.0,
+          6.000046
+        ]
+      ],
+      "new_bounds": [
+        [
+          -6.0,
+          6.0
+        ],
+        [
+          0.0,
+          6.0
+        ],
+        [
+          -6.0,
+          6.0
+        ]
+      ],
+      "contour_status": "independent-rebuild-visual-review-pending"
+    }
+  ]
+}

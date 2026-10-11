@@ -21,6 +21,52 @@ class KKResult(OperationResult):
     groups: list[str] = field(default_factory=list)
 
 
+def create_kk_controller(shape=1, name='kk_control', upper_group=True, size=1., color=15,
+                         locked_channels='', nodes=None):
+    """Create one independent preset at the native average parent-constraint pose."""
+    from .kk_shapes import preset, knots
+    paths = preset(shape)
+    name_value(name)
+    if isinstance(size, bool) or not isinstance(size, (int, float)) or not math.isfinite(size) or size <= 0:
+        raise ValueError('控制器尺寸倍率应为有限正数。')
+    if isinstance(color, bool) or not isinstance(color, int) or not 0 <= color <= 31:
+        raise ValueError('Maya 颜色索引应为 0–31。')
+    locked = _parse_channels(locked_channels)
+    cmds = commands()
+    inputs = cmds.ls(selection=True, long=True, objectsOnly=True) if nodes is None else nodes
+    targets = resolve_nodes(inputs) if inputs else []
+    for target in targets:
+        if cmds.nodeType(target) not in ('transform', 'joint'):
+            raise ValueError('定位目标应为变换节点或关节。')
+    out = KKResult()
+    with atomic_undo_group('KK 创建预设控制器'):
+        control = _long(cmds.createNode('transform', name=':' + name))
+        for i, path in enumerate(paths):
+            points = [tuple(v * size for v in point) for point in path]
+            temp = cmds.curve(degree=1, point=points, knot=knots(points, distance=shape >= 17))
+            curve = cmds.listRelatives(temp, shapes=True, fullPath=True)[0]
+            moved = cmds.parent(curve, control, shape=True, relative=True)[0]
+            cmds.rename(moved, ':' + control.rsplit('|', 1)[-1] + f'Shape{i+1}')
+            cmds.delete(temp)
+        root = control
+        if upper_group:
+            root = _long(cmds.group(control, name=':' + control.rsplit('|', 1)[-1] + '_grp'))
+            cmds.xform(root, objectSpace=True, pivots=(0., 0., 0.))
+            control = _long(cmds.listRelatives(root, children=True, type='transform', fullPath=True)[0])
+            out.groups.append(root)
+        if targets:
+            temporary = cmds.parentConstraint(targets, root, maintainOffset=False)
+            cmds.delete(temporary)
+        cmds.setAttr(root + '.overrideEnabled', True)
+        cmds.setAttr(root + '.overrideColor', color)
+        for a in CHANNELS:
+            cmds.setAttr(root + '.' + a, lock=a in locked, keyable=a not in locked, channelBox=False)
+        out.controls.append(control)
+        out.changed.extend([root, control] if root != control else [control])
+        out.channel_states[root] = _states(root)
+    return out
+
+
 def _states(node):
     cmds = commands()
     return {a: {'locked': bool(cmds.getAttr(node + '.' + a, lock=True)),
