@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-76-forms-defaults-and-parameter-parsing",
+    "role-model-joint-loaders-sculpt-button-pose-record-original-hide-and-full-undo-redo",
+    "restore-recorded-pose-button-actual-driver-angle-and-undo",
+    "generate-with-mirror-button-real-original-and-peer-skinned-model-results-full-undo-redo",
+    "driven-key-edit-and-undo-buttons-connected-weight-protection-manual-weight-button-and-undo",
+    "empty-role-model-error-feedback-and-narrow-layout"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

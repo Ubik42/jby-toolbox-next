@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "posed-static-sculpt-duplicate-record-original-visibility-full-create-undo-redo",
+    "recorded-joint-pose-restore-and-native-undo-redo",
+    "native-inversion-preskin-blendshape-real-sculpt-reconstruction-complete-generate-undo-redo",
+    "joint-driven-neutral-half-full-correction-and-editable-native-driven-key-with-undo",
+    "dual-quaternion-and-blended-skin-methods-native-inverse-and-kept-hidden-targets",
+    "negative-angle-auto-dominant-driver-axis-and-half-weight",
+    "projected-mirror-target-displacement-and-independent-peer-joint-driven-weight",
+    "left-right-skinned-joints-with-mirrored-orientation-peer-pose-reconstructs-reflected-sculpt-on-actual-right-model-side",
+    "explicit-existing-target-update-preserves-index-and-driven-input-while-solving-full-new-sculpt",
+    "record-driver-blend-message-links-persist-reopen-and-renames-for-key-editing"
+  ]
+}

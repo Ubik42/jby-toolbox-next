@@ -1,16 +1,18 @@
 {
-  "status": "in-progress",
+  "status": "fully-read-and-mapped",
   "source_ids": [
     "3d9013aeefa7",
     "df7cc0569966",
-    "f2b3a349bc73"
+    "f2b3a349bc73",
+    "d637f4463cae"
   ],
-  "fully_read_sources": 3,
-  "fully_read_lines": 2615,
+  "fully_read_sources": 4,
+  "fully_read_lines": 3496,
   "implemented_sources": [
     "3d9013aeefa7",
     "df7cc0569966",
-    "f2b3a349bc73"
+    "f2b3a349bc73",
+    "d637f4463cae"
   ],
   "read_unimplemented_sources": [],
   "files": [
@@ -55,10 +57,22 @@
           692
         ]
       ]
+    },
+    {
+      "source_id": "d637f4463cae",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel",
+      "sha256": "002e7d639495a2889d4d2afa8b0c609ed5b5b2d9f240f4b3a4a119dfb67c95cb",
+      "lines": 881,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          881
+        ]
+      ]
     }
   ],
   "partial_sources": [],
-  "unread_sources": [
-    "d637f4463cae"
-  ]
+  "unread_sources": []
 }

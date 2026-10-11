@@ -122,4 +122,12 @@ def builtin_registry():
         ('target.divide','生成局部混合变形目标','build_divided_targets'),
     ):
         registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.blend_divider:'+function,('f2b3a349bc73',),status='ready'))
+    for tool_id,label,function in (
+        ('corrective.sculpt','复制蒙皮雕刻模型','create_sculpt_duplicate'),
+        ('corrective.restore_pose','恢复雕刻姿势','restore_sculpt_pose'),
+        ('corrective.generate','生成蒙皮修型目标','generate_corrective'),
+        ('corrective.key','设置修型驱动关键帧','set_corrective_key'),
+        ('corrective.weight','设置无驱动修型权重','set_corrective_weight'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.corrective_shapes:'+function,('d637f4463cae',),status='ready'))
     return registry

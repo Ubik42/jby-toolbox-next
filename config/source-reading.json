@@ -551,5 +551,17 @@
     "source_license_notes": [
       "Jingtian Li / BlendShape Divider 1.0 / reference BlendTapper 5.0; visible source lacks an open-source license; independently implemented local-space mesh and open NURBS division workflows"
     ]
+  },
+  {
+    "source_id": "d637f4463cae",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel",
+    "sha256": "002e7d639495a2889d4d2afa8b0c609ed5b5b2d9f240f4b3a4a119dfb67c95cb",
+    "logic_read_full": true,
+    "source_lines": 881,
+    "implementation_status": "mapped",
+    "source_author": "LaoChuan / Animate8; original foreign author unnamed",
+    "source_license_notes": [
+      "LaoChuan / Animate8 localized an unnamed foreign author; learning, research and personal use statement; commercial use requires authorization; retain attribution; independently implemented using current Maya host inversion and projected mirror displacement"
+    ]
   }
 ]

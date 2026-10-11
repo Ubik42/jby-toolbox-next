@@ -210,7 +210,7 @@ c40979e6dfe2,曲线控制器颜色编辑工具,MST5_2022_07_29_11_03_06/resource
 9e5d5e3516a9,替换添加属性连接工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换添加属性连接工具.mel,Maya2025已验证,attribute.clone_connect,docs/batches/008-ik-and-rigging-helpers.md
 cef1ed70b33a,样条IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/样条IK骨骼拉伸工具.mel,Maya2025已验证,rig.spline_ik,docs/batches/010-spline-ik-and-segment-stretch.md
 54a853b1e6d2,模型检查绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel,待读取实际逻辑,,
-d637f4463cae,模型蒙皮修型工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel,待读取实际逻辑,,
+d637f4463cae,模型蒙皮修型工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel,Maya2025已验证,corrective.sculpt;corrective.restore_pose;corrective.generate;corrective.key;corrective.weight,docs/batches/013-skinned-correctives.md
 9aab3e8eaa16,次级扭曲关节工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/次级扭曲关节工具.mel,Maya2025已验证,joint.twist,docs/batches/008-ik-and-rigging-helpers.md
 7c6134ff2415,毛囊附着绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel,Maya2025已验证,attachment.follicle,docs/batches/004-attachments-and-drawn-joints.md
 b30eb019506c,汽车载具工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel,待读取实际逻辑,,

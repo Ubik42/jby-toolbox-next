@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "passed": [
+    "posed-static-sculpt-duplicate-record-original-visibility-full-create-undo-redo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-corrective.py\", line 18, in <module>\n    cmds.setAttr(j+'.rotateZ',10);c.restore_sculpt_pose(record=r.metadata[0]);assert cmds.getAttr(j+'.rotateZ')==45;cmds.undo();assert cmds.getAttr(j+'.rotateZ')==10;cmds.redo()\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\corrective_shapes.py\", line 64, in restore_sculpt_pose\n    cmds=commands();meta,data=_record(record);controller=_role(meta,'controller');driver=_role(meta,'driver')\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\deformer_rigs.py\", line 50, in _role\n    cmds=commands();return cmds.ls(cmds.listConnections(meta+'.'+role,source=True,destination=False,shapes=True) or [],long=True) or []\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 没有与名称匹配的对象: corrective_data.controller\n"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "mixed-influences-lbs-dq-blended-weighted-skin-joint-scale-actual-sculpt-result-preserves-original-weights-and-pose",
+    "namespace-model-parent-transform-nonuniform-scale-and-independent-sculpt-layout-alignment",
+    "connected-joint-restores-editable-fk-controller-instead-of-modifying-driven-joint",
+    "changed-pose-rejection-and-failed-result-audit-restores-user-mesh-all-nodes-and-sculpt"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-corrective-environment.py\", line 42, in <module>\n    result=c.generate_corrective(record=r.metadata[0]);rejected(c.set_corrective_weight,record=result.metadata[0],value=.5);rejected(c.set_corrective_key,record=result.metadata[0],side='mirror');weight=result.weights[0];source=cmds.listConnections(weight,s=True,d=False,plugs=True)[0];cmds.disconnectAttr(source,weight);c.set_corrective_weight(record=result.metadata[0],value=.3);assert abs(cmds.getAttr(weight)-.3)<1e-5;cmds.undo();assert abs(cmds.getAttr(weight)-1)<1e-5\n                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-corrective-environment.py\", line 21, in rejected\n    try:fn(**kw);raise AssertionError('invalid input accepted')\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: invalid input accepted\n"
+}

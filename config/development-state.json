@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 52,
+  "source_logic_read_full": 53,
   "source_entry_read": 2,
-  "implemented_actions": 71,
-  "verified_actions": 71,
-  "covered_sources": 52,
-  "active_batch": "013-blendshape-and-corrective-targets",
-  "next_step": "Fully read skinned corrective target source (881 lines), implement its actual inverse-deformation workflows and validate native skin results and Undo",
+  "implemented_actions": 76,
+  "verified_actions": 76,
+  "covered_sources": 53,
+  "active_batch": "014-controller-libraries",
+  "next_step": "Fully read BB, JT, KK and mz controller libraries, record actual shape and creation workflows and licensing, then implement native Maya 2025 workflows with Undo and Chinese forms",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -184,64 +184,78 @@
     },
     {
       "id": "013-blendshape-and-corrective-targets",
-      "status": "in-progress",
-      "actions": 15,
-      "mapped_sources": 3,
-      "fully_read_sources": 3,
+      "status": "scene-and-gui-validated",
+      "actions": 20,
+      "mapped_sources": 4,
+      "fully_read_sources": 4,
       "source_ids": [
         "df7cc0569966",
         "3d9013aeefa7",
         "f2b3a349bc73",
         "d637f4463cae"
       ],
-      "source_lines": 2615,
-      "scene_checks": 36,
-      "ui_check_groups": 17,
+      "source_lines": 3496,
+      "scene_checks": 51,
+      "ui_check_groups": 23,
       "reports": [
         "reports/validation/batch013-symmetry.json",
         "reports/validation/batch013-symmetry-environment.json",
         "reports/validation/batch013-expression.json",
         "reports/validation/batch013-divider.json",
-        "reports/validation/batch013-divider-environment.json"
+        "reports/validation/batch013-divider-environment.json",
+        "reports/validation/batch013-corrective.json",
+        "reports/validation/batch013-corrective-environment.json"
       ],
       "ui_reports": [
         "reports/validation/ui013-symmetry.json",
         "reports/validation/ui013-expression.json",
-        "reports/validation/ui013-divider.json"
+        "reports/validation/ui013-divider.json",
+        "reports/validation/ui013-corrective.json"
       ],
       "reading_report": "reports/source-audit/batch013-reading.json",
       "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
       "additional_logic_records": [
         "docs/batches/013-expression-operations.md",
-        "docs/batches/013-blend-divider.md"
+        "docs/batches/013-blend-divider.md",
+        "docs/batches/013-skinned-correctives.md"
       ]
+    },
+    {
+      "id": "014-controller-libraries",
+      "status": "planned",
+      "actions": 0,
+      "mapped_sources": 0,
+      "fully_read_sources": 0,
+      "source_ids": [
+        "36640bee7f95",
+        "9ccd0726928f",
+        "b305c24b58c2",
+        "64e2a8805552"
+      ],
+      "logic_record": "docs/batches/014-controller-libraries.md"
     }
   ],
-  "remaining_unmapped_sources": 173,
-  "ui_integrated_actions": 71,
+  "remaining_unmapped_sources": 172,
+  "ui_integrated_actions": 76,
   "current_batch_progress": {
-    "id": "013-blendshape-and-corrective-targets",
-    "status": "in-progress",
-    "fully_read_sources": 3,
-    "source_lines": 2615,
-    "ready_actions_added": 15,
-    "source_coverage_added": 3,
+    "id": "014-controller-libraries",
+    "status": "planned",
+    "fully_read_sources": 0,
+    "source_lines": 0,
+    "ready_actions_added": 0,
+    "source_coverage_added": 0,
     "source_ids": [
-      "df7cc0569966",
-      "3d9013aeefa7",
-      "f2b3a349bc73",
-      "d637f4463cae"
+      "36640bee7f95",
+      "9ccd0726928f",
+      "b305c24b58c2",
+      "64e2a8805552"
     ],
-    "validated_source_ids": [
-      "3d9013aeefa7",
-      "df7cc0569966",
-      "f2b3a349bc73"
-    ],
+    "validated_source_ids": [],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Fully read skinned corrective target implementation",
-      "Implement complete corrective target workflows",
-      "Validate actual skinned deformation, Undo and Chinese workbench"
+      "Read all four actual controller implementations and dependencies",
+      "Record shape, hierarchy, alignment, naming, color and editing workflows with licensing",
+      "Implement related complete workflows and validate actual Maya results, Undo and Chinese workbench"
     ]
   }
 }

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "mixed-influences-lbs-dq-blended-weighted-skin-joint-scale-actual-sculpt-result-preserves-original-weights-and-pose",
+    "namespace-model-parent-transform-nonuniform-scale-and-independent-sculpt-layout-alignment",
+    "connected-joint-restores-editable-fk-controller-instead-of-modifying-driven-joint",
+    "changed-pose-rejection-and-failed-result-audit-restores-user-mesh-all-nodes-and-sculpt",
+    "postskin-node-lock-same-mirror-driver-neutral-angle-invalid-side-and-connected-weight-protection-with-manual-weight-undo"
+  ]
+}

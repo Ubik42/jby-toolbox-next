@@ -350,3 +350,29 @@ HELP.update({
 })
 SOURCES.update({key:'Jingtian Li · BlendShape Divider 1.0；原文件参考 BlendTapper 5.0，未附开放源码许可；本模块独立实现'
     for key in ('target.division_guides','target.divide')})
+
+_corrective_record=('record','雕刻模型或修型记录（可留空）','source','','用户可以载入雕刻副本或记录节点；场景只有一组记录时可以留空')
+_corrective_side=('side','目标侧','choice','original',[('原侧目标','original'),('镜像目标','mirror')])
+FORMS['corrective.sculpt']=[('mesh','角色模型（可留空）','source','','用户载入蒙皮模型，或选择一个蒙皮模型'),
+    ('driver','驱动关节','source','','用户摆好姿势后载入关节'),('controller','FK 控制器（可留空）','source','','关节的旋转有控制器输入时，用户可以载入 FK 控制器，以便恢复姿势'),
+    ('hide_original','隐藏原角色模型','bool',True),('prefix','名称前缀','text','corrective','')]
+FORMS['corrective.restore_pose']=[_corrective_record]
+FORMS['corrective.generate']=[_corrective_record,('blendshape','已有蒙皮前混合变形节点（可留空）','source','','留空创建新节点；已有节点应位于蒙皮之前'),
+    ('target_index','更新目标编号（可留空）','optional_number','','留空追加目标；更新已有目标时输入其非负整数编号'),
+    ('driver_axis','关节驱动轴','choice','auto',[('自动 · 最大旋转轴','auto'),('X 轴','X'),('Y 轴','Y'),('Z 轴','Z')]),
+    ('neutral_angle','中性角度','float',0.,-36000,36000),('mirror','同时生成镜像目标','bool',False),
+    ('mirror_joint','镜像驱动关节（可留空）','source','','留空时工具尝试按名称中的 l/r 或 L/R 推断关节'),
+    ('mirror_axis','镜像轴','choice','X',[('X 轴','X'),('Y 轴','Y'),('Z 轴','Z')]),
+    ('delete_sculpt','完成后删除雕刻副本','bool',True),('keep_targets','保留隐藏修型目标','bool',False),
+    ('validation_tolerance','结果检查容差','float',.0001,.0001,1)]
+FORMS['corrective.key']=[_corrective_record,_corrective_side,('angle','驱动角度','float',0.,-36000,36000),('value','目标权重','float',0.,-10,10)]
+FORMS['corrective.weight']=[_corrective_record,_corrective_side,('value','目标权重','float',1.,-10,10)]
+HELP.update({
+    'corrective.sculpt':'用户摆好角色姿势，载入蒙皮模型与驱动关节。工具复制当前形态并保存姿势、顶点和模型连接。用户在副本上雕刻修正，副本应保留原顶点编号和连接关系。副本可以移动到其他位置。',
+    'corrective.restore_pose':'工具恢复记录中的 FK 控制器旋转，或恢复可直接编辑的驱动关节旋转。其他关节和原有混合变形权重也应恢复到雕刻时的状态。带动画或其他输入的旋转需要用户通过时间轴或上级控制器恢复。',
+    'corrective.generate':'用户完成雕刻后，载入副本或记录并执行。工具调用当前 Maya 自带的反解功能，把目标放在蒙皮之前，再建立关节角度驱动。工具核对实际角色顶点与雕刻结果，误差过大时撤销本次修改。用户可以追加或更新已有目标，并生成独立的镜像关节驱动。镜像位移通过参考表面投影传递，镜像轴经过模型本地原点。',
+    'corrective.key':'用户选择修型记录与目标侧，再输入关节角度和目标权重。工具编辑原生驱动关键帧。工具保留角色当前姿势，用户可以在 Maya 曲线编辑器中继续修改曲线。',
+    'corrective.weight':'工具只修改没有输入连接的目标权重。权重已有驱动关键帧时，用户应调整关节角度，或使用设置修型驱动关键帧工具。',
+})
+SOURCES.update({key:'Animate8 · 老船 · 蒙皮修型工具；原文件声明限学习与个人创作，商用需授权；原始海外作者未注明；新流程使用 Maya 自带 invertShape 与独立镜像算法'
+    for key in ('corrective.sculpt','corrective.restore_pose','corrective.generate','corrective.key','corrective.weight')})
