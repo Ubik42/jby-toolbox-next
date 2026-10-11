@@ -546,9 +546,7 @@
         "spring.environment",
         "spring.environment_remove"
       ]
-    }
-  ],
-  "remaining_workflows": [
+    },
     {
       "lines": [
         582,
@@ -556,10 +554,19 @@
         874,
         990,
         1155,
-        1579
+        1595
       ],
-      "name": "spring solver with capsule/plane collisions, twist, inertia, tension, stretch, wind and loop/pose match"
-    },
+      "new_tools": [
+        "spring.bake"
+      ],
+      "reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/ui016-solver.json"
+      ]
+    }
+  ],
+  "remaining_workflows": [
     {
       "lines": [
         797,

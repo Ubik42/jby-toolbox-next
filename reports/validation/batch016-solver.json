@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "passed": [
+    "real-two-segment-lag-rotation-native-keyframes-original-time-selection-and-complete-uuid-undo-redo",
+    "zero-lag-reference-world-matrix-parity-with-joint-orient-rotate-axis-and-nondefault-rotation-order",
+    "four-substeps-retained-or-whole-frame-output-with-preserved-start-end",
+    "inertia-changes-real-bone-response-from-original-animation-input",
+    "constant-directed-wind-changes-real-spring-output-and-retains-animated-environment",
+    "stretch-writes-real-tip-translations-and-restores-originals-on-undo",
+    "original-animation-values-outside-bake-range-preserved-with-boundary-guards",
+    "locked-bone-channel-and-invalid-parameter-preflight-no-scene-time-selection-or-undo-mutation",
+    "finite-plane-contact-integrated-with-real-bone-chain",
+    "finite-capsule-sweep-contact-integrated-with-real-bone-chain",
+    "analytic-cylinder-hemisphere-and-no-contact-finite-sweep-reference-cases",
+    "independent-twist-response-with-real-axial-rotation-animation",
+    "animated-pose-match-versus-initial-pose-reference-both-use-unchanged-original-input",
+    "loop-second-pass-carries-real-final-state-into-first-frame-without-extra-output-keys",
+    "non-x-child-axis-and-scaled-parent-with-segment-scale-compensation-reference-parity",
+    "mid-output-failure-restores-original-keyframes-uuids-time-and-unrelated-similarly-named-node",
+    "meter-and-radian-scene-units-native-reference-matrix-parity",
+    "collision-conditioned-tension-changes-actual-upstream-bone-rotation",
+    "fast-contact-history-update-changes-actual-response-to-capsule-sweep",
+    "invalid-collision-scale-rolls-back-calculation-with-original-animation-and-uuids",
+    "current-bone-owned-collision-geometry-excluded-from-its-own-segment-feedback",
+    "mirrored-parent-negative-scale-original-world-matrix-parity",
+    "other-rig-duplicate-leaf-names-do-not-change-full-path-input-or-undo-identity"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-standalone"
+}

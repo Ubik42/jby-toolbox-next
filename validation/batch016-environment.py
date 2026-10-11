@@ -52,6 +52,12 @@ try:
  report['passed'].append('internally-owned-geometry-reparented-outside-root-is-retained')
  new();cmds.namespace(add='a');cmds.namespace(add='b');a=cmds.joint(n='a:base',p=(0,0,0));cmds.joint(n='a:tip',p=(2,0,0));cmds.select(clear=True);b=cmds.joint(n='b:base',p=(4,0,0));cmds.joint(n='b:tip',p=(7,0,0));cmds.select([a,b]);before=ids();result=create_spring_capsules();assert len(result.changed)==2 and len(inspect_spring_environment().details)==2;cmds.undo();assert ids()==before;cmds.redo();assert len(inspect_spring_environment().details)==2
  report['passed'].append('multi-chain-namespaced-capsules-single-undo-redo-with-original-scene-uuids')
+ new();cmds.currentUnit(linear='m');c=create_spring_capsules(length=8,radius=2).changed[0];data=inspect_spring_environment().details[c];assert data['length']==8 and data['radius']==2 and data['dimension_unit']=='m';close(data['endpoints'][0],[-4,0,0]);close(data['endpoints'][1],[4,0,0]);cmds.select(clear=True);p=create_spring_plane(width=7,depth=9).changed[0];assert cmds.getAttr(p+'.width')==7 and cmds.getAttr(p+'.depth')==9;cmds.currentUnit(linear='cm');assert cmds.getAttr(c+'.length')==800 and cmds.getAttr(p+'.width')==700
+ report['passed'].append('meter-dimension-defaults-native-distance-connections-and-later-unit-change')
+ new();cmds.currentUnit(linear='m');a=cmds.joint(n='base',p=(1,2,3));cmds.joint(n='tip',p=(4,6,3));cmds.select(a);c=create_spring_capsules(radius=.2).changed[0];d=inspect_spring_environment().details[c];close(d['endpoints'][0],[1,2,3]);close(d['endpoints'][1],[4,6,3]);assert abs(d['length']-5)<1e-6;cmds.currentUnit(linear='cm')
+ report['passed'].append('meter-scene-parented-arbitrary-axis-bone-capsule-physical-endpoint-parity')
+ new();c=create_spring_capsules(length=8).changed[0];cmds.renameAttr(c+'.length','distanceLength');cmds.addAttr(c,ln='length',at='double',dv=8);cmds.currentUnit(linear='m');d=inspect_spring_environment().details[c];assert d['dimension_unit']=='cm' and d['length']==8;cmds.currentUnit(linear='cm')
+ report['passed'].append('earlier-unitless-centimeter-dimension-record-retained-and-labeled')
  report['status']='passed'
 except Exception:report['status']='failed';report['error']=traceback.format_exc()
 (ROOT/'reports/validation/batch016-environment.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(report,ensure_ascii=True));maya.standalone.uninitialize()

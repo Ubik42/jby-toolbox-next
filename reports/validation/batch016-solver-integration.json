@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "resolved_tools": 182,
+  "new_actions": 1,
+  "mapping_rows": 197,
+  "source_total": 225,
+  "fully_read_sources": 59,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 2,
+  "remaining_not_fully_covered_sources": 168,
+  "new_scene_groups": 28,
+  "new_ui_groups": 8,
+  "rerun_environment_scene_groups": 17,
+  "batch_scene_groups": 47,
+  "batch_ui_groups": 16,
+  "gui_pids": [
+    6936,
+    34692
+  ],
+  "gui_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Implement springMagic owned controller proxy binding and bake/clear; then bind/straight pose, shared bake/pose source mappings and stable native Script Editor interface"
+}

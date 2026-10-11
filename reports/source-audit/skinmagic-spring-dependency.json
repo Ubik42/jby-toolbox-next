@@ -1,5 +1,5 @@
 {
-  "status": "separate-source-fully-read-environment-partially-implemented",
+  "status": "separate-source-fully-read-environment-and-bone-solver-partially-implemented",
   "skin_source_id": "47347b6fa191",
   "spring_source_id": "429adebfd36c",
   "skin_source": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\skinMagic.py",
@@ -30,8 +30,10 @@
   "legacy_executed": false,
   "spring_reading_report": "reports/source-audit/springmagic-reading.json",
   "spring_validation_reports": [
-    "reports/validation/batch016-environment.json",
-    "reports/validation/batch016-environment-gui.json",
-    "reports/validation/ui016-environment.json"
-  ]
+    "reports/validation/batch016-solver.json",
+    "reports/validation/batch016-solver-gui.json",
+    "reports/validation/ui016-solver.json",
+    "reports/validation/batch016-environment.json"
+  ],
+  "spring_solver_logic_record": "docs/batches/016-springmagic-bone-solver.md"
 }

@@ -718,3 +718,9 @@ HELP['spring.plane']='工具创建有限碰撞平面，本地 Y 正方向表示�
 HELP['spring.environment']='工具读取本工程风力、胶囊和平面的参数、变换与节点所有权。胶囊结果包含两个端点的实际世界位置。用户可以检查所选对象，或检查场景中的全部本工程环境对象。'
 HELP['spring.environment_remove']='工具移除所选的本工程弹簧环境对象，用户也可以选择移除全部对象。工具检查内部节点、外部连接和其他子对象，再执行整批删除。工具保留其他场景对象，删除支持完整撤销。'
 for key in ('spring.wind','spring.capsules','spring.plane','spring.environment','spring.environment_remove'):SOURCES[key]='Yanbin Bai · springMagic 30400（2021），源码 777–795、855–930、991–1107 行；独立实现可动画环境对象与所有权检查，骨链求解器待迁移'
+
+FORMS['spring.bake']=[('spring','摆动延迟','float',.7,0.,1.,3),('twist','扭转延迟','float',.7,0.,1.,3),('tension','碰撞时的张力','float',.5,0.,1.,3),('stretch','骨段伸缩','float',0.,0.,1.,3),('inertia','惯性','float',0.,0.,1.,3),('substeps','每帧计算次数','int',1,1,64),('playback','使用播放范围','bool',True),('start','开始帧','float',1.,-100000.,100000.,3),('end','结束帧','float',24.,-100000.,100000.,3),('hierarchy','处理所选骨骼及其子骨骼','bool',True),('pose_match','跟随原动画姿态','bool',True),('cycle','使用第二轮计算作为循环结果','bool',False),('collisions','使用胶囊与平面碰撞','bool',True),('fast_move','碰撞后立即更新历史位置','bool',False),('whole_frames','仅保留整数帧及起止帧','bool',True),('wind','使用本工程风力对象','bool',True)]
+HELP['spring.bake']='用户选择一条骨链，工具先采样原动画，再计算摆动、扭转、惯性和伸缩。场景根骨骼和末端保留，工具处理有父对象和单个子骨骼的骨段。首帧保留输入姿态，后续采样处理本工程风力与碰撞对象。循环选项使用第二轮计算结果。输出通道需要可编辑，约束和动画层需要先使用独立代理骨骼。工具保留范围外动画，恢复当前时间与选择，并支持整次撤销。'
+SOURCES['spring.bake']='Yanbin Bai · springMagic 30400（2021），源码 582–776、874–990、1155–1595 行；独立实现原动画采样、原生计算骨架、风力、碰撞、扭转、惯性、伸缩和完整撤销'
+HELP['spring.wind']='工具创建可编辑的风力对象。本地 X 轴表示风向，最小风力、最大风力和频率支持关键帧。用户有选择时，工具使用第一个对象的位置和方向。用户可以通过骨链弹簧计算入口使用该对象。风力数值表示每步目标位置的厘米偏移。'
+for key in ('spring.wind','spring.capsules','spring.plane','spring.environment','spring.environment_remove'):SOURCES[key]=SOURCES[key].replace('，骨链求解器待迁移','')

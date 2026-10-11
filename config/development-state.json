@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 59,
   "source_entry_read": 1,
-  "implemented_actions": 181,
-  "verified_actions": 181,
+  "implemented_actions": 182,
+  "verified_actions": 182,
   "covered_sources": 57,
   "active_batch": "016-springmagic",
-  "next_step": "Implement springMagic bone-chain solver with sampled reference animation, twist, inertia, stretch, wind and capsule/plane collisions; continue controller binding, loop/pose-match and native Script Editor workflows",
+  "next_step": "Implement springMagic owned controller proxy binding and bake/clear; then bind/straight pose, shared bake/pose source mappings and stable native Script Editor interface",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -411,8 +411,8 @@
     {
       "id": "016-springmagic",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 5,
-      "newly_added_actions": 5,
+      "actions": 6,
+      "newly_added_actions": 6,
       "reused_actions": 0,
       "mapped_sources": 1,
       "fully_read_sources": 1,
@@ -420,28 +420,35 @@
         "429adebfd36c"
       ],
       "source_lines": 1632,
-      "scene_checks": 19,
-      "ui_check_groups": 8,
+      "scene_checks": 47,
+      "ui_check_groups": 16,
       "reports": [
         "reports/validation/batch016-environment.json",
-        "reports/validation/batch016-environment-gui.json"
+        "reports/validation/batch016-environment-gui.json",
+        "reports/validation/batch016-solver.json",
+        "reports/validation/batch016-solver-gui.json"
       ],
       "ui_reports": [
-        "reports/validation/ui016-environment.json"
+        "reports/validation/ui016-environment.json",
+        "reports/validation/ui016-solver.json"
       ],
       "reading_report": "reports/source-audit/springmagic-reading.json",
       "logic_record": "docs/batches/016-springmagic-environment.md",
-      "partially_mapped_sources": 1
+      "partially_mapped_sources": 1,
+      "rerun_scene_checks": 17,
+      "additional_logic_records": [
+        "docs/batches/016-springmagic-bone-solver.md"
+      ]
     }
   ],
   "remaining_unmapped_sources": 166,
-  "ui_integrated_actions": 181,
+  "ui_integrated_actions": 182,
   "current_batch_progress": {
     "id": "016-springmagic",
     "status": "in-progress-partially-scene-and-gui-validated",
     "fully_read_sources": 1,
     "source_lines": 1632,
-    "ready_actions_added": 5,
+    "ready_actions_added": 6,
     "source_coverage_added": 0,
     "source_ids": [
       "429adebfd36c"
@@ -451,7 +458,6 @@
       "429adebfd36c"
     ],
     "remaining": [
-      "spring solver with capsule/plane collisions, twist, inertia, tension, stretch, wind and loop/pose match",
       "controller proxy binding and bake/clear",
       "bind pose and straight pose",
       "map shared bake/pose workflows and verify spring UI behavior",

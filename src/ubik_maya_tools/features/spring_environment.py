@@ -43,9 +43,13 @@ def _tag(root,kind,owned):
     cmds.setAttr(root+'.ubikSpringOwnership',json.dumps(dict(version=1,kind=kind,root=identity,owned=owned)),type='string',lock=True)
     return cmds.ls(root,long=True)[0]
 
-def _attribute(root,name,value,minimum=None):
-    cmds=commands();args=dict(longName=name,attributeType='double',defaultValue=value,keyable=True)
+def _attribute(root,name,value,minimum=None,distance=False):
+    cmds=commands();args=dict(longName=name,attributeType='doubleLinear' if distance else 'double',defaultValue=value,keyable=True)
     if minimum is not None:args['minValue']=minimum
+    if distance:
+        from maya.api import OpenMaya as om
+        factor=om.MDistance(1.,om.MDistance.kCentimeters).asUnits(om.MDistance.uiUnit());args['defaultValue']/=factor
+        if minimum is not None:args['minValue']/=factor
     cmds.addAttr(root,**args)
 
 def _display(mesh):
@@ -107,14 +111,16 @@ def create_spring_capsules(length=10.,radius=1.,attach=True,nodes=None):
     with atomic_undo_group('创建弹簧胶囊碰撞对象'):
         for base,a,b,size in plans:
             root=cmds.createNode('transform',name=':springCapsule');owned=[]
-            _attribute(root,'length',size,1e-6);_attribute(root,'radius',radius,1e-6)
+            _attribute(root,'length',size,1e-6,True);_attribute(root,'radius',radius,1e-6,True)
             cylinder,history=cmds.polyCylinder(name='springCapsuleBody',radius=radius,height=size,axis=(1,0,0),subdivisionsX=12)
             owned.extend(_id(n) for n in [cylinder,history]+(cmds.listRelatives(cylinder,shapes=True,fullPath=True) or []));cylinder=cmds.parent(cylinder,root,relative=True)[0]
             cmds.connectAttr(root+'.length',history+'.height');cmds.connectAttr(root+'.radius',history+'.radius');_display(cylinder)
             for sign in (-1.,1.):
                 sphere,hist=cmds.polySphere(name='springCapsuleEnd',radius=radius,subdivisionsX=12,subdivisionsY=8)
                 owned.extend(_id(n) for n in [sphere,hist]+(cmds.listRelatives(sphere,shapes=True,fullPath=True) or []));sphere=cmds.parent(sphere,root,relative=True)[0]
-                multiply=cmds.createNode('multDoubleLinear',name='springCapsuleLength');owned.append(_id(multiply));cmds.setAttr(multiply+'.input2',sign*.5)
+                from maya.api import OpenMaya as om
+                factor=om.MDistance(1.,om.MDistance.kCentimeters).asUnits(om.MDistance.uiUnit())
+                multiply=cmds.createNode('multDoubleLinear',name='springCapsuleLength');owned.append(_id(multiply));cmds.setAttr(multiply+'.input2',sign*.5*factor)
                 cmds.connectAttr(root+'.length',multiply+'.input1');cmds.connectAttr(multiply+'.output',sphere+'.translateX');cmds.connectAttr(root+'.radius',hist+'.radius');_display(sphere)
                 cmds.addAttr(sphere,longName='ubikSpringEndpoint',attributeType='long',defaultValue=int(sign));cmds.setAttr(sphere+'.ubikSpringEndpoint',lock=True)
             cmds.xform(root,worldSpace=True,translation=([(x+y)*.5 for x,y in zip(a,b)] if b else a))
@@ -132,7 +138,7 @@ def create_spring_plane(width=10.,depth=10.,nodes=None):
     targets=_targets(nodes)
     with atomic_undo_group('创建弹簧平面碰撞对象'):
         root,hist=cmds.polyPlane(name=':springCollisionPlane',width=width,height=depth,subdivisionsX=1,subdivisionsY=1)
-        _attribute(root,'width',width,1e-6);_attribute(root,'depth',depth,1e-6)
+        _attribute(root,'width',width,1e-6,True);_attribute(root,'depth',depth,1e-6,True)
         cmds.connectAttr(root+'.width',hist+'.width');cmds.connectAttr(root+'.depth',hist+'.height')
         for shape in cmds.listRelatives(root,shapes=True,fullPath=True) or []:cmds.setAttr(shape+'.doubleSided',False)
         _display(root)
@@ -146,6 +152,7 @@ def inspect_spring_environment(all_objects=True,nodes=None):
         data,owned=_record(root);kind=data['kind'];detail=dict(kind=kind,owned_nodes=len(owned),matrix=cmds.xform(root,q=True,worldSpace=True,matrix=True))
         names={'wind':['minForce','maxForce','frequency'],'capsule':['length','radius'],'plane':['width','depth']}[kind]
         for name in names:detail[name]=cmds.getAttr(root+'.'+name)
+        if kind!='wind':detail['dimension_unit']=cmds.currentUnit(q=True,linear=True) if cmds.getAttr(root+'.'+names[0],type=True)=='doubleLinear' else 'cm'
         if kind=='capsule':
             ends=[n for n in owned if cmds.attributeQuery('ubikSpringEndpoint',node=n,exists=True)];ends.sort(key=lambda n:cmds.getAttr(n+'.ubikSpringEndpoint'))
             if len(ends)!=2:raise ValueError('胶囊端点记录无效。')

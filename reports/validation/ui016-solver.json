@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "all182-native-form-parameter-help-source-and-callable-registration",
+    "native-bone-spring-execute-result-skipped-root-tip-and-window-undo-redo",
+    "native-substeps-inertia-stretch-and-subframe-keys-through-form",
+    "native-locked-output-feedback-before-animation-or-node-mutation",
+    "native-plane-environment-and-collision-enabled-solver-through-forms",
+    "native-distance-units-in-environment-result-tree",
+    "native-cycle-reference-pose-and-fast-contact-parameter-controls",
+    "native-bone-spring-form-help-and-parameter-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

@@ -17,7 +17,10 @@
     "invalid-dimensions-force-range-frequency-and-nonfinite-input-preflight",
     "altered-ownership-record-cannot-delete-unowned-foreign-node",
     "internally-owned-geometry-reparented-outside-root-is-retained",
-    "multi-chain-namespaced-capsules-single-undo-redo-with-original-scene-uuids"
+    "multi-chain-namespaced-capsules-single-undo-redo-with-original-scene-uuids",
+    "meter-dimension-defaults-native-distance-connections-and-later-unit-change",
+    "meter-scene-parented-arbitrary-axis-bone-capsule-physical-endpoint-parity",
+    "earlier-unitless-centimeter-dimension-record-retained-and-labeled"
   ],
   "legacy_executed": false,
   "host": "Maya2025-standalone"

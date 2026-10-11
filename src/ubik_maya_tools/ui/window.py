@@ -537,7 +537,7 @@ class ToolWindow(QtWidgets.QMainWindow):
                     data=result.details[node];root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],{'wind':'风力对象','capsule':'胶囊碰撞对象','plane':'平面碰撞对象'}[data['kind']]]);root.setToolTip(0,node)
                     labels={'minForce':'最小风力','maxForce':'最大风力','frequency':'风力频率','length':'长度','radius':'半径','width':'宽度','depth':'深度','owned_nodes':'内部节点数','endpoints':'端点世界位置'}
                     for key,label in labels.items():
-                        if key in data:QtWidgets.QTreeWidgetItem(root,[label,str(data[key])])
+                        if key in data:QtWidgets.QTreeWidgetItem(root,[label+('（'+data['dimension_unit']+'）' if key in {'length','radius','width','depth'} and data.get('dimension_unit') else ''),str(data[key])])
                     root.setExpanded(True)
                 else:self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             for node,reason in result.skipped.items():

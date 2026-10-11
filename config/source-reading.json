@@ -206,7 +206,7 @@
     ],
     "remaining_workflows": [
       "stable native Maya2025 Script Editor interface",
-      "spring solver/controller workflows in separate source 429adebfd36c",
+      "remaining spring controller/pose workflows in separate source 429adebfd36c",
       "additional renderer-specific validation requires compatible plugins"
     ],
     "resources": [
@@ -485,7 +485,7 @@
     "spring_interface_trace": {
       "report": "reports/source-audit/skinmagic-spring-dependency.json",
       "separate_source_id": "429adebfd36c",
-      "status": "separate-source-fully-read-environment-partially-implemented"
+      "status": "separate-source-fully-read-environment-and-bone-solver-partially-implemented"
     },
     "callback_coverage_report": "reports/source-audit/skinmagic-callback-coverage.json",
     "all_control_coverage_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
@@ -1020,7 +1020,6 @@
       "springMagic 30400; Feb2021; no explicit open source license in header; independent Python implementation"
     ],
     "remaining_workflows": [
-      "spring solver with capsule/plane collisions, twist, inertia, tension, stretch, wind and loop/pose match",
       "controller proxy binding and bake/clear",
       "bind pose and straight pose",
       "map shared bake/pose workflows and verify spring UI behavior",
@@ -1197,6 +1196,9 @@
           }
         ]
       }
+    ],
+    "additional_logic_records": [
+      "docs/batches/016-springmagic-bone-solver.md"
     ]
   }
 ]
