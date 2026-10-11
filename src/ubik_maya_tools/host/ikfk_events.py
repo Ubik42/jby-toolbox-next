@@ -1,4 +1,4 @@
-"""Owned UI-session jobs for selectable and enum-driven seamless switches."""
+"""Owned Maya-session jobs for selectable and enum-driven seamless switches."""
 from .scene import commands
 
 
@@ -10,7 +10,7 @@ class IKFKEvents:
         if self.jobs: return self
         cmds=commands()
         self.jobs=[cmds.scriptJob(event=['SelectionChanged',self.selection_changed],compressUndo=True),
-                   cmds.scriptJob(event=['SceneOpened',self.scan]),cmds.scriptJob(event=['NewSceneOpened',self.scan])]
+                   cmds.scriptJob(event=['SceneOpened',self.scene_changed]),cmds.scriptJob(event=['NewSceneOpened',self.scene_changed])]
         from maya.api import OpenMaya as om
         self.callbacks=[om.MEventMessage.addEventCallback(event,self.undo_redo) for event in ['Undo','Redo']]
         self.scan(); return self
@@ -21,6 +21,11 @@ class IKFKEvents:
 
     def resume(self):
         self.suspended=False
+        if self.jobs: self.scan()
+
+    def scene_changed(self,*args):
+        self.suspended=False; self.last_auto=None
+        self.scan()
 
     def scan(self,*args):
         cmds=commands()
@@ -94,3 +99,26 @@ class IKFKEvents:
         for callback in self.callbacks: om.MMessage.removeCallback(callback)
         self.callbacks=[]; self.suspended=False
         self.jobs=[]; self.attribute_jobs={}; self.last_auto=None
+
+
+_service=None
+
+
+def start_service():
+    """Start explicitly; retain automatic matching after the workbench closes."""
+    global _service
+    if _service is None:
+        _service=IKFKEvents()
+    _service.start(); _service.scan()
+    return _service
+
+
+def stop_service():
+    """Remove only this package's event jobs and callbacks."""
+    global _service
+    if _service is not None:
+        _service.close(); _service=None
+
+
+def service_running():
+    return _service is not None and bool(_service.jobs)

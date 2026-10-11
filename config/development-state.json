@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 39,
   "source_entry_read": 3,
-  "implemented_actions": 36,
-  "verified_actions": 36,
-  "covered_sources": 37,
-  "active_batch": "009-ik-fk-switch-system",
-  "next_step": "Integrate IK FK generation, matching configuration and switching forms; validate full native UI and owned session service lifecycle",
+  "implemented_actions": 39,
+  "verified_actions": 39,
+  "covered_sources": 39,
+  "active_batch": "010-spline-ik-and-segment-stretch",
+  "next_step": "Read complete segment and spline IK source logic, then implement unified chain, stretch and controller workflows",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -90,43 +90,51 @@
       "ui_check_groups": 6,
       "report": "reports/validation/batch008.json",
       "ui_report": "reports/validation/ui008.json"
+    },
+    {
+      "id": "009-ik-fk-switch-system",
+      "status": "scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 2,
+      "source_lines": 1276,
+      "numeric_reports": [
+        "reports/validation/batch009-build-probe.json",
+        "reports/validation/batch009-poses.json",
+        "reports/validation/batch009-stretch.json",
+        "reports/validation/batch009-multisegment.json",
+        "reports/validation/batch009-keys.json",
+        "reports/validation/batch009-environment.json",
+        "reports/validation/batch009-external.json",
+        "reports/validation/batch009-reference.json",
+        "reports/validation/batch009-controls.json",
+        "reports/validation/batch009-failure-restore.json"
+      ],
+      "ui_report": "reports/validation/ui009.json",
+      "ui_check_groups": 8,
+      "event_report": "reports/validation/ui009-events.json",
+      "recovery_reports": [
+        "reports/validation/ui009-recovery.json",
+        "reports/validation/ui009-spring-recovery.json"
+      ]
     }
   ],
-  "remaining_unmapped_sources": 188,
-  "ui_integrated_actions": 36,
+  "remaining_unmapped_sources": 186,
+  "ui_integrated_actions": 39,
   "current_batch_progress": {
-    "id": "009-ik-fk-switch-system",
-    "status": "spring-spatial-reference-and-full-range-validated",
-    "fully_read_sources": 2,
-    "source_lines": 1276,
+    "id": "010-spline-ik-and-segment-stretch",
+    "status": "planned",
+    "fully_read_sources": 0,
     "ready_actions_added": 0,
     "source_coverage_added": 0,
-    "modules": [
-      "features/ikfk.py",
-      "features/ikfk_match.py",
-      "host/ikfk_events.py"
+    "source_ids": [
+      "126de9243de7",
+      "cef1ed70b33a",
+      "61009c187292"
     ],
-    "limited_validation": "reports/validation/batch009-build-probe.json",
     "remaining": [
-      "Unified UI forms and real GUI button workflows",
-      "Owned session service lifecycle and scene persistence integration"
-    ],
-    "numeric_reports": [
-      "reports/validation/batch009-build-probe.json",
-      "reports/validation/batch009-poses.json",
-      "reports/validation/batch009-stretch.json",
-      "reports/validation/batch009-multisegment.json",
-      "reports/validation/batch009-keys.json",
-      "reports/validation/batch009-environment.json",
-      "reports/validation/batch009-external.json",
-      "reports/validation/batch009-reference.json",
-      "reports/validation/batch009-controls.json",
-      "reports/validation/batch009-failure-restore.json"
-    ],
-    "event_probe": "reports/validation/ui009-events.json",
-    "recovery_reports": [
-      "reports/validation/ui009-recovery.json",
-      "reports/validation/ui009-spring-recovery.json"
+      "Complete source reading and behavior map",
+      "Native scene and controller implementation",
+      "Unified forms and focused Maya 2025 validation"
     ]
   }
 }

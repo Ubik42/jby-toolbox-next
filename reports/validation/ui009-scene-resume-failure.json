@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-39-forms-and-default-values",
+    "generation-buttons-RP-with-FK-and-spring-IK-only-with-undo-redo",
+    "internal-configuration-keyed-match-buttons-and-undo-redo",
+    "external-ordered-source-loading-custom-attribute-and-match-buttons"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui009.py\", line 126, in check_reopen\n    near(state['joints'],state['before']);assert cmds.getAttr(state['controller']+'.blend')==10\n                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

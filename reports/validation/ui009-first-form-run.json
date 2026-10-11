@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-39-forms-and-default-values",
+    "generation-buttons-RP-with-FK-and-spring-IK-only-with-undo-redo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui009.py\", line 95, in run\n    cmds.joint(joints[0],edit=True,orientJoint='xyz',secondaryAxisOrient='yup',children=True,zeroScaleOrient=True);cmds.select(joints[0]);click('rig.ikfk')\n                                                                                                                                          ^^^^^^^^^^^^^^^^^\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui009.py\", line 21, in click\n    assert window.status.text().startswith('执行完成'),window.status.text()\nAssertionError: 工具未完成 · 骨骼链需要一个明确的直接子关节：|match_l_0|match_l_1|match_l_2\n"
+}

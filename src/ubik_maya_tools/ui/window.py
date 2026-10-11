@@ -46,6 +46,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.setMinimumSize(620, 550)
         self.setStyleSheet(STYLE)
         self.registry = builtin_registry()
+        from ..host.ikfk_events import start_service
+        start_service()
         self.widgets = {}
         self.current_tool_id = None
         self.rename_plan = None
@@ -222,6 +224,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         form.setVerticalSpacing(12)
         form.setFieldGrowthPolicy(QtWidgets.QFormLayout.FieldGrowthPolicy.ExpandingFieldsGrow)
         self.widgets = {}
+        self.source_loaders = {}
         for definition in FORMS[spec.id]:
             name, label, kind, default, *extra = definition
             if kind == 'bezier':
@@ -254,12 +257,13 @@ class ToolWindow(QtWidgets.QMainWindow):
                     widget.setPlaceholderText(extra[0])
                     widget.setToolTip(extra[0])
                 widget.textChanged.connect(self.invalidate_preview)
-                if kind=='source':
+                if kind in {'source','nodes'}:
                     row = QtWidgets.QHBoxLayout()
                     row.addWidget(widget,1)
                     load = QtWidgets.QPushButton('载入选择')
-                    load.clicked.connect(lambda _checked=False, w=widget, attr=(spec.id=='attribute.connect'): self.load_source(w,attr))
+                    load.clicked.connect(lambda _checked=False, w=widget, attr=(spec.id=='attribute.connect'), multiple=(kind=='nodes'): self.load_source(w,attr,multiple))
                     row.addWidget(load)
+                    self.source_loaders[name]=load
                     form.addRow(label,row)
                 else:
                     form.addRow(label,widget)
@@ -269,6 +273,13 @@ class ToolWindow(QtWidgets.QMainWindow):
             empty = QtWidgets.QLabel('此工具无需额外参数。请选择根控制器，再点击执行。')
             empty.setWordWrap(True)
             form.addRow(empty)
+        if spec.id=='rig.ikfk_match':
+            for label,enabled in [('启动自动切换',True),('停止自动切换',False)]:
+                button=QtWidgets.QPushButton(label)
+                button.clicked.connect(lambda _checked=False,value=enabled:self.set_ikfk_service(value))
+                form.addRow(button)
+            self.widgets['configuration'][1].currentIndexChanged.connect(self.update_ikfk_fields)
+            self.update_ikfk_fields()
         self.scroll.setWidget(container)
         is_rename = spec.id=='name.rename'
         self.drawing_stop.setVisible(spec.id=='joint.draw')
@@ -276,6 +287,17 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.preview.setVisible(is_rename)
         self.apply.setText('应用名称' if is_rename else '开始绘制' if spec.id=='joint.draw' else '执行工具')
         self.apply.setEnabled(not is_rename)
+
+    def update_ikfk_fields(self,*args):
+        external=self.widgets['configuration'][1].currentData()=='external'
+        for name in ('ik_control','pole_control','fk_controls','joints'):
+            self.widgets[name][1].setEnabled(external)
+            if name in self.source_loaders: self.source_loaders[name].setEnabled(external)
+
+    def set_ikfk_service(self,enabled):
+        from ..host.ikfk_events import start_service,stop_service
+        start_service() if enabled else stop_service()
+        self.status.setText('自动切换已启动。关闭工作台后，服务会继续运行。' if enabled else '自动切换已停止。用户仍可执行手动匹配与切换。')
 
     def invalidate_preview(self, *args):
         self.rename_plan = None
@@ -302,13 +324,13 @@ class ToolWindow(QtWidgets.QMainWindow):
         names = '、'.join(n.rsplit('|',1)[-1] for n in selection[:3])
         self.selection_label.setText(f'当前选择 · {len(selection)} 个对象' + ('\n'+names if names else '\n请在 Maya 中选择要处理的对象。'))
 
-    def load_source(self,widget,attribute=False):
+    def load_source(self,widget,attribute=False,multiple=False):
         from maya import cmds
         selection=cmds.ls(selection=True,long=True,objectsOnly=True) or []
         if not selection:
             self.show_error('请先选择一个来源对象。')
             return
-        value=selection[0]
+        value=' '.join(selection) if multiple else selection[0]
         if attribute:
             channels=(cmds.channelBox('mainChannelBox',query=True,selectedMainAttributes=True) or []) if cmds.channelBox('mainChannelBox',exists=True) else []
             value+='.'+(channels[0] if channels else 'translateX')
@@ -322,7 +344,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             elif kind in {'float','int'}: value=widget.value()
             elif kind=='bezier': value=widget.value()
             elif kind=='optional_number': value=float(widget.text()) if widget.text().strip() else None
-            elif kind in {'words','optional_words'}: value=widget.text().split() or (None if kind=='optional_words' else [])
+            elif kind in {'words','optional_words','nodes'}: value=widget.text().split() or (None if kind=='optional_words' else [])
             else: value=widget.text().strip()
             values[name]=value
         if self.current_tool_id=='attribute.reset' and values.get('attributes') is None:

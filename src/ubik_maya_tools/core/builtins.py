@@ -56,4 +56,10 @@ def builtin_registry():
         ('wire.paint','绘制线变形权重','paint_wire_weights','21ba5372b843'),
     ):
         registry.register(ToolSpec(tool_id,label,'变形器','ubik_maya_tools.host.painting:'+function,(source_id,),status='ready'))
+    for tool_id,label,entry,source in (
+        ('rig.ikfk','创建 IK/FK 绑定','features.ikfk:create_ikfk_rig','19444dde1c35'),
+        ('rig.ikfk_match','配置 IK/FK 无缝匹配','host.ikfk_tools:configure_matching','71ffda1573ce'),
+        ('rig.ikfk_switch','匹配并切换 IK/FK','features.ikfk_match:switch_ikfk','71ffda1573ce'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'绑定','ubik_maya_tools.'+entry,(source,),status='ready'))
     return registry

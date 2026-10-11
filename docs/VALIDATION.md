@@ -1,5 +1,7 @@
 # 当前验证状态
 
+工程累计完成 39 个动作，覆盖 39 项来源。第九批已通过场景、完整工作台和自动服务检查。下文按批次与轮次保留历史记录，当前结果以最后一轮和 development-state.json 为准。
+
 主要支持版本为 Maya 2025。第一批 8 个场景操作已经通过 11 项集中检查。检查包含实际场景结果、Undo、选择恢复、复合属性默认值、多 shape、锁定和连接属性、重名、引用节点、非法输入与依赖循环。
 
 报告：reports/validation/batch001.json。可重跑脚本：validation/batch001.py。测试场景：work/validation/batch001.ma。
@@ -22,7 +24,7 @@
 
 第二轮增加 batch009-poses.json、batch009-stretch.json 和 ui009-events.json。两个不同 FK 姿态与段长案例通过；三段普通 RP 案例仍未完成，错误切换已验证回滚。拉伸、肘部固定和跟随的三组检查通过。自动枚举、一次撤销、专用选择和所属事件清理的四组真实 GUI 检查通过。整体工作台表单、场景重开和多段 RP 的完整匹配仍需完成。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。35 个工程 Python 文件通过语法检查；36 个注册入口已经解析为可调用对象。
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。36 个工程 Python 文件通过语法检查；39 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 
@@ -37,3 +39,5 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 第四轮使用实际独立命令与 Undo/Redo 更正了早期撤销名称检查。当前 spring-recovery 报告通过五项检查；旧“历史清空”的结论不再成立。新增 keys 报告通过两段与三段的两帧播放及 Undo/Redo；environment 报告通过三个命名空间、父级变换与手掌模式案例；external 报告通过四项独立外部绑定检查。空间弹簧匹配报告仍失败，本批可用工具数量保持 36。
 
 第五轮的 multisegment 报告七个案例全部通过；原空间弹簧失败已解决。keys 报告增加空间弹簧两帧播放与 Undo/Redo；controls 报告通过五组边界、扭转和整体缩放检查；reference 报告通过四项引用角色检查；failure-restore 报告通过两条真实恢复路径。GUI spring-recovery 报告使用额外旋转驱动的失败场景，五项检查通过。工作台表单和自动服务接入仍待完成，本批尚未登记为可用工具。
+
+第六轮完成第九批。ui009.json 的八组实际工作台检查、ui009-events.json 的四组自动事件检查，以及 ui009-spring-recovery.json 的五组失败恢复检查全部通过。工作台关闭后，自动服务继续运行；场景重开会重建事件；停止服务保留其他 Maya 事件。第九批新增三个动作，覆盖两项来源。

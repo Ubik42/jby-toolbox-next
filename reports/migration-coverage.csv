@@ -1,4 +1,4 @@
-﻿source_id,source_name,source_path,status,new_tools,logic_record
+source_id,source_name,source_path,status,new_tools,logic_record
 631db94e269e,UV工具集,MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel,待读取实际逻辑,,
 780d5481508e,BH动画残影神器,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel,待读取实际逻辑,,
 f59bc558d337,CurveFilter,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py,待读取实际逻辑,,
@@ -182,13 +182,13 @@ a6d6c41bd7c1,测试渲染工具,MST5_2022_07_29_11_03_06/resource/tools/animate8
 a89a66ca656a,灯光创建工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/灯光创建工具.mel,待读取实际逻辑,,
 98b7b56049b6,烘焙法线贴图工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel,待读取实际逻辑,,
 ff5c04928bf5,FK单关节蒙皮绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/FK单关节蒙皮绑定工具.mel,Maya2025已验证,rig.fk_skin,docs/batches/006-fk-single-joint-skin-rig.md
-19444dde1c35,IKFK切换绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/IKFK切换绑定工具.mel,已完整读逻辑,,docs/batches/009-ik-fk-switch-system.md
+19444dde1c35,IKFK切换绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/IKFK切换绑定工具.mel,Maya2025已验证,rig.ikfk,docs/batches/009-ik-fk-switch-system.md
 489ec9201e93,IK控制器绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/IK控制器绑定工具.mel,Maya2025已验证,rig.ik_control,docs/batches/008-ik-and-rigging-helpers.md
 f7c7081b728c,MAYA簇权重绘制工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA簇权重绘制工具.mel,Maya2025已验证,cluster.paint,docs/batches/005-skinning-and-weight-transfer.md
 05f9ec9cfd4e,MAYA链条履带绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA链条履带绑定工具.mel,待读取实际逻辑,,
 488cecdc7c5c,adv手掌轴向编辑工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv手掌轴向编辑工具.mel,待读取实际逻辑,,
 297725cd9397,adv表情曲线控制器绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv表情曲线控制器绑定工具.mel,待读取实际逻辑,,
-71ffda1573ce,ikfk无缝切换绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/ikfk无缝切换绑定工具.mel,已完整读逻辑,,docs/batches/009-ik-fk-switch-system.md
+71ffda1573ce,ikfk无缝切换绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/ikfk无缝切换绑定工具.mel,Maya2025已验证,rig.ikfk_match;rig.ikfk_switch,docs/batches/009-ik-fk-switch-system.md
 9d26ef39282c,关节FK控制绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节FK控制绑定工具.mel,Maya2025已验证,rig.fk,docs/batches/003-fk-and-joint-tools.md
 8f6eb45d35aa,关节显示模式工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节显示模式工具.mel,Maya2025已验证,joint.display,docs/batches/001-general-utilities.md
 0e364c97a9b3,关节绘制工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节绘制工具.mel,Maya2025已验证,joint.draw,docs/batches/004-attachments-and-drawn-joints.md

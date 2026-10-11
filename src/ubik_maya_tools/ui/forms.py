@@ -147,3 +147,34 @@ SOURCES = {
     'attribute.add_numeric': '老船／Animate8 · 批量添加属性工具',
     'attribute.connect': '老船／Animate8 · 批量连接属性工具',
 }
+
+
+FORMS.update({
+    'rig.ikfk': [('segments','骨骼段数','int',2,1,10),
+        ('radius','控制器大小','float',1.0,0.001,10000),
+        ('create_fk','同时创建 FK 控制器','bool',True),
+        ('hand_mode','保留末端手部关节','bool',False),
+        ('spring','使用弹簧求解器','bool',False),
+        ('master','总控制器（可留空）','source','','工具使用总控制器的 Y 缩放补偿整体缩放')],
+    'rig.ikfk_match': [('configuration','绑定来源','choice','internal',[('本工程生成的绑定','internal'),('已有外部绑定','external')]),
+        ('controller','切换控制器','source','','本工程绑定可选择 IK 控制器，或载入切换控制器'),
+        ('attribute','数值切换属性','text','ikfk','属性值 0 对应 FK，10 对应 IK'),
+        ('ik_control','IK 控制器','source','','外部绑定需要填写'),
+        ('pole_control','极向量控制器','source','','外部绑定需要填写'),
+        ('fk_controls','FK 控制器（根到末端）','nodes','','请按骨骼顺序载入多个控制器'),
+        ('joints','绑定关节（根到末端）','nodes','','数量与 FK 控制器一致'),
+        ('automatic','配置后启动自动切换','bool',True)],
+    'rig.ikfk_switch': [('controller','绑定控制器','source','','留空时使用当前选择'),
+        ('mode','切换到','choice','toggle',[('另一种模式','toggle'),('IK','ik'),('FK','fk')]),
+        ('key','同时设置关键帧','bool',False)],
+})
+HELP.update({
+    'rig.ikfk':'请选择沿本地 X 轴排列的骨骼链起点。工具创建 IK、极向量与 FK 控制器。骨骼段数表示起点到末端之间的段数。弹簧模式适合多段链。',
+    'rig.ikfk_match':'本工程绑定只需指定一个绑定控制器。外部绑定需要按根到末端的顺序载入 FK 控制器与对应关节。配置后，用户可以修改 ikfkSwitch 属性或选择自动切换环。自动服务会继续运行，直到用户停止服务或退出 Maya。',
+    'rig.ikfk_switch':'工具先匹配控制器，再切换 IK/FK。设置关键帧会保存控制器、切换属性和必要的求解器状态。工具会检查完整骨骼姿态；失败时会恢复本次改动。',
+})
+SOURCES.update({
+    'rig.ikfk':'Animate8 · 老船 · IKFK 切换绑定工具；原文件声明限学习与个人创作，商用需授权',
+    'rig.ikfk_match':'Animate8 · 老船 · IKFK 无缝切换绑定工具；原文件声明限学习与个人创作，商用需授权',
+    'rig.ikfk_switch':'Animate8 · 老船 · IKFK 无缝切换绑定工具；原文件声明限学习与个人创作，商用需授权',
+})
