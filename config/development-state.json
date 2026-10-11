@@ -8,7 +8,7 @@
   "verified_actions": 36,
   "covered_sources": 37,
   "active_batch": "009-ik-fk-switch-system",
-  "next_step": "Fix automatic failed-match Undo history; correct spatial spring IK matching; verify transforms/namespaces, external rigs and keys; integrate UI",
+  "next_step": "Correct spatial spring IK matching; broaden scaling/twist/error checks; integrate IK FK UI and owned session services",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -96,7 +96,7 @@
   "ui_integrated_actions": 36,
   "current_batch_progress": {
     "id": "009-ik-fk-switch-system",
-    "status": "rp-multisegment-and-callback-recovery-probe",
+    "status": "keyed-poses-environment-and-recovery-probe",
     "fully_read_sources": 2,
     "source_lines": 1276,
     "ready_actions_added": 0,
@@ -108,18 +108,18 @@
     ],
     "limited_validation": "reports/validation/batch009-build-probe.json",
     "remaining": [
-      "Automatic failed-match restoration must preserve previous Undo history",
       "Spatial spring IK matching on 3-5 segments",
-      "Hand mode, parent transforms and namespaces",
-      "External rig configuration",
-      "Keyframes and additional matching Undo",
-      "UI integration and full native GUI"
+      "Additional master-scale, twist and error-input cases",
+      "UI integration and full native GUI with session service lifecycle"
     ],
     "numeric_reports": [
       "reports/validation/batch009-build-probe.json",
       "reports/validation/batch009-poses.json",
       "reports/validation/batch009-stretch.json",
-      "reports/validation/batch009-multisegment.json"
+      "reports/validation/batch009-multisegment.json",
+      "reports/validation/batch009-keys.json",
+      "reports/validation/batch009-environment.json",
+      "reports/validation/batch009-external.json"
     ],
     "event_probe": "reports/validation/ui009-events.json",
     "recovery_reports": [

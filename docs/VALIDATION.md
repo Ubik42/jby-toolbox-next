@@ -33,3 +33,5 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 第三轮新增 batch009-multisegment.json 和两个 recovery GUI 报告。原 batch009-poses.json 的三个案例已全部通过。多段报告的四个普通 RP 案例通过；三个空间弹簧案例仍失败，报告整体保持 failed。自动失败恢复和重开场景的检查使用原生事件；脚本还核对原有独立撤销历史。新增检查仍未完成手掌模式、父级变换、外部绑定、关键帧与工作台接入。可用工具数量保持 36。
 
 追加的独立历史检查使 ui009-spring-recovery.json 保持 failed：场景值已恢复，但回调后的撤销历史为空。开发者保存了 history-failure 报告。原先对空历史调用 Undo 的检查不能证明它保留其他操作；当前检查已加入独立编辑。该问题仍待修复。
+
+第四轮使用实际独立命令与 Undo/Redo 更正了早期撤销名称检查。当前 spring-recovery 报告通过五项检查；旧“历史清空”的结论不再成立。新增 keys 报告通过两段与三段的两帧播放及 Undo/Redo；environment 报告通过三个命名空间、父级变换与手掌模式案例；external 报告通过四项独立外部绑定检查。空间弹簧匹配报告仍失败，本批可用工具数量保持 36。

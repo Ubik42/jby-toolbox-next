@@ -41,7 +41,7 @@ def pole_position(points,distance=None,fallback=(0,1,0)):
     middle=om.MVector(*points[1 if len(points)<=3 else 2])
     if axis.length()<1e-8: raise ValueError('起点与终点距离过小，无法确定极向量。')
     projected=start+axis*((middle-start)*axis/(axis*axis)); normal=middle-projected
-    if normal.length()<1e-8:
+    if normal.length()<max(1e-8,axis.length()*1e-6):
         normal=om.MVector(*fallback); normal-=axis*(normal*axis/(axis*axis))
         if normal.length()<1e-8:
             normal=om.MVector(0,0,1); normal-=axis*(normal*axis/(axis*axis))

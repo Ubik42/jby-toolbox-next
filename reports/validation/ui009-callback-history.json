@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "cases": [
+    {
+      "mode": "none",
+      "callback_entries": [],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 1,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "empty",
+      "callback_entries": [
+        {
+          "name": "__main__.exercise",
+          "state": true
+        }
+      ],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 1,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "write-other",
+      "callback_entries": [
+        {
+          "name": "__main__.exercise",
+          "state": true
+        }
+      ],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 1,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "warning",
+      "callback_entries": [
+        {
+          "name": "__main__.exercise",
+          "state": true
+        }
+      ],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 1,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "caught-error",
+      "callback_entries": [
+        {
+          "name": "__main__.exercise",
+          "state": true
+        }
+      ],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 1,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "restore-cmds",
+      "callback_entries": [
+        {
+          "name": "__main__.exercise",
+          "state": true
+        },
+        {
+          "name": "__main__.exercise",
+          "state": true
+        }
+      ],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 0,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "restore-api",
+      "callback_entries": [
+        {
+          "name": "__main__.exercise",
+          "state": true
+        },
+        {
+          "name": "__main__.exercise",
+          "state": true
+        }
+      ],
+      "before": "",
+      "after_input": "",
+      "after_idle": "__main__.exercise",
+      "input_value": 0,
+      "previous_value": 2.0,
+      "undo_states": [
+        {
+          "input": 0,
+          "previous": 0.0,
+          "output": 0.0
+        }
+      ]
+    }
+  ]
+}

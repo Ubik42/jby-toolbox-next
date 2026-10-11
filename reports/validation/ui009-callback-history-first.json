@@ -1,0 +1,111 @@
+{
+  "cases": [
+    {
+      "previous_value": 2.0,
+      "input_value": 1,
+      "mode": "empty",
+      "before": "PreviousIndependentEdit",
+      "callback_count": 1,
+      "after_input": "",
+      "after_idle": "rendererSceneOpenedCallback",
+      "first_entries": [
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        }
+      ]
+    },
+    {
+      "previous_value": 2.0,
+      "input_value": 1,
+      "mode": "write-other",
+      "before": "PreviousIndependentEdit",
+      "callback_count": 1,
+      "after_input": "",
+      "after_idle": "rendererSceneOpenedCallback",
+      "first_entries": [
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        }
+      ]
+    },
+    {
+      "previous_value": 2.0,
+      "input_value": 1,
+      "mode": "warning",
+      "before": "PreviousIndependentEdit",
+      "callback_count": 1,
+      "after_input": "",
+      "after_idle": "rendererSceneOpenedCallback",
+      "first_entries": [
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        }
+      ]
+    },
+    {
+      "previous_value": 2.0,
+      "input_value": 1,
+      "mode": "caught-error",
+      "before": "PreviousIndependentEdit",
+      "callback_count": 1,
+      "after_input": "",
+      "after_idle": "rendererSceneOpenedCallback",
+      "first_entries": [
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        }
+      ]
+    },
+    {
+      "previous_value": 2.0,
+      "input_value": 0,
+      "mode": "restore-cmds",
+      "before": "PreviousIndependentEdit",
+      "callback_count": 3613,
+      "after_input": "",
+      "after_idle": "rendererSceneOpenedCallback",
+      "first_entries": [
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        },
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        },
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        }
+      ]
+    },
+    {
+      "previous_value": 2.0,
+      "input_value": 0,
+      "mode": "restore-api",
+      "before": "PreviousIndependentEdit",
+      "callback_count": 4443,
+      "after_input": "",
+      "after_idle": "rendererSceneOpenedCallback",
+      "first_entries": [
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        },
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        },
+        {
+          "name": "rendererSceneOpenedCallback",
+          "state": true
+        }
+      ]
+    }
+  ],
+  "status": "completed"
+}

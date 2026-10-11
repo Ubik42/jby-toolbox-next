@@ -58,10 +58,7 @@ class IKFKEvents:
             settings=json.loads(cmds.getAttr(meta+'.matchSettings'))
             restored=0 if cmds.getAttr(controller+'.'+settings['attribute'])>=5 else 1
             if cmds.getAttr(controller+'.ikfkSwitch')!=restored:
-                # The input setAttr command is still executing here. Restore its
-                # enum directly as part of the failed invocation's restoration.
-                selection=om.MSelectionList(); selection.add(controller+'.ikfkSwitch')
-                selection.getPlug(0).setInt(restored)
+                cmds.setAttr(controller+'.ikfkSwitch',restored)
             om.MGlobal.displayWarning('IK/FK 自动匹配失败：'+str(exc))
         finally: self.running=False
 

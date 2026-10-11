@@ -1,0 +1,44 @@
+{
+  "status": "failed",
+  "cases": [
+    {
+      "segments": 2,
+      "status": "passed",
+      "pose_errors": {
+        "1": 1.5402141007037073e-08,
+        "20": 9.538267481401519e-09
+      },
+      "undo_redo": true
+    }
+  ],
+  "undo_diagnostics": [
+    {
+      "segments": 2,
+      "undo_name": "无缝切换 IK/FK [6ee598ca]",
+      "keys_before": [
+        10.0,
+        10.0
+      ],
+      "redo_name": "无缝切换 IK/FK [6ee598ca]",
+      "after_redo": 10.0,
+      "keys_after_redo": [
+        10.0,
+        10.0
+      ]
+    },
+    {
+      "segments": 3,
+      "undo_name": "无缝切换 IK/FK [2e3fbfdf]",
+      "keys_before": [
+        10.0,
+        10.0
+      ],
+      "redo_name": "无缝切换 IK/FK [2e3fbfdf]",
+      "after_redo": 0.0,
+      "keys_after_redo": [
+        10.0
+      ]
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch009_keys.py\", line 37, in <module>\n    assert cmds.getAttr(switch+'.ikfk')==10\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

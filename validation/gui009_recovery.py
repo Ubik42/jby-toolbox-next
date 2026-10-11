@@ -33,12 +33,24 @@ def failure_check():
         assert all(cmds.getAttr(p)==v for p,v in values.items())
         report['passed'].append('failed-auto-match-restores-pose-controls-and-enum')
         report['failure_undo_name']=cmds.undoInfo(query=True,undoName=True)
-        report['history_preserved']=cmds.undoInfo(query=True,undoName=True)=='PreviousIndependentEdit'
-        if report['history_preserved']:
-            cmds.undo(); unchanged(); assert cmds.getAttr('recoveryUndoMarker.translateX')==0
+        report['undo_steps']=[]
+        for _ in range(2):
+            if cmds.undoInfo(query=True,undoQueueEmpty=True): break
+            cmds.undo(); unchanged()
+            value=cmds.getAttr('recoveryUndoMarker.translateX')
+            report['undo_steps'].append(value)
+            assert cmds.getAttr(switch+'.ikfk')==0 and cmds.getAttr(switch+'.ikfkSwitch')==1
+            if value==0: break
+        report['history_preserved']=cmds.getAttr('recoveryUndoMarker.translateX')==0
+        assert report['history_preserved']
         report['after_failure_undo']={'blend':cmds.getAttr(switch+'.ikfk'),'enum':cmds.getAttr(switch+'.ikfkSwitch'),'next_undo':cmds.undoInfo(query=True,undoName=True)}
         assert cmds.getAttr(switch+'.ikfk')==0 and cmds.getAttr(switch+'.ikfkSwitch')==1
         if report['history_preserved']: report['passed'].append('failed-auto-match-preserves-prior-independent-undo')
+        for _ in report['undo_steps']:
+            cmds.redo(); unchanged()
+            assert cmds.getAttr(switch+'.ikfk')==0 and cmds.getAttr(switch+'.ikfkSwitch')==1
+        assert cmds.getAttr('recoveryUndoMarker.translateX')==2
+        report['passed'].append('prior-edit-and-failed-input-redo-retain-pose')
         old_jobs=[v[0] for v in manager.attribute_jobs.values()]
         cmds.file(rename=str(ROOT/'local/maya2025-gui-validation/ikfk-recovery.ma'))
         cmds.file(save=True,type='mayaAscii',force=True)
@@ -68,16 +80,21 @@ def reopened_failure_check():
 
 def trigger_failure():
     try:
-        cmds.createNode('transform',name='recoveryUndoMarker')
-        cmds.flushUndo()
-        cmds.undoInfo(openChunk=True,chunkName='PreviousIndependentEdit')
-        cmds.setAttr('recoveryUndoMarker.translateX',2)
-        cmds.undoInfo(closeChunk=True)
         report['history_before_input']={'name':cmds.undoInfo(query=True,undoName=True),'state':cmds.undoInfo(query=True,state=True)}
         cmds.setAttr(result.switch_controls[0]+'.ikfkSwitch',0)
         report['history_after_input']={'name':cmds.undoInfo(query=True,undoName=True),'state':cmds.undoInfo(query=True,state=True)}
         QtCore.QTimer.singleShot(250,failure_check)
     except Exception: finish(traceback.format_exc())
+
+def previous_edit():
+    try:
+        cmds.setAttr('recoveryUndoMarker.translateX',2)
+        QtCore.QTimer.singleShot(250,lambda:cmds.evalDeferred(trigger_failure,lowestPriority=True))
+    except Exception: finish(traceback.format_exc())
+
+def begin_history_check():
+    cmds.flushUndo()
+    cmds.evalDeferred(previous_edit,lowestPriority=True)
 
 def run():
     global manager,window,result,before,values
@@ -102,7 +119,8 @@ def run():
         attrs=['translate','rotate','length','length0','length1','length2','strech','shortLimit']
         values={c+'.'+a:cmds.getAttr(c+'.'+a) for c in controls for a in attrs if cmds.objExists(c+'.'+a)}
         manager=IKFKEvents().start()
-        QtCore.QTimer.singleShot(700,trigger_failure)
+        cmds.createNode('transform',name='recoveryUndoMarker')
+        QtCore.QTimer.singleShot(700,begin_history_check)
     except Exception: finish(traceback.format_exc())
 QtCore.QTimer.singleShot(1800,run)
 

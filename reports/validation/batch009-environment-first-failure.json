@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "cases": [
+    {
+      "hand_mode": false,
+      "parent_scale": 1,
+      "status": "failed",
+      "creation_error": 1.7763568394002505e-15,
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch009_environment.py\", line 33, in <module>\n    switch_ikfk(result.metadata[0],'fk'); switch_ikfk(result.metadata[0],'ik')\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\ikfk_match.py\", line 178, in switch_ikfk\n    if error>1e-4: raise ValueError(f'当前求解器尚未保持该姿态，世界矩阵最大误差为 {error:.8g}。本次切换已撤销。')\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 当前求解器尚未保持该姿态，世界矩阵最大误差为 1.7923941。本次切换已撤销。\n"
+    },
+    {
+      "hand_mode": true,
+      "parent_scale": 1,
+      "status": "passed",
+      "creation_error": 1.7763568394002505e-15,
+      "roundtrip_error": 5.542233338928781e-13
+    },
+    {
+      "hand_mode": true,
+      "parent_scale": 1.5,
+      "status": "passed",
+      "creation_error": 7.105427357601002e-15,
+      "roundtrip_error": 8.881784197001252e-15
+    }
+  ]
+}

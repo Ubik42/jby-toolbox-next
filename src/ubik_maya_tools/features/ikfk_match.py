@@ -121,11 +121,18 @@ def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
     points=[_position(j) for j in joints]; scales=[cmds.getAttr(j+'.scaleX') for j in joints[:-1]]
     original_pose=[cmds.xform(j,q=True,ws=True,matrix=True) for j in joints]
     ik_pose_matches=False
-    if own_rig and len(points)>3 and not rig_settings['spring']:
+    if own_rig:
         ik_pose_matches=max(abs(a-b) for j,matrix in zip(role_nodes(meta,'ik'),original_pose) for a,b in zip(cmds.xform(j,q=True,ws=True,matrix=True),matrix))<1e-4
     _check(controller,[settings['attribute'],'ikfkSwitch'])
     for c in controls if mode=='fk' else [ik]: _validate_control(c,rotation=True,position=mode=='ik')
     if mode=='ik': _validate_control(pole,position=True)
+    if own_rig:
+        if mode=='fk':
+            for c in controls[:-1]: _check(c,['length'])
+        else:
+            attrs=[f'length{i}' for i in range(len(scales))]+['shortLimit','strech']
+            if cmds.objExists(ik+'.lockElobow'): attrs.append('lockElobow')
+            _check(ik,attrs)
     changed=[]
     with (_job_transaction(meta,controller,settings['attribute'],controls,ik,pole) if _compress_job else atomic_undo_group('无缝切换 IK/FK')):
         snapshots=[]
@@ -134,7 +141,7 @@ def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
         try:
             if mode=='fk':
                 for i,(control,snapshot) in enumerate(zip(controls,snapshots)):
-                    if i<len(scales) and cmds.objExists(control+'.length'): cmds.setAttr(control+'.length',scales[i])
+                    if own_rig and i<len(scales): cmds.setAttr(control+'.length',scales[i])
                     cmds.matchTransform(control,snapshot,rotation=True,position=False,scale=False); changed.append(control)
             else:
                 cmds.matchTransform(ik,snapshots[-1],rotation=True,position=True,scale=False)
@@ -151,19 +158,37 @@ def switch_ikfk(controller='',mode='toggle',key=False,_compress_job=False):
                         cmds.setAttr(handle+'.ikBlend',0)
                         for joint,bound in zip(ik_joints[:-1],joints[:-1]):
                             _set_joint_world_rotation(joint,cmds.xform(bound,q=True,ws=True,matrix=True))
-                            cmds.joint(joint,edit=True,setPreferredAngles=True)
-                        solver=cmds.listConnections(handle+'.ikSolver',source=True,destination=False)[0]
+                            cmds.setAttr(joint+'.preferredAngle',*cmds.getAttr(joint+'.rotate')[0],type='double3')
                         cmds.setAttr(handle+'.ikBlend',1)
-                        cmds.ikSolver(solver,edit=True,epsilon=1e-9,maxIterations=1000)
-                        cmds.dgdirty(handle)
                 changed.extend([ik,pole])
             cmds.setAttr(plug,settings['ik_value'] if mode=='ik' else settings['fk_value'])
+            if own_rig and mode=='ik' and len(joints)>2 and not ik_pose_matches:
+                # RP's cached reference plane can differ from the new preferred
+                # pose. Rotate the pole by the measured root rotation difference.
+                from maya.api import OpenMaya as om
+                actual=om.MTransformationMatrix(om.MMatrix(cmds.xform(joints[0],q=True,ws=True,matrix=True))).rotation(asQuaternion=True).asMatrix()
+                desired=om.MTransformationMatrix(om.MMatrix(original_pose[0])).rotation(asQuaternion=True).asMatrix()
+                delta=actual.inverse()*desired
+                root=om.MVector(*points[0]); offset=om.MVector(*_position(pole))-root
+                target=offset*delta+root
+                cmds.xform(pole,worldSpace=True,translation=list(target))
             enum=0 if mode=='ik' else 1
             if cmds.getAttr(controller+'.ikfkSwitch')!=enum: cmds.setAttr(controller+'.ikfkSwitch',enum)
             error=max(abs(a-b) for joint,matrix in zip(joints,original_pose) for a,b in zip(cmds.xform(joint,q=True,ws=True,matrix=True),matrix))
             if error>1e-4: raise ValueError(f'当前求解器尚未保持该姿态，世界矩阵最大误差为 {error:.8g}。本次切换已撤销。')
             if key:
-                for control in changed: cmds.setKeyframe(control,attribute=['rotateX','rotateY','rotateZ']+(['translateX','translateY','translateZ'] if mode=='ik' else []))
+                for control in changed:
+                    attrs=['translate'+axis for axis in 'XYZ'] if control==pole else ['rotate'+axis for axis in 'XYZ']
+                    if mode=='ik' and control==ik: attrs.extend('translate'+axis for axis in 'XYZ')
+                    if own_rig and mode=='fk' and cmds.objExists(control+'.length'): attrs.append('length')
+                    if own_rig and control==ik:
+                        attrs.extend(f'length{i}' for i in range(len(scales)))
+                        attrs.extend(['shortLimit','strech'])
+                        if cmds.objExists(ik+'.lockElobow'): attrs.append('lockElobow')
+                    cmds.setKeyframe(control,attribute=attrs)
+                if own_rig and mode=='ik' and len(joints)>3:
+                    for joint in role_nodes(meta,'ik')[:-1]: cmds.setKeyframe(joint,attribute=['preferredAngle'+axis for axis in 'XYZ'])
                 cmds.setKeyframe(controller,attribute=[settings['attribute'],'ikfkSwitch'])
+                cmds.keyTangent(controller,attribute=[settings['attribute'],'ikfkSwitch'],outTangentType='step')
         finally: cmds.delete(snapshots)
     return OperationResult(changed=changed+[controller])

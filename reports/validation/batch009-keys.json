@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "segments": 2,
+      "status": "passed",
+      "pose_errors": {
+        "1": 1.5402141007037073e-08,
+        "20": 9.538267481401519e-09
+      },
+      "undo_redo": true
+    },
+    {
+      "segments": 3,
+      "status": "passed",
+      "pose_errors": {
+        "1": 1.7247998584934976e-08,
+        "20": 4.44188053005945e-08
+      },
+      "undo_redo": true
+    }
+  ],
+  "undo_diagnostics": [
+    {
+      "segments": 2,
+      "undo_name": "无缝切换 IK/FK [9d4b6e33]",
+      "keys_before": [
+        10.0,
+        10.0
+      ],
+      "redo_name": "无缝切换 IK/FK [9d4b6e33]",
+      "after_redo": 10.0,
+      "keys_after_redo": [
+        10.0,
+        10.0
+      ]
+    },
+    {
+      "segments": 3,
+      "undo_name": "无缝切换 IK/FK [2bc7a05f]",
+      "keys_before": [
+        10.0,
+        10.0
+      ],
+      "redo_name": "无缝切换 IK/FK [2bc7a05f]",
+      "after_redo": 10.0,
+      "keys_after_redo": [
+        10.0,
+        10.0
+      ]
+    }
+  ]
+}
