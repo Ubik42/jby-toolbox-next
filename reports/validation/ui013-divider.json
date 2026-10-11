@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-71-forms-and-defaults",
+    "base-target-loaders-three-guides-button-and-full-create-undo-redo",
+    "divide-button-negative-slider-controls-real-model-reconstruction-build-undo-redo",
+    "existing-deformer-and-multiple-controller-loaders-append-positive-targets-without-extra-controls",
+    "open-nurbs-ribbon-guides-and-divide-buttons-native-surface-reconstruction",
+    "crossed-guides-and-empty-target-errors-without-scene-writes-and-narrow-layout"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

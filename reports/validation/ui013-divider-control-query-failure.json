@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-71-forms-and-defaults",
+    "base-target-loaders-three-guides-button-and-full-create-undo-redo"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui013-divider.py\", line 47, in run\n    controls=cmds.ls('*_control?',type='transform',long=True);assert len(controls)==3\n                                                                     ^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

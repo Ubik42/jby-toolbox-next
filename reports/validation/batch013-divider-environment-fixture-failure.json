@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "three-axes-twenty-divisions-and-guides-follow-target-transforms",
+    "namespace-prefix-and-guide-rename-use-indexed-message-links",
+    "automatic-intermediate-base-on-deformed-mesh-appends-existing-native-deformer",
+    "existing-controllers-preserve-negative-range-and-positive-output-clamps-opposite-motion"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-divider-environment.py\", line 49, in <module>\n    rejected(d.create_division_guides,base=b,target=cmds.nurbsSphere()[0])\n                                                    ^^^^^^^^^^^^^^^^\nAttributeError: module 'maya.cmds' has no attribute 'nurbsSphere'\n"
+}

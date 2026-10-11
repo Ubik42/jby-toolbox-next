@@ -2,13 +2,15 @@
   "status": "in-progress",
   "source_ids": [
     "3d9013aeefa7",
-    "df7cc0569966"
+    "df7cc0569966",
+    "f2b3a349bc73"
   ],
-  "fully_read_sources": 2,
-  "fully_read_lines": 1923,
+  "fully_read_sources": 3,
+  "fully_read_lines": 2615,
   "implemented_sources": [
     "3d9013aeefa7",
-    "df7cc0569966"
+    "df7cc0569966",
+    "f2b3a349bc73"
   ],
   "read_unimplemented_sources": [],
   "files": [
@@ -39,21 +41,23 @@
           1179
         ]
       ]
-    }
-  ],
-  "partial_sources": [
+    },
     {
       "source_id": "f2b3a349bc73",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
+      "sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
       "lines": 692,
-      "fully_read": false,
+      "encoding": "utf-8",
+      "fully_read": true,
       "read_ranges": [
         [
           1,
-          90
+          692
         ]
       ]
     }
   ],
+  "partial_sources": [],
   "unread_sources": [
     "d637f4463cae"
   ]

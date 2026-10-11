@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "smooth-partition-unity-on-centers-transitions-and-outside-end-regions",
+    "guides-create-undo-redo-divided-targets-native-blend-all-weights-reconstruct-sculpt-build-undo-redo",
+    "movable-middle-plane-smooth-center-result-and-created-slider-controls-drive-native-model",
+    "negative-direction-circle-controls-clamp-and-half-native-deformation",
+    "existing-controller-inputs-existing-deformer-sparse-index-append-preserves-existing-weight-and-model",
+    "open-nurbs-ribbon-correct-double-cv-indexing-all-partitions-reconstruct-native-surface",
+    "object-space-division-with-different-layout-rotation-and-scale",
+    "crossed-or-missing-guide-rejected-before-native-scene-writes",
+    "mid-build-failure-restores-all-native-nodes-original-guides-and-input-model",
+    "scene-persistent-guide-model-links-reopen-renamed-target-and-build"
+  ]
+}

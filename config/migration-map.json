@@ -1829,5 +1829,53 @@
     "source_license_notes": [
       "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
     ]
+  },
+  {
+    "source_id": "f2b3a349bc73",
+    "source_name": "blendDivider_ver_1.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
+    "source_sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
+    "new_tool_id": "target.division_guides",
+    "entrypoint": "ubik_maya_tools.features.blend_divider:create_division_guides",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-divider.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-divider-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-divider.json",
+    "logic_record": "docs/batches/013-blend-divider.md",
+    "source_license_notes": [
+      "Jingtian Li / BlendShape Divider 1.0 / reference BlendTapper 5.0; visible source lacks an open-source license; independently implemented local-space mesh and open NURBS division workflows"
+    ]
+  },
+  {
+    "source_id": "f2b3a349bc73",
+    "source_name": "blendDivider_ver_1.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
+    "source_sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
+    "new_tool_id": "target.divide",
+    "entrypoint": "ubik_maya_tools.features.blend_divider:build_divided_targets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-divider.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-divider-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-divider.json",
+    "logic_record": "docs/batches/013-blend-divider.md",
+    "source_license_notes": [
+      "Jingtian Li / BlendShape Divider 1.0 / reference BlendTapper 5.0; visible source lacks an open-source license; independently implemented local-space mesh and open NURBS division workflows"
+    ]
   }
 ]

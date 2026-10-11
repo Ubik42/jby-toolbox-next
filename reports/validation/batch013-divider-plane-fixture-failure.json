@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "smooth-partition-unity-on-centers-transitions-and-outside-end-regions",
+    "guides-create-undo-redo-divided-targets-native-blend-all-weights-reconstruct-sculpt-build-undo-redo",
+    "movable-middle-plane-smooth-center-result-and-created-slider-controls-drive-native-model",
+    "negative-direction-circle-controls-clamp-and-half-native-deformation",
+    "existing-controller-inputs-existing-deformer-sparse-index-append-preserves-existing-weight-and-model"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-divider.py\", line 46, in <module>\n    base,target=scene(surface=True);r=d.create_division_guides(base=base,target=target,divisions=3);result=d.build_divided_targets(record=r.metadata[0],create_controls=False)\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\blend_divider.py\", line 61, in create_division_guides\n    if high[a]-low[a]<=tolerance:raise ValueError('改动区域在分割轴上过窄，请选择其他轴或扩大目标改动范围。')\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 改动区域在分割轴上过窄，请选择其他轴或扩大目标改动范围。\n"
+}

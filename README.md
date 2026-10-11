@@ -2,9 +2,9 @@
 
 本工程持续迁移劲爆羊工具盒 4.3.18 的绑定与通用工具。主要支持版本为 **Maya 2025**。工程使用 Maya 自带的 Python 3.11、PySide6 与 shiboken6。
 
-工程跟踪 225 项来源候选。开发者已完整读取 51 项来源，累计实现并验证 69 个参数化工具，覆盖 51 项来源。中文工作台已经接入全部 69 个工具。工程还需处理 174 项未覆盖来源，并完成安装、卸载与完整交付。
+工程跟踪 225 项来源候选。开发者已完整读取 52 项来源，累计实现并验证 71 个参数化工具，覆盖 52 项来源。中文工作台已经接入全部 71 个工具。工程还需处理 173 项未覆盖来源，并完成安装、卸载与完整交付。
 
-第十一批已完成五项来源的迁移，新增十个工具。弹簧曲线、簇控制器、曲线点控制器、线变形与两种软修改流程共通过 41 组场景检查和 16 组工作台检查。第十二批已完成可变 FK、可变 IK、延迟跟随动画和调试清理四个工具，累计通过 23 组场景检查和八组工作台检查。第十三批已完成目标对称、形态运算与交互恢复，共十三个操作。该批通过 20 组场景检查和十一组工作台检查。目标拆分与蒙皮修型继续开发。当前状态以 [config/development-state.json](config/development-state.json) 为准。长期开发要求位于 [GOAL.md](GOAL.md)。
+第十一批已完成五项来源的迁移，新增十个工具。弹簧曲线、簇控制器、曲线点控制器、线变形与两种软修改流程共通过 41 组场景检查和 16 组工作台检查。第十二批已完成可变 FK、可变 IK、延迟跟随动画和调试清理四个工具，累计通过 23 组场景检查和八组工作台检查。第十三批已完成目标对称、形态运算、交互恢复与目标拆分，共十五个操作。该批通过 36 组场景检查和十七组工作台检查。蒙皮修型继续开发。当前状态以 [config/development-state.json](config/development-state.json) 为准。长期开发要求位于 [GOAL.md](GOAL.md)。
 
 开发者可以将本工程的 src 目录加入 Maya Python 路径，再运行以下入口打开工作台。
 
@@ -34,6 +34,7 @@ show()
 - [第十二批尾巴与飘带工具](docs/batches/012-tail-and-ribbon-tools.md)
 - [第十三批混合变形与修型](docs/batches/013-blendshape-and-corrective-targets.md)
 - [表情运算与交互恢复](docs/batches/013-expression-operations.md)
+- [局部目标拆分](docs/batches/013-blend-divider.md)
 - [原始来源清单](reports/source-audit/tool-catalog.md)
 - [持续来源覆盖清单](reports/migration-coverage.csv)
 - [来源与新入口映射](config/migration-map.json)

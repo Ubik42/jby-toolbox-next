@@ -125,7 +125,7 @@ b305c24b58c2,KK牌控制器创建工具,MST5_2022_07_29_11_03_06/resource/tools/
 9b3c4f03c0ba,Mixamo_Auto_Control_Rig_v_1_6_0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/Mixamo_Auto_Control_Rig_v_1_6_0.py,待读取实际逻辑,,
 107a2b105a61,NewController绑定师助手,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/NewController绑定师助手.rs7,待读取实际逻辑,,
 53a239f9588f,bezier权重工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/bezier权重工具.py,Maya2025已验证,skin.bezier,docs/batches/007-bezier-weight-system.md
-f2b3a349bc73,blendDivider_ver_1.0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py,待读取实际逻辑,,
+f2b3a349bc73,blendDivider_ver_1.0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py,Maya2025已验证,target.division_guides;target.divide,docs/batches/013-blend-divider.md
 64e2a8805552,mz控制器工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py,待读取实际逻辑,,
 48e879ff1fdb,ngSkinTools,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/ngSkinTools.py,仅入口已读,,
 47347b6fa191,skinMagic,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py,待读取实际逻辑,,

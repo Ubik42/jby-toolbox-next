@@ -117,4 +117,9 @@ def builtin_registry():
         ('target.select_side','选择目标一侧顶点','select_target_side'),
     ):
         registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.target_operations:'+function,('df7cc0569966',),status='ready'))
+    for tool_id,label,function in (
+        ('target.division_guides','创建目标分割平面','create_division_guides'),
+        ('target.divide','生成局部混合变形目标','build_divided_targets'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.blend_divider:'+function,('f2b3a349bc73',),status='ready'))
     return registry

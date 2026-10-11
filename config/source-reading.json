@@ -539,5 +539,17 @@
     "source_license_notes": [
       "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
     ]
+  },
+  {
+    "source_id": "f2b3a349bc73",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
+    "sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
+    "logic_read_full": true,
+    "source_lines": 692,
+    "implementation_status": "mapped",
+    "source_author": "Jingtian Li",
+    "source_license_notes": [
+      "Jingtian Li / BlendShape Divider 1.0 / reference BlendTapper 5.0; visible source lacks an open-source license; independently implemented local-space mesh and open NURBS division workflows"
+    ]
   }
 ]

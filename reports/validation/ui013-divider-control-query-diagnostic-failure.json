@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-71-forms-and-defaults",
+    "base-target-loaders-three-guides-button-and-full-create-undo-redo"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui013-divider.py\", line 47, in run\n    controls=cmds.ls('*_control?',type='transform',long=True);assert len(controls)==3,(controls,cmds.ls(type='transform',long=True),cmds.ls(type='blendShape'))\n                                                                     ^^^^^^^^^^^^^^^^\nAssertionError: (['|blendDivision_controls|blendDivision_control1_group|blendDivision_control1', '|blendDivision_controls|blendDivision_control2_group|blendDivision_control2', '|blendDivision_controls|blendDivision_control3_group|blendDivision_control3', '|blendDivision_controls'], ['|blendDivision_controls|blendDivision_control1_group|blendDivision_control1', '|blendDivision_controls|blendDivision_control1_group', '|blendDivision_controls|blendDivision_control2_group|blendDivision_control2', '|blendDivision_controls|blendDivision_control2_group', '|blendDivision_controls|blendDivision_control3_group|blendDivision_control3', '|blendDivision_controls|blendDivision_control3_group', '|blendDivision_controls', '|blendDivision_controls|blendDivision_control1_group|blendDivision_range1', '|blendDivision_controls|blendDivision_control2_group|blendDivision_range2', '|blendDivision_controls|blendDivision_control3_group|blendDivision_range3', '|front', '|pPlane1', '|persp', '|sculpt', '|side', '|top'], ['blendDivision_blendShape'])\n"
+}

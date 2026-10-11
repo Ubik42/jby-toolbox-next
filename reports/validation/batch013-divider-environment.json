@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "three-axes-twenty-divisions-and-guides-follow-target-transforms",
+    "namespace-prefix-and-guide-rename-use-indexed-message-links",
+    "automatic-intermediate-base-on-deformed-mesh-appends-existing-native-deformer",
+    "existing-controllers-preserve-negative-range-and-positive-output-clamps-opposite-motion",
+    "reuse-created-sliders-for-negative-target-extends-both-directions-and-visible-range",
+    "unrelated-destination-deformer-controller-count-lock-no-delta-range-and-closed-surface-rejections"
+  ]
+}

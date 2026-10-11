@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "smooth-partition-unity-on-centers-transitions-and-outside-end-regions",
+    "guides-create-undo-redo-divided-targets-native-blend-all-weights-reconstruct-sculpt-build-undo-redo",
+    "movable-middle-plane-smooth-center-result-and-created-slider-controls-drive-native-model",
+    "negative-direction-circle-controls-clamp-and-half-native-deformation",
+    "existing-controller-inputs-existing-deformer-sparse-index-append-preserves-existing-weight-and-model"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-divider.py\", line 46, in <module>\n    base,target=scene(surface=True);r=d.create_division_guides(base=base,target=target,divisions=3);result=d.build_divided_targets(record=r.metadata[0],create_controls=False)\n                ^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch013-divider.py\", line 11, in scene\n    target=cmds.duplicate(base,name='sculpt')[0];g=d._geometry(target)\n                                                   ^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\blend_divider.py\", line 32, in _geometry\n    topology=['nurbsSurface',fn.numCVsInU,fn.numCVsInV,fn.degreeU,fn.degreeV,list(fn.knotsInU()),list(fn.knotsInV())]\n                                                       ^^^^^^^^^^\nAttributeError: 'OpenMaya.MFnNurbsSurface' object has no attribute 'degreeU'\n"
+}

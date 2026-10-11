@@ -333,3 +333,20 @@ HELP.update({
 })
 SOURCES.update({key:'劲爆羊工具盒 · MSTools 表情镜像工具（abSymMesh）；可见源码未附作者与开放源码许可；本模块独立实现'
     for key in ('target.copy','target.add','target.subtract','target.revert','target.revert_base','target.select_side')})
+
+FORMS['target.division_guides']=[('base','基础模型（可留空）','source','','目标只有一个原始中间形状时可以留空'),
+    ('target','完整目标模型（可留空）','source','','用户载入目标，或选择一个目标模型'),
+    ('divisions','分区数量','int',2,2,20),('axis','分割轴','choice','X',[('X 轴','X'),('Y 轴','Y'),('Z 轴','Z')]),
+    ('tolerance','改动容差','float',.001,.0001,1000),('prefix','名称前缀','text','blendDivision','')]
+FORMS['target.divide']=[('record','分割记录或平面（可留空）','source','','用户可以载入记录、目标或分割平面；场景只有一组记录时可以留空'),
+    ('destination','接收模型（可留空）','source','','留空使用基础模型所在的有效形状'),
+    ('blendshape','已有混合变形节点（可留空）','source','','留空创建新节点；用户应选择节点后载入'),
+    ('controllers','现有控制器列表（可留空）','nodes','','数量应与分区数量相同，顺序与分割平面相同'),
+    ('create_controls','创建控制器','bool',True),('style','新控制器样式','choice','slider',[('滑杆','slider'),('圆环','circle')]),
+    ('positive_direction','使用 Y 平移正方向','bool',True),('keep_targets','保留局部目标模型','bool',False)]
+HELP.update({
+    'target.division_guides':'用户载入基础模型与完整目标形态。工具按改动区域创建 2–20 个分割平面。用户沿选定轴移动平面，可以改变相邻分区的过渡位置。平面应保持原顺序并留出间距。工具支持多边形模型和两个方向均开放的 NURBS 曲面，并使用模型本地空间计算。',
+    'target.divide':'用户调整分割平面后执行。工具按平滑过渡生成局部目标，并创建或追加混合变形节点。全部分区同时开启时会重建完整目标。用户可以创建滑杆或圆环，也可以按顺序载入现有控制器。控制器的 Y 平移驱动分区权重。工具完成后删除分割记录和平面。用户可以撤销整次生成。追加到已有节点时，用户应单独管理原有目标的权重，避免叠加原完整形态。',
+})
+SOURCES.update({key:'Jingtian Li · BlendShape Divider 1.0；原文件参考 BlendTapper 5.0，未附开放源码许可；本模块独立实现'
+    for key in ('target.division_guides','target.divide')})
