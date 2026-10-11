@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "copy-add-subtract-actual-object-points-ordered-selection-native-undo-redo",
+    "arithmetic-preserves-local-shapes-with-different-rotation-scale-and-layout",
+    "snapshot-retention-noncompounding-partial-revert-overshoot-and-native-step-undo-redo",
+    "alternate-reference-moved-selection-full-partial-revert-clear-and-undo",
+    "reference-side-selection-includes-center-and-preserves-selection-undo",
+    "arithmetic-result-drives-real-native-blendshape-deformation",
+    "external-edit-invalidates-snapshot-lock-input-validation-and-midwrite-restores-real-points",
+    "alternate-model-message-link-persists-scene-reopen-and-reference-rename"
+  ]
+}

@@ -137,8 +137,9 @@ def select_mirrored_vertices(base='',items=None):
     with atomic_undo_group('镜像顶点选择',restore_selection=False):cmds.select(result.vertices,replace=True)
     result.changed=result.vertices[:];return result
 
-def select_moved_vertices(base='',tolerance=.001,items=None):
-    positive(tolerance,'改动容差');cmds=commands();meta,shape,data=_map(base);targets=_targets(items,data);reference=_points(shape,'object');result=SymmetryResult(metadata=[meta])
+def select_moved_vertices(base='',tolerance=.001,use_alternate=True,items=None):
+    from .target_operations import revert_reference
+    positive(tolerance,'改动容差');cmds=commands();meta,shape,data=_map(base);targets=_targets(items,data);reference=_points(revert_reference(meta,shape) if use_alternate else shape,'object');result=SymmetryResult(metadata=[meta])
     for target in targets:
         result.vertices.extend(target+f'.vtx[{i}]' for i,p in enumerate(_points(target,'object')) if max(abs(a-b) for a,b in zip(p,reference[i]))>tolerance)
     with atomic_undo_group('选择改动顶点',restore_selection=False):cmds.select(result.vertices,replace=True) if result.vertices else cmds.select(clear=True)
@@ -172,9 +173,10 @@ def mirror_target(base='',direction='negative_to_positive',items=None):return _m
 def flip_target(base='',direction='negative_to_positive',items=None):return _mirror(base,direction,True,items)
 
 def reset_target(base='',items=None):
-    meta,shape,data=_map(base);targets=_targets(items,data,writing=True);points=_points(shape,'object');result=SymmetryResult(metadata=[meta])
+    from .target_operations import revert_reference
+    meta,shape,data=_map(base);targets=_targets(items,data,writing=True);reference=revert_reference(meta,shape);points=_points(reference,'object');result=SymmetryResult(metadata=[meta])
     with atomic_undo_group('恢复目标模型基础形态'):
         for target,indices in targets.items():
-            if target==shape:raise ValueError('请选择独立目标模型。')
+            if target in (shape,reference):raise ValueError('请选择独立目标模型。')
             for i in sorted(indices):_write(target,i,points[i],'object');result.vertices.append(target+f'.vtx[{i}]')
     result.changed=result.vertices[:];return result

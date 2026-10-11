@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 50,
+  "source_logic_read_full": 51,
   "source_entry_read": 2,
-  "implemented_actions": 63,
-  "verified_actions": 63,
-  "covered_sources": 50,
+  "implemented_actions": 69,
+  "verified_actions": 69,
+  "covered_sources": 51,
   "active_batch": "013-blendshape-and-corrective-targets",
-  "next_step": "Read complete expression mirror (1179 lines), Blend Divider (692 lines) and skinned corrective target (881 lines), then implement their additional target workflows and validate native model results",
+  "next_step": "Read complete Blend Divider (692 lines) and skinned corrective target (881 lines); implement complete target splitting and corrective workflows",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -185,38 +185,43 @@
     {
       "id": "013-blendshape-and-corrective-targets",
       "status": "in-progress",
-      "actions": 7,
-      "mapped_sources": 1,
-      "fully_read_sources": 1,
+      "actions": 13,
+      "mapped_sources": 2,
+      "fully_read_sources": 2,
       "source_ids": [
         "df7cc0569966",
         "3d9013aeefa7",
         "f2b3a349bc73",
         "d637f4463cae"
       ],
-      "source_lines": 744,
-      "scene_checks": 12,
-      "ui_check_groups": 5,
+      "source_lines": 1923,
+      "scene_checks": 20,
+      "ui_check_groups": 11,
       "reports": [
         "reports/validation/batch013-symmetry.json",
-        "reports/validation/batch013-symmetry-environment.json"
+        "reports/validation/batch013-symmetry-environment.json",
+        "reports/validation/batch013-expression.json"
       ],
       "ui_reports": [
-        "reports/validation/ui013-symmetry.json"
+        "reports/validation/ui013-symmetry.json",
+        "reports/validation/ui013-expression.json"
       ],
       "reading_report": "reports/source-audit/batch013-reading.json",
-      "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md"
+      "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+      "additional_logic_records": [
+        "docs/batches/013-expression-operations.md"
+      ]
     }
   ],
-  "remaining_unmapped_sources": 175,
-  "ui_integrated_actions": 63,
+  "remaining_unmapped_sources": 174,
+  "ui_integrated_actions": 69,
   "current_batch_progress": {
     "id": "013-blendshape-and-corrective-targets",
     "status": "in-progress",
-    "fully_read_sources": 1,
-    "source_lines": 744,
-    "ready_actions_added": 7,
-    "source_coverage_added": 1,
+    "fully_read_sources": 2,
+    "source_lines": 1923,
+    "ready_actions_added": 13,
+    "source_coverage_added": 2,
     "source_ids": [
       "df7cc0569966",
       "3d9013aeefa7",
@@ -224,13 +229,14 @@
       "d637f4463cae"
     ],
     "validated_source_ids": [
-      "3d9013aeefa7"
+      "3d9013aeefa7",
+      "df7cc0569966"
     ],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Fully read remaining expression mirror, divider and corrective implementations",
-      "Implement additional expression arithmetic, target splitting and skinned corrective workflows",
-      "Validate native shape results, Undo and Chinese workbench for remaining tools"
+      "Fully read divider and skinned corrective implementations",
+      "Implement complete target splitting and corrective workflows",
+      "Validate native model deformation, Undo and Chinese workbench for remaining sources"
     ]
   }
 }

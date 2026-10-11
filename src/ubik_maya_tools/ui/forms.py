@@ -302,7 +302,7 @@ FORMS['target.symmetry_map']=[_target_base]+_target_settings+[('prefix','记录�
 FORMS['target.check_symmetry']=list(_target_settings)
 for _key in ('target.mirror_selection','target.select_moved','target.mirror','target.flip','target.reset'):
     FORMS[_key]=[_target_base]
-FORMS['target.select_moved'] += [('tolerance','改动容差','float',.001,.0001,1000)]
+FORMS['target.select_moved'] += [('tolerance','改动容差','float',.001,.0001,1000),('use_alternate','使用替代恢复模型进行比较','bool',True)]
 FORMS['target.mirror'] += [('direction','复制方向','choice','negative_to_positive',
     [('负方向复制到正方向','negative_to_positive'),('正方向复制到负方向','positive_to_negative')])]
 HELP.update({
@@ -316,3 +316,20 @@ HELP.update({
 })
 SOURCES.update({key:'Animate8 · 老船 · 混合变形目标模型镜像；原始海外作者未注明；原文件声明限学习与个人创作，商用需授权；本模块独立实现'
     for key in ('target.symmetry_map','target.check_symmetry','target.mirror_selection','target.select_moved','target.mirror','target.flip','target.reset')})
+
+for _key in ('target.copy','target.add','target.subtract'):
+    FORMS[_key]=[_target_base,('source','来源目标模型','source','','用户先选择来源，再选择目标；载入两个模型后可以直接执行'),
+        ('target','接收目标模型','source','','工具修改此模型的本地顶点形态')]
+FORMS['target.revert']=[_target_base,('retention','形态保留比例','retention',1.),('live','实时调整形态','bool',False)]
+FORMS['target.revert_base']=[_target_base,('alternate','替代恢复模型','source','','替代模型的顶点编号和连接关系应与基础模型一致'),('clear','恢复使用原基础模型','bool',False)]
+FORMS['target.select_side']=[_target_base,('side','选择范围','choice','negative',[('负方向与中心','negative'),('正方向与中心','positive'),('全部顶点','all')])]
+HELP.update({
+    'target.copy':'用户载入基础、来源与接收目标，或载入基础后先选择来源、再选择目标。工具把来源的本地顶点形态复制给目标。模型应具有相同顶点编号和连接关系。',
+    'target.add':'工具计算来源相对基础的顶点位移，再把位移加到目标形态上。基础、来源与目标应为三个独立模型。工具忽略摆放模型的变换。',
+    'target.subtract':'工具计算来源相对基础的顶点位移，再从目标形态中减去这些位移。用户可以撤销整次修改。',
+    'target.revert':'用户先建立基础对称记录，再选择目标或顶点。保留比例 1 保持开始调整时的形态，0 恢复基础形态；负值或大于 1 的数值产生反向或增强形态。用户开启实时调整后，滑杆始终使用起始快照。用户点击“重新记录当前形态”可以开始新一轮调整。撤销、选择变化或外部修改会停止当前快照。',
+    'target.revert_base':'工具为对称记录保存替代恢复模型。比例恢复、完整恢复与改动顶点检查会使用替代模型。镜像配对继续使用原基础模型。用户勾选恢复原基础模型后执行，可以清除替代模型。',
+    'target.select_side':'用户选择目标模型。工具按基础模型的顶点位置选择一侧与中心顶点，或选择全部顶点。目标变形不会改变两侧划分。',
+})
+SOURCES.update({key:'劲爆羊工具盒 · MSTools 表情镜像工具（abSymMesh）；可见源码未附作者与开放源码许可；本模块独立实现'
+    for key in ('target.copy','target.add','target.subtract','target.revert','target.revert_base','target.select_side')})

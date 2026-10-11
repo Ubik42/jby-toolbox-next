@@ -107,5 +107,14 @@ def builtin_registry():
         ('target.flip','翻转目标形态','flip_target'),
         ('target.reset','恢复目标基础形态','reset_target'),
     ):
-        registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.target_symmetry:'+function,('3d9013aeefa7',),status='ready'))
+        registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.target_symmetry:'+function,('3d9013aeefa7','df7cc0569966'),status='ready'))
+    for tool_id,label,function in (
+        ('target.copy','复制目标形态','copy_target_shape'),
+        ('target.add','相加目标形态','add_target_shape'),
+        ('target.subtract','相减目标形态','subtract_target_shape'),
+        ('target.revert','按比例恢复目标形态','revert_target'),
+        ('target.revert_base','设置替代恢复模型','configure_revert_base'),
+        ('target.select_side','选择目标一侧顶点','select_target_side'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.target_operations:'+function,('df7cc0569966',),status='ready'))
     return registry

@@ -146,7 +146,7 @@ fc248ab6bd43,尾巴飘带绑定工具,MST5_2022_07_29_11_03_06/resource/tools/MS
 84f46dfb8a10,次级绑定小工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/次级绑定小工具.mel,待读取实际逻辑,,
 ce19683f7322,绑定前模型清理工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel,待读取实际逻辑,,
 5085df9c7437,萌芽神级表情插件,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py,待读取实际逻辑,,
-df7cc0569966,表情镜像工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel,待读取实际逻辑,,
+df7cc0569966,表情镜像工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel,Maya2025已验证,target.symmetry_map;target.check_symmetry;target.mirror_selection;target.select_moved;target.mirror;target.flip;target.reset;target.copy;target.add;target.subtract;target.revert;target.revert_base;target.select_side,docs/batches/013-expression-operations.md
 21b94f3f396a,骨骼动力学工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel,待读取实际逻辑,,
 6eee680f3809,骨骼平均添加段数,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼平均添加段数.mel,Maya2025已验证,curve.rebuild_joints,docs/batches/003-fk-and-joint-tools.md
 7b930dd84c56,面片切割模型工具,MST5_2022_07_29_11_03_06/resource/tools/TianCG/模型/面片切割模型工具.mel,待读取实际逻辑,,

@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-69-forms-and-defaults",
+    "copy-add-subtract-model-loaders-buttons-real-points-and-native-undo",
+    "live-slider-initial-snapshot-overshoot-no-idle-repeat-commit-new-origin-and-undo-stops-live"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui013-expression.py\", line 51, in run\n    window.widgets['live'][1].setChecked(True);QtTest.QTest.qWait(180);cmds.move(0,1,0,b+'.vtx[10]',relative=True);slider.slider.setValue(250);QtTest.QTest.qWait(180);near(2.5);assert window.status.text().startswith('工具未完成') and not window.widgets['live'][1].isChecked()\n                                                                                                                                                                       ^^^^^^^^^\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui013-expression.py\", line 35, in near\n    def near(v):assert abs(y()-v)<1e-5,(y(),v)\n                       ^^^^^^^^^^^^^^^\nAssertionError: (1.75, 2.5)\n"
+}

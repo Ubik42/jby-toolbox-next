@@ -1,12 +1,14 @@
 {
   "status": "in-progress",
   "source_ids": [
-    "3d9013aeefa7"
+    "3d9013aeefa7",
+    "df7cc0569966"
   ],
-  "fully_read_sources": 1,
-  "fully_read_lines": 744,
+  "fully_read_sources": 2,
+  "fully_read_lines": 1923,
   "implemented_sources": [
-    "3d9013aeefa7"
+    "3d9013aeefa7",
+    "df7cc0569966"
   ],
   "read_unimplemented_sources": [],
   "files": [
@@ -23,20 +25,23 @@
           744
         ]
       ]
-    }
-  ],
-  "partial_sources": [
+    },
     {
       "source_id": "df7cc0569966",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+      "sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
       "lines": 1179,
-      "fully_read": false,
+      "encoding": "utf-8",
+      "fully_read": true,
       "read_ranges": [
         [
           1,
-          140
+          1179
         ]
       ]
-    },
+    }
+  ],
+  "partial_sources": [
     {
       "source_id": "f2b3a349bc73",
       "lines": 692,

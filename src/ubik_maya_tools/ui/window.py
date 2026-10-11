@@ -57,6 +57,10 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.weight_timer = QtCore.QTimer(self)
         self.weight_timer.setSingleShot(True)
         self.weight_timer.timeout.connect(self.execute)
+        self.revert_plan=None
+        self.revert_timer=QtCore.QTimer(self)
+        self.revert_timer.setSingleShot(True)
+        self.revert_timer.timeout.connect(self.execute)
         from maya.api import OpenMaya as om
         self.weight_undo_callback=om.MEventMessage.addEventCallback('Undo',lambda *args:self.stop_weights())
         self._selection = None
@@ -227,7 +231,11 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.source_loaders = {}
         for definition in FORMS[spec.id]:
             name, label, kind, default, *extra = definition
-            if kind == 'bezier':
+            if kind == 'retention':
+                from .retention_slider import RetentionSlider
+                widget=RetentionSlider();widget.setValue(default);widget.valueChanged.connect(self.invalidate_preview)
+                form.addRow(label,widget)
+            elif kind == 'bezier':
                 from .bezier_editor import BezierEditor
                 widget=BezierEditor(); widget.valueChanged.connect(self.invalidate_preview)
                 form.addRow(label,widget)
@@ -280,6 +288,10 @@ class ToolWindow(QtWidgets.QMainWindow):
                 form.addRow(button)
             self.widgets['configuration'][1].currentIndexChanged.connect(self.update_ikfk_fields)
             self.update_ikfk_fields()
+        if spec.id=='target.revert':
+            self.revert_commit=QtWidgets.QPushButton('重新记录当前形态')
+            self.revert_commit.clicked.connect(self.commit_revert)
+            form.addRow(self.revert_commit)
         self.scroll.setWidget(container)
         is_rename = spec.id=='name.rename'
         self.drawing_stop.setVisible(spec.id=='joint.draw')
@@ -303,6 +315,9 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.rename_plan = None
         if self.current_tool_id=='name.rename':
             self.apply.setEnabled(False)
+        if self.current_tool_id=='target.revert' and 'live' in self.widgets:
+            if self.widgets['live'][1].isChecked():self.revert_timer.start(120)
+            else:self.revert_timer.stop();self.revert_plan=None
         if self.current_tool_id=='skin.bezier' and 'live' in self.widgets:
             if self.widgets['live'][1].isChecked():
                 if not self.weight_timer.isActive(): self.weight_timer.start(120)
@@ -315,11 +330,18 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.apply.setEnabled(True)
             self.drawing_stop.setEnabled(False)
         selection = cmds.ls(selection=True,long=True,objectsOnly=True) or []
+        if self.current_tool_id=='target.revert' and self.revert_plan:
+            from ..features.target_symmetry import _targets,_map
+            try:
+                data=_map(self.parameters()['base'])[2]
+                selected=tuple((k,tuple(sorted(v))) for k,v in _targets(None,data).items())
+                if selected!=self.revert_plan.selected:self.stop_weights();self.status.setText('选择已改变，实时比例调整已停止。')
+            except Exception:self.stop_weights()
         if self.current_tool_id=='skin.bezier' and self.weight_plan and tuple(cmds.ls(selection=True,long=True) or [])!=self.weight_signature[-1]:
             self.stop_weights()
             self.status.setText('选择已改变，实时解算已停止。')
         if selection != self._selection:
-            if self.current_tool_id!='skin.bezier': self.invalidate_preview()
+            if self.current_tool_id not in {'skin.bezier','target.revert'}: self.invalidate_preview()
             self._selection=selection
         names = '、'.join(n.rsplit('|',1)[-1] for n in selection[:3])
         self.selection_label.setText(f'当前选择 · {len(selection)} 个对象' + ('\n'+names if names else '\n请在 Maya 中选择要处理的对象。'))
@@ -342,7 +364,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             if kind=='bool': value=widget.isChecked()
             elif kind=='choice': value=widget.currentData()
             elif kind in {'float','int'}: value=widget.value()
-            elif kind=='bezier': value=widget.value()
+            elif kind in {'bezier','retention'}: value=widget.value()
             elif kind=='optional_number': value=float(widget.text()) if widget.text().strip() else None
             elif kind in {'words','optional_words','nodes'}: value=widget.text().split() or (None if kind=='optional_words' else [])
             else: value=widget.text().strip()
@@ -351,7 +373,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             from maya import cmds
             if cmds.channelBox('mainChannelBox',exists=True):
                 values['attributes']=cmds.channelBox('mainChannelBox',query=True,selectedMainAttributes=True) or None
-        if self.current_tool_id=='skin.bezier': values.pop('live',None)
+        if self.current_tool_id in {'skin.bezier','target.revert'}: values.pop('live',None)
         return values
 
     def preview_names(self):
@@ -370,6 +392,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         if not self.current_tool_id:
             return
         if self.current_tool_id=='skin.bezier': self.weight_timer.stop()
+        if self.current_tool_id=='target.revert':self.revert_timer.stop()
         try:
             if self.current_tool_id=='joint.draw':
                 self.stop_drawing()
@@ -384,6 +407,7 @@ class ToolWindow(QtWidgets.QMainWindow):
                 result=apply_rename(self.rename_plan)
             else:
                 parameters=self.parameters()
+                if self.current_tool_id=='target.revert' and self.widgets['live'][1].isChecked():parameters['plan']=self.revert_plan
                 if self.current_tool_id=='skin.bezier':
                     from maya import cmds
                     key=(parameters['mesh'],parameters['mode'],parameters['target'],tuple(parameters['influences'] or []),tuple(cmds.ls(selection=True,long=True) or []))
@@ -394,6 +418,7 @@ class ToolWindow(QtWidgets.QMainWindow):
                             raise ValueError('来源或选择已改变。请重新开启实时解算。')
                         parameters['plan']=self.weight_plan
                 result=self.registry.resolve(self.current_tool_id)(**parameters)
+                if self.current_tool_id=='target.revert' and self.widgets['live'][1].isChecked():self.revert_plan=result.plan
                 if self.current_tool_id=='skin.bezier' and live:
                     self.weight_plan=result.plan; self.weight_signature=key
             self.result.clear()
@@ -406,7 +431,7 @@ class ToolWindow(QtWidgets.QMainWindow):
                 self._save_log(result)
             except OSError as exc:
                 self.status.setText(self.status.text() + ' 日志保存失败：' + str(exc))
-            if self.current_tool_id!='skin.bezier': self.invalidate_preview()
+            if self.current_tool_id not in {'skin.bezier','target.revert'}: self.invalidate_preview()
             self.refresh_selection()
         except Exception as exc:
             self.show_error(str(exc))
@@ -474,8 +499,15 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def stop_weights(self):
         self.weight_timer.stop(); self.weight_plan=None; self.weight_signature=None
+        self.revert_timer.stop();self.revert_plan=None
+        if self.current_tool_id=='target.revert' and 'live' in self.widgets:self.widgets['live'][1].setChecked(False)
         if self.current_tool_id=='skin.bezier' and 'live' in self.widgets:
             self.widgets['live'][1].setChecked(False)
+
+    def commit_revert(self):
+        self.revert_timer.stop();self.revert_plan=None
+        widget=self.widgets['retention'][1];block=QtCore.QSignalBlocker(widget);widget.setValue(1.);del block
+        self.status.setText('当前形态已作为下一轮比例调整的起点。')
 
     def resizeEvent(self, event):
         super().resizeEvent(event)

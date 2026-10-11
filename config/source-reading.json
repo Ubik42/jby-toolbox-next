@@ -527,5 +527,17 @@
     "source_license_notes": [
       "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
     ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "logic_read_full": true,
+    "source_lines": 1179,
+    "implementation_status": "mapped",
+    "source_author": "Unnamed in visible source",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
   }
 ]

@@ -1529,5 +1529,305 @@
     "source_license_notes": [
       "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
     ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.symmetry_map",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:create_symmetry_map",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.check_symmetry",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:check_target_symmetry",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.mirror_selection",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:select_mirrored_vertices",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.select_moved",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:select_moved_vertices",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.mirror",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:mirror_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.flip",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:flip_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.reset",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:reset_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.copy",
+    "entrypoint": "ubik_maya_tools.features.target_operations:copy_target_shape",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-expression.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui013-expression.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.add",
+    "entrypoint": "ubik_maya_tools.features.target_operations:add_target_shape",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-expression.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui013-expression.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.subtract",
+    "entrypoint": "ubik_maya_tools.features.target_operations:subtract_target_shape",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-expression.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui013-expression.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.revert",
+    "entrypoint": "ubik_maya_tools.features.target_operations:revert_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-expression.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui013-expression.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.revert_base",
+    "entrypoint": "ubik_maya_tools.features.target_operations:configure_revert_base",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-expression.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui013-expression.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
+  },
+  {
+    "source_id": "df7cc0569966",
+    "source_name": "表情镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+    "source_sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+    "new_tool_id": "target.select_side",
+    "entrypoint": "ubik_maya_tools.features.target_operations:select_target_side",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-expression.json",
+    "additional_validation_reports": [],
+    "ui_validation_report": "reports/validation/ui013-expression.json",
+    "logic_record": "docs/batches/013-expression-operations.md",
+    "source_license_notes": [
+      "Visible source is abSymMesh with no author or open-source license declaration; independently implemented arithmetic, snapshot reversion and alternate reference workflows"
+    ]
   }
 ]
