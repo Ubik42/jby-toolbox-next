@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 
 from ..core.weight_edit import number,normalize
+from ..core.legacy_vertex_file import legacy_meshes,MAX_BYTES
 from ..host.scene import commands
 from .skin_editing import WeightResult,_rows,_result,_apply_plans
 
@@ -13,11 +14,18 @@ FORMAT='ubik_maya_vertex_weights'
 
 def read_weight_file(path):
     if not str(path).strip():raise ValueError('用户需要选择权重文件。')
-    data=json.loads(Path(path).expanduser().read_text(encoding='utf-8-sig'))
+    source=Path(path).expanduser()
+    with source.open('rb') as stream:
+        is_json=stream.read(4096).lstrip().startswith((b'{',b'\xef\xbb\xbf'))
+        stream.seek(0)
+        raw=stream.read() if is_json else stream.read(MAX_BYTES+1)
+    if not is_json:
+        data=dict(format=FORMAT,version=1,meshes=legacy_meshes(raw),source_format='skinMagic.VertexWeight')
+    else:data=json.loads(raw.decode('utf-8-sig'))
     if not isinstance(data,dict) or data.get('format')!=FORMAT or data.get('version')!=1 or not isinstance(data.get('meshes'),list) or not data['meshes']:
         raise ValueError('工具需要版本 1 的统一 JSON 权重文件。')
     for mesh in data['meshes']:
-        if not isinstance(mesh,dict) or not isinstance(mesh.get('path'),str) or not isinstance(mesh.get('influences'),list) or not mesh['influences'] or not isinstance(mesh.get('rows'),list):raise ValueError('权重文件的模型记录无效。')
+        if not isinstance(mesh,dict) or not isinstance(mesh.get('path'),str) or not isinstance(mesh.get('influences'),list) or not isinstance(mesh.get('rows'),list):raise ValueError('权重文件的模型记录无效。')
         identities=[];vertices=set()
         for influence in mesh['influences']:
             if not isinstance(influence,dict) or not isinstance(influence.get('uuid'),str) or not isinstance(influence.get('path'),str):raise ValueError('权重文件的骨骼记录无效。')
@@ -39,7 +47,15 @@ def export_weights(path='',overwrite=False,nodes=None):
         for row in rows:
             for value in row:number(value,0.,1e10)
         meshes.append(dict(path=shape,uuid=cmds.ls(shape,uuid=True)[0],influences=[dict(uuid=cmds.ls(j,uuid=True)[0],path=j) for j in joints],rows=[dict(vertex=v,weights=row) for v,row in zip(vertices,rows)]))
-    text=json.dumps(dict(format=FORMAT,version=1,meshes=meshes),ensure_ascii=False,allow_nan=False,indent=2)+'\n'
+    _save_data(destination,dict(format=FORMAT,version=1,meshes=meshes),overwrite)
+    result=_result(plans,f'工具已将 {sum(len(p[1]) for p in plans)} 个顶点的完整权重保存到 {destination}。')
+    return result
+
+
+def _save_data(destination,data,overwrite):
+    if not destination.parent.is_dir() or destination.is_dir():raise ValueError('保存路径的文件夹不存在，或保存目标是文件夹。')
+    if destination.exists() and not overwrite:raise ValueError('权重文件已经存在。用户可以勾选覆盖已有文件，或选择其他文件名。')
+    text=json.dumps(data,ensure_ascii=False,allow_nan=False,indent=2)+'\n'
     temporary=None
     try:
         with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=destination.parent,prefix='.ubik_weights_',suffix='.tmp',delete=False) as stream:
@@ -50,8 +66,15 @@ def export_weights(path='',overwrite=False,nodes=None):
             os.link(temporary,destination);temporary.unlink()
     finally:
         if temporary and temporary.exists():temporary.unlink()
-    result=_result(plans,f'工具已将 {sum(len(p[1]) for p in plans)} 个顶点的完整权重保存到 {destination}。')
-    return result
+
+
+def convert_weight_file(path='',destination='',overwrite=False):
+    data=read_weight_file(path)
+    if not str(destination).strip():raise ValueError('用户需要选择转换后的 JSON 保存路径。')
+    target=Path(destination).expanduser().resolve()
+    if target==Path(path).expanduser().resolve():raise ValueError('转换后的文件需要使用不同路径。')
+    _save_data(target,data,overwrite)
+    return WeightResult(message=f"工具已将 {len(data['meshes'])} 个模型记录保存到 {target}。原有数值精度保持不变。")
 
 
 def match_weights(entries,weights,joints,mode='identity',cache=None):
@@ -63,6 +86,10 @@ def match_weights(entries,weights,joints,mode='identity',cache=None):
         for entry in entries:
             found=[i for i,uid in enumerate(ids) if uid==entry['uuid']]
             if not found:found=[i for i,j in enumerate(joints) if j==entry['path']]
+            if not found and entry['uuid'].startswith('legacy:'):
+                paths=cmds.ls(entry['path'],long=True) or []
+                found=[i for i,j in enumerate(joints) if j in paths]
+                if len(paths)>1:raise ValueError('旧文件的骨骼名称对应多个场景节点：'+entry['path'])
             if not found and mode=='name':
                 leaf=entry['path'].rsplit('|',1)[-1].rsplit(':',1)[-1]
                 found=[i for i,j in enumerate(joints) if j.rsplit('|',1)[-1].rsplit(':',1)[-1]==leaf]

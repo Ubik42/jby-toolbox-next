@@ -562,6 +562,7 @@ FORMS.update({
     'weight.export':[('path','保存路径','file_save','','用户选择 JSON 文件保存位置。'),('overwrite','覆盖已有文件','bool',False)],
     'weight.import':[('path','权重文件','file_open','','用户先选择文件，再选择目标顶点或模型。'),('mesh_index','文件中的模型记录编号','int',0,0,100000),_weight_matching,('normalized','导入后归一化','bool',False)],
     'weight.file_info':[('path','权重文件','file_open','','工具会显示文件中的模型编号和顶点权重。')],
+    'weight.convert_file':[('path','来源权重文件','file_open','','用户选择旧 VertexWeight 或统一 JSON 文件。'),('destination','JSON 保存路径','file_save','','用户选择转换结果的保存路径。'),('overwrite','覆盖已有文件','bool',False)],
     'weight.hold_sources':[('space','来源与目标的坐标空间','choice','object',[('对象空间 · 原流程','object'),('世界空间','world')])],
     'weight.nearest':[_weight_matching,('normalized','复制后归一化','bool',False),('max_distance','最大坐标距离','float',0.,0.,1e10),('keep_sources','复制后保留来源记录','bool',True)],
     'weight.clear_sources':[],
@@ -570,15 +571,16 @@ FORMS.update({
 })
 HELP.update({
     'weight.export':'用户选择蒙皮模型或顶点，再指定保存路径。工具保存每个顶点的完整权重、顶点编号和骨骼身份。工具使用版本 1 的 JSON 格式。用户需要勾选覆盖选项才能替换已有文件。',
-    'weight.import':'用户先选择权重文件，再选择目标模型或顶点。工具按顶点编号导入指定模型记录。编号从 0 开始。文件缺少的顶点保持原权重。名称匹配会忽略路径和命名空间，并要求名称唯一。工具会检查全部目标后再写入。',
-    'weight.file_info':'用户选择统一 JSON 权重文件。结果表显示文件中的模型记录编号、逐顶点权重、总和和影响骨骼数。用户查看文件时无需选择场景对象。',
+    'weight.import':'用户先选择 JSON 或旧 VertexWeight 权重文件，再选择目标模型或顶点。工具按顶点编号导入指定模型记录。编号从 0 开始。文件缺少的顶点保持原权重。名称匹配会忽略路径和命名空间，并要求名称唯一。工具会检查全部目标后再写入。',
+    'weight.file_info':'用户选择统一 JSON 或旧 VertexWeight 权重文件。结果表显示文件中的模型记录编号、逐顶点权重、总和和影响骨骼数。用户查看文件时无需选择场景对象。',
+    'weight.convert_file':'用户选择旧 VertexWeight 文件，再选择不同的 JSON 保存路径。工具读取普通数据和 PyNode 名称记录，并保留顶点编号和已有数值。旧文件通常只有两位小数，转换保留这个精度。用户查看与转换文件时无需选择场景对象。工具会拒绝其他函数或类型记录。',
     'weight.hold_sources':'用户选择来源蒙皮顶点或模型。工具记录模型身份、顶点编号和坐标。对象空间保持原流程的距离计算方式。用户也可以选择世界空间。工具会在最近复制执行时读取来源的当前权重。',
     'weight.nearest':'用户先记录来源顶点，再选择目标蒙皮顶点或模型。工具使用来源记录指定的坐标空间查找最近顶点，并复制来源的当前完整权重。最大距离为 0 时，工具不限制距离。用户可以选择复制后清除来源记录。',
     'weight.clear_sources':'工具清除当前场景的最近顶点复制记录。撤销操作可以恢复记录。工具保留模型和权重。',
     'weight.select_vertices':'用户选择蒙皮顶点。工具调用 Maya 原生的扩展、收缩和连续边选择。连接部分选择会扩展到顶点数量稳定。波纹模式会记住已经经过的顶点，并逐圈向外推进。用户重新开始波纹时，可以先清除波纹历史。',
     'weight.select_influences':'工具选择当前蒙皮的全部影响骨骼。用户勾选非零选项后，工具只选择所选顶点中具有正权重的骨骼。',
 })
-SOURCES.update({key:'Yanbin Bai · skinMagic 30700（2017）；独立实现文件、来源缓存与选择流程；新 JSON 格式保留完整精度，旧 pickle 格式仍待兼容处理' for key in ('weight.export','weight.import','weight.file_info','weight.hold_sources','weight.nearest','weight.clear_sources','weight.select_vertices','weight.select_influences')})
+SOURCES.update({key:'Yanbin Bai · skinMagic 30700（2017）；独立实现文件、来源缓存与选择流程；新 JSON 格式保留完整精度，旧 VertexWeight 文件通过数据解析兼容读取' for key in ('weight.export','weight.import','weight.file_info','weight.hold_sources','weight.nearest','weight.clear_sources','weight.select_vertices','weight.select_influences')})
 FORMS['weight.mirror']=[('plane','绑定空间的世界镜像平面','choice','YZ',[('YZ 平面 · 反转 X','YZ'),('XZ 平面 · 反转 Y','XZ'),('XY 平面 · 反转 Z','XY')]),('direction','复制方向','choice','positive_to_negative',[('正侧到负侧','positive_to_negative'),('负侧到正侧','negative_to_positive')]),('selected_only','仅处理所选顶点','bool',False),('mirror_blend','同时镜像双四元数混合权重','bool',True)]
 HELP['weight.mirror']='用户选择一个蒙皮模型或其顶点。工具在临时绑定姿态中调用 Maya 原生镜像，再写回原蒙皮。工具保留原场景的姿态、时间、选择、骨骼锁定和蒙皮设置。默认处理整个模型；用户勾选局部选项后，工具只写入所选顶点。工具保留完整精度，也支持双四元数混合权重。锁定的目标权重会阻止写入。'
 SOURCES['weight.mirror']='Yanbin Bai · skinMagic 30700，源码 2463–2561 行；独立实现临时绑定姿态、局部写入与完整撤销；源工具使用 Maya 原生镜像命令'
@@ -680,3 +682,5 @@ HELP['name.rename']='工具先预览再应用改名。名称与编号模式支�
 SOURCES['name.rename']+='；Yanbin Bai · skinMagic 30700，源码 682–832 行；独立补齐模板、步长、插入和查找选项'
 HELP['skin.copy']+=' 工具可采用 skinMagic 的名称、距离、顺序关联。撤销会恢复目标原双四元数混合权重、绘制目标和组件高亮。'
 SOURCES['skin.copy']+='；Yanbin Bai · skinMagic 30700，源码 2466–2513 行；独立补齐原关联方式和双四元数权重撤销'
+
+SOURCES['weight.convert_file']='Yanbin Bai · skinMagic 30700（2017）；独立实现旧数据读取与 JSON 转换，保留原数据精度'

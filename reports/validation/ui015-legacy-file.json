@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all173-native-form-parameter-help-source-registration",
+    "native-file-buttons-legacy-filter-convert-without-scene-and-overwrite-feedback",
+    "native-legacy-file-model-and-influence-tree-without-selection",
+    "native-legacy-import-selected-vertex-dq-undo-redo-and-rejected-file-feedback",
+    "native-legacy-conversion-form-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

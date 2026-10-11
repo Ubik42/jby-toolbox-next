@@ -197,6 +197,7 @@ def builtin_registry():
         ('weight.export','保存完整顶点权重文件','weight_files','export_weights'),
         ('weight.import','按顶点编号导入权重文件','weight_files','import_weights'),
         ('weight.file_info','查看权重文件中的模型和数值','weight_files','inspect_weight_file'),
+        ('weight.convert_file','将旧顶点权重文件转换为 JSON','weight_files','convert_weight_file'),
         ('weight.hold_sources','记录最近复制的来源顶点','weight_selection','hold_weight_sources'),
         ('weight.nearest','复制最近来源顶点的权重','weight_selection','copy_nearest_weights'),
         ('weight.clear_sources','清除最近复制的来源记录','weight_selection','clear_weight_sources'),

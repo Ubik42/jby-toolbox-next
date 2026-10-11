@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/LumaPictures/pymel/blob/b5339bf928bc2a36cc5e041a5f53650965afe7d4/pymel/core/general.py#L2380",
+  "tag": "1.0.9rc1",
+  "commit": "b5339bf928bc2a36cc5e041a5f53650965afe7d4",
+  "sha256": "9f43cc425fee7c9727517c3e2dc9bae9e2655f540d1af778ba307a1504615020",
+  "lines": [
+    2380,
+    2382
+  ],
+  "behavior": "PyNode.__reduce__ records PyNode plus self.name(); static inspection; no source copied or executed",
+  "source_snapshot": "work/pymel-1.0.9-general.py"
+}

@@ -3098,7 +3098,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3128,7 +3127,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3158,7 +3156,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3188,7 +3185,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3218,7 +3214,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3248,7 +3243,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3278,7 +3272,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3308,7 +3301,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3338,12 +3330,18 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-legacy-file.json",
+      "reports/validation/ui015-legacy-file.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-legacy-vertex-files.md"
     ]
   },
   {
@@ -3368,12 +3366,18 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-legacy-file.json",
+      "reports/validation/ui015-legacy-file.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-legacy-vertex-files.md"
     ]
   },
   {
@@ -3398,12 +3402,18 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
       "skinMagic workbench shelf shortcut",
       "plugin-specific unused rendering-node coverage"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-legacy-file.json",
+      "reports/validation/ui015-legacy-file.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-legacy-vertex-files.md"
     ]
   },
   {
@@ -3428,7 +3438,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3458,7 +3467,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3488,7 +3496,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3518,7 +3525,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3548,7 +3554,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3578,7 +3583,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3608,7 +3612,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3639,7 +3642,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3670,7 +3672,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3701,7 +3702,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3732,7 +3732,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3763,7 +3762,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3794,7 +3792,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3825,7 +3822,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3856,7 +3852,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3887,7 +3882,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3918,7 +3912,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3949,7 +3942,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -3980,7 +3972,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4011,7 +4002,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4042,7 +4032,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4073,7 +4062,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4104,7 +4092,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4135,7 +4122,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4166,7 +4152,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4197,7 +4182,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4228,7 +4212,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4259,7 +4242,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4290,7 +4272,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4321,7 +4302,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4352,7 +4332,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4383,7 +4362,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4414,7 +4392,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4445,7 +4422,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4476,7 +4452,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4507,7 +4482,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4538,7 +4512,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4569,7 +4542,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4600,7 +4572,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4631,7 +4602,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4662,7 +4632,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4693,7 +4662,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4724,7 +4692,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4755,7 +4722,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4786,7 +4752,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4817,7 +4782,6 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
@@ -4848,7 +4812,35 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "legacy PyMEL pickle VertexWeight file compatibility",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup",
+      "skinMagic workbench shelf shortcut",
+      "plugin-specific unused rendering-node coverage"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "weight.convert_file",
+    "entrypoint": "ubik_maya_tools.features.weight_files:convert_weight_file",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-legacy-file.json",
+    "ui_validation_report": "reports/validation/ui015-legacy-file.json",
+    "logic_record": "docs/batches/015-skinmagic-legacy-vertex-files.md",
+    "source_license_notes": [
+      "Yanbin Bai; no explicit open source license; independent symbolic pickle data parser and JSON conversion; no legacy execution or PyMEL imports"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
       "Gore optional source deletion and unused-shader cleanup",
