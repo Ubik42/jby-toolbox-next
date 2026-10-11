@@ -472,3 +472,23 @@ HELP.update({
 })
 SOURCES.update({key:'professor Li · JT Controller Tools 2.0；文件头允许使用和修改；新模块按已读取行为独立实现'
     for key in FORMS if key.startswith('jt.')})
+
+FORMS.update({
+    'kk.read_channels': [],
+    'kk.set_channels': [('locked_channels', '锁定并隐藏的通道', 'text', 'sx sy sz v', '用户填写 tx ty tz rx ry rz sx sy sz v；空白表示全部解锁并显示')],
+    'kk.color': [('color', 'Maya 颜色索引', 'int', 15, 0, 31)],
+    'kk.freeze': [],
+    'kk.combine': [],
+    'kk.mirror': [('plane', '世界原点镜像平面', 'choice', 'YZ', [('YZ 平面：反转 X', 'YZ'), ('XZ 平面：反转 Y', 'XZ'), ('XY 平面：反转 Z', 'XY')]), ('copy', '保留来源并创建镜像副本', 'bool', True), ('suffix', '副本名称后缀', 'text', '_mirror', '')],
+    'kk.slider': [('name', '名称前缀', 'text', 'kk_slider', ''), ('width', '边框左右范围', 'float', 5., 0., 10000.), ('height', '边框上下范围', 'float', 5., 0., 10000.), ('handle_size', '圆形手柄半径', 'float', 1., .001, 10000.)],
+})
+HELP.update({
+    'kk.read_channels': '用户选择控制器或控制器组。工具分别读取每个对象的平移、旋转、缩放各轴和可见性，并在结果中显示锁定、关键帧和通道栏状态。',
+    'kk.set_channels': '用户选择控制器或控制器组。工具锁定并隐藏所填通道，同时解锁并显示其余十个标准通道。输入连接会阻止执行。',
+    'kk.color': '工具把索引颜色设置到所选控制器或上层组。Maya 颜色索引从零开始；原 KK 滑块显示值等于此索引加一。',
+    'kk.freeze': '用户选择曲线控制器或控制器根组。工具冻结平移、旋转和缩放，并分别恢复每个根节点原有的通道锁定和显示设置。根组应只包含静态曲线控制器。',
+    'kk.combine': '用户先选择来源控制器，再选择接收形状的控制器。工具保持来源曲线的世界轮廓，把形状挂到第二个控制器，并删除第一个控制器。来源存在子层级、自定义属性或场景连接时，工具会提示原因。',
+    'kk.mirror': '用户选择曲线控制器或控制器根组。工具围绕世界原点的指定平面镜像整个层级。用户可以创建副本或修改来源。工具保留原父级，并分别恢复通道锁定和显示设置。根组应只包含静态曲线控制器。',
+    'kk.slider': '工具创建矩形边框和圆形手柄。手柄只能在边框宽度与高度范围内移动。宽度为零时锁定水平移动，高度为零时锁定竖直移动。两个值都为零时，工具创建固定手柄。',
+})
+SOURCES.update({key: 'Karim Kashefy · kk_controllers 1.8；已完整读取源码；编辑与滑块流程独立实现；原文件没有明确的开源许可' for key in FORMS if key.startswith('kk.')})

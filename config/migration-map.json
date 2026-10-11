@@ -2621,5 +2621,222 @@
     "source_license_notes": [
       "professor Li; file header permits free use and modification; independently implemented complete-read controller, channel, compensated follow, Ribbon and native rig/skin mirror workflows; defective repeated advanced-connection tail replaced by explicit split-channel entry"
     ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.read_channels",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:read_kk_channels",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.set_channels",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:set_kk_channels",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.color",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:color_kk_roots",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.freeze",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:freeze_kk_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.mirror",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:mirror_kk_controllers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.slider",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:create_kk_slider",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
+  },
+  {
+    "source_id": "b305c24b58c2",
+    "source_name": "KK牌控制器创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+    "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "new_tool_id": "kk.combine",
+    "entrypoint": "ubik_maya_tools.features.kk_controllers:combine_kk_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-kk.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-kk-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-kk.json",
+    "logic_record": "docs/batches/014-kk-controller-editing.md",
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "source_license_notes": [
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; editing and slider routines independently implemented without original geometry coordinates"
+    ]
   }
 ]

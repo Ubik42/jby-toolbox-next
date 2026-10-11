@@ -1,24 +1,27 @@
 {
   "status": "passed",
-  "syntax_checked_files": 51,
-  "resolved_tools": 100,
-  "forms": 100,
-  "source_hashes_checked": 1,
+  "syntax_checked_files": 52,
+  "resolved_tools": 107,
+  "forms": 107,
   "coverage_rows": 225,
+  "fully_read_sources": 56,
   "covered_sources": 55,
-  "partially_covered_sources": 0,
-  "fully_read_sources": 55,
-  "reading_index_rows": 55,
-  "mapping_rows": 113,
-  "mapped_source_ids": 55,
-  "batch_new_actions": 24,
-  "batch_mapped_actions": 25,
-  "batch_scene_groups": 74,
-  "batch_ui_groups": 27,
+  "partially_covered_sources": 1,
+  "reading_index_rows": 56,
+  "mapping_rows": 120,
+  "mapped_source_ids": 56,
+  "batch_new_actions": 31,
+  "batch_mapped_actions": 32,
+  "batch_scene_groups": 90,
+  "batch_ui_groups": 34,
   "gui_process_ids": [
-    41588,
-    15364
+    43780
   ],
   "gui_process_exited": true,
-  "jt_remaining_workflows": []
+  "kk_remaining_workflows": [
+    "28 independent curve presets",
+    "create one control at average selected target pose",
+    "optional upper group and zeroed control",
+    "creation-time root color and channel settings"
+  ]
 }

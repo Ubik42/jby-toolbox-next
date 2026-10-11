@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "individual-channel-read-lock-keyable-channelbox-no-write",
+    "ten-checkbox-apply-empty-unlock-mixed-original-undo-redo",
+    "root-group-color-31-rgb-reset-undo",
+    "freeze-multiple-controls-world-cvs-individual-lock-state-complete-undo",
+    "six-mirror-modes-world-cvs-parent-nonuniform-scale-shear-namespace-locked-state-source-preserved-undo",
+    "complete-controller-group-and-child-hierarchy-world-reflection",
+    "slider-2d-vertical-horizontal-fixed-real-limit-clamp-lock-colors-parent-undo-redo",
+    "combine-source-first-target-second-distinct-transforms-world-cvs-target-preserved-full-undo",
+    "input-connections-node-lock-instance-invalid-input-rejection-before-write",
+    "source-custom-attribute-child-hierarchy-and-ancestor-selection-rejection"
+  ]
+}

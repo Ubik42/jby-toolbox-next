@@ -160,4 +160,14 @@ def builtin_registry():
         registry.register(ToolSpec(tool_id,label,'控制器','ubik_maya_tools.features.jt_controllers:'+function,('9ccd0726928f',),status='ready'))
     registry.register(ToolSpec('jt.ribbon','创建 JT Ribbon 绑定','绑定','ubik_maya_tools.features.jt_ribbon:create_jt_ribbon',('9ccd0726928f',),status='ready'))
     registry.register(ToolSpec('jt.mirror','镜像 JT 整套绑定与权重','绑定','ubik_maya_tools.features.jt_mirror:mirror_jt_rig',('9ccd0726928f',),status='ready'))
+    for tool_id, label, function in (
+        ('kk.read_channels', '读取控制器各轴锁定状态', 'read_kk_channels'),
+        ('kk.set_channels', '设置控制器各轴锁定与隐藏', 'set_kk_channels'),
+        ('kk.color', '设置控制器根组颜色', 'color_kk_roots'),
+        ('kk.freeze', '冻结控制器并保留通道设置', 'freeze_kk_controllers'),
+        ('kk.mirror', '镜像曲线控制器与分组', 'mirror_kk_controllers'),
+        ('kk.slider', '创建二维或一维限制滑块', 'create_kk_slider'),
+        ('kk.combine', '按世界轮廓合并控制器形状', 'combine_kk_shapes'),
+    ):
+        registry.register(ToolSpec(tool_id, label, '控制器', 'ubik_maya_tools.features.kk_controllers:' + function, ('b305c24b58c2',), status='ready'))
     return registry

@@ -405,7 +405,7 @@
     "logic_read_full": true,
     "source_lines": 2086,
     "logic_record": "docs/batches/014-kk-controller-reading.md",
-    "implementation_status": "read-unimplemented",
+    "implementation_status": "partially-mapped",
     "source_author": "Karim Kashefy",
     "source_license_notes": [
       "Header identifies kk_controllers 1.8; no explicit open source license found; verify permission before copying coordinates or code"
@@ -417,14 +417,12 @@
       ]
     ],
     "remaining_workflows": [
-      "28 independent curve presets and average-target creation",
-      "root color",
-      "read and apply channel locks",
-      "three-plane controller mirror with copy and in-place modes",
-      "freeze preserving individual channel states",
-      "2D and 1D limited sliders",
-      "combine shapes"
-    ]
+      "28 independent curve presets",
+      "create one control at average selected target pose",
+      "optional upper group and zeroed control",
+      "creation-time root color and channel settings"
+    ],
+    "implementation_record": "docs/batches/014-kk-controller-editing.md"
   },
   {
     "source_id": "b42b68baedef",
