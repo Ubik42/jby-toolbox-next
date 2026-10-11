@@ -178,3 +178,30 @@ SOURCES.update({
     'rig.ikfk_match':'Animate8 · 老船 · IKFK 无缝切换绑定工具；原文件声明限学习与个人创作，商用需授权',
     'rig.ikfk_switch':'Animate8 · 老船 · IKFK 无缝切换绑定工具；原文件声明限学习与个人创作，商用需授权',
 })
+
+
+FORMS.update({
+    'rig.segment_ik': [('segments','骨骼段数','int',2,1,10),
+        ('stretch_segments','可拉伸段编号','text','1','段编号从 1 开始；用户可以输入 1 3 或 1,3'),
+        ('radius','控制器大小','float',1.0,.001,10000),
+        ('create_fk','同时创建 FK 控制器','bool',True),
+        ('hand_mode','保留末端手部关节','bool',False),
+        ('master','总控制器（可留空）','source','','工具使用总控制器的 Y 缩放补偿整体缩放')],
+    'rig.spline_ik': [('control_count','样条控制器数量','int',6,2,50),
+        ('radius','控制器大小','float',1.0,.001,10000),
+        ('create_fk','同时创建 FK 控制器','bool',True),
+        ('master','总控制器（可留空）','source','','用户应载入骨骼层级外的总控制器')],
+    'rig.simple_spline_ik': [('control_count','样条控制器数量','int',3,2,5),
+        ('radius','控制器大小','float',1.0,.001,10000),
+        ('master','总控制器（可留空）','source','','用户应载入骨骼层级外的总控制器')],
+})
+HELP.update({
+    'rig.segment_ik':'请选择骨骼链起点，并输入允许拉伸的段编号。工具只把剩余距离分配给这些段，其余段保持设定长度。用户可以通过末端控制器的 strech 与 shortLimit 属性设置拉伸上下限。',
+    'rig.spline_ik':'请选择骨骼链起点。工具创建彼此独立的样条控制器，并可同时创建 FK 控制器。用户可以移动控制器弯曲骨骼。首控制器的 X 旋转控制整链滚转，末控制器的 X 旋转控制扭转。末控制器的 strech 与 shortlength 属性设置拉伸上下限。切换控制器的 ikfk 属性混合 IK 与 FK。曲线简化会调整初始弯曲形状。',
+    'rig.simple_spline_ik':'请选择骨骼链起点。工具创建二至五个父子相连的控制器。用户可以移动或旋转控制器弯曲骨骼。首控制器的 X 旋转控制整链滚转，其余控制器的 X 旋转相加后控制扭转。末控制器的 strech、shortlength 与 twistMulti 属性设置拉伸上下限和扭转倍率。曲线简化会调整初始弯曲形状。',
+})
+SOURCES.update({
+    'rig.segment_ik':'Animate8 · 老船 · 分段 IK 骨骼拉伸工具；原文件声明限学习与个人创作，商用需授权',
+    'rig.spline_ik':'Animate8 · 老船 · 样条 IK 骨骼拉伸工具；原文件声明限学习与个人创作，商用需授权',
+    'rig.simple_spline_ik':'Animate8 · 老船 · 简单样条 IK 骨骼拉伸工具；原文件声明限学习与个人创作，商用需授权',
+})

@@ -19,7 +19,10 @@ def _transforms(nodes):
 
 def resolve_rig(controller=''):
     cmds=commands(); node=resolve_nodes([controller] if controller else None)[0]
-    if cmds.nodeType(node)=='network' and cmds.attributeQuery('ubikRigType',node=node,exists=True): return node
+    if cmds.nodeType(node)=='network' and cmds.attributeQuery('ubikRigType',node=node,exists=True):
+        if cmds.getAttr(node+'.ubikRigType') not in {'ikfk-v1','ikfk-match-v1'}:
+            raise ValueError('该绑定应使用自身的控制器。无缝匹配工具支持普通 IK 和弹簧 IK。')
+        return node
     if not cmds.attributeQuery('ubikIKFK',node=node,exists=True): raise ValueError('请选择本工程的绑定节点或指定已配置的切换控制器。')
     metas=cmds.listConnections(node+'.ubikIKFK',source=True,destination=False,type='network') or []
     if len(metas)!=1: raise ValueError('系统节点关联已损坏。')

@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 39,
+  "source_logic_read_full": 42,
   "source_entry_read": 3,
-  "implemented_actions": 39,
-  "verified_actions": 39,
-  "covered_sources": 39,
-  "active_batch": "010-spline-ik-and-segment-stretch",
-  "next_step": "Read complete segment and spline IK source logic, then implement unified chain, stretch and controller workflows",
+  "implemented_actions": 42,
+  "verified_actions": 42,
+  "covered_sources": 42,
+  "active_batch": "011-curve-and-deformer-rigs",
+  "next_step": "Read complete spring curve, cluster, wire and soft modification source logic, then implement native controller workflows",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -116,24 +116,39 @@
         "reports/validation/ui009-recovery.json",
         "reports/validation/ui009-spring-recovery.json"
       ]
+    },
+    {
+      "id": "010-spline-ik-and-segment-stretch",
+      "status": "scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 3,
+      "source_lines": 2663,
+      "scene_checks": 11,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch010.json",
+      "environment_report": "reports/validation/batch010-environment.json",
+      "ui_report": "reports/validation/ui010.json",
+      "shared_regression": "reports/validation/batch009-build-probe.json"
     }
   ],
-  "remaining_unmapped_sources": 186,
-  "ui_integrated_actions": 39,
+  "remaining_unmapped_sources": 183,
+  "ui_integrated_actions": 42,
   "current_batch_progress": {
-    "id": "010-spline-ik-and-segment-stretch",
+    "id": "011-curve-and-deformer-rigs",
     "status": "planned",
     "fully_read_sources": 0,
     "ready_actions_added": 0,
     "source_coverage_added": 0,
     "source_ids": [
-      "126de9243de7",
-      "cef1ed70b33a",
-      "61009c187292"
+      "cc4edc9a8ce9",
+      "df55d5b8f4fa",
+      "90a1fc724f91",
+      "e388a9b8993e",
+      "359c0896d133"
     ],
     "remaining": [
       "Complete source reading and behavior map",
-      "Native scene and controller implementation",
+      "Native curve and deformer controller implementation",
       "Unified forms and focused Maya 2025 validation"
     ]
   }

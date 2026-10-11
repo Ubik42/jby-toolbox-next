@@ -192,7 +192,7 @@ f7c7081b728c,MAYA簇权重绘制工具,MST5_2022_07_29_11_03_06/resource/tools/a
 9d26ef39282c,关节FK控制绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节FK控制绑定工具.mel,Maya2025已验证,rig.fk,docs/batches/003-fk-and-joint-tools.md
 8f6eb45d35aa,关节显示模式工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节显示模式工具.mel,Maya2025已验证,joint.display,docs/batches/001-general-utilities.md
 0e364c97a9b3,关节绘制工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节绘制工具.mel,Maya2025已验证,joint.draw,docs/batches/004-attachments-and-drawn-joints.md
-126de9243de7,分段IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/分段IK骨骼拉伸工具.mel,待读取实际逻辑,,
+126de9243de7,分段IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/分段IK骨骼拉伸工具.mel,Maya2025已验证,rig.segment_ik,docs/batches/010-spline-ik-and-segment-stretch.md
 166f0f92fb80,单段骨骼IK工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/单段骨骼IK工具.mel,Maya2025已验证,rig.single_ik,docs/batches/008-ik-and-rigging-helpers.md
 cc4edc9a8ce9,弹簧曲线生成器工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/弹簧曲线生成器工具.mel,待读取实际逻辑,,
 f3d4b673c2c3,批量属性编辑工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量属性编辑工具.mel,Maya2025已验证,attribute.batch_scalar;attribute.batch_vector,docs/batches/008-ik-and-rigging-helpers.md
@@ -208,14 +208,14 @@ bf9827947146,曲线形态缩放工具,MST5_2022_07_29_11_03_06/resource/tools/an
 c40979e6dfe2,曲线控制器颜色编辑工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线控制器颜色编辑工具.mel,Maya2025已验证,controller.color,docs/batches/008-ik-and-rigging-helpers.md
 3df506b0afb6,替换曲线控制器形态绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换曲线控制器形态绑定工具.mel,Maya2025已验证,controller.replace_shape,docs/batches/002-rename-and-controller-shapes.md
 9e5d5e3516a9,替换添加属性连接工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换添加属性连接工具.mel,Maya2025已验证,attribute.clone_connect,docs/batches/008-ik-and-rigging-helpers.md
-cef1ed70b33a,样条IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/样条IK骨骼拉伸工具.mel,待读取实际逻辑,,
+cef1ed70b33a,样条IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/样条IK骨骼拉伸工具.mel,Maya2025已验证,rig.spline_ik,docs/batches/010-spline-ik-and-segment-stretch.md
 54a853b1e6d2,模型检查绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel,待读取实际逻辑,,
 d637f4463cae,模型蒙皮修型工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel,待读取实际逻辑,,
 9aab3e8eaa16,次级扭曲关节工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/次级扭曲关节工具.mel,Maya2025已验证,joint.twist,docs/batches/008-ik-and-rigging-helpers.md
 7c6134ff2415,毛囊附着绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel,Maya2025已验证,attachment.follicle,docs/batches/004-attachments-and-drawn-joints.md
 b30eb019506c,汽车载具工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel,待读取实际逻辑,,
 3d9013aeefa7,混合变形目标模型镜像工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel,待读取实际逻辑,,
-61009c187292,简单样条IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/简单样条IK骨骼拉伸工具.mel,待读取实际逻辑,,
+61009c187292,简单样条IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/简单样条IK骨骼拉伸工具.mel,Maya2025已验证,rig.simple_spline_ik,docs/batches/010-spline-ik-and-segment-stretch.md
 df55d5b8f4fa,簇变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel,待读取实际逻辑,,
 90a1fc724f91,线变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel,待读取实际逻辑,,
 21ba5372b843,线变形权重绘制工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形权重绘制工具.mel,Maya2025已验证,wire.paint,docs/batches/005-skinning-and-weight-transfer.md

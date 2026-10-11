@@ -137,9 +137,11 @@ def _drive_joint_rotation(world_matrix,joint,name):
     _wire(decompose+'.outputRotate',joint+'.rotate')
 
 
-def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=False,master='',nodes=None):
+def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=False,master='',nodes=None,_stretch_segments=None):
     cmds=commands(); positive(radius,'控制器大小')
     if isinstance(segments,bool) or not isinstance(segments,int) or not 1<=segments<=10: raise ValueError('IK 段数应为 1 到 10。')
+    if _stretch_segments is not None and (not _stretch_segments or any(isinstance(i,bool) or not isinstance(i,int) or not 0<=i<segments for i in _stretch_segments)):
+        raise ValueError('请指定范围内至少一个可拉伸骨骼段。')
     roots=_transforms(nodes); chains=[]
     for root in roots:
         if cmds.nodeType(root)!='joint': raise ValueError('请选择起始关节。')
@@ -221,16 +223,28 @@ def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=
             for i,plug in enumerate(length_plugs): _wire(plug,sum_node+f'.input1D[{i}]')
             scale=_multiply(master+'.scaleY',1/cmds.getAttr(master+'.scaleY'),prefix+'_GlobalScale') if master else 1
             rest=_multiply(sum_node+'.output1D',scale,prefix+'_ScaledLength')
-            ratio=_divide(_distance(origin,ik_control,prefix+'_LengthDistance'),rest,prefix+'_StretchRatio')
+            distance=_distance(origin,ik_control,prefix+'_LengthDistance')
+            if _stretch_segments is not None:
+                fixed=_utility('plusMinusAverage',prefix+'_FixedLength')
+                flexible=_utility('plusMinusAverage',prefix+'_FlexibleLength')
+                for i,plug in enumerate(length_plugs):
+                    node=flexible if i in _stretch_segments else fixed
+                    _wire(plug,node+f'.input1D[{i}]')
+                difference=_utility('plusMinusAverage',prefix+'_FlexibleDistance'); cmds.setAttr(difference+'.operation',2)
+                _wire(distance,difference+'.input1D[0]')
+                _wire(_multiply(fixed+'.output1D',scale,prefix+'_ScaledFixedLength'),difference+'.input1D[1]')
+                rest=_multiply(flexible+'.output1D',scale,prefix+'_ScaledFlexibleLength')
+                distance=difference+'.output1D'
+            ratio=_divide(distance,rest,prefix+'_StretchRatio')
             lower=_utility('condition',prefix+'_MinimumStretch'); cmds.setAttr(lower+'.operation',2)
             _wire(ratio,lower+'.firstTerm'); _wire(ratio,lower+'.colorIfTrueR')
             limit=_add(ik_control,'shortLimit',1,.1,5); _wire(limit,lower+'.secondTerm'); _wire(limit,lower+'.colorIfFalseR')
             upper=_utility('condition',prefix+'_MaximumStretch'); cmds.setAttr(upper+'.operation',4)
             _wire(lower+'.outColorR',upper+'.firstTerm'); _wire(lower+'.outColorR',upper+'.colorIfTrueR')
-            maximum=_add(ik_control,'strech',1.2,1,10); _wire(maximum,upper+'.secondTerm'); _wire(maximum,upper+'.colorIfFalseR')
-            pin=_range(_add(ik_control,'lockElobow',0,0,10),prefix+'_ElbowPinRange') if segments==2 else None
+            maximum=_add(ik_control,'strech',1.2 if _stretch_segments is None else 10,1,10 if _stretch_segments is None else 20); _wire(maximum,upper+'.secondTerm'); _wire(maximum,upper+'.colorIfFalseR')
+            pin=_range(_add(ik_control,'lockElobow',0,0,10),prefix+'_ElbowPinRange') if segments==2 and _stretch_segments is None else None
             for i in range(segments):
-                normal=_multiply(ik_control+f'.length{i}',upper+'.outColorR',prefix+f'_BoneStretch{i}')
+                normal=ik_control+f'.length{i}' if _stretch_segments is not None and i not in _stretch_segments else _multiply(ik_control+f'.length{i}',upper+'.outColorR',prefix+f'_BoneStretch{i}')
                 if pin:
                     distance=_distance(origin if i==0 else ik_control,pole,prefix+f'_PinDistance{i}')
                     pinned=_divide(distance,_multiply(lengths[i],scale,prefix+f'_PinRest{i}'),prefix+f'_PinRatio{i}')
@@ -261,7 +275,7 @@ def create_ikfk_rig(segments=2,radius=1.0,create_fk=True,hand_mode=False,spring=
             for axis in 'XYZ': cmds.setAttr(pole+'.rotate'+axis,lock=True,keyable=False)
             meta=cmds.createNode('network',name=prefix+'_IKFKData')
             cmds.addAttr(meta,longName='ubikRigType',dataType='string'); cmds.setAttr(meta+'.ubikRigType','ikfk-v1',type='string')
-            cmds.addAttr(meta,longName='settings',dataType='string'); cmds.setAttr(meta+'.settings',json.dumps(dict(segments=segments,spring=bool(spring and segments>2),hand_mode=hand_mode,create_fk=create_fk,rest_lengths=lengths)),type='string')
+            cmds.addAttr(meta,longName='settings',dataType='string'); cmds.setAttr(meta+'.settings',json.dumps(dict(segments=segments,spring=bool(spring and segments>2),hand_mode=hand_mode,create_fk=create_fk,rest_lengths=lengths,stretch_segments=_stretch_segments)),type='string')
             for role,nodes_for_role in [('bind',chain),('ik',ik),('fk',fk),('fkControls',fk_controls),('ikControl',[ik_control]),('pole',[pole]),('switch',[switch] if switch else []),('handle',[handle]),('group',[group])]: _message(meta,role,nodes_for_role)
             for node in chain+[ik_control,pole]+fk_controls+([switch] if switch else []):
                 cmds.addAttr(node,longName='ubikIKFK',attributeType='message'); _wire(meta+'.message',node+'.ubikIKFK')

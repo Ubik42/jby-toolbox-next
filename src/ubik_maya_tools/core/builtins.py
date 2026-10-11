@@ -62,4 +62,10 @@ def builtin_registry():
         ('rig.ikfk_switch','匹配并切换 IK/FK','features.ikfk_match:switch_ikfk','71ffda1573ce'),
     ):
         registry.register(ToolSpec(tool_id,label,'绑定','ubik_maya_tools.'+entry,(source,),status='ready'))
+    for tool_id,label,entry,source in (
+        ('rig.segment_ik','创建分段拉伸 IK','segment_ik:create_segment_ik','126de9243de7'),
+        ('rig.spline_ik','创建样条 IK/FK','spline_ik:create_spline_ik','cef1ed70b33a'),
+        ('rig.simple_spline_ik','创建简单样条 IK','spline_ik:create_simple_spline_ik','61009c187292'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'绑定','ubik_maya_tools.features.'+entry,(source,),status='ready'))
     return registry
