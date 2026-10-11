@@ -1,0 +1,1529 @@
+{
+  "source_id": "47347b6fa191",
+  "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+  "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+  "xml_path": "MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\MST_DATA\\scripts\\skinMagic.ui",
+  "xml_sha256": "aa0b8916a5f2792fe7dd7d738174ee320cc4195a11897a32c7f9a35a5c3ba7bd",
+  "legacy_executed": false,
+  "xml_callback_count": 91,
+  "button_callbacks": 61,
+  "non_button_callbacks": 30,
+  "functional_callbacks_mapped": 83,
+  "administrative_scope_decisions": 8,
+  "callbacks": [
+    {
+      "widget": "donatePayPal_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "donatePayPal_buttonCmd",
+      "source_line": 583,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author donation link retained as provenance; no donation UI requested.",
+      "validation_reports": []
+    },
+    {
+      "widget": "w1_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight1Cmd",
+      "source_line": 307,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "copyWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "copyWeightCmd",
+      "source_line": 319,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.copy_vertex"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "plusWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "plusWeightCmd",
+      "source_line": 313,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "setWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeightFromValueCmd",
+      "source_line": 310,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w025_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight025Cmd",
+      "source_line": 295,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "shrink_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "shrinkSelectionCmd",
+      "source_line": 271,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=shrink",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "grow_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "growSelectionCmd",
+      "source_line": 274,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=grow",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "pasteWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "pasteWeightCmd",
+      "source_line": 322,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.paste_vertex"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "w01_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight01Cmd",
+      "source_line": 292,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w05_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight05Cmd",
+      "source_line": 298,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "ring_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "ringSelectionCmd",
+      "source_line": 283,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=ring",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "minusWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "minusWeightCmd",
+      "source_line": 316,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w09_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight09Cmd",
+      "source_line": 304,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w075_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight075Cmd",
+      "source_line": 301,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w0_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "setWeight0Cmd",
+      "source_line": 289,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "removeBone_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "removeBoneCmd",
+      "source_line": 337,
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Original functions only add existing zero-weight influences to the displayed list or hide zero rows; they do not register or remove actual skinCluster influences. Unified filters expose registered zero influences, positive rows, explicit influences and case-insensitive names.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "addBone_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "addBoneCmd",
+      "source_line": 334,
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Original functions only add existing zero-weight influences to the displayed list or hide zero rows; they do not register or remove actual skinCluster influences. Unified filters expose registered zero influences, positive rows, explicit influences and case-insensitive names.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "paintVertex_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+onCommand",
+      "callback": "paintVertexOnCmd",
+      "source_line": 373,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect",
+        "weight.color_create"
+      ],
+      "note": "Weight-page color toggle creates an owned live proxy.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "paintVertex_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+offCommand",
+      "callback": "paintVertexOffCmd",
+      "source_line": 376,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect",
+        "weight.color_clear"
+      ],
+      "note": "Weight-page toggle clears only newly owned overlays; preexisting proxies remain.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "element_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "elementSelectionCmd",
+      "source_line": 277,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=element",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "wave_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "waveSelectionCmd",
+      "source_line": 280,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=wave",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "relax_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "relaxWeightCmd",
+      "source_line": 325,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.smooth"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-smooth.json",
+        "reports/validation/ui015-smooth.json"
+      ]
+    },
+    {
+      "widget": "reSkinLoadBone_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "reSkinPickBoneCmd",
+      "source_line": 553,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.hold_rebind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "widget": "reSkinApply_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "reSkinCmd",
+      "source_line": 556,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.rebind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "widget": "export_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "exportVtxWeightCmd",
+      "source_line": 385,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.export"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "widget": "import_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "importVtxWeightCmd",
+      "source_line": 388,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.import"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "widget": "weightVertexSize_Slider",
+      "class_name": "QSlider",
+      "property": "+changeCommand",
+      "callback": "setVertexSizeCmd",
+      "source_line": 379,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "note": "Native vertex size is an explicit size field with Undo support.",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json"
+      ]
+    },
+    {
+      "widget": "Normalize_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "normalizeWeightCmd",
+      "source_line": 382,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "mirrorX_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+onCommand",
+      "callback": "mirrorXSelectedCmd",
+      "source_line": 364,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "Plane and direction are explicit native workbench parameters.",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "widget": "mirrorY_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+onCommand",
+      "callback": "mirrorYSelectedCmd",
+      "source_line": 367,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "Plane and direction are explicit native workbench parameters.",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "widget": "mirrorZ_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+onCommand",
+      "callback": "mirrorZSelectedCmd",
+      "source_line": 370,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "Plane and direction are explicit native workbench parameters.",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "widget": "mirrorWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "mirrorWeightCmd",
+      "source_line": 349,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "widget": "swap_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "swapWeightCmd",
+      "source_line": 352,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "swapLoadBoneA_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "swapLoadBoneACmd",
+      "source_line": 355,
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "Workbench source loaders populate influence_a / influence_b.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "swapLoadBoneB_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "swapLoadBoneBCmd",
+      "source_line": 358,
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "Workbench source loaders populate influence_a / influence_b.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "pruneWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "pruneWeightCmd",
+      "source_line": 346,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.prune"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "source_Vtx_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "loadSourceVtxCmd",
+      "source_line": 652,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.hold_sources"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "warp_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "copyClosestVtxCmd",
+      "source_line": 667,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.nearest"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "checkInflunce_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "checkInfluenceCmd",
+      "source_line": 439,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.check_count"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "weightBone_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "selectWeightedBoneCmd",
+      "source_line": 647,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_influences"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "bone_listBox",
+      "class_name": "QListWidget",
+      "property": "+selectCommand",
+      "callback": "boneListSelectedCmd",
+      "source_line": 340,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "A selected influence row sets the editing target, optionally synchronizes viewport bone selection and updates color. Legacy lodTargetBone_listBox incorrectly points to this weight-list callback; unified LoD rows pair source and receiver directly.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "weightOn_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+onCommand",
+      "callback": "weightToolOnCmd",
+      "source_line": 328,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Enable live read-only inspection. Legacy callback calls weightToolOn, whose implementation is commented out at 2211-2220; original SelectionChanged registration remains active at 4424.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "weightOn_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+offCommand",
+      "callback": "weightToolOffCmd",
+      "source_line": 331,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Disable live inspection; manual refresh and explicit edits remain available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "vertexSize_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "vertexSizeCmd",
+      "source_line": 343,
+      "kind": "mapped-action",
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "widget": "transferWeight_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "transferWeightCmd",
+      "source_line": 361,
+      "kind": "mapped-action",
+      "new_tools": [
+        "skin.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "widget": "renameMake_Button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "renameMakeCmd",
+      "source_line": 448,
+      "kind": "mapped-action",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameSearch_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameReplace_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameCase_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renamePerfix_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renamePrefix_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameSuffix_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameStart_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameStart_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameStartChangeCmd",
+      "source_line": 451,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "An integer start field validates the input and refreshes the preview; English ordinal labels are replaced by Chinese field labels.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameHierarchy_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameSelected_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameAll_radioButton",
+      "class_name": "QRadioButton",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameTemplate_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameLetter_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameOrderStart_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameOrderStep_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameOrderLetter_lineEdit",
+      "class_name": "QLineEdit",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameUpcase_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreviewCmd",
+      "source_line": 471,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "renameTemplate_checkBox",
+      "class_name": "QCheckBox",
+      "property": "+changeCommand",
+      "callback": "renameUpdatePreview",
+      "source_line": 682,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Template mode participates in automatic preview without scene mutation.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "lodSource_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodSourceMeshButtonCmd",
+      "source_line": 391,
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.lod_add"
+      ],
+      "note": "Workbench source loader sets the source model.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodTarget_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodTargetMeshButtonCmd",
+      "source_line": 394,
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.lod_receiver"
+      ],
+      "note": "Workbench receiver loader records the recipient.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodSourceBone_listBox",
+      "class_name": "QListWidget",
+      "property": "+selectCommand",
+      "callback": "lodBoneListSelectedCmd",
+      "source_line": 421,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.lod_inspect",
+        "weight.lod_receiver"
+      ],
+      "note": "Source and receiver appear in one selectable row, replacing synchronization between two independent lists.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "lodTargetBone_listBox",
+      "class_name": "QListWidget",
+      "property": "+selectCommand",
+      "callback": "boneListSelectedCmd",
+      "source_line": 340,
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Original +selectCommand calls the weight-page boneListSelectedCmd. New LoD result rows keep source and receiver together; they never invoke weight-page actions.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "lodAdd_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodAddButtonCmd",
+      "source_line": 397,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_add"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodRemove_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodRemoveButtonCmd",
+      "source_line": 400,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodSave_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodSaveButtonCmd",
+      "source_line": 409,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_save"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodLoad_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodLoadButtonCmd",
+      "source_line": 412,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_load"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodClear_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodClearButtonCmd",
+      "source_line": 406,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodRefresh_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodRefreshButtonCmd",
+      "source_line": 403,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "lodMake_Button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "lodMakeButtonCmd",
+      "source_line": 418,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_apply"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "removeUnknowNodeButtonCmd",
+      "source_line": 256,
+      "kind": "mapped-action",
+      "new_tools": [
+        "scene.remove_unknown"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_3",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "meshCleanUpButtonCmd",
+      "source_line": 259,
+      "kind": "mapped-action",
+      "new_tools": [
+        "mesh.prepare"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_4",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "bindSkinPlusButtonCmd",
+      "source_line": 262,
+      "kind": "mapped-action",
+      "new_tools": [
+        "skin.bind_hierarchy",
+        "skin.bind_source"
+      ],
+      "note": "Original selection-dependent presets are explicit workbench entries.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json"
+      ]
+    },
+    {
+      "widget": "deformerWeb_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "deformerWebCmd",
+      "source_line": 478,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original third-party deformer documentation link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "deformerOK_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "deformerOKCmd",
+      "source_line": 475,
+      "kind": "mapped-action",
+      "new_tools": [
+        "animation.deformer_sequence"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "widget": "pushButton_5",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "goShelfCmd",
+      "source_line": 540,
+      "kind": "mapped-action",
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/ui015-shelf-render.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_6",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "cleanAttrButtonCmd",
+      "source_line": 268,
+      "kind": "mapped-action",
+      "new_tools": [
+        "joint.clear_custom"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "scaleButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "scaleJointButtonCmd",
+      "source_line": 265,
+      "kind": "mapped-action",
+      "new_tools": [
+        "joint.scale_positions"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_5",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "meshCleanWeightlessBoneCmd",
+      "source_line": 644,
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "widget": "link_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "linkinCmd",
+      "source_line": 442,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author LinkedIn link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "miscUpdate_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "updatePageCmd",
+      "source_line": 605,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original author download link retained below; unified installation is maintained by this project.",
+      "validation_reports": []
+    },
+    {
+      "widget": "vimeo_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "youtubeCmd",
+      "source_line": 567,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original tutorial link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "bilibili_pushButton",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "bilibiliCmd",
+      "source_line": 559,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original Chinese tutorial link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "language_button",
+      "class_name": "QPushButton",
+      "property": "+command",
+      "callback": "languageCmd",
+      "source_line": 543,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Unified UI uses simplified Chinese; original language callback overwrites the legacy UI and re-executes the old script.",
+      "validation_reports": []
+    },
+    {
+      "widget": "language_list",
+      "class_name": "QListWidget",
+      "property": "+selectCommand",
+      "callback": "languageSelectedCmd",
+      "source_line": 549,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Unified UI uses simplified Chinese; legacy callback copies a UI file and re-executes the old script.",
+      "validation_reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    }
+  ],
+  "implicit_workflows": [
+    {
+      "name": "SelectionChanged weight refresh and rename preview",
+      "source_lines": [
+        1267,
+        1365,
+        4406,
+        4409,
+        4424,
+        4425
+      ],
+      "implementation": [
+        "ui/skin_inspector.py",
+        "ui/window.py",
+        "host/workbench_events.py"
+      ]
+    },
+    {
+      "name": "New/Open scene reset and window close cleanup",
+      "source_lines": [
+        1056,
+        1084,
+        4422,
+        4427
+      ],
+      "implementation": [
+        "ui/window.py",
+        "ui/skin_inspector.py",
+        "host/workbench_events.py"
+      ]
+    },
+    {
+      "name": "Vertex selection priority lifecycle",
+      "source_lines": [
+        1150,
+        1167,
+        1186
+      ],
+      "implementation": [
+        "host/vertex_priority.py",
+        "ui/skin_inspector.py"
+      ]
+    }
+  ],
+  "scope": "All 91 XML control callback declarations and listed implicit workflows; source-wide coverage beyond XML still requires a final function audit.",
+  "source_implementation_complete": false
+}

@@ -99,7 +99,12 @@ def update_weight_color_proxy(influence,normal_offset=-.03,nodes=None):
 
 
 def clear_weight_color_proxy(nodes=None,all_proxies=False):
-    cmds=commands();records=_records() if all_proxies else _records(_identity(_target(nodes)[0]));plans=[]
+    records=_records() if all_proxies else _records(_identity(_target(nodes)[0]))
+    return _clear_records(records)
+
+
+def _clear_records(records):
+    cmds=commands();plans=[]
     for record,data in records:
         owned=_owned(record,data);found=cmds.ls(data.get('source',''),long=True) or []
         if len(found)>1 or (found and _identity(found[0])!=data['source']):raise ValueError('颜色代理原模型身份无效。')

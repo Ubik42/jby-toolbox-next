@@ -64,6 +64,14 @@ class ToolWindow(QtWidgets.QMainWindow):
         from maya.api import OpenMaya as om
         self.weight_undo_callback=om.MEventMessage.addEventCallback('Undo',lambda *args:self.stop_weights())
         self._selection = None
+        self._component_selection=None
+        self.inspector=None
+        self.rename_auto=None
+        self.scene_changing=False
+        self.closing=False
+        self._refresh_requested=False
+        self.rename_timer=QtCore.QTimer(self);self.rename_timer.setSingleShot(True);self.rename_timer.setInterval(120);self.rename_timer.timeout.connect(self.preview_names)
+        self.refresh_timer=QtCore.QTimer(self);self.refresh_timer.setSingleShot(True);self.refresh_timer.setInterval(40);self.refresh_timer.timeout.connect(self.refresh_selection)
         central = QtWidgets.QWidget()
         self.setCentralWidget(central)
         layout = QtWidgets.QVBoxLayout(central)
@@ -153,6 +161,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.result.setMaximumHeight(210)
         self.result.header().setSectionResizeMode(QtWidgets.QHeaderView.ResizeMode.Interactive)
         self.result.header().setStretchLastSection(True)
+        self.result.currentItemChanged.connect(self.influence_activated)
         right.addWidget(self.result)
         self.source = QtWidgets.QLabel()
         self.source.setObjectName('muted')
@@ -166,6 +175,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.selection_timer.start()
         self.filter_tools()
         self.refresh_selection()
+        from ..host.workbench_events import WorkbenchEvents
+        self.events=WorkbenchEvents(self)
 
     def filter_tools(self):
         previous = self.current_tool_id
@@ -188,6 +199,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         if self.tools.count():
             self.tools.setCurrentRow(row)
         else:
+            self.close_inspector()
+            self.rename_timer.stop()
             self.stop_drawing()
             self.stop_weights()
             self.drawing_stop.hide()
@@ -212,6 +225,9 @@ class ToolWindow(QtWidgets.QMainWindow):
     def _tool_changed(self, current, previous):
         if not current:
             return
+        self.close_inspector()
+        self.rename_timer.stop()
+        self.rename_auto=None
         self.stop_drawing()
         self.stop_weights()
         self.current_tool_id = current.data(QtCore.Qt.ItemDataRole.UserRole)
@@ -298,22 +314,29 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.revert_commit=QtWidgets.QPushButton('重新记录当前形态')
             self.revert_commit.clicked.connect(self.commit_revert)
             form.addRow(self.revert_commit)
+        if spec.id=='weight.inspect':
+            from .skin_inspector import SkinInspector
+            self.inspector=SkinInspector(self);form.addRow(self.inspector)
         self.scroll.setWidget(container)
         is_rename = spec.id=='name.rename'
         self.drawing_stop.setVisible(spec.id=='joint.draw')
         self.drawing_stop.setEnabled(False)
         self.preview.setVisible(is_rename)
-        self.apply.setText('应用名称' if is_rename else '开始绘制' if spec.id=='joint.draw' else '执行工具')
+        self.apply.setText('应用名称' if is_rename else '开始绘制' if spec.id=='joint.draw' else '刷新权重' if spec.id=='weight.inspect' else '执行工具')
         self.apply.setEnabled(not is_rename)
         if spec.id == 'kk.create':
             self.widgets['geometry'][1].currentIndexChanged.connect(self.update_kk_geometry_fields)
             self.update_kk_geometry_fields()
         if spec.id=='name.rename':
+            self.rename_auto=QtWidgets.QCheckBox('随选择和参数变化预览名称');self.rename_auto.setChecked(True)
+            self.rename_auto.toggled.connect(self.invalidate_preview);form.addRow(self.rename_auto)
             self.rename_form=form
             self.widgets['mode'][1].currentIndexChanged.connect(self.update_rename_fields)
             self.widgets['lettering'][1].toggled.connect(self.update_rename_fields)
             self.widgets['search'][1].textChanged.connect(self.update_rename_fields)
             self.update_rename_fields()
+            self.invalidate_preview()
+        if self.inspector:self.inspector.refresh(force=True)
 
     def update_rename_fields(self,*args):
         if self.current_tool_id!='name.rename':return
@@ -354,6 +377,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.rename_plan = None
         if self.current_tool_id=='name.rename':
             self.apply.setEnabled(False)
+            if self.rename_auto and self.rename_auto.isChecked() and not self.scene_changing and not self.closing:self.rename_timer.start()
+        if self.inspector and not self.inspector.building:self.request_refresh()
         if self.current_tool_id=='target.revert' and 'live' in self.widgets:
             if self.widgets['live'][1].isChecked():self.revert_timer.start(120)
             else:self.revert_timer.stop();self.revert_plan=None
@@ -364,7 +389,10 @@ class ToolWindow(QtWidgets.QMainWindow):
                 self.weight_timer.stop(); self.weight_plan=None; self.weight_signature=None
 
     def refresh_selection(self):
+        if self.scene_changing or self.closing:return
         from maya import cmds
+        component_selection=tuple(cmds.ls(selection=True,long=True,flatten=True) or [])
+        force=self._refresh_requested;self._refresh_requested=False
         if self.current_tool_id=='joint.draw' and self.drawing_session and not self.drawing_session.active:
             self.apply.setEnabled(True)
             self.drawing_stop.setEnabled(False)
@@ -384,6 +412,33 @@ class ToolWindow(QtWidgets.QMainWindow):
             self._selection=selection
         names = '、'.join(n.rsplit('|',1)[-1] for n in selection[:3])
         self.selection_label.setText(f'当前选择 · {len(selection)} 个对象' + ('\n'+names if names else '\n请在 Maya 中选择要处理的对象。'))
+        changed=component_selection!=self._component_selection;self._component_selection=component_selection
+        if self.inspector:self.inspector.refresh(force=force and self.inspector.auto.isChecked())
+        elif self.current_tool_id=='name.rename' and (changed or force):self.invalidate_preview()
+
+    def request_refresh(self,*args):
+        if self.closing:return
+        self._refresh_requested=True
+        if not self.scene_changing:self.refresh_timer.start()
+
+    def history_changed(self,*args):
+        self.stop_weights();self.request_refresh()
+
+    def before_scene_change(self,*args):
+        self.scene_changing=True;self.rename_timer.stop();self.refresh_timer.stop();self.stop_weights();self.rename_plan=None;self._selection=None;self._component_selection=None
+        if self.inspector:self.inspector.reset()
+        self.result.clear()
+        if self.current_tool_id=='name.rename':self.apply.setEnabled(False)
+
+    def after_scene_change(self,*args):
+        self.scene_changing=False;self.request_refresh()
+
+    def close_inspector(self):
+        if self.inspector:
+            self.inspector.close_session();self.inspector=None
+
+    def influence_activated(self,item,*args):
+        if self.inspector:self.inspector.activated(item)
 
     def choose_weight_file(self,widget,save=False):
         method=QtWidgets.QFileDialog.getSaveFileName if save else QtWidgets.QFileDialog.getOpenFileName
@@ -424,6 +479,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         return values
 
     def preview_names(self):
+        if self.current_tool_id!='name.rename' or self.scene_changing or self.closing:return
+        self.rename_timer.stop()
         try:
             self.refresh_selection()
             from ..features.rename import preview_rename
@@ -438,6 +495,9 @@ class ToolWindow(QtWidgets.QMainWindow):
 
     def execute(self):
         if not self.current_tool_id:
+            return
+        if self.inspector:
+            self.inspector.refresh(force=True)
             return
         if self.current_tool_id=='skin.bezier': self.weight_timer.stop()
         if self.current_tool_id=='target.revert':self.revert_timer.stop()
@@ -492,9 +552,11 @@ class ToolWindow(QtWidgets.QMainWindow):
         for vertex,data in weights.items():
             item=QtWidgets.QTreeWidgetItem([data.get('label',vertex.rsplit('|',1)[-1]),f"总和 {data['total']:.12g} · {data['count']} 个非零影响骨骼"])
             item.setToolTip(0,vertex)
+            item.setData(0,QtCore.Qt.ItemDataRole.UserRole,('vertex',vertex))
             for joint,value in data['influences'].items():
                 child=QtWidgets.QTreeWidgetItem([joint.rsplit('|',1)[-1],format(value,'.17g')+(' · 已锁定' if joint in data['locked'] else '')])
                 child.setToolTip(0,joint);item.addChild(child)
+                child.setData(0,QtCore.Qt.ItemDataRole.UserRole,('influence',joint,value))
             if 'blend' in data:item.addChild(QtWidgets.QTreeWidgetItem(['双四元数混合权重',format(data['blend'],'.17g')]))
             self.result.addTopLevelItem(item)
             if len(weights)<=12:item.setExpanded(True)
@@ -539,7 +601,9 @@ class ToolWindow(QtWidgets.QMainWindow):
             if self.current_tool_id and self.current_tool_id.startswith('weight.'):
                 from ..features.skin_editing import inspect_weights
                 self.result.clear()
-                try:self.display_weight_rows(inspect_weights().weights)
+                try:
+                    if self.inspector:self.inspector.refresh(force=True)
+                    else:self.display_weight_rows(inspect_weights().weights)
                 except (ValueError,RuntimeError):pass
             self.status.setText('Maya 已撤销上一个操作。')
             self.refresh_selection()
@@ -557,6 +621,8 @@ class ToolWindow(QtWidgets.QMainWindow):
             stream.write(json.dumps(row,ensure_ascii=False)+'\n')
 
     def closeEvent(self,event):
+        self.closing=True;self.rename_timer.stop();self.refresh_timer.stop();self.close_inspector()
+        if hasattr(self,'events'):self.events.close()
         self.stop_drawing()
         self.stop_weights()
         from maya.api import OpenMaya as om

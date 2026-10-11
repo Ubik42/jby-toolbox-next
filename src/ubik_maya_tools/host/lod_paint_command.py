@@ -41,9 +41,12 @@ class LodPaintState(om.MPxCommand):
         from maya import cmds
         key=(self.skin,self.context);stack=self.suspended.get(key,[]);active=stack.pop() if stack else False
         if not stack:self.suspended.pop(key,None)
-        self.apply()
-        # An unrecorded command preserves the caller's Undo/Redo queue.
-        if active and cmds.contextInfo(self.context,exists=True):maya_om.MGlobal.executeCommand('setToolTo '+json.dumps(self.context,ensure_ascii=False),False,False)
+        highlight=om.MGlobal.getHiliteList()
+        try:
+            self.apply()
+            # An unrecorded command preserves the caller's Undo/Redo queue.
+            if active and cmds.contextInfo(self.context,exists=True):maya_om.MGlobal.executeCommand('setToolTo '+json.dumps(self.context,ensure_ascii=False),False,False)
+        finally:om.MGlobal.setHiliteList(highlight)
 
     def redoIt(self):
         if self.phase=='begin':self.suspend()

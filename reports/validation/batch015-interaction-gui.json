@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "readonly-full-precision-component-change-native-weight-change-undo-redo-no-scene-dirty-or-undo-entry",
+    "integrated-set-add-subtract-normalize-multivertex-single-undo-redo-locked-influence-and-stale-selection-preflight",
+    "influence-row-viewport-sync-retains-components-and-replaces-only-selected-joint",
+    "row-linked-owned-color-proxy-real-dg-vertex-colors-after-weight-edit-and-display-restoration",
+    "preexisting-color-proxy-retained-on-page-close-and-owned-orphan-proxy-cleaned-after-source-deletion",
+    "native-priority-lease-multiple-owners-external-user-change-retention-and-page-close-restore",
+    "native-new-and-file-open-reset-stale-selection-influence-proxy-ownership-and-rebind-live-events",
+    "automatic-rename-selection-parameter-history-invalid-input-and-manual-mode-readonly-preview-and-real-apply",
+    "window-close-owned-overlay-priority-timers-and-all-native-callback-cleanup"
+  ],
+  "legacy_executed": false
+}

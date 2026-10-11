@@ -42,7 +42,7 @@
       0.21
     ]
   },
-  "undo_name": "清理模型零权重影响对象 [0f6555d5]",
+  "undo_name": "清理模型零权重影响对象 [c69582c3]",
   "paint_undo": {
     "context": "inspectionPaint",
     "klass": "artAttrSkin",

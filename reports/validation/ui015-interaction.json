@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "passed": [
+    "all176-native-form-entry-help-source-and-extra-interaction-controls",
+    "native-selection-and-weight-following-live-tree",
+    "manual-refresh-auto-toggle-edit-mode-value-normalize-and-lock-feedback",
+    "native-bone-row-selection-sync-and-selected-bone-edit-target",
+    "native-color-checkbox-influence-row-and-live-weight-display",
+    "native-priority-checkbox-and-restored-preference-lifecycle",
+    "native-scene-new-open-empty-state-and-fresh-selection-refresh",
+    "native-auto-rename-checkbox-selection-and-field-refresh-manual-preview-and-error-recovery",
+    "native-window-close-cleanup-and-reopen-without-duplicate-live-handlers",
+    "native-reopened-live-weight-page-render",
+    "native-paired-lod-source-receiver-row-selection-without-weight-page-side-effects"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

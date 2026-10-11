@@ -3098,17 +3098,19 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
       "reports/validation/batch015-inspection.json",
       "reports/validation/batch015-inspection-gui.json",
-      "reports/validation/ui015-inspection.json"
+      "reports/validation/ui015-inspection.json",
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
     ],
     "additional_logic_records": [
-      "docs/batches/015-skinmagic-inspection-and-callback-audit.md"
+      "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3133,9 +3135,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3160,9 +3168,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3187,8 +3201,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3214,8 +3227,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3241,8 +3253,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3268,8 +3279,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3295,8 +3305,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3322,8 +3331,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3356,8 +3364,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3390,8 +3397,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -3424,8 +3430,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3451,8 +3456,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3478,8 +3482,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3505,8 +3508,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3532,8 +3534,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3559,8 +3560,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3586,8 +3586,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3614,8 +3613,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3642,8 +3640,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3670,8 +3667,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3698,9 +3694,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3726,9 +3728,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3754,9 +3762,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3782,8 +3796,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3810,8 +3823,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3838,8 +3850,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3866,8 +3877,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3894,9 +3904,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -3922,8 +3938,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3950,8 +3965,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -3978,8 +3992,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -4014,8 +4027,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4042,8 +4054,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4070,8 +4081,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4098,8 +4108,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4126,8 +4135,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4154,8 +4162,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4182,8 +4189,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4210,8 +4216,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -4246,8 +4251,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4274,8 +4278,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4302,8 +4305,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4330,8 +4332,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4358,8 +4359,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4386,8 +4386,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4414,8 +4413,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4442,8 +4440,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4470,8 +4467,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4498,8 +4494,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4526,8 +4521,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4554,8 +4548,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4582,8 +4575,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4610,8 +4602,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4638,8 +4629,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4666,8 +4656,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ],
     "additional_validation_reports": [
@@ -4701,9 +4690,15 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch015-interaction-gui.json",
+      "reports/validation/ui015-interaction.json"
+    ],
+    "additional_logic_records": [
+      "docs/batches/015-skinmagic-live-interaction.md"
     ]
   },
   {
@@ -4729,8 +4724,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4756,8 +4750,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4783,8 +4776,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4813,8 +4805,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   },
@@ -4843,8 +4834,7 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins"
     ]
   }

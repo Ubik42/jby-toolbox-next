@@ -8,7 +8,7 @@
   "verified_actions": 176,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Implement audited skinMagic automatic selection/scene refresh and influence-list interaction; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins",
+  "next_step": "Complete skinMagic source-wide function audit beyond the 91 XML callbacks; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -312,7 +312,8 @@
         "reports/validation/batch015-cleanup-gui.json",
         "reports/validation/batch015-shelf-render.json",
         "reports/validation/batch015-inspection.json",
-        "reports/validation/batch015-inspection-gui.json"
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/batch015-interaction-gui.json"
       ],
       "ui_reports": [
         "reports/validation/ui015-weights.json",
@@ -329,12 +330,13 @@
         "reports/validation/ui015-legacy-file.json",
         "reports/validation/ui015-cleanup.json",
         "reports/validation/ui015-shelf-render.json",
-        "reports/validation/ui015-inspection.json"
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/ui015-interaction.json"
       ],
       "source_lines": 4438,
       "entry_only_sources": 1,
-      "scene_checks": 237,
-      "ui_check_groups": 82,
+      "scene_checks": 246,
+      "ui_check_groups": 93,
       "regression_checks": 12,
       "regression_reports": [
         "reports/validation/batch007.json"
@@ -356,9 +358,10 @@
         "docs/batches/015-skinmagic-legacy-vertex-files.md",
         "docs/batches/015-skinmagic-optional-cleanup.md",
         "docs/batches/015-skinmagic-shelf-and-render-nodes.md",
-        "docs/batches/015-skinmagic-inspection-and-callback-audit.md"
+        "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
+        "docs/batches/015-skinmagic-live-interaction.md"
       ],
-      "rerun_scene_checks": 187,
+      "rerun_scene_checks": 224,
       "additional_regression_scene_checks": 2,
       "uuid_rerun_reports": [
         "reports/validation/batch015-seams.json",
@@ -389,7 +392,19 @@
         "reports/validation/batch015-weights.json",
         "reports/validation/batch015-lod-paint-regression.json"
       ],
-      "callback_audit_report": "reports/source-audit/skinmagic-callback-coverage.json"
+      "callback_audit_report": "reports/source-audit/skinmagic-callback-coverage.json",
+      "interaction_regression_scene_checks": 5,
+      "interaction_regression_ui_checks": 9,
+      "all_control_audit_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
+      "interaction_regression_reports": [
+        "reports/validation/batch015-interaction-regression-gui.json",
+        "reports/validation/ui015-interaction-regression.json",
+        "reports/validation/batch015-weights.json",
+        "reports/validation/batch015-color.json",
+        "reports/validation/batch015-lod-paint-regression.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json"
+      ]
     }
   ],
   "remaining_unmapped_sources": 167,
@@ -411,10 +426,9 @@
       "47347b6fa191"
     ],
     "remaining": [
-      "automatic weight-table and rename-preview refresh on selection change, and scene-open reset",
-      "influence-list joint-selection/color-display interaction and vertex-selection priority",
+      "source-wide final function coverage audit beyond the 91 XML callbacks",
       "additional renderer-specific validation beyond installed Maya2025 lookdevKit requires corresponding compatible plugins",
-      "Implement audited skinMagic automatic selection/scene refresh and influence-list interaction; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins"
+      "Complete skinMagic source-wide function audit beyond the 91 XML callbacks; then fully read and migrate separate springMagic source 429adebfd36c; retain renderer checks for compatible plugins"
     ],
     "reused_ready_actions": 2
   },

@@ -1,0 +1,40 @@
+{
+  "status": "passed-final-attempt",
+  "gui_attempts": [
+    {
+      "pid": 42108,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-interaction.py\", line 56, in run\n    p.normalized.setChecked(False);p.sync.setChecked(True);pick(j[1]);selected=cmds.ls(sl=True,long=True,flatten=True);assert selected==[s+'.vtx[2]',s+'.vtx[3]',j[1]],selected;assert len(p.nodes)==2 and p.joint()==j[1];pick(j[0]);assert cmds.ls(sl=True,long=True,flatten=True)==[s+'.vtx[2]',s+'.vtx[3]',j[0]];assert p.joint()==j[0]\n                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ['|body.vtx[2]', '|body.vtx[3]', '|bone1']\n"
+    },
+    {
+      "pid": 8708,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-interaction.py\", line 62, in run\n    shape=next(cmds.ls(uid,long=True)[0] for uid in data['owned'] if cmds.nodeType(cmds.ls(uid,long=True)[0])=='mesh');selection=om.MSelectionList();selection.add(shape);fn=om.MFnMesh(selection.getDagPath(0));colors=fn.getVertexColors();assert colors and abs(colors[2].r-.61)<1e-5\n                                                                                                                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "pid": 43820,
+      "status": "passed",
+      "error": ""
+    },
+    {
+      "pid": 41512,
+      "status": "passed"
+    },
+    {
+      "pid": 41272,
+      "status": "passed"
+    }
+  ],
+  "paint_regression_attempts": [
+    {
+      "pid": 44692,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-interaction-regression.py\", line 43, in run\n    m,s,k,t,ts,tk,j=fixture();old=read(tk,ts);cmds.connectAttr(j[0]+'.message',tk+'.paintTrans',f=True);write_weights(tk,ts,old[1]);cmds.artAttrSkinPaintCtx('userSkinPaint',whichTool='skinWeights');cmds.setToolTo('userSkinPaint');cmds.artAttrSkinPaintCtx('userSkinPaint',e=True,paintattrselected='skinCluster.'+tk+'.paintWeights',influence=j[0],opacity=.31,radius=.72);cmds.selectMode(component=True);cmds.hilite(t);highlight=cmds.ls(hilite=True,long=True);selection=cmds.ls(sl=True,long=True);before=ids();copy_skin_weights(source=m,nodes=[t],association='legacy');after=read(tk,ts);assert cmds.currentCtx()=='userSkinPaint' and cmds.ls(hilite=True,long=True)==highlight and cmds.ls(sl=True,long=True)==selection and ids()==before;cmds.undo();parity(read(tk,ts),old);assert cmds.ls(hilite=True,long=True)==highlight and tk in cmds.artAttrSkinPaintCtx('userSkinPaint',q=True,paintNodeArray=True).split();cmds.redo();parity(read(tk,ts),after);assert abs(cmds.artAttrSkinPaintCtx('userSkinPaint',q=True,opacity=True)-.31)<1e-6 and abs(cmds.artAttrSkinPaintCtx('userSkinPaint',q=True,radius=True)-.72)<1e-6\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "pid": 45204,
+      "status": "passed"
+    }
+  ],
+  "all_processes_exited": true
+}
