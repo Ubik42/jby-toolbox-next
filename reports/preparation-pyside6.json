@@ -5,7 +5,7 @@
   "pyside": "6.5.3",
   "qt": "6.5.3",
   "shiboken": "6.5.3",
-  "project_python_files_parsed": 32,
+  "project_python_files_parsed": 34,
   "ready_entrypoints_resolved": 36,
   "registry_checks": "pass",
   "qt_bridge": "pass",

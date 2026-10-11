@@ -48,6 +48,19 @@
     ]
   },
   {
+    "source_id": "19444dde1c35",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/IKFK切换绑定工具.mel",
+    "sha256": "1a9ada683036140c258104253527b1cf58a183988816f81524e4dd6d36aedc14",
+    "logic_read_full": true,
+    "source_lines": 907,
+    "implementation_status": "in-progress",
+    "logic_record": "docs/batches/009-ik-fk-switch-system.md",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original source declares learning, research and personal creation; commercial site authorization and attribution required"
+    ]
+  },
+  {
     "source_id": "21ba5372b843",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形权重绘制工具.mel",
     "sha256": "5dd6eae6009e06d81d822831d563cf4a7b89bccbcd88b3957b6af70e320b85ee",
@@ -177,6 +190,19 @@
       }
     ],
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "71ffda1573ce",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/ikfk无缝切换绑定工具.mel",
+    "sha256": "9c16403c212e1218f1ede566e9156627d3a4daee9e0d04ba7dff743ce8769d3e",
+    "logic_read_full": true,
+    "source_lines": 369,
+    "implementation_status": "in-progress",
+    "logic_record": "docs/batches/009-ik-fk-switch-system.md",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original source declares learning, research and personal creation; commercial site authorization and attribution required"
+    ]
   },
   {
     "source_id": "7729a8c0f17e",

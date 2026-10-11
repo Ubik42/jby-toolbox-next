@@ -14,6 +14,7 @@
 - [第六批 FK 单关节蒙皮系统](docs/batches/006-fk-single-joint-skin-rig.md)
 - [第七批 Bezier 权重系统](docs/batches/007-bezier-weight-system.md)
 - [第八批 IK 与绑定辅助工具](docs/batches/008-ik-and-rigging-helpers.md)
+- [第九批 IK/FK 系统开发记录](docs/batches/009-ik-fk-switch-system.md)
 - [来源清单](reports/source-audit/tool-catalog.md)
 - [原包调研](docs/RESEARCH.md)：其中 Maya 2024 环境记录属于准备阶段历史。
 
@@ -22,5 +23,7 @@
 开发者可以将本工程 src 目录加入 Maya Python 路径，再运行 `from ubik_maya_tools.ui.window import show; show()` 打开工作台。安装与卸载入口将在后续批次提供。
 
 工程下一批将处理 IK/FK 切换和无缝姿态匹配。工程随后将继续完成复杂绑定、动画、模型与场景操作，并持续保存 Maya 2025 的真实验证结果。
+
+第九批已经开始。开发者累计完整阅读 39 项来源，已实现的绑定生成与手动匹配代码正在接受集中验证。四种创建组合和三个当前姿态的双向匹配已通过第一组数值探查。该批仍需自动切换、更多姿态、界面和完整验证，当前可用工具计数保持 36。
 
 已迁移来源与新入口的对应关系位于 config/migration-map.json。source-audit 的清单保存原始调查结果；持续开发状态以 development-state.json 与 migration-map.json 为准。

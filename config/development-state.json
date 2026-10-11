@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 37,
+  "source_logic_read_full": 39,
   "source_entry_read": 3,
   "implemented_actions": 36,
   "verified_actions": 36,
   "covered_sources": 37,
   "active_batch": "009-ik-fk-switch-system",
-  "next_step": "Read actual IK/FK switch and seamless matching MEL sources 19444dde1c35 and 71ffda1573ce; migrate full rig generation, blend switching and pose matching as a complex system batch",
+  "next_step": "Complete batch009 FK pose and stretch/pin/follow validation, automatic selection/enum matching callbacks and lifecycle, scene reopen and external rig matching, native GUI forms; keep unregistered until complete",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -93,5 +93,26 @@
     }
   ],
   "remaining_unmapped_sources": 188,
-  "ui_integrated_actions": 36
+  "ui_integrated_actions": 36,
+  "current_batch_progress": {
+    "id": "009-ik-fk-switch-system",
+    "status": "implementation-and-numeric-probe",
+    "fully_read_sources": 2,
+    "source_lines": 1276,
+    "ready_actions_added": 0,
+    "source_coverage_added": 0,
+    "modules": [
+      "features/ikfk.py",
+      "features/ikfk_match.py"
+    ],
+    "limited_validation": "reports/validation/batch009-build-probe.json",
+    "remaining": [
+      "Different FK poses and stretch/pin/follow tests",
+      "Parent transforms and namespaces",
+      "Scene reopen and external configuration",
+      "Keyframe and matching Undo",
+      "Automatic selection/enum callbacks and cleanup",
+      "UI integration and native GUI"
+    ]
+  }
 }

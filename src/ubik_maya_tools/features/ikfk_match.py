@@ -1,0 +1,117 @@
+"""Scene-owned IK/FK matching guides and explicit pose-preserving switches."""
+import json
+import math
+
+from ..host.scene import OperationResult,atomic_undo_group,commands,node_edit_reason,resolve_nodes
+from .rig_helpers import _check,_transforms
+from .ikfk import _message,_position,pole_position,role_nodes
+
+
+def resolve_rig(controller=''):
+    cmds=commands(); node=resolve_nodes([controller] if controller else None)[0]
+    if cmds.nodeType(node)=='network' and cmds.attributeQuery('ubikRigType',node=node,exists=True): return node
+    if not cmds.attributeQuery('ubikIKFK',node=node,exists=True): raise ValueError('请选择本工程的绑定节点或指定已配置的切换控制器。')
+    metas=cmds.listConnections(node+'.ubikIKFK',source=True,destination=False,type='network') or []
+    if len(metas)!=1: raise ValueError('系统节点关联已损坏。')
+    return metas[0]
+
+
+def configure_ikfk_matching(controller='',ik_control='',pole_control='',fk_controls=None,joints=None,attribute='ikfk'):
+    cmds=commands(); internal=not any((ik_control,pole_control,fk_controls,joints))
+    if internal:
+        meta=resolve_rig(controller); switches=role_nodes(meta,'switch')
+        if not switches: raise ValueError('该系统只创建了 IK，没有 FK 切换控制器。')
+        controller=switches[0]; ik_control=role_nodes(meta,'ikControl')[0]; pole_control=role_nodes(meta,'pole')[0]
+        fk_controls=role_nodes(meta,'fkControls'); joints=role_nodes(meta,'bind')
+    else:
+        controller=_transforms([controller])[0]; ik_control=_transforms([ik_control])[0]; pole_control=_transforms([pole_control])[0]
+        fk_controls=_transforms(fk_controls.split() if isinstance(fk_controls,str) else fk_controls)
+        joints=resolve_nodes(joints.split() if isinstance(joints,str) else joints)
+        if len(joints)!=len(fk_controls) or len(joints)<2 or any(cmds.nodeType(j)!='joint' for j in joints): raise ValueError('FK 控制器与绑定关节应按同一顺序输入，数量应一致。')
+        if cmds.attributeQuery('ubikIKFK',node=controller,exists=True): raise ValueError('控制器已经关联其他系统。')
+        meta=None
+    if node_edit_reason(controller): raise ValueError('切换控制器不可编辑。')
+    _check(controller,[attribute]); plug=controller+'.'+attribute
+    if cmds.getAttr(plug,type=True) not in {'double','float','long','short'}: raise ValueError('切换属性应为数值属性。')
+    if cmds.attributeQuery('ikfkSwitch',node=controller,exists=True): raise ValueError('控制器已有无缝切换设置。')
+    with atomic_undo_group('配置 IK/FK 无缝切换'):
+        if meta is None:
+            meta=cmds.createNode('network',name='IKFKMatchingData')
+            cmds.addAttr(meta,longName='ubikRigType',dataType='string'); cmds.setAttr(meta+'.ubikRigType','ikfk-match-v1',type='string')
+            for role,nodes in [('bind',joints),('fkControls',fk_controls),('ikControl',[ik_control]),('pole',[pole_control]),('switch',[controller])]: _message(meta,role,nodes)
+            cmds.addAttr(controller,longName='ubikIKFK',attributeType='message'); cmds.connectAttr(meta+'.message',controller+'.ubikIKFK')
+        guides=[]
+        for control,joint in zip(fk_controls+[ik_control],joints+[joints[-1]]):
+            parents=cmds.listRelatives(control,parent=True,fullPath=True) or []
+            guide=cmds.createNode('transform',name=control.rsplit('|',1)[-1]+'_MatchGuide',**({'parent':parents[0]} if parents else {}))
+            cmds.xform(guide,worldSpace=True,matrix=cmds.xform(control,q=True,ws=True,matrix=True)); cmds.setAttr(guide+'.visibility',False)
+            cmds.parentConstraint(joint,guide,maintainOffset=True); guides.append(cmds.ls(guide,long=True)[0])
+        _message(meta,'matchGuides',guides)
+        cmds.addAttr(meta,longName='matchSettings',dataType='string'); cmds.setAttr(meta+'.matchSettings',json.dumps(dict(attribute=attribute,fk_value=0,ik_value=10)),type='string')
+        cmds.addAttr(controller,longName='ikfkSwitch',attributeType='enum',enumName='IK:FK',keyable=True)
+        cmds.setAttr(controller+'.ikfkSwitch',0 if cmds.getAttr(plug)>=5 else 1)
+        # A dedicated selectable control preserves the source's click-to-toggle workflow.
+        auto=cmds.circle(name=controller.rsplit('|',1)[-1]+'_AutoSwitch',normal=(0,1,0),radius=max(math.dist(_position(joints[-2]),_position(joints[-1]))*.05,.01),constructionHistory=False)[0]
+        group=cmds.group(auto,name=auto+'Grp'); auto_uid=cmds.ls(auto,uuid=True)[0]
+        cmds.delete(cmds.parentConstraint(controller,group)); cmds.parentConstraint(controller,group,maintainOffset=True); cmds.scaleConstraint(controller,group,maintainOffset=True)
+        auto=cmds.ls(auto_uid,long=True)[0]; cmds.addAttr(auto,longName='ubikIKFKAuto',attributeType='message'); cmds.connectAttr(meta+'.message',auto+'.ubikIKFKAuto')
+        _message(meta,'autoControl',[auto]); _message(meta,'matchGroup',[group])
+    return OperationResult(changed=[controller,auto])
+
+
+def _validate_control(node,rotation=False,position=False):
+    _transforms([node]); attrs=[]
+    if rotation: attrs.extend('rotate'+axis for axis in 'XYZ')
+    if position: attrs.extend('translate'+axis for axis in 'XYZ')
+    _check(node,attrs)
+
+
+def switch_ikfk(controller='',mode='toggle',key=False):
+    cmds=commands(); meta=resolve_rig(controller)
+    if not cmds.attributeQuery('matchSettings',node=meta,exists=True): raise ValueError('请先配置无缝切换。')
+    settings=json.loads(cmds.getAttr(meta+'.matchSettings')); controller=role_nodes(meta,'switch')[0]; plug=controller+'.'+settings['attribute']
+    if mode=='toggle': mode='fk' if cmds.getAttr(plug)>=5 else 'ik'
+    if mode not in {'ik','fk'}: raise ValueError('请选择 IK、FK 或切换。')
+    joints=role_nodes(meta,'bind'); controls=role_nodes(meta,'fkControls'); ik=role_nodes(meta,'ikControl')[0]; pole=role_nodes(meta,'pole')[0]
+    guides=role_nodes(meta,'matchGuides'); matrices=[cmds.xform(g,q=True,ws=True,matrix=True) for g in guides]
+    points=[_position(j) for j in joints]; scales=[cmds.getAttr(j+'.scaleX') for j in joints[:-1]]
+    _check(controller,[settings['attribute'],'ikfkSwitch'])
+    for c in controls if mode=='fk' else [ik]: _validate_control(c,rotation=True,position=mode=='ik')
+    if mode=='ik': _validate_control(pole,position=True)
+    changed=[]
+    with atomic_undo_group('无缝切换 IK/FK'):
+        snapshots=[]
+        for matrix in matrices:
+            snapshot=cmds.createNode('transform',name='IKFKPoseSnapshot'); cmds.xform(snapshot,worldSpace=True,matrix=matrix); snapshots.append(snapshot)
+        try:
+            if mode=='fk':
+                for i,(control,snapshot) in enumerate(zip(controls,snapshots)):
+                    if i<len(scales) and cmds.objExists(control+'.length'): cmds.setAttr(control+'.length',scales[i])
+                    cmds.matchTransform(control,snapshot,rotation=True,position=False,scale=False); changed.append(control)
+            else:
+                cmds.matchTransform(ik,snapshots[-1],rotation=True,position=True,scale=False)
+                fallback=cmds.xform(joints[0],q=True,ws=True,matrix=True)[4:7]
+                distance=math.dist(_position(pole),points[1 if len(points)<=3 else 2])
+                cmds.xform(pole,worldSpace=True,translation=pole_position(points,max(distance,.01),fallback))
+                if cmds.getAttr(meta+'.ubikRigType')=='ikfk-v1':
+                    for i,scale in enumerate(scales): cmds.setAttr(ik+f'.length{i}',scale)
+                    cmds.setAttr(ik+'.shortLimit',1); cmds.setAttr(ik+'.strech',max(1.2,cmds.getAttr(ik+'.strech')))
+                    if cmds.objExists(ik+'.lockElobow'): cmds.setAttr(ik+'.lockElobow',0)
+                    handle=role_nodes(meta,'handle')[0]; ik_joints=role_nodes(meta,'ik')
+                    if len(ik_joints)>3 and json.loads(cmds.getAttr(meta+'.settings'))['spring']:
+                        cmds.setAttr(handle+'.ikBlend',0)
+                        for joint,bound in zip(ik_joints[:-1],joints[:-1]):
+                            cmds.matchTransform(joint,bound,rotation=True,position=False,scale=False)
+                            cmds.joint(joint,edit=True,setPreferredAngles=True)
+                        cmds.setAttr(handle+'.ikBlend',1)
+                        solver=cmds.listConnections(handle+'.ikSolver',source=True,destination=False)[0]
+                        cmds.ikSolver(solver,edit=True,epsilon=1e-9,maxIterations=1000)
+                        cmds.dgdirty(handle)
+                changed.extend([ik,pole])
+            cmds.setAttr(plug,settings['ik_value'] if mode=='ik' else settings['fk_value'])
+            cmds.setAttr(controller+'.ikfkSwitch',0 if mode=='ik' else 1)
+            if key:
+                for control in changed: cmds.setKeyframe(control,attribute=['rotateX','rotateY','rotateZ']+(['translateX','translateY','translateZ'] if mode=='ik' else []))
+                cmds.setKeyframe(controller,attribute=[settings['attribute'],'ikfkSwitch'])
+        finally: cmds.delete(snapshots)
+    return OperationResult(changed=changed+[controller])
