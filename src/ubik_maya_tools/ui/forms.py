@@ -724,3 +724,11 @@ HELP['spring.bake']='用户选择一条骨链，工具先采样原动画，再�
 SOURCES['spring.bake']='Yanbin Bai · springMagic 30400（2021），源码 582–776、874–990、1155–1595 行；独立实现原动画采样、原生计算骨架、风力、碰撞、扭转、惯性、伸缩和完整撤销'
 HELP['spring.wind']='工具创建可编辑的风力对象。本地 X 轴表示风向，最小风力、最大风力和频率支持关键帧。用户有选择时，工具使用第一个对象的位置和方向。用户可以通过骨链弹簧计算入口使用该对象。风力数值表示每步目标位置的厘米偏移。'
 for key in ('spring.wind','spring.capsules','spring.plane','spring.environment','spring.environment_remove'):SOURCES[key]=SOURCES[key].replace('，骨链求解器待迁移','')
+
+FORMS['spring.controller_bind']=[('translate','驱动控制器平移','bool',True),('playback','使用播放范围','bool',True),('start','开始帧','float',1.,-100000.,100000.,3),('end','结束帧','float',24.,-100000.,100000.,3),('sample','参考动画采样间隔','float',1.,.001,100.,3)]
+FORMS['spring.controller_inspect']=[('all_objects','检查场景全部代理绑定','bool',True)]
+FORMS['spring.controller_clear']=[('bake','保留并烘焙当前弹簧结果','bool',True),('on_layer','烘焙到独立动画层','bool',True),('playback','使用播放范围','bool',True),('start','开始帧','float',1.,-100000.,100000.,3),('end','结束帧','float',24.,-100000.,100000.,3),('sample','结果采样间隔','float',1.,.001,100.,3),('all_objects','解除场景全部代理绑定','bool',False)]
+HELP['spring.controller_bind']='用户按骨链顺序选择至少两个控制器。工具采样原动画，创建独立代理骨链，并通过本工程的矩阵转换和混合节点驱动控制器。原动画连接保留在混合输入中。用户随后点击选择代理并打开弹簧计算，再设置参数并执行。平移通道已锁定时，用户可以关闭驱动平移。矩阵转换读取控制器的旋转轴、枢轴、旋转顺序和偏移矩阵。工具恢复当前时间与选择，并支持整次撤销。'
+HELP['spring.controller_inspect']='用户可以检查场景全部代理绑定，或选择控制器、代理骨骼、绑定组进行检查。结果列出控制器、代理骨骼和参考动画范围。工具通过节点身份识别改名后的对象，并核对所有权、层级和连接。'
+HELP['spring.controller_clear']='用户选择控制器、代理骨骼或绑定组。工具将当前结果采样后烘焙到独立动画层，再恢复原连接并移除自身创建的代理节点。动画层在范围外权重为零，原动画继续生效。关闭保留结果时，工具直接恢复原动画。关闭独立动画层时，原输入需要是普通关键帧或固定数值。其他对象或连接加入代理节点后，用户需要先移出这些对象或恢复连接。操作支持整次撤销。'
+for key in ('spring.controller_bind','spring.controller_inspect','spring.controller_clear'):SOURCES[key]='Yanbin Bai · springMagic 30400（2021），源码797–853行；独立实现参考动画代理骨链、矩阵转换、连接恢复、身份记录与范围内结果烘焙'

@@ -7,7 +7,7 @@ fe83d3c0fda4,HyperScene场景管理工具,MST5_2022_07_29_11_03_06/resource/tool
 2160309b3589,pfx成长插件,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel,待读取实际逻辑,,
 5edc74ecc2ca,pose2Shelf,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pose2Shelf.mel,待读取实际逻辑,,
 8bee2fc3bc40,reParentPro,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel,待读取实际逻辑,,
-429adebfd36c,springMagic,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py,部分迁移，Maya2025场景与GUI已验证,spring.wind;spring.capsules;spring.plane;spring.environment;spring.environment_remove;spring.bake,docs/batches/016-springmagic-bone-solver.md
+429adebfd36c,springMagic,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py,部分迁移，Maya2025场景与GUI已验证,spring.wind;spring.capsules;spring.plane;spring.environment;spring.environment_remove;spring.controller_bind;spring.controller_inspect;spring.controller_clear;spring.bake,docs/batches/016-springmagic-controller-binding.md
 23b604905062,studiolibrary,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/studiolibrary.py,待读取实际逻辑,,
 010038714180,tweenMachine,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/tweenMachine.py,待读取实际逻辑,,
 14e584c4840a,动画帧偏移工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel,待读取实际逻辑,,

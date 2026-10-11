@@ -921,7 +921,7 @@
     {
       "name": "spring solver in separate source 429adebfd36c",
       "status": "partially-implemented-environment-and-bone-solver",
-      "reason": "Separate springMagic source is fully read; five environment workflows and one bone solver are verified; controller proxy and pose workflows remain pending."
+      "reason": "Separate springMagic source is fully read; Five environment workflows, one bone solver and three controller binding workflows are verified; pose and native editor workflows remain pending."
     },
     {
       "name": "renderer-specific materials",

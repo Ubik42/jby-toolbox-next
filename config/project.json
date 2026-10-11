@@ -10,8 +10,8 @@
   "source_sha256": "a06ee6579f8c514afa5ccbfe12a39f95def58b233a154d609e668b5a82a0a106",
   "reference_root": "D:/3D/_tools/_reference/_maya/jby-toolbox-4.3.18",
   "catalog": "reports/source-audit/tool-catalog.json",
-  "implemented_tools": 182,
-  "maya_validated_tools": 182,
+  "implemented_tools": 185,
+  "maya_validated_tools": 185,
   "next_batch": "016-springmagic",
   "minimum_maya": "2025",
   "qt_runtime_by_maya": {
@@ -58,5 +58,15 @@
     "commit": "2d712f9dd844112d7457324b85e6c351e60f66b1",
     "static_pyside6_confirmed": true,
     "runtime_validated": false
-  }
+  },
+  "owned_host_plugins": [
+    {
+      "path": "src/ubik_maya_tools/host/spring_controller_node.py",
+      "node_type": "ubikSpringControllerChannels",
+      "type_id": "0x0007FF72",
+      "registration_status": "local-development-id-production-registration-pending",
+      "native_scene_dependency": "while-controller-binding-is-live",
+      "result_bake_removes_plugin_nodes": true
+    }
+  ]
 }

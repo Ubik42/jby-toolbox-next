@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "resolved_tools": 185,
+  "new_actions": 3,
+  "mapping_rows": 200,
+  "source_total": 225,
+  "fully_read_sources": 59,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 2,
+  "remaining_not_fully_covered_sources": 168,
+  "new_scene_groups": 32,
+  "new_ui_groups": 9,
+  "batch_scene_groups": 79,
+  "batch_ui_groups": 25,
+  "gui_pids": [
+    19220,
+    17284
+  ],
+  "gui_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Implement springMagic bind/straight pose workflows, map shared bake/pose actions, and finish stable native Script Editor interface; continue full source coverage"
+}

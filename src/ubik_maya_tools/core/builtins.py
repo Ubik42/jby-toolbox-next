@@ -267,5 +267,7 @@ def builtin_registry():
         ('spring.environment','检查弹簧风力与碰撞对象','inspect_spring_environment'),
         ('spring.environment_remove','移除弹簧风力与碰撞对象','remove_spring_environment'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_environment:'+function,('429adebfd36c',),status='ready'))
+    for tool_id,label,function in (('spring.controller_bind','创建控制器弹簧代理绑定','bind_spring_controllers'),('spring.controller_inspect','检查控制器弹簧代理绑定','inspect_spring_controller_bindings'),('spring.controller_clear','烘焙或恢复控制器并解除弹簧绑定','clear_spring_controller_bindings')):
+        registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.spring_controllers:'+function,('429adebfd36c',),status='ready'))
     registry.register(ToolSpec('spring.bake','计算并烘焙骨链弹簧动画','动画','ubik_maya_tools.features.spring_solver:bake_spring_chain',('429adebfd36c',),status='ready'))
     return registry

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-parallel-evaluation-binding-plugin-and-full-uuid-undo-redo",
+    "native-real-proxy-spring-animation-drives-controller-channel-in-parallel-mode",
+    "native-controller-result-layer-world-matrix-parity-and-binding-cleanup",
+    "native-restore-only-clears-owned-adapters-and-restores-original-inputs"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

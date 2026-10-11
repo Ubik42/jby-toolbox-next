@@ -303,6 +303,10 @@ class ToolWindow(QtWidgets.QMainWindow):
             empty = QtWidgets.QLabel('此工具无需额外参数。用户可以按上方说明选择场景对象，再点击执行。')
             empty.setWordWrap(True)
             form.addRow(empty)
+        if spec.id in {'spring.controller_bind','spring.controller_inspect'}:
+            self.spring_proxy_select=QtWidgets.QPushButton('选择代理并打开弹簧计算')
+            self.spring_proxy_select.clicked.connect(self.select_spring_proxies)
+            form.addRow(self.spring_proxy_select)
         if spec.id=='rig.ikfk_match':
             for label,enabled in [('启动自动切换',True),('停止自动切换',False)]:
                 button=QtWidgets.QPushButton(label)
@@ -533,7 +537,12 @@ class ToolWindow(QtWidgets.QMainWindow):
             for root,data in getattr(result,'mappings',{}).items():
                 self.add_result(root.rsplit('|',1)[-1],f"接收：{data['receiver']} · {data['descendants']} 个子级影响骨骼",root)
             for node in result.changed:
-                if self.current_tool_id=='spring.environment':
+                if self.current_tool_id in {'spring.controller_bind','spring.controller_inspect'}:
+                    data=result.details[node];root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],f"{len(data['controllers'])} 个控制器 · 参考范围 {data['reference_range'][0]:g}–{data['reference_range'][1]:g}"]);root.setToolTip(0,node)
+                    for ctrl,proxy in zip(data['controllers'],data['proxies']):
+                        child=QtWidgets.QTreeWidgetItem(root,[ctrl.rsplit('|',1)[-1],proxy.rsplit('|',1)[-1]]);child.setToolTip(0,ctrl);child.setToolTip(1,proxy)
+                    root.setExpanded(True)
+                elif self.current_tool_id=='spring.environment':
                     data=result.details[node];root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],{'wind':'风力对象','capsule':'胶囊碰撞对象','plane':'平面碰撞对象'}[data['kind']]]);root.setToolTip(0,node)
                     labels={'minForce':'最小风力','maxForce':'最大风力','frequency':'风力频率','length':'长度','radius':'半径','width':'宽度','depth':'深度','owned_nodes':'内部节点数','endpoints':'端点世界位置'}
                     for key,label in labels.items():
@@ -553,6 +562,16 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.refresh_selection()
         except Exception as exc:
             self.show_error(str(exc))
+
+    def select_spring_proxies(self):
+        try:
+            from maya import cmds
+            from ..features.spring_controllers import inspect_spring_controller_bindings
+            result=inspect_spring_controller_bindings(all_objects=not bool(cmds.ls(sl=True)))
+            roots=[data['proxies'][0] for data in result.details.values()]
+            cmds.select(roots,replace=True);self.choose_tool('spring.bake');self.refresh_selection()
+            self.status.setText(f'工具已选择 {len(roots)} 条代理骨链。用户可以设置参数并计算弹簧动画。')
+        except Exception as exc:self.show_error(str(exc))
 
     def display_weight_rows(self,weights):
         for vertex,data in weights.items():

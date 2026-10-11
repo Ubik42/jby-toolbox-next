@@ -528,6 +528,22 @@
   "implemented_workflows": [
     {
       "lines": [
+        797,
+        853
+      ],
+      "new_tools": [
+        "spring.controller_bind",
+        "spring.controller_inspect",
+        "spring.controller_clear"
+      ],
+      "reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json",
+        "reports/validation/ui016-controllers.json"
+      ]
+    },
+    {
+      "lines": [
         777,
         795
       ],
@@ -567,13 +583,6 @@
     }
   ],
   "remaining_workflows": [
-    {
-      "lines": [
-        797,
-        853
-      ],
-      "name": "controller proxy binding and bake/clear"
-    },
     {
       "lines": [
         1109,

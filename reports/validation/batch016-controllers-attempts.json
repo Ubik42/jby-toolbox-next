@@ -1,0 +1,77 @@
+{
+  "status": "passed-final-attempt",
+  "initial_attempts": [
+    {
+      "status": "failed",
+      "passed": [],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-controllers.py\", line 25, in <module>\n    assert inspect_spring_controller_bindings(nodes=[c[1]],all_objects=False).details[root]['controllers']==c;cmds.undo();assert ids()==before;cmds.redo();assert ids()==after and cmds.ls(sl=True,long=True)==selection;report['passed'].append('sampled-source-controller-world-transform-parity-and-binding-uuid-undo-redo')\n                                                                                                                                 ^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "sampled-source-controller-world-transform-parity-and-binding-uuid-undo-redo",
+        "real-proxy-solver-drives-original-controllers-with-existing-animation-inputs"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-controllers.py\", line 30, in <module>\n    expected={t:world(c,t) for t in range(1,7)};cmds.currentTime(2);before=ids();r=clear_spring_controller_bindings(playback=False,start=1,end=6,nodes=[c[1]]);assert len(r.layers)==1 and not cmds.objExists(root)\n                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_controllers.py\", line 188, in clear_spring_controller_bindings\n    layer=cmds.animLayer(':springControllerResult',override=True);result.layers.append(layer);cmds.animLayer(layer,e=True,rotationAccumulationMode=0)\n                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 标志“rotationAccumulationMode”无效\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "sampled-source-controller-world-transform-parity-and-binding-uuid-undo-redo",
+        "real-proxy-solver-drives-original-controllers-with-existing-animation-inputs",
+        "result-layer-bake-restores-original-inputs-and-preserves-evaluated-motion-undo-redo",
+        "result-layer-weight-restores-original-animation-outside-requested-range",
+        "nested-controller-chain-native-parent-compensation-and-original-animation-restoration",
+        "direct-channel-result-bake-preserves-original-outside-animation",
+        "existing-override-animation-layer-preserved-with-new-independent-result-layer",
+        "original-constraint-connections-retained-and-result-layer-preserves-outside-input",
+        "rotation-only-binding-supports-locked-translation-channels"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-controllers.py\", line 62, in <module>\n    c=fixture();cmds.namespace(add='rig');c[1]=cmds.rename(c[1],'rig:ctrl');c=cmds.ls(c,long=True);r=bind_spring_controllers(playback=False,start=1,end=6,nodes=c);root=cmds.rename(r.changed[0],'renamedBinding');proxy=cmds.rename(r.details[r.changed[0]]['proxies'][-1],'rig:renamedProxy');c[1]=cmds.rename(c[1],'rig:renamedController');check=inspect_spring_controller_bindings(all_objects=False,nodes=[proxy]);assert cmds.ls(c[1],long=True)[0] in next(iter(check.details.values()))['controllers'];clear_spring_controller_bindings(bake=False,nodes=[proxy]);assert cmds.objExists(c[1]);report['passed'].append('namespace-and-controller-proxy-root-renaming-resolved-by-uuid')\n                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: 指定的要重命名的对象无效。\n\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "sampled-source-controller-world-transform-parity-and-binding-uuid-undo-redo",
+        "real-proxy-solver-drives-original-controllers-with-existing-animation-inputs",
+        "result-layer-bake-restores-original-inputs-and-preserves-evaluated-motion-undo-redo",
+        "result-layer-weight-restores-original-animation-outside-requested-range",
+        "nested-controller-chain-native-parent-compensation-and-original-animation-restoration",
+        "direct-channel-result-bake-preserves-original-outside-animation",
+        "existing-override-animation-layer-preserved-with-new-independent-result-layer",
+        "original-constraint-connections-retained-and-result-layer-preserves-outside-input",
+        "rotation-only-binding-supports-locked-translation-channels",
+        "namespace-and-controller-proxy-root-renaming-resolved-by-uuid",
+        "locked-channel-invalid-sampling-and-short-selection-preflight-with-no-scene-write",
+        "duplicate-binding-rejected-before-connection-replacement",
+        "foreign-child-protection-preserves-controller-binding",
+        "foreign-external-connection-protection-preserves-scene",
+        "moved-owned-node-protection-rejects-identity-valid-but-changed-hierarchy",
+        "injected-mid-binding-failure-restores-original-connections-uuids-time-and-selection",
+        "injected-result-layer-key-failure-restores-full-binding-and-evaluated-animation",
+        "meter-radian-and-subframe-reference-and-result-world-matrix-parity"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-controllers.py\", line 106, in <module>\n    for t in (1,3,6):close(world(c,t),original[t])\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-controllers.py\", line 24, in close\n    def close(a,b,tol=1e-5):assert max(abs(x-y) for aa,bb in zip(a,b) for x,y in zip(aa,bb))<tol\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    }
+  ],
+  "fixes": [
+    "Restore time inside invocation Undo chunk.",
+    "Use native animation-layer attribute instead of unsupported command flag.",
+    "Resolve renamed-parent fixture DAG paths by UUID.",
+    "Replace parent constraint output with independent matrix channel node for rotateAxis and pivot compensation."
+  ],
+  "final_report": "reports/validation/batch016-controllers.json",
+  "gui_pids": [
+    19220,
+    17284
+  ],
+  "gui_processes_exited": true
+}

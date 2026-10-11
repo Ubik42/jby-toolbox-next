@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "passed": [
+    "all185-native-form-parameter-help-source-and-callable-registration",
+    "native-controller-binding-form-owned-result-tree-and-uuid-undo-redo",
+    "native-select-proxy-open-solver-and-execute-whole-controller-workflow",
+    "native-binding-inspection-controller-proxy-and-reference-range-details",
+    "native-result-layer-bake-and-clear-through-form-with-undo-redo",
+    "native-restore-original-animation-without-baking-option",
+    "native-locked-controller-feedback-before-binding-writes",
+    "native-rotation-only-and-subframe-reference-parameters",
+    "native-controller-binding-result-and-parameter-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}
