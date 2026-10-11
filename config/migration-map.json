@@ -3071,14 +3071,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3104,14 +3103,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3137,14 +3135,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3170,14 +3167,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3203,14 +3199,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3236,14 +3231,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3269,14 +3263,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3302,14 +3295,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3335,14 +3327,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3368,14 +3359,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3401,14 +3391,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3434,14 +3423,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3467,14 +3455,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3500,14 +3487,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3533,14 +3519,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3566,14 +3551,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3599,14 +3583,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3632,14 +3615,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3666,14 +3648,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3700,14 +3681,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3734,14 +3714,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3768,14 +3747,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3802,14 +3780,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3836,14 +3813,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3870,14 +3846,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3904,14 +3879,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3938,14 +3912,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -3972,14 +3945,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -4006,14 +3978,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -4040,14 +4011,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -4074,14 +4044,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   },
   {
@@ -4108,14 +4077,277 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
-      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup"
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.bind_hierarchy",
+    "entrypoint": "ubik_maya_tools.features.skin_presets:bind_skin_hierarchy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.bind_source",
+    "entrypoint": "ubik_maya_tools.features.skin_presets:bind_skin_from_source",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.seam_source",
+    "entrypoint": "ubik_maya_tools.features.skin_seams:set_seam_source",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.seam_add",
+    "entrypoint": "ubik_maya_tools.features.skin_seams:add_seam_targets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.seam_remove",
+    "entrypoint": "ubik_maya_tools.features.skin_seams:remove_seam_targets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.seam_clear",
+    "entrypoint": "ubik_maya_tools.features.skin_seams:clear_seam_targets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.seam_inspect",
+    "entrypoint": "ubik_maya_tools.features.skin_seams:inspect_seam_targets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
+    ]
+  },
+  {
+    "source_id": "47347b6fa191",
+    "source_name": "skinMagic",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+    "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+    "new_tool_id": "skin.seam_make",
+    "entrypoint": "ubik_maya_tools.features.skin_seams:make_seam_skin",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "015-skinning-workflows",
+    "validation_report": "reports/validation/batch015-seams.json",
+    "ui_validation_report": "reports/validation/ui015-seams.json",
+    "additional_validation_report": "reports/validation/batch015-seams-gui.json",
+    "logic_record": "docs/batches/015-skinmagic-seams-and-binding.md",
+    "source_license_notes": [
+      "Yanbin Bai; skinMagic30700; no explicit open source license in header; independent native binding presets and scene-persistent reversible seam-mesh workflow; original script not executed"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "legacy PyMEL pickle VertexWeight file compatibility",
+      "deformer-to-animated-blendshape",
+      "animation baking and pose clipboard",
+      "misc scene/joint/mesh cleanup",
+      "verify reuse of rename/skin-copy workflows",
+      "trace missing spring function dependencies",
+      "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
+      "Gore optional source deletion and unused-shader cleanup"
     ]
   }
 ]

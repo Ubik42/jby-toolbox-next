@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "passed": [
+    "leaf-joint-resolves-complete-root-hierarchy-native-default-bind-prune-parity-undo-redo",
+    "linear-dual-quaternion-blended-method-three-maximum-prune-presets-native-parity",
+    "original-joint-plus-two-mesh-selection-source-native-copy-prune-unused-parity-undo-redo",
+    "multiple-target-source-bind-complete-single-undo-redo",
+    "source-target-list-add-remove-clear-identity-rename-and-record-undo",
+    "default-seam-reset-freeze-transformed-world-geometry-lock-retention-list-clear-and-undo-redo",
+    "preserve-existing-skin-blendshape-history-normalize-setting-original-dq-weight-undo-redo",
+    "default-reset-replaces-target-old-skin-and-restores-exact-original-on-undo",
+    "scene-record-save-reopen-and-retain-target-list-option",
+    "caller-namespace-preserved-and-owned-skin-record-root-names",
+    "locked-influence-target-node-connected-freeze-channel-and-source-target-overlap-preflight",
+    "shared-two-mesh-deformer-history-reset-preflight-preserves-other-mesh",
+    "second-real-seam-bind-failure-rolls-back-whole-batch-records-and-original-scenes"
+  ],
+  "legacy_executed": false
+}

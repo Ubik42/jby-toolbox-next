@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 58,
   "source_entry_read": 1,
-  "implemented_actions": 148,
-  "verified_actions": 148,
+  "implemented_actions": 156,
+  "verified_actions": 156,
   "covered_sources": 57,
   "active_batch": "015-skinning-workflows",
-  "next_step": "Continue skinMagic gore seam meshes and bindSkinPlus presets; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD optional scene cleanup",
+  "next_step": "Continue skinMagic deformer-to-animated-blendshape, animation baking and pose clipboard; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD and Gore optional scene cleanup",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -280,7 +280,7 @@
     {
       "id": "015-skinning-workflows",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 32,
+      "actions": 40,
       "mapped_sources": 1,
       "fully_read_sources": 1,
       "source_ids": [
@@ -297,7 +297,10 @@
         "reports/validation/batch015-color.json",
         "reports/validation/batch015-color-gui.json",
         "reports/validation/batch015-lod.json",
-        "reports/validation/batch015-lod-gui.json"
+        "reports/validation/batch015-lod-gui.json",
+        "reports/validation/batch015-seams.json",
+        "reports/validation/batch015-seams-gui.json",
+        "reports/validation/batch015-lod-paint-regression.json"
       ],
       "ui_reports": [
         "reports/validation/ui015-weights.json",
@@ -306,12 +309,13 @@
         "reports/validation/ui015-smooth.json",
         "reports/validation/ui015-rebind.json",
         "reports/validation/ui015-color.json",
-        "reports/validation/ui015-lod.json"
+        "reports/validation/ui015-lod.json",
+        "reports/validation/ui015-seams.json"
       ],
       "source_lines": 4438,
       "entry_only_sources": 1,
-      "scene_checks": 129,
-      "ui_check_groups": 42,
+      "scene_checks": 144,
+      "ui_check_groups": 47,
       "regression_checks": 12,
       "regression_reports": [
         "reports/validation/batch007.json"
@@ -325,20 +329,22 @@
         "docs/batches/015-skinmagic-native-smoothing.md",
         "docs/batches/015-skinmagic-rebinding.md",
         "docs/batches/015-skinmagic-color-proxy.md",
-        "docs/batches/015-skinmagic-lod.md"
+        "docs/batches/015-skinmagic-lod.md",
+        "docs/batches/015-skinmagic-seams-and-binding.md"
       ],
-      "rerun_scene_checks": 55
+      "rerun_scene_checks": 55,
+      "additional_regression_scene_checks": 2
     }
   ],
   "remaining_unmapped_sources": 167,
-  "ui_integrated_actions": 148,
+  "ui_integrated_actions": 156,
   "current_batch_progress": {
     "id": "015-skinning-workflows",
     "status": "in-progress-partially-scene-and-gui-validated",
     "fully_read_sources": 1,
     "source_lines": 4438,
     "entry_only_sources": 1,
-    "ready_actions_added": 32,
+    "ready_actions_added": 40,
     "source_coverage_added": 0,
     "source_ids": [
       "47347b6fa191",
@@ -350,15 +356,14 @@
     ],
     "remaining": [
       "legacy PyMEL pickle VertexWeight file compatibility",
-      "gore seam meshes",
-      "bindSkinPlus presets",
       "deformer-to-animated-blendshape",
       "animation baking and pose clipboard",
       "misc scene/joint/mesh cleanup",
       "verify reuse of rename/skin-copy workflows",
       "trace missing spring function dependencies",
       "LoD optional joint-hierarchy deletion, source deletion and unused-shader cleanup",
-      "Continue skinMagic gore seam meshes and bindSkinPlus presets; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD optional scene cleanup"
+      "Gore optional source deletion and unused-shader cleanup",
+      "Continue skinMagic deformer-to-animated-blendshape, animation baking and pose clipboard; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD and Gore optional scene cleanup"
     ]
   },
   "partially_covered_sources": 1,

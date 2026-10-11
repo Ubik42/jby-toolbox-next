@@ -226,4 +226,14 @@ def builtin_registry():
         ('weight.lod_load','载入 LoD 骨骼映射','load_lod_bones'),
         ('weight.lod_apply','按映射转移 LoD 蒙皮权重','apply_lod_weights'),
     ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.skin_lod:'+function,('47347b6fa191',),status='ready'))
+    for tool_id,label,module,function in (
+        ('skin.bind_hierarchy','按整条骨架绑定模型','skin_presets','bind_skin_hierarchy'),
+        ('skin.bind_source','按来源模型绑定与复制蒙皮','skin_presets','bind_skin_from_source'),
+        ('skin.seam_source','记录接缝来源模型','skin_seams','set_seam_source'),
+        ('skin.seam_add','添加接缝目标模型','skin_seams','add_seam_targets'),
+        ('skin.seam_remove','移除接缝目标条目','skin_seams','remove_seam_targets'),
+        ('skin.seam_clear','清除接缝模型记录','skin_seams','clear_seam_targets'),
+        ('skin.seam_inspect','检查接缝来源与目标','skin_seams','inspect_seam_targets'),
+        ('skin.seam_make','批量绑定接缝模型','skin_seams','make_seam_skin'),
+    ):registry.register(ToolSpec(tool_id,label,'蒙皮','ubik_maya_tools.features.'+module+':'+function,('47347b6fa191',),status='ready'))
     return registry

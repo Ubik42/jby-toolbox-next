@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-locked-influence-absolute-flood-reference-weight-parity-and-undo-redo",
+    "removed-active-painted-influence-switches-to-receiver-and-original-paint-target-undo-redo"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

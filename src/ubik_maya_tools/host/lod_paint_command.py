@@ -22,7 +22,7 @@ class LodPaintState(om.MPxCommand):
             for old in paint.connectedTo(True,False):modifier.disconnect(old,paint)
             modifier.connect(message,paint);modifier.doIt()
             fn.findPlug('paintWeights',False).setMObject(om.MFnDoubleArrayData().create(values[joints.index(joint[0])::len(joints)]))
-            if cmds.contextInfo(self.context,exists=True) and cmds.contextInfo(self.context,c=True)=='artAttrSkin':cmds.artAttrSkinPaintCtx(self.context,e=True,influence=joint[0])
+            if cmds.contextInfo(self.context,exists=True) and cmds.contextInfo(self.context,c=True)=='artAttrSkin':cmds.artAttrSkinPaintCtx(self.context,e=True,paintattrselected='skinCluster.'+skin[0]+'.paintWeights',influence=joint[0])
         finally:om.MGlobal.setHiliteList(highlight)
 
     def redoIt(self):
