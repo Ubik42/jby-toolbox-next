@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "passed": [
+    "empty-ribbon-length-axis-full-skeleton-native-network-complete-undo-redo",
+    "native-driver-skin-deformation-live-follicle-joints-normalized-cv-weights",
+    "transformed-source-curve-preserved-original-loft-length-axis-world-endpoints",
+    "explicit-curve-removal-and-complete-source-undo",
+    "existing-nurbs-surface-uuid-and-world-pose-preserved-native-skin",
+    "five-controller-drive-modes-actual-nurbs-sphere-control-real-skin-motion-no-cycle",
+    "parent-skeleton-nonuniform-initial-scale-direct-bind-children-world-follow-single-parent-motion-controls",
+    "bind-joint-drives-real-mesh-global-root-translation-rotation-uniform-scale-without-double-transform",
+    "three-empty-plane-normal-axes-honor-width-and-length",
+    "namespace-current-namespace-and-existing-rig-name-collisions",
+    "invalid-count-width-missing-source-degenerate-loft-locked-surface-existing-skin-atomic-rejection"
+  ]
+}

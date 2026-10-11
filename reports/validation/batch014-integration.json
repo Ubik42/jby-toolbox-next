@@ -1,27 +1,26 @@
 {
   "status": "passed",
-  "syntax_checked_files": 49,
-  "resolved_tools": 98,
-  "forms": 98,
+  "syntax_checked_files": 50,
+  "resolved_tools": 99,
+  "forms": 99,
   "source_hashes_checked": 1,
   "coverage_rows": 225,
   "covered_sources": 54,
   "partially_covered_sources": 1,
   "fully_read_sources": 55,
   "reading_index_rows": 55,
-  "mapping_rows": 111,
+  "mapping_rows": 112,
   "mapped_source_ids": 55,
-  "batch_new_actions": 22,
-  "batch_mapped_actions": 23,
-  "batch_scene_groups": 39,
-  "batch_ui_groups": 16,
+  "batch_new_actions": 23,
+  "batch_mapped_actions": 24,
+  "batch_scene_groups": 55,
+  "batch_ui_groups": 21,
   "gui_process_ids": [
-    17472,
-    23268
+    11976,
+    30144
   ],
   "gui_process_exited": true,
   "jt_remaining_workflows": [
-    "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
     "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
   ]
 }

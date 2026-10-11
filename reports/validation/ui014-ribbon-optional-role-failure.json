@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-99-forms-default-parameters-source-help-and-ribbon-registration",
+    "empty-mode-custom-count-length-create-button-complete-undo-redo",
+    "curve-source-loader-sphere-control-create-button-real-follicle-skin-motion"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui014-ribbon.py\", line 46, in run\n    cmds.file(new=True,force=True);surface=cmds.nurbsPlane(w=8,lr=.1,u=8,v=1,ch=False)[0];parent=cmds.createNode('joint',name='skeleton');reset();choice('mode','surface');load('source',surface);load('parent_joint',parent);window.widgets['create_controls'][1].setChecked(False);window.widgets['keep_curve'][1].setChecked(False);before=set(cmds.ls(uuid=True));click();m=meta();bones=_role(m,'bindJoints');assert not _role(m,'controls') and not _role(m,'baseCurve')\n                                                                                                                                                                                                                                                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\deformer_rigs.py\", line 50, in _role\n    cmds=commands();return cmds.ls(cmds.listConnections(meta+'.'+role,source=True,destination=False,shapes=True) or [],long=True) or []\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 没有与名称匹配的对象: ribbon_data.controls\n"
+}

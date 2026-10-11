@@ -72,7 +72,6 @@
     {
       "source_id": "9ccd0726928f",
       "remaining": [
-        "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
         "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
       ]
     }

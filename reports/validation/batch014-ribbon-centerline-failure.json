@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "passed": [
+    "empty-ribbon-length-axis-full-skeleton-native-network-complete-undo-redo",
+    "native-driver-skin-deformation-live-follicle-joints-normalized-cv-weights",
+    "transformed-source-curve-preserved-original-loft-length-axis-world-endpoints",
+    "explicit-curve-removal-and-complete-source-undo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-ribbon.py\", line 45, in <module>\n    equal(pos(r.base_curve+'.cv[0]'),pos(r.joints[0]))\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-ribbon.py\", line 12, in equal\n    def equal(a,b):assert max(abs(x-y) for x,y in zip(a,b))<1e-4,(a,b)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ([4.668951201345178, 5.1308280737240946, 8.68008291904508], [2.5140892254791707, 2.0721132449451902, 6.701666313593293])\n"
+}

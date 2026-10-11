@@ -120,7 +120,7 @@ a37c5e2ce502,双击提取所选毛发面片的线,MST5_2022_07_29_11_03_06/resou
 8bfbc148a84e,模型填充毛发曲线,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/模型填充毛发曲线.mst5,待读取实际逻辑,,
 36640bee7f95,BB控制器创建工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel,Maya2025已验证,controller.color;controller.create_library;controller.preset_shape;controller.transform_shape;controller.add_pivots;controller.pivot_visibility;controller.add_joint;controller.driver_group;controller.rotate_order;controller.offset_group;controller.combine_shapes;controller.basic;controller.reference,docs/batches/014-bb-controller-workflows.md
 359c0896d133,CreateSoftMode,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/CreateSoftMode.py,Maya2025已验证,softmod.movable,docs/batches/011-curve-and-deformer-rigs.md
-9ccd0726928f,JT_Controller_Tools_Ver_2.0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py,Maya2025部分已验证,jt.create;jt.joints;jt.curve_joints;jt.connect;jt.split_connect;jt.follow_skin;jt.color;jt.edit_start;jt.edit_step;jt.edit_finish,docs/batches/014-jt-controller-workflows.md
+9ccd0726928f,JT_Controller_Tools_Ver_2.0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py,Maya2025部分已验证,jt.create;jt.joints;jt.curve_joints;jt.connect;jt.split_connect;jt.follow_skin;jt.color;jt.edit_start;jt.edit_step;jt.edit_finish;jt.ribbon,docs/batches/014-jt-controller-workflows.md
 b305c24b58c2,KK牌控制器创建工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel,待读取实际逻辑,,
 9b3c4f03c0ba,Mixamo_Auto_Control_Rig_v_1_6_0,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/Mixamo_Auto_Control_Rig_v_1_6_0.py,待读取实际逻辑,,
 107a2b105a61,NewController绑定师助手,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/NewController绑定师助手.rs7,待读取实际逻辑,,

@@ -2321,7 +2321,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2336,7 +2335,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2350,7 +2349,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2365,7 +2363,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2379,7 +2377,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2394,7 +2391,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2408,7 +2405,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2423,7 +2419,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2437,7 +2433,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2452,7 +2447,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2466,7 +2461,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2481,7 +2475,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2495,7 +2489,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2510,7 +2503,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2524,7 +2517,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2539,7 +2531,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2553,7 +2545,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2568,7 +2559,7 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   },
   {
@@ -2582,7 +2573,6 @@
     "logic_implemented": true,
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ],
     "scene_validated_maya": [
@@ -2597,7 +2587,35 @@
     "ui_validation_report": "reports/validation/ui014-jt.json",
     "logic_record": "docs/batches/014-jt-controller-workflows.md",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.ribbon",
+    "entrypoint": "ubik_maya_tools.features.jt_ribbon:create_jt_ribbon",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-ribbon.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-ribbon-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-ribbon.json",
+    "logic_record": "docs/batches/014-jt-ribbon.md",
+    "source_remaining_workflows": [
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "source_license_notes": [
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ]
   }
 ]

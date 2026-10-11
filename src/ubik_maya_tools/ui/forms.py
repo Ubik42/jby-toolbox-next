@@ -422,6 +422,16 @@ SOURCES['controller.color']+='；BB 控制器颜色操作复用此入口'
 
 _jt_channels=('channels','本地通道名','words','translateX translateY translateZ rotateX rotateY rotateZ scaleX scaleY scaleZ','用户可以删去不需要的轴，或加入 visibility')
 _jt_edit_record=('record','形状编辑记录（可留空）','source','','场景只有一组编辑记录时可以留空')
+FORMS['jt.ribbon']=[('mode','输入方式','choice','auto',[('自动识别选择；空选择创建平面','auto'),('曲线','curve'),('已有 NURBS 曲面','surface'),('空场景平面','empty')]),
+    ('source','来源曲线或曲面（可留空）','source','','用户可以载入一个来源，或使用当前选择'),
+    ('bind_count','绑定骨骼数量','int',6,2,1000),('driver_count','驱动骨骼数量','int',3,2,1000),
+    ('width','带子宽度（曲线和平面）','float',.5,.001,10000),('length','平面长度','float',6.,.001,10000),
+    ('direction','曲线扩展轴／平面法向','choice','Y',[('X 轴','X'),('Y 轴','Y'),('Z 轴','Z')]),
+    ('keep_curve','保留中心曲线和来源曲线','bool',True),('create_controls','创建控制器','bool',True),
+    ('control_style','控制器形状','choice','circle',[('圆环','circle'),('NURBS 球体','surface_sphere')]),
+    ('control_method','控制器驱动方式','choice','parent',[('父子层级','parent'),('点约束','point'),('父约束','parent_constraint'),('旋转约束','orient'),('本地通道连接','connect')]),
+    ('scale_constraint','约束方式同时驱动缩放','bool',False),('parent_joint','父骨架关节（可留空）','source','','绑定骨骼会成为此关节的直接子级'),
+    ('prefix','名称前缀','text','ribbon','')]
 FORMS['jt.create']=[('style','控制器形状','choice','circle',[('圆环','circle'),('NURBS 球体','surface_sphere')]),
     ('radius','控制器半径','float',1.,.001,10000),('method','驱动方式','choice','parent',[('父子层级','parent'),('点约束','point'),('父约束','parent_constraint'),('方向约束','orient'),('本地通道连接','connect')]),
     ('scale_constraint','同时添加缩放约束','bool',False),('group_only','只创建定位器与分组','bool',False),
@@ -439,6 +449,7 @@ FORMS['jt.edit_start']=[]
 FORMS['jt.edit_step']=[_jt_edit_record,('direction','切换方向','choice','next',[('下一个控制器','next'),('上一个控制器','previous')])]
 FORMS['jt.edit_finish']=[_jt_edit_record]
 HELP.update({
+    'jt.ribbon':'用户载入一条曲线或一个未蒙皮的 NURBS 曲面，也可以直接创建平面。工具创建驱动骨骼、原生蒙皮、毛囊和绑定骨骼。已有曲面会进入新层级；曲线默认保留原几何，工具使用独立中心曲线。关闭保留选项会删除来源曲线。父骨架选项把绑定骨骼放到指定关节下面，并让整个带子跟随父骨架。已有曲面沿原 U 方向布置骨骼。',
     'jt.create':'用户选择关节或变换对象。工具创建分组、隐藏定位器和圆环或 NURBS 球控制器。父子方式改变目标父级；约束方式保留目标父级。本地通道方式保留目标初始姿势，再连接指定通道。只分组方式创建可见定位器。',
     'jt.joints':'用户选择控制器。工具创建独立的分组、隐藏定位器和骨骼，并连接控制器的指定本地通道。骨骼不依赖控制器世界矩阵，适合驱动带表面跟随补偿的角色模型。',
     'jt.curve_joints':'用户载入或选择曲线。工具按曲线长度均匀建立带定位器的独立骨骼，并用原生 motionPath 保持位置和朝向跟随。一个关节会位于曲线中点。用户可以选择与曲线切线不同的向上轴。',

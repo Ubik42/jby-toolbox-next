@@ -158,4 +158,5 @@ def builtin_registry():
         ('jt.edit_finish','结束控制器形状编辑','finish_controller_edit'),
     ):
         registry.register(ToolSpec(tool_id,label,'控制器','ubik_maya_tools.features.jt_controllers:'+function,('9ccd0726928f',),status='ready'))
+    registry.register(ToolSpec('jt.ribbon','创建 JT Ribbon 绑定','绑定','ubik_maya_tools.features.jt_ribbon:create_jt_ribbon',('9ccd0726928f',),status='ready'))
     return registry

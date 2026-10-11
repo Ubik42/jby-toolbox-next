@@ -585,10 +585,9 @@
     "implementation_status": "partially-mapped",
     "source_author": "professor Li",
     "source_license_notes": [
-      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+      "professor Li; file header permits free use and modification; independently implemented complete-read workflows; source remains partial until whole-rig graph and skin-weight mirror is validated"
     ],
     "remaining_workflows": [
-      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
       "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
     ]
   }

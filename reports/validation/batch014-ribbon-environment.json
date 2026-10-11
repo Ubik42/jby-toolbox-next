@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "duplicate-short-names-full-dag-path-selects-correct-source",
+    "existing-surface-non-unit-knot-domain-normalized-follicle-parameters",
+    "referenced-curve-read-only-clone-referenced-deletion-and-surface-edit-rejected",
+    "instanced-curve-rejected-empty-mode-ignores-parent-selection-parent-skeleton-complete-undo-redo",
+    "parent-skeleton-rotation-uniform-scale-world-bind-positions-no-cycle"
+  ]
+}
