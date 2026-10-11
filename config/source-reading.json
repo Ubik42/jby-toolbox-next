@@ -228,6 +228,6 @@
     "sha256": "fce8e83bdcd5acc6100d35094dd2248a14385be95276efdd9068e244a4cc6f96",
     "logic_read_full": true,
     "source_lines": 164,
-    "implementation_status": "read-pending-implementation"
+    "implementation_status": "mapped"
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "batch": "006-fk-single-joint-skin-rig",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "full-node-network-rest-cv-positions-world-tangents-end-alignment-selection-and-one-undo",
+    "translated-and-rotated-fk-controls-guide-cvs-tangent-skin-joints-master-rotation-visibility-no-cycles",
+    "real-skincluster-mesh-world-matrix-deformation-control-scale-connection-and-pose-undo",
+    "rotated-scaled-parent-with-optional-end-alignment-and-master-disabled",
+    "two-joint-chain-multiple-roots-overlap-selection-and-namespace",
+    "branch-and-locked-joint-preflight-with-no-partial-network"
+  ],
+  "scenes": {
+    "posed-rig": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch006-fk-skin-pose.ma"
+  }
+}

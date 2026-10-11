@@ -23,6 +23,7 @@ def builtin_registry():
         ('name.select', '按名称选择', '名称', 'rename', 'select_by_name', '70aa1130e5e9'),
         ('controller.replace_shape', '替换控制器形状', '控制器', 'controllers', 'replace_controller_shapes', '3df506b0afb6'),
         ('rig.fk', '创建 FK 控制器', '绑定', 'fk', 'create_fk_controls', '9d26ef39282c'),
+        ('rig.fk_skin', 'FK 单关节蒙皮绑定', '绑定', 'fk_skin', 'create_fk_skin_rig', 'ff5c04928bf5'),
         ('joint.insert', '骨骼均匀插段', '骨骼', 'joints', 'insert_joints', 'cf4b75d53fdc'),
         ('joint.mirror', '镜像骨骼', '骨骼', 'joints', 'mirror_joints', '9b0d2c638b43'),
         ('joint.from_curve', '曲线生成骨骼', '骨骼', 'joints', 'joints_from_curve', '426b7d6e22ea'),

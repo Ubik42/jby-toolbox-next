@@ -602,5 +602,26 @@
     "source_license_notes": [
       "Animate8: retain attribution; restricted commercial use"
     ]
+  },
+  {
+    "source_id": "ff5c04928bf5",
+    "source_name": "FK单关节蒙皮绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/FK单关节蒙皮绑定工具.mel",
+    "source_sha256": "fce8e83bdcd5acc6100d35094dd2248a14385be95276efdd9068e244a4cc6f96",
+    "new_tool_id": "rig.fk_skin",
+    "entrypoint": "ubik_maya_tools.features.fk_skin:create_fk_skin_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "006-fk-single-joint-skin-rig",
+    "validation_report": "reports/validation/batch006.json",
+    "ui_validation_report": "reports/validation/ui006.json",
+    "logic_record": "docs/batches/006-fk-single-joint-skin-rig.md",
+    "source_license_notes": [
+      "Animate8: retain attribution; restricted commercial use"
+    ]
   }
 ]

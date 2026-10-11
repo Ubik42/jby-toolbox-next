@@ -12,7 +12,9 @@
 
 第五批新增 6 个工具，覆盖 8 项来源，并通过 7 组场景检查。报告为 reports/validation/batch005.json。检查包含实际蒙皮与簇变形、数值权重、拓扑扩展、两个镜像方向、组件标签与对象集合、锁定骨骼及撤销。真实界面报告为 reports/validation/ui005.json。绘制入口检查会核对原生上下文、当前绘制属性和权重保留。开发者调整共同撤销接口后，已重跑第一批的全部 11 组检查并通过。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。24 个工程 Python 文件通过语法检查；26 个注册入口已经解析为可调用对象。
+第六批完成 FK 单关节蒙皮系统，并通过 6 组场景检查、3 组 GUI 检查。报告为 reports/validation/batch006.json 和 ui006.json。检查包含完整绑定节点、曲线控制点、世界切线、实际蒙皮模型的矩阵变形、缩放、可选参数、父组变换、短链、命名空间和一次撤销。实际姿态截图位于 reports/images/fk-skin-posed-scene.png。
+
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。25 个工程 Python 文件通过语法检查；27 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 

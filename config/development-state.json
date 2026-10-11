@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 28,
   "source_entry_read": 4,
-  "implemented_actions": 26,
-  "verified_actions": 26,
-  "covered_sources": 27,
-  "active_batch": "006-fk-single-joint-skin-rig",
-  "next_step": "Implement fully read FK single-joint skin system ff5c04928bf5; validate tangent-driven skin joints, CV clusters, FK poses, branch behavior, Undo and UI",
+  "implemented_actions": 27,
+  "verified_actions": 27,
+  "covered_sources": 28,
+  "active_batch": "007-bezier-weight-system",
+  "next_step": "Read all actual weights package dependencies for source 53a239f9588f; migrate Bezier falloff algorithms, soft-selection and influence handling with numeric weights, deformation, Undo and UI validation",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -59,8 +59,18 @@
       "ui_check_groups": 5,
       "report": "reports/validation/batch005.json",
       "ui_report": "reports/validation/ui005.json"
+    },
+    {
+      "id": "006-fk-single-joint-skin-rig",
+      "status": "scene-and-gui-validated",
+      "actions": 1,
+      "mapped_sources": 1,
+      "scene_checks": 6,
+      "ui_check_groups": 3,
+      "report": "reports/validation/batch006.json",
+      "ui_report": "reports/validation/ui006.json"
     }
   ],
-  "remaining_unmapped_sources": 198,
-  "ui_integrated_actions": 26
+  "remaining_unmapped_sources": 197,
+  "ui_integrated_actions": 27
 }

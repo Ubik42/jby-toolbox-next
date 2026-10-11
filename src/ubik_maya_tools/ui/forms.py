@@ -1,5 +1,6 @@
 """Chinese parameter definitions for explicit, verified tool functions."""
 FORMS = {
+    'rig.fk_skin': [('radius','控制器半径','float',1.0,0.001,1000.0),('align_end','末端朝向与前一关节一致','bool',True),('master_rotation','添加整链旋转与显示属性','bool',True)],
     'skin.copy': [('source','来源蒙皮模型','source','','留空时使用当前选择中的第一个模型'),
                   ('descendants','包含目标子层级','bool',True),('bind_missing','绑定未蒙皮目标','bool',True),
                   ('association','骨骼匹配方式','choice','name',[('名称优先，距离补充','name'),('按影响骨骼顺序','oneToOne'),('仅按最近骨骼','closestJoint'),('标签优先，距离补充','label')]),
@@ -60,6 +61,7 @@ FORMS = {
 }
 
 HELP = {
+    'rig.fk_skin': '工具会为单链骨骼创建 FK 控制器、曲线簇和独立蒙皮骨骼。用户可以移动或旋转控制器；蒙皮骨骼会沿曲线切线转向。用户应使用新生成的 BJTA 骨骼蒙皮。',
     'skin.copy': '工具会把来源权重复制到目标模型或组。工具可以为未蒙皮目标绑定来源骨骼。默认按名称匹配骨骼，目标已有的锁定权重会在执行前报出。',
     'cluster.falloff': '工具会按簇控制点到模型点的距离设置平滑衰减。嘴巴模式会沿连接的拓扑扩展成员区域，避免影响邻近的独立表面。',
     'cluster.mirror': '工具会把来源一侧的簇权重复制到世界原点另一侧的最近模型点。中心线与来源一侧的权重保持原值。',
@@ -89,6 +91,7 @@ HELP = {
 }
 
 SOURCES = {
+    'rig.fk_skin': '老船／Animate8 · FK 单关节蒙皮绑定工具',
     'skin.copy': '劲爆羊／大肥羊／Animate8 · 三个蒙皮权重复制来源',
     'cluster.falloff': '老船／Animate8 · 编辑簇权重工具',
     'cluster.mirror': '老船／Animate8 · 镜像簇权重工具',

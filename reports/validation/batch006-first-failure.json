@@ -1,0 +1,6 @@
+{
+  "batch": "006-fk-single-joint-skin-rig",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch006.py\", line 97, in main\n    report['passed'],report['scenes']=run(cmds); report['status']='passed'\n                                      ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch006.py\", line 70, in run\n    joints=cmds.ls(joints,long=True); result=create_fk_skin_rig(nodes=[joints[0]],align_end=False,master_rotation=False)\n                                                                       ~~~~~~^^^\nIndexError: list index out of range\n"
+}
