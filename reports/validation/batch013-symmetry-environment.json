@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "object-space-transformed-parents-target-scale-namespace-base-rename-and-transform-independent-map",
+    "all-three-world-mirror-axes-both-directions-and-separate-model-translation-centers",
+    "legacy-bounds-reference-pairing-and-target-world-origin-mirror-mode",
+    "partial-asymmetric-reference-skipped-vertices-and-ambiguous-coincident-pair-rejection",
+    "changed-reference-invalidation-and-same-count-different-topology-rejection",
+    "locked-vertex-axis-invalid-input-base-protection-and-partial-write-restores-real-model-and-selection"
+  ]
+}

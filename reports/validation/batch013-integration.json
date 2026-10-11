@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "syntax_checked_files": 42,
+  "resolved_tools": 63,
+  "forms": 63,
+  "source_hashes_checked": 1,
+  "coverage_rows": 225,
+  "covered_sources": 50,
+  "fully_read_sources": 50,
+  "reading_index_rows": 50,
+  "mapping_rows": 68,
+  "batch_scene_groups": 12,
+  "batch_ui_groups": 5,
+  "gui_process_id": 23864,
+  "gui_process_exited": true
+}

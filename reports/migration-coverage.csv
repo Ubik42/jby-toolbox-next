@@ -214,7 +214,7 @@ d637f4463cae,模型蒙皮修型工具,MST5_2022_07_29_11_03_06/resource/tools/an
 9aab3e8eaa16,次级扭曲关节工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/次级扭曲关节工具.mel,Maya2025已验证,joint.twist,docs/batches/008-ik-and-rigging-helpers.md
 7c6134ff2415,毛囊附着绑定工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel,Maya2025已验证,attachment.follicle,docs/batches/004-attachments-and-drawn-joints.md
 b30eb019506c,汽车载具工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel,待读取实际逻辑,,
-3d9013aeefa7,混合变形目标模型镜像工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel,待读取实际逻辑,,
+3d9013aeefa7,混合变形目标模型镜像工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel,Maya2025已验证,target.symmetry_map;target.check_symmetry;target.mirror_selection;target.select_moved;target.mirror;target.flip;target.reset,docs/batches/013-blendshape-and-corrective-targets.md
 61009c187292,简单样条IK骨骼拉伸工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/简单样条IK骨骼拉伸工具.mel,Maya2025已验证,rig.simple_spline_ik,docs/batches/010-spline-ik-and-segment-stretch.md
 df55d5b8f4fa,簇变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel,Maya2025已验证,cluster.create_bound;cluster.refresh_bound;cluster.reset_bound,docs/batches/011-curve-and-deformer-rigs.md
 90a1fc724f91,线变形工具,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel,Maya2025已验证,wire.paint;curve.cv_controls;wire.create_rig,docs/batches/011-curve-and-deformer-rigs.md

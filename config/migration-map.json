@@ -1361,5 +1361,173 @@
     "source_license_notes": [
       "Dmitrii Kolpakov 2018; purchase link; visible source lacks an open-source license; this module is an independent behavior implementation"
     ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.symmetry_map",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:create_symmetry_map",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.check_symmetry",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:check_target_symmetry",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.mirror_selection",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:select_mirrored_vertices",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.select_moved",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:select_moved_vertices",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.mirror",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:mirror_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.flip",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:flip_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "source_name": "混合变形目标模型镜像工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "source_sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "new_tool_id": "target.reset",
+    "entrypoint": "ubik_maya_tools.features.target_symmetry:reset_target",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "013-blendshape-and-corrective-targets",
+    "validation_report": "reports/validation/batch013-symmetry.json",
+    "additional_validation_reports": [
+      "reports/validation/batch013-symmetry-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui013-symmetry.json",
+    "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
   }
 ]

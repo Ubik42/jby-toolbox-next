@@ -515,5 +515,17 @@
     "logic_read_full": true,
     "source_lines": 164,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "3d9013aeefa7",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+    "sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+    "logic_read_full": true,
+    "source_lines": 744,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / LaoChuan; foreign original author unnamed",
+    "source_license_notes": [
+      "Animate8 / LaoChuan localization of unnamed foreign code; original header permits learning, research and personal creation and requires commercial authorization and attribution; independent behavior implementation"
+    ]
   }
 ]

@@ -292,3 +292,27 @@ HELP.update({
 })
 SOURCES.update({key:'Dmitrii Kolpakov · Overlapper 1.1 行为参考；原包可见文本未附开放源码许可；本模块独立实现'
     for key in ('animation.overlap','animation.overlap_cleanup')})
+
+_target_base=('base','基础模型（可留空）','source','','场景只有一组对称记录时可以留空；用户先载入基础模型，再选择目标模型或顶点')
+_target_settings=[('axis','对称轴','choice','X',[('X 轴','X'),('Y 轴','Y'),('Z 轴','Z')]),
+    ('tolerance','配对容差','float',.001,.0001,1000),
+    ('use_pivot','以模型变换中心为镜像中心','bool',True),
+    ('space','计算空间','choice','world',[('世界空间','world'),('模型本地空间','object')])]
+FORMS['target.symmetry_map']=[_target_base]+_target_settings+[('prefix','记录名称前缀','text','targetSymmetry','')]
+FORMS['target.check_symmetry']=list(_target_settings)
+for _key in ('target.mirror_selection','target.select_moved','target.mirror','target.flip','target.reset'):
+    FORMS[_key]=[_target_base]
+FORMS['target.select_moved'] += [('tolerance','改动容差','float',.001,.0001,1000)]
+FORMS['target.mirror'] += [('direction','复制方向','choice','negative_to_positive',
+    [('负方向复制到正方向','negative_to_positive'),('正方向复制到负方向','positive_to_negative')])]
+HELP.update({
+    'target.symmetry_map':'用户选择对称基础模型，或载入基础模型。工具把顶点配对关系保存在场景中。基础模型的顶点或连接关系改变后，用户应重新建立记录。世界空间使用模型的变换位置作为中心；本地空间使用原点。关闭变换中心时，工具沿用旧规则：基础配对使用包围盒中心，目标镜像使用原点。',
+    'target.check_symmetry':'用户选择目标模型。工具检查指定轴两侧的顶点，并选择没有唯一对应关系的顶点。检查可以独立运行。',
+    'target.mirror_selection':'用户先建立基础模型的对称关系，再选择目标顶点。工具选择另一侧对应的顶点。中心顶点与无法配对的顶点保留原选择。',
+    'target.select_moved':'用户选择目标模型。工具在本地空间比较目标和基础模型，并选择超过改动容差的顶点。工具检查所选模型的全部顶点。',
+    'target.mirror':'用户选择目标模型或顶点。工具按指定方向把形态复制到另一侧，并把中心顶点移到对称平面。目标必须与基础模型具有相同的顶点连接关系。',
+    'target.flip':'用户选择目标模型或顶点。工具交换左右形态。用户选择一侧顶点时，工具同时交换对应顶点。工具使用交换前的形态计算结果。',
+    'target.reset':'用户选择目标模型或顶点。工具把所选范围恢复到基础模型的本地形态。用户可以撤销整次恢复。',
+})
+SOURCES.update({key:'Animate8 · 老船 · 混合变形目标模型镜像；原始海外作者未注明；原文件声明限学习与个人创作，商用需授权；本模块独立实现'
+    for key in ('target.symmetry_map','target.check_symmetry','target.mirror_selection','target.select_moved','target.mirror','target.flip','target.reset')})

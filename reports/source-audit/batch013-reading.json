@@ -1,0 +1,55 @@
+{
+  "status": "in-progress",
+  "source_ids": [
+    "3d9013aeefa7"
+  ],
+  "fully_read_sources": 1,
+  "fully_read_lines": 744,
+  "implemented_sources": [
+    "3d9013aeefa7"
+  ],
+  "read_unimplemented_sources": [],
+  "files": [
+    {
+      "source_id": "3d9013aeefa7",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+      "sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+      "lines": 744,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          744
+        ]
+      ]
+    }
+  ],
+  "partial_sources": [
+    {
+      "source_id": "df7cc0569966",
+      "lines": 1179,
+      "fully_read": false,
+      "read_ranges": [
+        [
+          1,
+          140
+        ]
+      ]
+    },
+    {
+      "source_id": "f2b3a349bc73",
+      "lines": 692,
+      "fully_read": false,
+      "read_ranges": [
+        [
+          1,
+          90
+        ]
+      ]
+    }
+  ],
+  "unread_sources": [
+    "d637f4463cae"
+  ]
+}

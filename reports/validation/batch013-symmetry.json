@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "reference-map-all-pairs-native-create-undo-redo-and-mirrored-vertex-selection-undo",
+    "directional-target-mirror-full-flip-pre-operation-snapshot-and-real-point-undo",
+    "object-space-moved-vertex-selection-partial-and-full-reset-with-undo",
+    "center-plane-mirror-and-flip-and-asymmetric-point-inspection",
+    "mirrored-target-drives-real-native-blendShape-both-model-sides",
+    "scene-persistent-reference-map-reopen-renamed-target-and-live-mirror"
+  ]
+}

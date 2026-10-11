@@ -98,4 +98,14 @@ def builtin_registry():
         ('animation.overlap_cleanup','清理延迟跟随调试节点','cleanup_overlap'),
     ):
         registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.overlap:'+function,('28ce93d905a6',),status='ready'))
+    for tool_id,label,function in (
+        ('target.symmetry_map','建立目标对称关系','create_symmetry_map'),
+        ('target.check_symmetry','检查目标模型对称','check_target_symmetry'),
+        ('target.mirror_selection','镜像目标顶点选择','select_mirrored_vertices'),
+        ('target.select_moved','选择目标改动顶点','select_moved_vertices'),
+        ('target.mirror','镜像目标形态','mirror_target'),
+        ('target.flip','翻转目标形态','flip_target'),
+        ('target.reset','恢复目标基础形态','reset_target'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'混合变形','ubik_maya_tools.features.target_symmetry:'+function,('3d9013aeefa7',),status='ready'))
     return registry
