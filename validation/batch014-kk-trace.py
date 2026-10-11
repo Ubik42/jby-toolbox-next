@@ -5,7 +5,10 @@ import maya.standalone
 maya.standalone.initialize(name='python')
 from maya import cmds
 from maya.api import OpenMaya as om
-from ubik_maya_tools.features.kk_controllers import create_kk_controller
+from ubik_maya_tools.features.kk_controllers import create_kk_controller as _create
+def create_kk_controller(*args,**kwargs):
+    kwargs['geometry']='procedural'
+    return _create(*args,**kwargs)
 from ubik_maya_tools.features.kk_shapes import preset,ENDPOINT_CLOSED
 report={'status':'running','passed':[],'legacy_cv_order':'pending'}
 def scene():cmds.file(new=True,force=True)

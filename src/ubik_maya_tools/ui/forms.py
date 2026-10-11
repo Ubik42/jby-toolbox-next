@@ -498,3 +498,8 @@ from ..features.kk_shapes import LABELS as _KK_LABELS
 FORMS['kk.create'][0][4].extend((f'{i:02d} · {label}', i) for i, label in enumerate(_KK_LABELS, 1))
 FORMS['kk.create'].append(('path_mode', '曲线路径方式', 'choice', 'single_trace', [('单条连续曲线', 'single_trace'), ('保留多条形状', 'multiple_shapes')]))
 HELP['kk.create'] += ' 默认单条连续曲线会连通各组边线，并沿已有边线补足连续追踪。新点序与原始手工点序仍在核对。'
+FORMS['kk.create'].insert(1, ('geometry', '形状数据方式', 'choice', 'source_data', [('本机原始形状数据：保留点序', 'source_data'), ('独立重建几何', 'procedural')]))
+FORMS['kk.create'].append(('source_file', '本机 KK 数据文件（可留空）', 'text', '', '留空时使用项目配置或 UBIK_MAYA_KK_SOURCE；工具只读取数值，原文件不会执行'))
+_kk_shape_field = FORMS['kk.create'][0]
+FORMS['kk.create'][0] = (_kk_shape_field[0], '控制器形状', *_kk_shape_field[2:])
+HELP['kk.create'] = '工具创建一个控制器，并通过临时父约束读取所选目标的平均位置和旋转。上层组开启时，子控制器本地变换归零，颜色和锁定应用到组。本机原始形状数据方式只读取已核对 MEL 中的点坐标和节点参数，保留全部 28 种形状的轮廓与点序。独立重建方式提供新的几何公式，曲线路径方式只用于独立重建。用户可填写本机数据文件路径；原文件不会执行。'

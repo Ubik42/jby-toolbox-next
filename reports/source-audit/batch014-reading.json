@@ -10,7 +10,8 @@
   "fully_read_lines": 4042,
   "implemented_sources": [
     "36640bee7f95",
-    "9ccd0726928f"
+    "9ccd0726928f",
+    "b305c24b58c2"
   ],
   "read_unimplemented_sources": [],
   "files": [
@@ -72,7 +73,5 @@
   "remaining_full_read_sources": [
     "64e2a8805552"
   ],
-  "partially_implemented_sources": [
-    "b305c24b58c2"
-  ]
+  "partially_implemented_sources": []
 }

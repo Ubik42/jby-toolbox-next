@@ -6,7 +6,7 @@ maya.standalone.initialize(name='python')
 from maya import cmds
 from ubik_maya_tools.features.kk_controllers import create_kk_controller,_states
 from ubik_maya_tools.features.kk_shapes import LABELS
-report={'status':'running','passed':[],'source_contour_parity':'pending-independent-rebuild-review'}
+report={'status':'running','passed':[],'source_contour_parity':'exact-data-validated-in-batch014-kk-source-data','procedural_contour_parity':'optional-independent-variant-differs'}
 def scene():cmds.file(new=True,force=True)
 def ids():return set(cmds.ls(long=True,uuid=True))
 def equal(a,b):assert max(abs(x-y) for x,y in zip(a,b))<1e-4,(a,b)
@@ -50,7 +50,7 @@ try:
         if counter[0]==2:raise RuntimeError('injected second shape failure')
         return original(*args,**kwargs)
     cmds.curve=inject
-    try:fails(lambda:create_kk_controller(1,path_mode='multiple_shapes',nodes=[]))
+    try:fails(lambda:create_kk_controller(1,path_mode='multiple_shapes',geometry='procedural',nodes=[]))
     finally:cmds.curve=original
     assert ids()==before
     report['passed'].append('mid-shape-write-failure-full-rollback-no-temp-transform-or-curve')

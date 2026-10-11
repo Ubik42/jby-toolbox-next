@@ -301,6 +301,16 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.preview.setVisible(is_rename)
         self.apply.setText('应用名称' if is_rename else '开始绘制' if spec.id=='joint.draw' else '执行工具')
         self.apply.setEnabled(not is_rename)
+        if spec.id == 'kk.create':
+            self.widgets['geometry'][1].currentIndexChanged.connect(self.update_kk_geometry_fields)
+            self.update_kk_geometry_fields()
+
+    def update_kk_geometry_fields(self, *args):
+        if self.current_tool_id != 'kk.create':
+            return
+        original = self.widgets['geometry'][1].currentData() == 'source_data'
+        self.widgets['source_file'][1].setEnabled(original)
+        self.widgets['path_mode'][1].setEnabled(not original)
 
     def update_ikfk_fields(self,*args):
         external=self.widgets['configuration'][1].currentData()=='external'

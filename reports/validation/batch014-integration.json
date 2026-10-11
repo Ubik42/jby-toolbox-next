@@ -1,28 +1,38 @@
 {
   "status": "passed",
-  "syntax_checked_files": 54,
+  "syntax_checked_files": 55,
   "resolved_tools": 108,
   "forms": 108,
   "coverage_rows": 225,
   "fully_read_sources": 56,
-  "covered_sources": 55,
-  "partially_covered_sources": 1,
+  "covered_sources": 56,
+  "partially_covered_sources": 0,
   "reading_index_rows": 56,
   "mapping_rows": 121,
   "mapped_source_ids": 56,
   "batch_new_actions": 32,
   "batch_mapped_actions": 33,
-  "batch_scene_groups": 101,
-  "batch_ui_groups": 40,
+  "batch_scene_groups": 106,
+  "batch_ui_groups": 41,
   "gui_process_ids": [
-    45912
+    45420,
+    30324
   ],
   "gui_process_exited": true,
-  "kk_single_curve_native_topology": "passed-all-28",
-  "kk_geometry_status": "review-pending",
-  "kk_max_normalized_sampled_deviation": 0.046020526720510074,
-  "kk_remaining_workflows": [
-    "Refine remaining source geometry differences, priority hand 10, arc arrows 04, curved cross 17, foot 15 and six-axis arrows 11",
-    "Reconcile legacy CV traversal order and old parameter-to-position correspondences; native single-curve topology and parameter conventions now validated"
-  ]
+  "kk_default_geometry_status": "exact-original-numeric-data-validated-all-28",
+  "kk_source_execution": false,
+  "kk_data_dependency": {
+    "kind": "local-numeric-geometry-data",
+    "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\KK牌控制器创建工具.mel",
+    "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+    "configurations": [
+      "source_file parameter",
+      "UBIK_MAYA_KK_SOURCE",
+      "config/project.json reference_root"
+    ],
+    "bundled": false,
+    "legacy_code_executed": false,
+    "license_status": "header-has-no-explicit-open-source-license"
+  },
+  "kk_remaining_workflows": []
 }

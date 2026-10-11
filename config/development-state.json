@@ -6,9 +6,9 @@
   "source_entry_read": 1,
   "implemented_actions": 108,
   "verified_actions": 108,
-  "covered_sources": 55,
+  "covered_sources": 56,
   "active_batch": "014-controller-libraries",
-  "next_step": "Continue KK source fidelity: remaining hand 10, arc arrows 04, curved cross 17, foot 15, six-axis arrows 11 and legacy CV traversal/parameter correspondences; then fully read and migrate mz controller creator 3400 lines",
+  "next_step": "Fully read and migrate mz controller creator 3400 lines, including shape definitions, creation, editing, transformations, colors and channel workflows; keep local KK geometry data dependency recorded for installation",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -224,7 +224,7 @@
       "id": "014-controller-libraries",
       "status": "in-progress",
       "actions": 32,
-      "mapped_sources": 2,
+      "mapped_sources": 3,
       "fully_read_sources": 3,
       "source_ids": [
         "36640bee7f95",
@@ -235,8 +235,8 @@
       "logic_record": "docs/batches/014-controller-libraries.md",
       "mapped_actions": 33,
       "source_lines": 4042,
-      "scene_checks": 101,
-      "ui_check_groups": 40,
+      "scene_checks": 106,
+      "ui_check_groups": 41,
       "reports": [
         "reports/validation/batch014-bb.json",
         "reports/validation/batch014-bb-environment.json",
@@ -249,7 +249,8 @@
         "reports/validation/batch014-kk.json",
         "reports/validation/batch014-kk-environment.json",
         "reports/validation/batch014-kk-create.json",
-        "reports/validation/batch014-kk-trace.json"
+        "reports/validation/batch014-kk-trace.json",
+        "reports/validation/batch014-kk-source-data.json"
       ],
       "ui_reports": [
         "reports/validation/ui014-bb.json",
@@ -268,12 +269,13 @@
         "docs/batches/014-kk-controller-reading.md",
         "docs/batches/014-kk-controller-editing.md",
         "docs/batches/014-kk-controller-creation.md",
-        "docs/batches/014-kk-single-trace.md"
+        "docs/batches/014-kk-single-trace.md",
+        "docs/batches/014-kk-source-geometry.md"
       ],
-      "partially_mapped_sources": 1
+      "partially_mapped_sources": 0
     }
   ],
-  "remaining_unmapped_sources": 170,
+  "remaining_unmapped_sources": 169,
   "ui_integrated_actions": 108,
   "current_batch_progress": {
     "id": "014-controller-libraries",
@@ -281,7 +283,7 @@
     "fully_read_sources": 3,
     "source_lines": 4042,
     "ready_actions_added": 32,
-    "source_coverage_added": 2,
+    "source_coverage_added": 3,
     "source_ids": [
       "36640bee7f95",
       "9ccd0726928f",
@@ -290,17 +292,14 @@
     ],
     "validated_source_ids": [
       "36640bee7f95",
-      "9ccd0726928f"
+      "9ccd0726928f",
+      "b305c24b58c2"
     ],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Refine remaining source geometry differences, priority hand 10, arc arrows 04, curved cross 17, foot 15 and six-axis arrows 11",
-      "Reconcile legacy CV traversal order and old parameter-to-position correspondences; native single-curve topology and parameter conventions now validated",
-      "Fully read and migrate mz controller creator"
+      "Fully read and migrate mz controller creator 3400 lines"
     ],
-    "partially_implemented_source_ids": [
-      "b305c24b58c2"
-    ]
+    "partially_implemented_source_ids": []
   },
-  "partially_covered_sources": 1
+  "partially_covered_sources": 0
 }

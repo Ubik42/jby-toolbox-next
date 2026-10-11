@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "verified-source-hash-all-28-data-tables-independent-static-extraction-exact-match",
+    "all-28-two-group-modes-exact-cv-order-knots-native-parameter-and-length-samples-undo-redo",
+    "original-knot-domain-preserved-under-geometry-size-multiplier",
+    "modified-source-missing-file-invalid-mode-rejected-before-scene-write",
+    "explicit-source-file-and-independent-mode-without-original-data"
+  ],
+  "source_executed": false,
+  "source_sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad"
+}

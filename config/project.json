@@ -23,5 +23,20 @@
   "future_hosts_pending": [
     "2026",
     "2027"
-  ]
+  ],
+  "local_geometry_data": {
+    "kk": {
+      "kind": "local-numeric-geometry-data",
+      "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\KK牌控制器创建工具.mel",
+      "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+      "configurations": [
+        "source_file parameter",
+        "UBIK_MAYA_KK_SOURCE",
+        "config/project.json reference_root"
+      ],
+      "bundled": false,
+      "legacy_code_executed": false,
+      "license_status": "header-has-no-explicit-open-source-license"
+    }
+  }
 }

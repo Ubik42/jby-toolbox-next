@@ -405,10 +405,10 @@
     "logic_read_full": true,
     "source_lines": 2086,
     "logic_record": "docs/batches/014-kk-controller-reading.md",
-    "implementation_status": "partially-mapped",
+    "implementation_status": "mapped",
     "source_author": "Karim Kashefy",
     "source_license_notes": [
-      "Header identifies kk_controllers 1.8; no explicit open source license found; verify permission before copying coordinates or code"
+      "Karim Kashefy, kk_controllers 1.8; header has no explicit open source license; all scene operations independently implemented; original numeric geometry is read from the user local hash-verified file and not redistributed with the package; optional procedural geometry differs"
     ],
     "read_ranges": [
       [
@@ -416,14 +416,25 @@
         2086
       ]
     ],
-    "remaining_workflows": [
-      "Refine remaining source geometry differences, priority hand 10, arc arrows 04, curved cross 17, foot 15 and six-axis arrows 11",
-      "Reconcile legacy CV traversal order and old parameter-to-position correspondences; native single-curve topology and parameter conventions now validated"
-    ],
+    "remaining_workflows": [],
     "implementation_record": "docs/batches/014-kk-controller-editing.md",
     "creation_record": "docs/batches/014-kk-controller-creation.md",
     "shape_geometry_report": "reports/source-audit/kk-shape-geometry.json",
-    "single_trace_record": "docs/batches/014-kk-single-trace.md"
+    "single_trace_record": "docs/batches/014-kk-single-trace.md",
+    "exact_geometry_record": "docs/batches/014-kk-source-geometry.md",
+    "runtime_data_dependency": {
+      "kind": "local-numeric-geometry-data",
+      "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\KK牌控制器创建工具.mel",
+      "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+      "configurations": [
+        "source_file parameter",
+        "UBIK_MAYA_KK_SOURCE",
+        "config/project.json reference_root"
+      ],
+      "bundled": false,
+      "legacy_code_executed": false,
+      "license_status": "header-has-no-explicit-open-source-license"
+    }
   },
   {
     "source_id": "b42b68baedef",

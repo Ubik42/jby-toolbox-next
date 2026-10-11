@@ -3,7 +3,7 @@ from pathlib import Path
 from maya import cmds,OpenMayaUI
 from PySide6 import QtCore,QtWidgets
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src'))
-report={'status':'running','passed':[],'source_contour_parity':'pending-independent-rebuild-review'};window=None
+report={'status':'running','passed':[],'source_contour_parity':'exact-data-validated-in-batch014-kk-source-data','procedural_contour_parity':'optional-independent-variant-differs'};window=None
 def finish(error=None):
     from ubik_maya_tools.host.ikfk_events import stop_service
     stop_service()
@@ -35,8 +35,14 @@ def run():
         report['passed'].append('28-shape-choice-values-both-upper-group-checkbox-modes-56-real-create-button-and-undo')
         from ubik_maya_tools.features.kk_shapes import preset
         for number in (1,8,15,16,26):
-            cmds.file(new=True,force=True);tool();choice('shape',number);choice('path_mode','multiple_shapes');before=ids();click();assert len(cmds.listRelatives('|kk_control_grp|kk_control',shapes=True))==len(preset(number));window.undo();assert ids()==before
-        report['passed'].append('single-trace-default-and-explicit-multiple-shape-choice-five-cases-and-undo')
+            cmds.file(new=True,force=True);tool();choice('shape',number);choice('geometry','procedural');choice('path_mode','multiple_shapes');before=ids();click();assert len(cmds.listRelatives('|kk_control_grp|kk_control',shapes=True))==len(preset(number));window.undo();assert ids()==before
+        report['passed'].append('source-data-default-and-explicit-procedural-multiple-shape-choice-five-cases-and-undo')
+        from ubik_maya_tools.features.kk_geometry_data import source_path, read_shapes
+        cmds.file(new=True,force=True);tool();assert window.widgets['source_file'][1].isEnabled() and not window.widgets['path_mode'][1].isEnabled();choice('shape',10);window.widgets['source_file'][1].setText(str(source_path()));before=ids();click();shape=cmds.listRelatives('|kk_control_grp|kk_control',shapes=True,fullPath=True)[0];points=cmds.ls(shape+'.cv[*]',flatten=True);data,_=read_shapes();assert len(points)==len(data[10].points)
+        for cv,p in zip(points,data[10].points):equal(cmds.xform(cv,q=True,os=True,t=True),p)
+        window.undo();assert ids()==before
+        window.widgets['source_file'][1].setText(str(ROOT/'local/missing-kk.mel'));window.apply.click();assert window.status.text().startswith('工具未完成') and ids()==before;choice('geometry','procedural');assert not window.widgets['source_file'][1].isEnabled() and window.widgets['path_mode'][1].isEnabled();click();window.undo();assert ids()==before
+        report['passed'].append('explicit-original-data-path-exact-hand-cvs-missing-data-no-write-geometry-choice-field-enabling-independent-mode')
         cmds.file(new=True,force=True);a=cmds.createNode('transform',name='target_one');b=cmds.createNode('transform',name='target_two');cmds.xform(a,t=(2,4,6));cmds.xform(b,t=(8,-2,10));cmds.select([a,b]);tool();choice('shape',17);window.widgets['name'][1].setText('average_dome');window.widgets['size'][1].setValue(2);window.widgets['color'][1].setValue(13);window.widgets['locked_channels'][1].setText('tx sy v');before=ids();click();root='|average_dome_grp';control=root+'|average_dome';equal(cmds.xform(root,q=True,ws=True,t=True),(5,1,8));equal(cmds.getAttr(control+'.translate')[0],(0,0,0));assert cmds.getAttr(root+'.overrideColor')==13 and cmds.getAttr(root+'.translateX',lock=True);assert cmds.ls(sl=True,long=True)==['|target_one','|target_two'];window.undo();assert ids()==before
         report['passed'].append('multiple-target-selection-average-pose-custom-name-size-root-color-channel-fields-and-undo')
         cmds.file(new=True,force=True);tool();choice('shape',10);window.widgets['name'][1].setText('hand');click();first='|hand_grp|hand';cmds.select(first);window.choose_tool('kk.freeze');click();window.choose_tool('kk.mirror');click();mirrored='|hand_grp|hand_mirror';assert cmds.objExists(mirrored);cmds.select([first,mirrored]);window.choose_tool('kk.combine');click();assert not cmds.objExists(first) and len(cmds.listRelatives(mirrored,shapes=True))==2;window.undo();assert cmds.objExists(first)

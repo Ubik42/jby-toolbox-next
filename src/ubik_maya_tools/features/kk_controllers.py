@@ -1,7 +1,7 @@
 """Independent KK controller editing and limited-slider workflows.
 
 Source: Karim Kashefy, kk_controllers 1.8, lines 258-488 and 1647-2084.
-The module does not import or execute the original MEL or copy preset coordinates.
+The module does not import or execute MEL or embed the original coordinate tables.
 """
 from dataclasses import dataclass, field
 import math
@@ -19,16 +19,26 @@ class KKResult(OperationResult):
     channel_states: dict = field(default_factory=dict)
     controls: list[str] = field(default_factory=list)
     groups: list[str] = field(default_factory=list)
+    geometry_source: str = ''
 
 
 def create_kk_controller(shape=1, name='kk_control', upper_group=True, size=1., color=15,
-                         locked_channels='', path_mode='single_trace', nodes=None):
-    """Create one independent preset at the native average parent-constraint pose."""
+                         locked_channels='', path_mode='single_trace', geometry='source_data', source_file='', nodes=None):
+    """Create numeric source geometry or a procedural preset at the average pose."""
     from .kk_shapes import preset, knots, ENDPOINT_CLOSED
     paths = preset(shape)
     if path_mode not in ('single_trace', 'multiple_shapes'):
         raise ValueError('曲线路径方式应为单条连续曲线或多条形状。')
-    if path_mode == 'single_trace':
+    source_knots = None
+    geometry_source = 'independent-procedural'
+    if geometry == 'source_data':
+        from .kk_geometry_data import read_shapes
+        shapes, geometry_source = read_shapes(source_file or None)
+        paths = [shapes[shape].points]
+        source_knots = shapes[shape].knots
+    elif geometry != 'procedural':
+        raise ValueError('几何方式应为本机原始形状数据或独立重建几何。')
+    elif path_mode == 'single_trace':
         from .curve_trace import single_trace
         paths = [single_trace(paths, closed=shape in ENDPOINT_CLOSED)]
     name_value(name)
@@ -43,12 +53,13 @@ def create_kk_controller(shape=1, name='kk_control', upper_group=True, size=1., 
     for target in targets:
         if cmds.nodeType(target) not in ('transform', 'joint'):
             raise ValueError('定位目标应为变换节点或关节。')
-    out = KKResult()
+    out = KKResult(geometry_source=geometry_source)
     with atomic_undo_group('KK 创建预设控制器'):
         control = _long(cmds.createNode('transform', name=':' + name))
         for i, path in enumerate(paths):
             points = [tuple(v * size for v in point) for point in path]
-            temp = cmds.curve(degree=1, point=points, knot=knots(points, distance=shape >= 17))
+            values = source_knots if source_knots is not None else knots(points, distance=shape >= 17)
+            temp = cmds.curve(degree=1, point=points, knot=values)
             curve = cmds.listRelatives(temp, shapes=True, fullPath=True)[0]
             moved = cmds.parent(curve, control, shape=True, relative=True)[0]
             cmds.rename(moved, ':' + control.rsplit('|', 1)[-1] + f'Shape{i+1}')
