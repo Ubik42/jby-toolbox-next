@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "passed": [
+    "circle-and-actual-nurbs-sphere-parent-rigs-joint-orient-target-pose-uuid-complete-undo-redo"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-jt.py\", line 26, in <module>\n    if method!='orient':assert abs(cmds.xform(target,q=True,ws=True,t=True)[0]-3)<1e-5\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

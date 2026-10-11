@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 54,
+  "source_logic_read_full": 55,
   "source_entry_read": 2,
-  "implemented_actions": 88,
-  "verified_actions": 88,
+  "implemented_actions": 98,
+  "verified_actions": 98,
   "covered_sources": 54,
   "active_batch": "014-controller-libraries",
-  "next_step": "Fully read JT Controller Tools 2.0 (1244 lines), trace actual controller and editing workflows and dependencies, implement Maya 2025 native operations; continue KK and mz afterward",
+  "next_step": "Implement JT Ribbon with curve/surface/empty modes, follicle bind joints, driver skin, optional controls and parent skeleton; implement rig input-graph mirror with influences and actual weight mirror before marking JT complete; then continue KK and mz",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -223,9 +223,9 @@
     {
       "id": "014-controller-libraries",
       "status": "in-progress",
-      "actions": 12,
+      "actions": 22,
       "mapped_sources": 1,
-      "fully_read_sources": 1,
+      "fully_read_sources": 2,
       "source_ids": [
         "36640bee7f95",
         "9ccd0726928f",
@@ -233,31 +233,36 @@
         "64e2a8805552"
       ],
       "logic_record": "docs/batches/014-controller-libraries.md",
-      "mapped_actions": 13,
-      "source_lines": 712,
-      "scene_checks": 20,
-      "ui_check_groups": 8,
+      "mapped_actions": 23,
+      "source_lines": 1956,
+      "scene_checks": 39,
+      "ui_check_groups": 16,
       "reports": [
         "reports/validation/batch014-bb.json",
-        "reports/validation/batch014-bb-environment.json"
+        "reports/validation/batch014-bb-environment.json",
+        "reports/validation/batch014-jt.json",
+        "reports/validation/batch014-jt-environment.json"
       ],
       "ui_reports": [
-        "reports/validation/ui014-bb.json"
+        "reports/validation/ui014-bb.json",
+        "reports/validation/ui014-jt.json"
       ],
       "reading_report": "reports/source-audit/batch014-reading.json",
       "additional_logic_records": [
-        "docs/batches/014-bb-controller-workflows.md"
-      ]
+        "docs/batches/014-bb-controller-workflows.md",
+        "docs/batches/014-jt-controller-workflows.md"
+      ],
+      "partially_mapped_sources": 1
     }
   ],
   "remaining_unmapped_sources": 171,
-  "ui_integrated_actions": 88,
+  "ui_integrated_actions": 98,
   "current_batch_progress": {
     "id": "014-controller-libraries",
     "status": "in-progress",
-    "fully_read_sources": 1,
-    "source_lines": 712,
-    "ready_actions_added": 12,
+    "fully_read_sources": 2,
+    "source_lines": 1956,
+    "ready_actions_added": 22,
     "source_coverage_added": 1,
     "source_ids": [
       "36640bee7f95",
@@ -270,9 +275,14 @@
     ],
     "read_unimplemented_source_ids": [],
     "remaining": [
-      "Fully read and migrate JT Controller Tools 2.0",
+      "Implement and validate JT Ribbon complete workflows",
+      "Implement and validate JT whole-rig graph and skin-weight mirror",
       "Fully read and migrate KK controllers",
       "Fully read and migrate mz controller creator"
+    ],
+    "partially_implemented_source_ids": [
+      "9ccd0726928f"
     ]
-  }
+  },
+  "partially_covered_sources": 1
 }

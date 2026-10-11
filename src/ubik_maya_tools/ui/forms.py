@@ -419,3 +419,36 @@ HELP.update({
 SOURCES.update({key:'LiuBen · BB 控制器创建工具 · 2016–2020；原文件未附开放源码许可；新形状使用独立几何构造'
     for key in FORMS if key.startswith('controller.') and key not in ('controller.color','controller.select_children','controller.scale_shape','controller.replace_shape')})
 SOURCES['controller.color']+='；BB 控制器颜色操作复用此入口'
+
+_jt_channels=('channels','本地通道名','words','translateX translateY translateZ rotateX rotateY rotateZ scaleX scaleY scaleZ','用户可以删去不需要的轴，或加入 visibility')
+_jt_edit_record=('record','形状编辑记录（可留空）','source','','场景只有一组编辑记录时可以留空')
+FORMS['jt.create']=[('style','控制器形状','choice','circle',[('圆环','circle'),('NURBS 球体','surface_sphere')]),
+    ('radius','控制器半径','float',1.,.001,10000),('method','驱动方式','choice','parent',[('父子层级','parent'),('点约束','point'),('父约束','parent_constraint'),('方向约束','orient'),('本地通道连接','connect')]),
+    ('scale_constraint','同时添加缩放约束','bool',False),('group_only','只创建定位器与分组','bool',False),
+    ('joint_fix','目标名称开头','text','jt_','工具只移除名称开头的文字'),('control_fix','控制器名称开头','text','ac_',''),('locator_fix','定位器名称开头','text','loc_',''),_jt_channels]
+FORMS['jt.joints']=[('radius','关节半径','float',1.,.001,10000),('joint_fix','关节名称开头','text','jt_',''),('locator_fix','定位器名称开头','text','loc_',''),_jt_channels]
+FORMS['jt.curve_joints']=[('curve','来源曲线（可留空）','source','','用户可以载入一条曲线，或选择多条曲线'),('count','每条曲线的关节数','int',3,1,1000),
+    ('radius','关节半径','float',1.,.001,10000),('locator_size','定位器大小','float',1.,.001,10000),('prefix','名称前缀','text','jt_curve',''),
+    ('up_axis','向上轴','choice','Y',[('Y 轴','Y'),('Z 轴','Z')])]
+FORMS['jt.connect']=[('source','来源控制器（可留空）','source','','留空时，第一个所选对象为来源，其余对象为目标'),_jt_channels,('replace','替换已有输入连接','bool',False)]
+FORMS['jt.split_connect']=[('source','来源属性','source','','例如 control.translateX'),('target','目标属性','source','','例如 blendShape1.weight[0]'),
+    ('factor','倍率','float',1.,-10000,10000),('direction','取值方向','choice','positive',[('保留正值','positive'),('把负值转为正值','negative')]),('limit','输出截断上限','float',10000.,.001,1e9),('replace','替换已有输入连接','bool',False),('prefix','计算节点名称前缀','text','channel','')]
+FORMS['jt.follow_skin']=[('surface','模型（可留空）','source','','用户可以载入模型并选择控制器，或最后选择模型'),('orientation','同时跟随表面朝向','bool',False),('uv_set','UV 集名称（可留空）','text','','留空使用当前 UV 集')]
+FORMS['jt.color']=[('index','颜色索引','choice',13,[('红色 · 13',13),('绿色 · 14',14),('蓝色 · 6',6),('黄色 · 17',17)])]
+FORMS['jt.edit_start']=[]
+FORMS['jt.edit_step']=[_jt_edit_record,('direction','切换方向','choice','next',[('下一个控制器','next'),('上一个控制器','previous')])]
+FORMS['jt.edit_finish']=[_jt_edit_record]
+HELP.update({
+    'jt.create':'用户选择关节或变换对象。工具创建分组、隐藏定位器和圆环或 NURBS 球控制器。父子方式改变目标父级；约束方式保留目标父级。本地通道方式保留目标初始姿势，再连接指定通道。只分组方式创建可见定位器。',
+    'jt.joints':'用户选择控制器。工具创建独立的分组、隐藏定位器和骨骼，并连接控制器的指定本地通道。骨骼不依赖控制器世界矩阵，适合驱动带表面跟随补偿的角色模型。',
+    'jt.curve_joints':'用户载入或选择曲线。工具按曲线长度均匀建立带定位器的独立骨骼，并用原生 motionPath 保持位置和朝向跟随。一个关节会位于曲线中点。用户可以选择与曲线切线不同的向上轴。',
+    'jt.connect':'用户载入来源并选择目标，或按顺序选择来源和目标。工具直接连接相同名称的本地单值通道。目标通道将使用来源值，用户应按需要选择平移、旋转、缩放或显示通道。',
+    'jt.split_connect':'工具先乘以倍率，再保留指定方向的值。负值模式把负数转为正数。输出有截断上限。角度通道经过 Maya 原生单位转换；连接到角度通道时保持角度含义，连接到普通数值时使用创建连接时的 Maya 角度单位。',
+    'jt.follow_skin':'用户选择控制器并载入模型。工具创建表面跟随层级，并抵消控制器相对初始值的本地平移。独立骨骼仍由控制器通道驱动，控制器图形会跟随变形后的表面。模型需要有效 UV。控制器下方包含蒙皮骨骼时，用户应先改为独立本地通道驱动，以避免循环。',
+    'jt.color':'工具为所选控制器的曲线、曲面或其他可见形状设置索引颜色。球体控制器保留 NURBS 曲面。',
+    'jt.edit_start':'用户按顺序选择曲线或 NURBS 球控制器。工具建立场景编辑记录，并选择第一个控制器的 CV。用户可以通过移动、旋转或缩放组件修改形状。',
+    'jt.edit_step':'工具按记录切换到下一组或上一组 CV，到达末尾时循环。用户可以载入编辑记录，或在场景只有一组记录时留空。',
+    'jt.edit_finish':'工具恢复对象选择模式，选择记录中的控制器，并删除本次编辑记录。用户的形状修改会保留。',
+})
+SOURCES.update({key:'professor Li · JT Controller Tools 2.0；文件头允许使用和修改；新模块按已读取行为独立实现'
+    for key in FORMS if key.startswith('jt.')})

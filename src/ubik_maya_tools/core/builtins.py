@@ -145,4 +145,17 @@ def builtin_registry():
         ('controller.reference','创建控制器参考定位器','create_controller_reference'),
     ):
         registry.register(ToolSpec(tool_id,label,'控制器','ubik_maya_tools.features.controller_library:'+function,('36640bee7f95',),status='ready'))
+    for tool_id,label,function in (
+        ('jt.create','创建 JT 对象控制器','create_jt_controls'),
+        ('jt.joints','创建本地通道驱动骨骼','create_joints_under_controls'),
+        ('jt.curve_joints','创建沿曲线跟随骨骼','create_curve_joint_controls'),
+        ('jt.connect','连接控制器本地通道','connect_controller_channels'),
+        ('jt.split_connect','创建正负方向通道连接','split_controller_connection'),
+        ('jt.follow_skin','创建补偿模型表面跟随','follow_skin_compensated'),
+        ('jt.color','设置曲线与曲面控制器颜色','set_jt_shape_color'),
+        ('jt.edit_start','开始逐个编辑控制器','start_controller_edit'),
+        ('jt.edit_step','切换控制器形状编辑','step_controller_edit'),
+        ('jt.edit_finish','结束控制器形状编辑','finish_controller_edit'),
+    ):
+        registry.register(ToolSpec(tool_id,label,'控制器','ubik_maya_tools.features.jt_controllers:'+function,('9ccd0726928f',),status='ready'))
     return registry

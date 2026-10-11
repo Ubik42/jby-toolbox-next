@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "passed": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-jt.py\", line 21, in <module>\n    scene();cmds.select(clear=True);target=cmds.joint(name='jt_arm_bind',position=(3,4,5));cmds.setAttr(target+'.jointOrient',12,23,34);before=matrix(target);uuid=_uid(target);baseline=set(cmds.ls(uuid=True));r=j.create_jt_controls(style=style,nodes=[target]);assert r.controls[0].endswith('ac_arm');equal(matrix(_byid(uuid)),before);shape=cmds.listRelatives(r.controls[0],shapes=True)[0];assert cmds.nodeType(shape)==('nurbsCurve' if style=='circle' else 'nurbsSurface');cmds.undo();assert set(cmds.ls(uuid=True))==baseline;equal(matrix(_byid(uuid)),before);cmds.redo();assert cmds.objExists(r.controls[0])\n                                                                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

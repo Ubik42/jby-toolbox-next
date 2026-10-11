@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "passed": [
+    "all-98-forms-default-parameter-parsing",
+    "circle-and-nurbs-sphere-create-buttons-pose-native-geometry-and-full-undo-redo",
+    "surface-color-and-independent-joint-buttons-real-channel-output-full-undo",
+    "direct-channel-and-negative-clamp-factor-buttons-real-output-and-undo"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui014-jt.py\", line 40, in run\n    curve=cmds.curve(d=1,p=[(0,0,0),(1,0,0),(1,0,3)]);select('jt.curve_joints');load('curve',curve);before=set(cmds.ls(uuid=True));click();joints=cmds.ls('jt_curve*',type='joint',long=True);assert len(joints)==3;middle=next(n for n in joints if n.endswith('jt_curve_01_02'));assert cmds.xform(middle,q=True,ws=True,t=True)==[1,0,1];cmds.xform(curve+'.cv[2]',os=True,t=(1,0,7));assert cmds.xform(middle,q=True,ws=True,t=True)==[1,0,3];cmds.undo();window.undo();assert set(cmds.ls(uuid=True))==before\n                                                                                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

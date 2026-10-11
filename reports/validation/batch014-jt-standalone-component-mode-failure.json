@@ -1,0 +1,17 @@
+{
+  "status": "failed",
+  "passed": [
+    "circle-and-actual-nurbs-sphere-parent-rigs-joint-orient-target-pose-uuid-complete-undo-redo",
+    "point-orient-parent-constraint-modes-with-scale-original-parent-and-real-target-motion",
+    "local-channel-create-preserves-nonzero-initial-values-world-control-pose-joint-orient-and-parent-scale",
+    "locator-only-grouping-visible-locator-original-world-pose",
+    "independent-local-channel-joint-initial-pose-and-real-translation-connection",
+    "multi-target-selected-axis-and-visibility-direct-connections-idempotence-and-cycle-rollback",
+    "positive-negative-factor-before-clamp-threshold-and-directional-real-output",
+    "native-angle-unit-conversion-angle-to-angle-and-current-unit-at-connection-degrees-or-radians",
+    "arc-length-motion-path-joints-dynamic-curve-edit-midpoint-one-joint-and-full-undo-redo",
+    "real-local-channel-skinned-mesh-follow-cancels-double-translation-without-cycle-native-animation-and-full-undo-redo",
+    "transformed-world-uv-sampling-nonzero-control-local-translation-parent-pose-and-oriented-surface-follow"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch014-jt.py\", line 51, in <module>\n    scene();a=cmds.circle(ch=False)[0];b=cmds.sphere(ch=False)[0];j.set_jt_shape_color(index=14,nodes=[a,b]);assert all(cmds.getAttr(s+'.overrideColor')==14 for n in (a,b) for s in cmds.listRelatives(n,shapes=True));r=j.start_controller_edit(nodes=[a,b]);assert cmds.selectMode(q=True,component=True);assert cmds.ls(sl=True,flatten=True) and '.cv[' in cmds.ls(sl=True,flatten=True)[0];j.step_controller_edit(record=r.metadata[0]);assert cmds.getAttr(r.metadata[0]+'.currentIndex')==1;j.step_controller_edit(record=r.metadata[0],direction='previous');assert cmds.getAttr(r.metadata[0]+'.currentIndex')==0;j.finish_controller_edit(record=r.metadata[0]);assert cmds.selectMode(q=True,object=True) and not cmds.objExists(r.metadata[0]);cmds.undo();assert cmds.objExists(r.metadata[0]);j.finish_controller_edit(record=r.metadata[0])\n                                                                                                                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

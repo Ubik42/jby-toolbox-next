@@ -6,8 +6,8 @@
     "b305c24b58c2",
     "64e2a8805552"
   ],
-  "fully_read_sources": 1,
-  "fully_read_lines": 712,
+  "fully_read_sources": 2,
+  "fully_read_lines": 1956,
   "implemented_sources": [
     "36640bee7f95"
   ],
@@ -26,19 +26,23 @@
           712
         ]
       ]
-    }
-  ],
-  "partial_sources": [
+    },
     {
       "source_id": "9ccd0726928f",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+      "sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+      "lines": 1244,
+      "encoding": "utf-8-sig",
+      "fully_read": true,
       "read_ranges": [
         [
           1,
-          22
+          1244
         ]
-      ],
-      "status": "header-preview-only"
-    },
+      ]
+    }
+  ],
+  "partial_sources": [
     {
       "source_id": "b305c24b58c2",
       "read_ranges": [
@@ -61,8 +65,16 @@
     }
   ],
   "remaining_full_read_sources": [
-    "9ccd0726928f",
     "b305c24b58c2",
     "64e2a8805552"
+  ],
+  "partially_implemented_sources": [
+    {
+      "source_id": "9ccd0726928f",
+      "remaining": [
+        "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+        "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+      ]
+    }
   ]
 }

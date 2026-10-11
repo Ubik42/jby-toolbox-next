@@ -575,5 +575,21 @@
     "source_license_notes": [
       "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
     ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "logic_read_full": true,
+    "source_lines": 1244,
+    "implementation_status": "partially-mapped",
+    "source_author": "professor Li",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ],
+    "remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ]
   }
 ]

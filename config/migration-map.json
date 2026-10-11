@@ -2309,5 +2309,295 @@
     "source_license_notes": [
       "LiuBen; BB controller tool, 2016-2020; visible file has no open-source license; independently implemented procedural geometry, native hierarchy/pivot/matrix workflows; no original point tables embedded"
     ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.create",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:create_jt_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.joints",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:create_joints_under_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.curve_joints",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:create_curve_joint_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.connect",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:connect_controller_channels",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.split_connect",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:split_controller_connection",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.follow_skin",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:follow_skin_compensated",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.color",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:set_jt_shape_color",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.edit_start",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:start_controller_edit",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.edit_step",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:step_controller_edit",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
+  },
+  {
+    "source_id": "9ccd0726928f",
+    "source_name": "JT_Controller_Tools_Ver_2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+    "source_sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+    "new_tool_id": "jt.edit_finish",
+    "entrypoint": "ubik_maya_tools.features.jt_controllers:finish_controller_edit",
+    "logic_read": true,
+    "logic_implemented": true,
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "Ribbon creation from curve, existing surface and empty scene with controls and parent skeleton",
+      "Rig input-graph mirror, names, influence addition and actual skin-weight mirror"
+    ],
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "014-controller-libraries",
+    "validation_report": "reports/validation/batch014-jt.json",
+    "additional_validation_reports": [
+      "reports/validation/batch014-jt-environment.json"
+    ],
+    "ui_validation_report": "reports/validation/ui014-jt.json",
+    "logic_record": "docs/batches/014-jt-controller-workflows.md",
+    "source_license_notes": [
+      "professor Li; file header: free to use and modify; independently implemented complete-read JT operations; source remains partial until Ribbon and whole-rig mirror are implemented and validated"
+    ]
   }
 ]
