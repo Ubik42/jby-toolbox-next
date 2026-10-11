@@ -1,0 +1,29 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "saved_install_verified_after_restart": true,
+  "saved_removal_verified_after_restart": true,
+  "standalone_first_attempt": "test exposed Maya2025 multiplyDivide math/operation classification; added drawdb/shader/operation support",
+  "gui_attempts": [
+    {
+      "pid": 30324,
+      "status": "failed",
+      "reason": "owned child names normalized to full UI paths"
+    },
+    {
+      "pid": 11592,
+      "status": "failed",
+      "reason": "test assumed UTF-8 for Maya native preference files; changed to byte identity checks"
+    },
+    {
+      "pid": 14272,
+      "status": "failed",
+      "reason": "workbench choice label/value order corrected; saved installed button had already loaded at startup"
+    },
+    {
+      "pid": 45124,
+      "status": "passed",
+      "ui_groups": 7
+    }
+  ]
+}

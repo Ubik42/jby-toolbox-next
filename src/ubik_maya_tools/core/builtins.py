@@ -257,4 +257,5 @@ def builtin_registry():
         ('mesh.prepare','整理模型法线与历史','prepare_meshes'),
         ('scene.clean_unused_materials','清理未使用材质网络','clean_unused_materials'),
     ):registry.register(ToolSpec(tool_id,label,'场景','ubik_maya_tools.features.scene_preparation:'+function,('47347b6fa191',),status='ready'))
+    registry.register(ToolSpec('workbench.shelf','安装查看或移除工具架快捷入口','场景','ubik_maya_tools.features.workbench_shelf:manage_workbench_shelf',('47347b6fa191',),status='ready'))
     return registry

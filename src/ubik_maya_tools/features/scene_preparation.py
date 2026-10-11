@@ -151,8 +151,16 @@ def prepare_meshes(remove_deformers=False,nodes=None):
     if result.details:result.message+=f'工具保留了 {len(result.details)} 个无法冻结的模型变换。'
     return result
 
+def _shading_types():
+    cmds=commands();types=[]
+    for node_type in cmds.allNodeTypes() or []:
+        if node_type.endswith(' (abstract)'):continue
+        paths=[p for value in cmds.getClassification(node_type) or [] for p in value.split(':')]
+        if any(p.split('/')[0] in {'shader','texture','utility'} or p.startswith('drawdb/shader/operation/') or (p.startswith('rendernode/') and set(p.split('/')[1:]).intersection({'shader','texture','utility'})) for p in paths):types.append(node_type)
+    return types
+
 def clean_unused_materials(nodes=None):
-    cmds=commands();result=PreparationResult();types=cmds.listNodeTypes('rendernode/utility') or [];candidates=set(cmds.ls(materials=True) or [])|set(cmds.ls(textures=True) or [])|set(cmds.ls(type='shadingEngine') or [])
+    cmds=commands();result=PreparationResult();types=_shading_types();candidates=set(cmds.ls(materials=True) or [])|set(cmds.ls(textures=True) or [])|set(cmds.ls(type='shadingEngine') or [])
     if types:candidates.update(cmds.ls(type=types) or [])
     candidates.update(cmds.ls(type='materialInfo') or [])
     defaults=set(cmds.ls(defaultNodes=True) or []);inventories={'defaultShaderList1','defaultTextureList1','defaultRenderUtilityList1','renderPartition'}|set(cmds.ls(type='lightLinker') or []);keep=set()

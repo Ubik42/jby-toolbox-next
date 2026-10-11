@@ -689,3 +689,9 @@ FORMS['weight.lod_apply'] += [('delete_bones','删除移除骨骼及其子级','
 FORMS['skin.seam_make'] += [('delete_source','删除来源模型','bool',False),('clean_materials','清理未使用材质网络','bool',False)]
 HELP['weight.lod_apply'] += ' 用户可以明确选择删除移除骨骼层级、来源模型和未使用材质。工具会检查骨骼是否仍用于其他蒙皮。用户处理来源模型时需要保留来源。删除选项、权重转移和工具记录清除共同参与一次撤销。'
 HELP['skin.seam_make'] += ' 用户可以明确选择删除来源模型和清理未使用材质网络。工具完成全部目标绑定后再执行清理。来源模型、蒙皮和工具记录可以随绑定一起撤销。'
+
+FORMS['workbench.shelf']=[('mode','操作方式','choice','install',[('安装或更新','install'),('查看当前入口','inspect'),('移除本工程入口','remove')]),('shelf','工具架名称（可留空）','text','','留空使用当前选中的 Maya 工具架'),('save','保存工具架设置','bool',True)]
+HELP['workbench.shelf']='用户可以把工作台入口加入当前或指定工具架。重复安装会更新本工程入口，移除操作保留其他按钮。入口会载入当前工程位置并打开工作台。用户保存设置后，入口会随 Maya 工具架偏好保留。工具架操作属于界面设置，用户可以用移除或重新安装恢复设置。场景撤销队列保持原状态。'
+SOURCES['workbench.shelf']='Yanbin Bai · skinMagic 30700，源码 3934–3937 行；独立实现 Python 3 工作台快捷入口、身份识别与移除'
+
+HELP['scene.clean_unused_materials'] += ' 工具按当前已加载插件的节点分类识别材质、贴图和运算节点。'
