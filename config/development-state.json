@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 29,
+  "source_logic_read_full": 37,
   "source_entry_read": 3,
-  "implemented_actions": 28,
-  "verified_actions": 28,
-  "covered_sources": 29,
-  "active_batch": "008-ik-and-rigging-helpers",
-  "next_step": "Read related IK and rigging helper sources; migrate IK control creation, single-segment IK, rotation/scale attribute distribution, twist joints, color and attribute connections as a complete related batch",
+  "implemented_actions": 36,
+  "verified_actions": 36,
+  "covered_sources": 37,
+  "active_batch": "009-ik-fk-switch-system",
+  "next_step": "Read actual IK/FK switch and seamless matching MEL sources 19444dde1c35 and 71ffda1573ce; migrate full rig generation, blend switching and pose matching as a complex system batch",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -80,8 +80,18 @@
       "ui_check_groups": 5,
       "report": "reports/validation/batch007.json",
       "ui_report": "reports/validation/ui007.json"
+    },
+    {
+      "id": "008-ik-and-rigging-helpers",
+      "status": "scene-and-gui-validated",
+      "actions": 8,
+      "mapped_sources": 8,
+      "scene_checks": 11,
+      "ui_check_groups": 6,
+      "report": "reports/validation/batch008.json",
+      "ui_report": "reports/validation/ui008.json"
     }
   ],
-  "remaining_unmapped_sources": 196,
-  "ui_integrated_actions": 28
+  "remaining_unmapped_sources": 188,
+  "ui_integrated_actions": 36
 }

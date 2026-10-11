@@ -1,0 +1,6 @@
+{
+  "batch": "008-ik-and-rigging-helpers",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch008.py\", line 139, in main\n    report['passed']=run(cmds); report['status']='passed'\n                     ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch008.py\", line 88, in run\n    cmds.undo(); old_ids=ids(); replacement=create_twist_joints(5,nodes=[root]); assert len(replacement.joints)==5\n                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\rig_helpers.py\", line 222, in create_twist_joints\n    raise ValueError('原次级系统已有外部子节点或输出连接。请先处理这些连接。')\nValueError: 原次级系统已有外部子节点或输出连接。请先处理这些连接。\n"
+}

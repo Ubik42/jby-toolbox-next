@@ -1,5 +1,13 @@
 """Chinese parameter definitions for explicit, verified tool functions."""
 FORMS = {
+    'rig.ik_control':[('radius','控制器大小','float',1.,.001,1000.),('method','创建方式','choice','constraint',[('父子约束','constraint'),('父子关系','parent')])],
+    'rig.single_ik':[('radius','控制器大小','float',1.,.001,1000.),('master','总控制器','source','','可选；使用 X 缩放补偿'),('master_aux','第二缩放控制器','source','','可选；原工具中的 LocAll 控制器')],
+    'rig.distribute_rotation':[('start','起始控制器','source','',''),('end','结束控制器','source','',''),('axes','控制轴向','text','XYZ','例如 X 或 YZ')],
+    'rig.distribute_scale':[('start','起始控制器','source','',''),('end','结束控制器','source','',''),('axes','控制轴向','text','XYZ','例如 X 或 YZ')],
+    'joint.twist':[('count','次级关节段数','int',3,1,1000)],
+    'attribute.batch_scalar':[('assignments','属性与数值','text','translateX=0 visibility=1','多个 属性名=数值 用空格分开')],
+    'attribute.batch_vector':[('attribute','属性名','text','translate',''),('values','两个或三个数值','text','0 0 0','数值用空格分开')],
+    'attribute.clone_connect':[('controller','控制器','source','','载入控制器，再选择目标物体'),('attributes','属性名','optional_words','','留空使用通道盒选择；多个属性用空格分开'),('connect','连接属性','bool',True),('replace','替换已有输入','bool',True),('minimum','新属性最小值','optional_number','','留空表示不限'),('maximum','新属性最大值','optional_number','','留空表示不限')],
     'skin.bezier': [('curve','权重曲线','bezier',None),('mode','解算模式','choice','soft',[('次级 · 软选择','soft'),('关节 · 两骨骼过渡','joint'),('脊椎','spine'),('背带','belt'),('眉毛 · X 方向','brow'),('裙子 · 距离分配','cloth'),('眼皮 · 拓扑分区','eye')]),
                     ('mesh','蒙皮模型','source','','留空使用当前选择'),('target','绘制骨骼','source','','次级和关节模式；留空使用 Maya 当前绘制骨骼'),('influences','可编辑骨骼','optional_words','','留空使用未锁定骨骼；多个名称用空格分开'),('radius','半径比例','float',1.,.001,1000.),('live','实时解算','bool',False)],
     'rig.fk_skin': [('radius','控制器半径','float',1.0,0.001,1000.0),('align_end','末端朝向与前一关节一致','bool',True),('master_rotation','添加整链旋转与显示属性','bool',True)],
@@ -63,6 +71,14 @@ FORMS = {
 }
 
 HELP = {
+    'rig.ik_control':'工具为所选物体创建方形控制器和两个偏移组。父子约束保留原层级；父子关系把物体放到控制器下。',
+    'rig.single_ik':'请选择沿 X 轴排列的起始关节。工具创建两端控制器、IK 与拉伸上下限。总控制器和第二控制器的 X 缩放用于补偿整体缩放。',
+    'rig.distribute_rotation':'请按顺序选择被控制物体，并载入两端控制器。工具按平滑权重混合两端的旋转通道。结束控制器的 rotBias 属性可调整权重。',
+    'rig.distribute_scale':'请按顺序选择被控制物体，并载入两端控制器。工具按平滑权重混合两端的缩放通道。结束控制器的 sclBias 属性可调整权重。',
+    'joint.twist':'请选择各骨骼段的起始关节。工具在段内均匀放置次级关节，并逐段抵消起始关节的 X 旋转。',
+    'attribute.batch_scalar':'用户可以同时设置多个单值数值属性。工具报告缺少属性的物体，并检查锁定、输入连接和数值范围。',
+    'attribute.batch_vector':'用户可以批量设置二元或三元数值属性，例如 translate、rotate 和 scale。',
+    'attribute.clone_connect':'工具使用最后一个目标的属性类型，在控制器上创建同名属性。用户可以只创建属性，或替换目标的已有输入。',
     'skin.bezier': '用户拖动曲线控制点，再解算七种权重分布。次级与关节模式会修改指定绘制骨骼，并把剩余权重分配给未锁定背景骨骼。其他锁定骨骼保持原值。实时模式会固定输入；每次更新都可以撤销。',
     'rig.fk_skin': '工具会为单链骨骼创建 FK 控制器、曲线簇和独立蒙皮骨骼。用户可以移动或旋转控制器；蒙皮骨骼会沿曲线切线转向。用户应使用新生成的 BJTA 骨骼蒙皮。',
     'skin.copy': '工具会把来源权重复制到目标模型或组。工具可以为未蒙皮目标绑定来源骨骼。默认按名称匹配骨骼，目标已有的锁定权重会在执行前报出。',
@@ -94,6 +110,14 @@ HELP = {
 }
 
 SOURCES = {
+    'rig.ik_control':'Animate8 · 老船 · IK 控制器；原文件声明限学习与个人创作，商用需授权',
+    'rig.single_ik':'Animate8 · 老船 · 单段双控制器 IK；原文件声明限学习与个人创作，商用需授权',
+    'rig.distribute_rotation':'Animate8 · 老船 · 旋转属性整合；原文件声明限学习与个人创作，商用需授权',
+    'rig.distribute_scale':'Animate8 · 老船 · 缩放属性整合；原文件声明限学习与个人创作，商用需授权',
+    'joint.twist':'Animate8 · 老船 · 次级扭曲关节；原文件声明限学习与个人创作，商用需授权',
+    'attribute.batch_scalar':'Animate8 · 老船 · 批量属性编辑；原文件声明限学习与个人创作，商用需授权',
+    'attribute.batch_vector':'Animate8 · 老船 · 批量属性编辑；原文件声明限学习与个人创作，商用需授权',
+    'attribute.clone_connect':'Animate8 · 老船 · 替换添加属性连接；原文件声明限学习与个人创作，商用需授权',
     'skin.bezier': '劲爆羊工具盒 · weights/compute.py、weight.py、ui.py；原副本未提供完整许可声明',
     'rig.fk_skin': '老船／Animate8 · FK 单关节蒙皮绑定工具',
     'skin.copy': '劲爆羊／大肥羊／Animate8 · 三个蒙皮权重复制来源',

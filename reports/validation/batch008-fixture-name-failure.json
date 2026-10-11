@@ -1,0 +1,6 @@
+{
+  "batch": "008-ik-and-rigging-helpers",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch008.py\", line 139, in main\n    report['passed']=run(cmds); report['status']='passed'\n                     ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch008.py\", line 36, in run\n    cmds.setAttr(a+'.translateX',2); targets=cmds.ls([a,b],long=True); identities=[cmds.ls(t,uuid=True)[0] for t in targets]\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: setAttr: 未提供足够的数据。将跳过最后 0 个项目。\n\n"
+}

@@ -1,0 +1,6 @@
+{
+  "reason": "Bootstrap exec did not supply the GUI script __file__; replace with runpy.run_path",
+  "pid": 46864,
+  "status": "interrupted-for-bootstrap-fix",
+  "command_line": "\"C:\\Program Files\\Autodesk\\Maya2025\\bin\\maya.exe\" -script D:/3D/_tools/_DCC/maya-unified-tools/work/launch008.mel -log D:/3D/_tools/_DCC/maya-unified-tools/work/gui008.log"
+}

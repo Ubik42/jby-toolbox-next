@@ -17,8 +17,16 @@ def builtin_registry():
     for tool_id, label, category, function, source_id in declarations:
         registry.register(ToolSpec(tool_id, label, category,
                           'ubik_maya_tools.features.general:' + function,
-                          (source_id,), status='ready'))
+                          (source_id,'c40979e6dfe2') if tool_id=='controller.color' else (source_id,), status='ready'))
     for tool_id, label, category, module, function, source_id in (
+        ('rig.ik_control','创建 IK 控制器','绑定','rig_helpers','create_ik_controls','489ec9201e93'),
+        ('rig.single_ik','单段双控制器 IK','绑定','rig_helpers','create_single_ik','166f0f92fb80'),
+        ('rig.distribute_rotation','整合控制器旋转','绑定','rig_helpers','distribute_rotation','0770a86c8486'),
+        ('rig.distribute_scale','整合控制器缩放','绑定','rig_helpers','distribute_scale','81bd7cc4cb43'),
+        ('joint.twist','次级扭曲关节','骨骼','rig_helpers','create_twist_joints','9aab3e8eaa16'),
+        ('attribute.batch_scalar','批量设置单值属性','属性','attribute_batch','edit_scalar_attributes','f3d4b673c2c3'),
+        ('attribute.batch_vector','批量设置二元与三元属性','属性','attribute_batch','edit_vector_attribute','f3d4b673c2c3'),
+        ('attribute.clone_connect','复制并连接控制器属性','属性','attribute_batch','clone_connect_attributes','9e5d5e3516a9'),
         ('name.rename', '批量重命名', '名称', 'rename', 'rename_nodes', '70aa1130e5e9'),
         ('name.select', '按名称选择', '名称', 'rename', 'select_by_name', '70aa1130e5e9'),
         ('controller.replace_shape', '替换控制器形状', '控制器', 'controllers', 'replace_controller_shapes', '3df506b0afb6'),

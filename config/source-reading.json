@@ -1,5 +1,17 @@
 [
   {
+    "source_id": "0770a86c8486",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/控制器旋转属性整合工具.mel",
+    "sha256": "025d71332f210c429aa6be9b8d6df4057a0e9413413d7246bf8a114bef04b4aa",
+    "logic_read_full": true,
+    "source_lines": 138,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
+  },
+  {
     "source_id": "09dc98e59918",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量连接属性工具.mel",
     "sha256": "c0b734dfaa68a951b70a0366ceb415335b922d76ab1855b3c7a7f7086438908e",
@@ -22,6 +34,18 @@
     "logic_read_full": true,
     "source_lines": 90,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "166f0f92fb80",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/单段骨骼IK工具.mel",
+    "sha256": "3479397313bfa153e6f6bb7e753c42c93819905b8bcc59dd8393c46e50db50f3",
+    "logic_read_full": true,
+    "source_lines": 181,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
   },
   {
     "source_id": "21ba5372b843",
@@ -62,6 +86,18 @@
     "logic_read_full": true,
     "source_lines": 246,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "489ec9201e93",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/IK控制器绑定工具.mel",
+    "sha256": "ea0db562d9d14eb6fa73250e6a684bc625a0060e1718e4118de6460de4326195",
+    "logic_read_full": true,
+    "source_lines": 75,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
   },
   {
     "source_id": "4e74640d19a3",
@@ -159,6 +195,18 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "81bd7cc4cb43",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/控制器缩放属性整合工具.mel",
+    "sha256": "36bb9ae32fbad54c07c6ae66343bb5c78586ace0c7474a95f097b86a77389aec",
+    "logic_read_full": true,
+    "source_lines": 143,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
+  },
+  {
     "source_id": "8f6eb45d35aa",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节显示模式工具.mel",
     "sha256": "7f74eb12fdad95e92c2ce438dcc192e99460113d419791cd6ae38b371d06a815",
@@ -183,6 +231,18 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "9aab3e8eaa16",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/次级扭曲关节工具.mel",
+    "sha256": "8c051e451fc4b7f7309afbd44b3840e0c6062247c99cbf27c8cc2dfba40367ef",
+    "logic_read_full": true,
+    "source_lines": 112,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
+  },
+  {
     "source_id": "9b0d2c638b43",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量镜像关节工具.mel",
     "sha256": "3aa3e7e40c311e347b728ac62f10fb6679935f133c2ecdfb6bf4186aa28cc663",
@@ -197,6 +257,18 @@
     "logic_read_full": true,
     "source_lines": 175,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "9e5d5e3516a9",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换添加属性连接工具.mel",
+    "sha256": "54103a9111bef069823738798db509058959041c094fb0bd3a46650e0c2bbbf7",
+    "logic_read_full": true,
+    "source_lines": 106,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
   },
   {
     "source_id": "aad16d661ee9",
@@ -239,6 +311,18 @@
     "implementation_status": "mapped"
   },
   {
+    "source_id": "c40979e6dfe2",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/曲线控制器颜色编辑工具.mel",
+    "sha256": "5be231a946de37529779ce0f823a4d9c2305e4bb0277da34dfcf464b72105405",
+    "logic_read_full": true,
+    "source_lines": 84,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
+  },
+  {
     "source_id": "c5a1cbb5e19a",
     "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/解锁工具.mel",
     "sha256": "11b9ed004cbe76d53278b82a193cce1dc241a1a4467a46388a6ded82981d2858",
@@ -253,6 +337,18 @@
     "logic_read_full": true,
     "source_lines": 57,
     "implementation_status": "mapped"
+  },
+  {
+    "source_id": "f3d4b673c2c3",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量属性编辑工具.mel",
+    "sha256": "dfb27cba758709c6dab3a21a65316f6af843910295b1b30e16428e7f8dc12958",
+    "logic_read_full": true,
+    "source_lines": 259,
+    "implementation_status": "mapped",
+    "source_author": "Animate8 / 老船",
+    "source_license_notes": [
+      "Original header: learning, research and personal creation; commercial use requires site authorization; attribution required"
+    ]
   },
   {
     "source_id": "f7c7081b728c",

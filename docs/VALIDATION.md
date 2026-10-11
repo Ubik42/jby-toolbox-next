@@ -16,7 +16,9 @@
 
 第七批完成 Bezier 权重系统的七种模式，并通过 12 组场景检查、5 组 GUI 检查。报告为 reports/validation/batch007.json 和 ui007.json。检查包含已知曲线值、数值权重、真实模型变形、原生软选择、绘制缓存、锁定权重、稀疏骨骼索引、断开的拓扑、单个可编辑骨骼、同名新场景和一次撤销与重做。真实界面检查覆盖全部 28 个表单、曲线拖动、Ctrl 镜像、实时更新和事件清理。失败记录与最终通过记录均已保存。
 
-Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。30 个工程 Python 文件通过语法检查；28 个注册入口已经解析为可调用对象。
+第八批新增 8 个动作，覆盖 8 项来源，并通过 11 组场景检查、6 组 GUI 检查。报告为 reports/validation/batch008.json 和 ui008.json。检查包含两种 IK 控制器连接方式、单段 IK 的实际端点与拉伸上下限、两级整体缩放补偿、旋转和缩放的平滑权重、扭曲关节重建、二元与三元属性、enum、输入替换、重名、关键错误输入和完整 Undo。独立 GUI 进程已经退出。初次 GUI 启动脚本缺少正确的 __file__；启动记录和修正后的报告均已保留。
+
+Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使用 Maya 2025 自带的 Python 3.11.4、PySide6 6.5.3 和 Qt 6.5.3。32 个工程 Python 文件通过语法检查；36 个注册入口已经解析为可调用对象。
 
 中文工作台已在独立 Maya 2025 GUI 进程中通过参数表单与关键按钮检查。报告为 reports/validation/ui002.json；脚本为 validation/gui002.py 与 validation/ui002.py。截图位于 reports/images。GUI 检查包含 11 个表单构建、颜色操作、名称预览与应用、撤销、错误输入、搜索恢复和来源载入。GUI 检查与各操作的场景检查分开记录。安装卸载与后续工具仍待验证。
 

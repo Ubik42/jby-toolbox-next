@@ -1,0 +1,6 @@
+{
+  "batch": "008-ik-and-rigging-helpers",
+  "status": "failed",
+  "maya_version": "2025",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch008.py\", line 139, in main\n    report['passed']=run(cmds); report['status']='passed'\n                     ^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch008.py\", line 52, in run\n    assert ids()==before,[(cmds.ls(uid,long=True),cmds.nodeType(cmds.ls(uid)[0])) for uid in ids()-before]; near(pos(end),[3,0,0]); assert cmds.ls(sl=True,long=True)==[root]\n           ^^^^^^^^^^^^^\nAssertionError: [(['ikSplineSolver'], 'ikSplineSolver'), (['hikSolver'], 'hikSolver'), (['ikSCsolver'], 'ikSCsolver')]\n"
+}
