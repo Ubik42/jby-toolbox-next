@@ -776,7 +776,7 @@ HELP['animation.space_keys_select']='选择控制器。工具同时选中父级�
 HELP['animation.space_key_jump']='选择控制器。工具根据实际约束权重关键帧跳转到上一或下一切换帧。当前方向没有关键帧时会说明原因。时间位置变化支持撤销。'
 HELP['animation.space_intervals']='选择控制器。工具按播放范围或手动起止帧显示自由状态与各个驱动物体占用的时间区间。右侧端点不属于该区间；下一条区间从该帧开始。打开时间条后，当前帧、切换关键帧、撤销和范围输入会自动刷新。右键单击彩色区间可以选择驱动物体、选择控制器或修复播放范围内的切换跳变。'
 HELP['animation.space_repair']='用户一起移动了父级约束和补偿组的切换关键帧后，可以选择控制器并修复当前帧或播放范围。工具临时还原切换前的父级关系，计算该帧应保持的世界位置，然后重写补偿关键帧。工具保留当前时间和选择，整批修复支持撤销。'
-HELP['animation.space_destroy']='选择本工具准备过的控制器。恢复模式删除父级约束和两层工具组，保留控制器原有局部动画。烘焙模式按动画范围逐帧记录世界姿态，移除工具组后写入控制器的平移与旋转关键帧。烘焙会替换这些通道的原关键帧，范围外动画需要单独处理。引用层级、额外子对象、锁定通道或非动画曲线输入会被拒绝。整批操作可以撤销。'
+HELP['animation.space_destroy']='选择本工具准备过的控制器。恢复模式删除本地父级约束和工具组，保留控制器原有局部动画。引用控制器需要在来源场景中准备好两层组，并保存父级原值；恢复时保留来源层级，清除宿主场景的约束与补偿关键帧。烘焙模式按动画范围逐帧记录世界姿态，移除本地工具组后写入控制器的平移与旋转关键帧。烘焙会替换这些通道的原关键帧，范围外动画需要单独处理。引用控制器暂不支持烘焙。额外子对象、锁定通道或非动画曲线输入会被拒绝。整批操作可以撤销。'
 HELP['animation.space_adopt_legacy']='选择旧版ZV Parent Master控制器。工具核对控制器、_SN补偿组、_PH父级控制组和可选的_PC父子约束的名称、层级及驱动连接。结构相符时，工具只添加身份标记和消息连接，原动画与世界姿态保持不变。已预备的引用层级可以通过宿主场景的引用编辑接管；不完整或混杂层级会被拒绝。操作可以整次撤销。'
 for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect','animation.space_keys_select','animation.space_key_jump','animation.space_intervals','animation.space_repair','animation.space_destroy','animation.space_adopt_legacy'):
-    SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组、阶梯权重切换、跳变修复及销毁烘焙。原工具的刚体、引用层级销毁及旧场景转换仍待迁移。'
+    SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组、阶梯权重切换、跳变修复、本地销毁烘焙、引用层级恢复及旧场景接管。原工具的刚体切换与引用动画烘焙仍待迁移。'

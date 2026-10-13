@@ -9,6 +9,7 @@ from ..host.scene import commands, resolve_nodes, node_edit_reason, atomic_undo_
 
 AXES = 'XYZ'
 CHANNELS = tuple(kind + axis for kind in ('translate', 'rotate') for axis in AXES)
+REST_ATTRS = {attr: 'ubikSpaceRest' + attr[0].upper() + attr[1:] for attr in CHANNELS}
 
 
 @dataclass
@@ -42,6 +43,14 @@ def _marker(node, name):
     cmds = commands()
     if not cmds.attributeQuery(name, node=node, exists=True):
         cmds.addAttr(node, longName=name, attributeType='bool', defaultValue=True)
+
+
+def _store_rest(handle):
+    cmds = commands()
+    for attr, rest_attr in REST_ATTRS.items():
+        if not cmds.attributeQuery(rest_attr, node=handle, exists=True):
+            cmds.addAttr(handle, longName=rest_attr, attributeType='double',
+                         defaultValue=cmds.getAttr(handle + '.' + attr))
 
 
 def _control_nodes(control):
@@ -103,6 +112,7 @@ def _create_groups(control, allowed):
     control, snap, handle = _node(control_id), _node(snap_id), _node(handle_id)
     _marker(snap,'ubikSpaceSnap')
     _marker(handle,'ubikSpaceHandle')
+    _store_rest(handle)
     for attr,enabled in allowed.items():
         if not enabled:
             cmds.setAttr(handle+'.'+attr, lock=True)
@@ -175,6 +185,8 @@ def adopt_legacy_space_controls(nodes=None):
             original=_world(control)
             _marker(snap,'ubikSpaceSnap')
             _marker(handle,'ubikSpaceHandle')
+            if not constraint_id:
+                _store_rest(handle)
             if constraint_id:
                 constraint=_node(constraint_id)
                 cmds.addAttr(handle,longName='ubikSpaceConstraint',attributeType='message')
@@ -551,10 +563,11 @@ def _destroy_plan(control, mode):
     if not pair:
         raise ValueError('控制器没有本工具创建的父级切换层级：'+control)
     handle,snap = pair
-    if any(cmds.referenceQuery(node,isNodeReferenced=True) for node in (control,handle,snap)):
-        raise ValueError('引用层级不能移除；请在来源场景处理该控制器：'+control)
+    referenced=any(cmds.referenceQuery(node,isNodeReferenced=True) for node in (control,handle,snap))
+    if referenced and mode=='bake':
+        raise ValueError('引用控制器的源动画曲线不能直接替换，烘焙需要独立覆盖动画流程：'+control)
     for node in (handle,snap):
-        if node_edit_reason(node):
+        if node_edit_reason(node,allow_referenced=referenced):
             raise ValueError('父级切换层级不可编辑：'+node)
     constraint = _constraint(handle)
     handle_children=cmds.listRelatives(handle,children=True,fullPath=True) or []
@@ -565,6 +578,18 @@ def _destroy_plan(control, mode):
     if constraint and node_edit_reason(constraint):
         raise ValueError('父级约束不可编辑：'+constraint)
     parent = (cmds.listRelatives(handle,parent=True,fullPath=True) or [None])[0]
+    rest=None
+    if referenced:
+        if not all(cmds.attributeQuery(attr,node=handle,exists=True) for attr in REST_ATTRS.values()):
+            raise ValueError('引用父级缺少附着前的原值记录；请在来源场景准备层级后再恢复：'+handle)
+        rest={attr:cmds.getAttr(handle+'.'+rest_attr) for attr,rest_attr in REST_ATTRS.items()}
+        for attr in CHANNELS:
+            if cmds.getAttr(snap+'.'+attr,lock=True):
+                raise ValueError('引用补偿组通道已锁定：'+snap+'.'+attr)
+            for source in cmds.listConnections(snap+'.'+attr,source=True,destination=False,plugs=True) or []:
+                source_node=source.split('.',1)[0]
+                if cmds.referenceQuery(source_node,isNodeReferenced=True) or not cmds.nodeType(source_node).startswith('animCurve'):
+                    raise ValueError('引用补偿组存在无法清除的原有输入：'+snap+'.'+attr)
     if mode == 'bake':
         for attr in CHANNELS:
             plug = control+'.'+attr
@@ -574,7 +599,7 @@ def _destroy_plan(control, mode):
             if sources and any(not cmds.nodeType(source.split('.',1)[0]).startswith('animCurve') for source in sources):
                 raise ValueError('控制器通道由外部节点驱动，无法直接烘焙：'+plug)
     return (_uuid(control),_uuid(handle),_uuid(snap),_uuid(constraint) if constraint else None,
-            _uuid(parent) if parent else None)
+            _uuid(parent) if parent else None,referenced,rest)
 
 
 def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None):
@@ -605,7 +630,7 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                     frame_times.append(frame)
                     frame=start+len(frame_times)*sample
                 frame_times.append(end)
-                for identity,_,_,_,_ in plans:
+                for identity,_,_,_,_,_,_ in plans:
                     control=_node(identity)
                     keys=set(frame_times)
                     for attr in CHANNELS:
@@ -622,9 +647,23 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                         cmds.currentTime(time)
                         samples.append((time,_world(_node(identity))))
                     sampled[identity]=samples
-            for identity,handle_id,snap_id,constraint_id,parent_id in plans:
+            for identity,handle_id,snap_id,constraint_id,parent_id,referenced,rest in plans:
                 control,handle=_node(identity),_node(handle_id)
                 if constraint_id:cmds.delete(_node(constraint_id))
+                if referenced:
+                    snap=_node(snap_id)
+                    cmds.cutKey(snap,attribute=list(CHANNELS),clear=True)
+                    for attr in CHANNELS:
+                        cmds.setAttr(snap+'.'+attr,0.)
+                    for attr,value in rest.items():
+                        if not cmds.getAttr(handle+'.'+attr,lock=True):
+                            cmds.setAttr(handle+'.'+attr,value)
+                        if abs(cmds.getAttr(handle+'.'+attr)-value)>1e-6:
+                            raise RuntimeError('引用父级未能恢复原值，修改已撤销：'+handle+'.'+attr)
+                    result.changed.append(control)
+                    result.details.append({'control':control,'mode':'revert','reference_hierarchy_preserved':True,
+                                           'handle':handle,'snap':snap})
+                    continue
                 if mode=='bake':
                     cmds.cutKey(control,attribute=list(CHANNELS),clear=True)
                 if parent_id:
@@ -648,5 +687,9 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
         finally:
             if abs(cmds.currentTime(query=True)-original_time)>1e-8:
                 cmds.currentTime(original_time)
-    result.message=f'已按{("烘焙" if mode=="bake" else "恢复")}方式移除 {len(result.changed)} 个控制器的父级切换层级。'
+    preserved = sum(bool(item.get('reference_hierarchy_preserved')) for item in result.details)
+    if preserved:
+        result.message = f'已恢复 {len(result.changed)} 个控制器的原动画；{preserved} 个引用控制器保留来源文件中的父级切换层级。'
+    else:
+        result.message=f'已按{("烘焙" if mode=="bake" else "恢复")}方式移除 {len(result.changed)} 个控制器的父级切换层级。'
     return result

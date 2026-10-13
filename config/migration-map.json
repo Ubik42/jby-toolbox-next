@@ -5686,7 +5686,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5713,7 +5713,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5740,7 +5740,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5767,7 +5767,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5794,7 +5794,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5821,7 +5821,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5848,7 +5848,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5875,7 +5875,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   },
   {
@@ -5902,7 +5902,13 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
+    ],
+    "additional_validation_reports": [
+      "reports/validation/batch017-space-reference-destroy.json"
+    ],
+    "additional_ui_validation_reports": [
+      "reports/validation/ui017-space-reference-destroy.json"
     ]
   },
   {
@@ -5929,7 +5935,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+      "referenced control bake with independent override animation"
     ]
   }
 ]

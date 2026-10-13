@@ -1,6 +1,6 @@
 # 当前验证状态
 
-工程累计完成并验证197个动作，完整覆盖60项来源，部分覆盖2项来源。下文按批次与轮次保留历史记录，当前数量以`config/development-state.json`为准。
+工程累计完成并验证203个动作，完整覆盖60项来源，部分覆盖2项来源。下文按批次与轮次保留历史记录，当前数量以`config/development-state.json`为准。
 
 主要支持版本为 Maya 2025。第一批 8 个场景操作已经通过 11 项集中检查。检查包含实际场景结果、Undo、选择恢复、复合属性默认值、多 shape、锁定和连接属性、重名、引用节点、非法输入与依赖循环。
 
@@ -137,4 +137,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 彩色时间条的实时更新又通过7组真实窗口检查。检查实际移动约束权重关键帧、撤销、修改范围、移动当前帧，并在区间右键菜单选中驱动物体。工具切换后，专用刷新定时器已停止。报告为`reports/validation/ui017-space-live-timeline.json`；截图为`reports/images/workbench-space-live-timeline.png`。
 
-旧版层级接管通过21组独立场景检查和5组真实窗口检查。场景检查用Maya命令构造旧式`_PH`、`_SN`和`_PC`关系，核对世界姿态、动画、目标切换、解除、恢复、伪造结构拒绝和撤销重做。引用层级的身份标记通过宿主场景引用编辑写入，保存重开后再次执行切换与解除。工作台核对全部203个入口，并实际点击本地与引用层级接管。报告为`reports/validation/batch017-space-legacy.json`及`reports/validation/ui017-space-legacy.json`；截图为`reports/images/workbench-space-legacy.png`。刚体行为和引用层级销毁仍待验收。
+旧版层级接管通过21组独立场景检查和5组真实窗口检查。场景检查用Maya命令构造旧式`_PH`、`_SN`和`_PC`关系，核对世界姿态、动画、目标切换、解除、恢复、伪造结构拒绝和撤销重做。引用层级的身份标记通过宿主场景引用编辑写入，保存重开后再次执行切换与解除。工作台核对全部203个入口，并实际点击本地与引用层级接管。报告为`reports/validation/batch017-space-legacy.json`及`reports/validation/ui017-space-legacy.json`；截图为`reports/images/workbench-space-legacy.png`。
+
+引用控制器恢复通过11组Maya 2025独立场景检查和3组真实窗口检查。来源场景准备的层级记录原始父级数值。宿主场景恢复时，工具清除本地约束和补偿关键帧，保留引用组并恢复来源动画。检查覆盖旧层级接管、缺失原值记录的写前拒绝、撤销重做和保存重开。工作台按钮完成同一恢复流程。报告为`reports/validation/batch017-space-reference-destroy.json`及`reports/validation/ui017-space-reference-destroy.json`；截图为`reports/images/workbench-space-reference-destroy.png`。刚体切换和引用控制器烘焙仍待验收。

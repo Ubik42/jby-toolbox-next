@@ -8,7 +8,7 @@
   "verified_actions": 203,
   "covered_sources": 60,
   "active_batch": "017-animation-editing",
-  "next_step": "Finish ZV Parent Master rigid-body state and referenced hierarchy destroy; then fully read reParentPro and investigate CurveFilter.",
+  "next_step": "Finish ZV Parent Master rigid-body state and referenced control bake; then fully read reParentPro and investigate CurveFilter.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -465,15 +465,16 @@
         "4360df10e52e"
       ],
       "source_lines": 2292,
-      "scene_checks": 102,
-      "ui_check_groups": 45,
+      "scene_checks": 113,
+      "ui_check_groups": 48,
       "reports": [
         "reports/validation/batch017-offsets.json",
         "reports/validation/batch017-anchor.json",
         "reports/validation/batch017-space-switch.json",
         "reports/validation/batch017-space-events.json",
         "reports/validation/batch017-space-destroy.json",
-        "reports/validation/batch017-space-legacy.json"
+        "reports/validation/batch017-space-legacy.json",
+        "reports/validation/batch017-space-reference-destroy.json"
       ],
       "ui_reports": [
         "reports/validation/ui017-offsets.json",
@@ -482,7 +483,8 @@
         "reports/validation/ui017-space-events.json",
         "reports/validation/ui017-space-destroy.json",
         "reports/validation/ui017-space-live-timeline.json",
-        "reports/validation/ui017-space-legacy.json"
+        "reports/validation/ui017-space-legacy.json",
+        "reports/validation/ui017-space-reference-destroy.json"
       ],
       "reading_report": "reports/source-audit/offset-keys-reading.json",
       "logic_record": "docs/batches/017-keyframe-offsets.md",
@@ -502,7 +504,7 @@
   "ui_integrated_actions": 203,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "legacy-space-adoption-scene-and-gui-validated-rigid-and-reference-destroy-pending",
+    "status": "referenced-space-revert-scene-and-gui-validated-rigid-and-reference-bake-pending",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -514,7 +516,7 @@
     "ready_actions_added": 15,
     "source_coverage_added": 2,
     "remaining": [
-      "Finish ZvParentMaster rigid-body state and referenced hierarchy destroy",
+      "Finish ZvParentMaster rigid-body state and referenced control bake",
       "reParentPro full source reading and migration",
       "CurveFilter readable source or independent behavior research"
     ],
