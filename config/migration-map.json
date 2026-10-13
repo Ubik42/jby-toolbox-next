@@ -6022,5 +6022,89 @@
     "source_license_notes": [
       "Original source copyright Dmitrii Kolpakov 2020; no open-source grant. New implementation is independent."
     ]
+  },
+  {
+    "source_id": "8bee2fc3bc40",
+    "source_name": "reParentPro",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
+    "source_sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
+    "new_tool_id": "animation.reparent_relative",
+    "entrypoint": "ubik_maya_tools.features.reparent_proxy:create_relative_reparent_proxy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-reparent-relative-manual.json",
+    "ui_validation_report": "reports/validation/ui017-reparent-relative-manual.json",
+    "logic_record": "docs/batches/017-reparent-pro.md",
+    "source_license_notes": [
+      "Original source copyright Dmitrii Kolpakov 2020; no open-source grant. New implementation is independent."
+    ]
+  },
+  {
+    "source_id": "8bee2fc3bc40",
+    "source_name": "reParentPro",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
+    "source_sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
+    "new_tool_id": "animation.reparent_manual_prepare",
+    "entrypoint": "ubik_maya_tools.features.reparent_proxy:prepare_manual_reparent_proxy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-reparent-relative-manual.json",
+    "ui_validation_report": "reports/validation/ui017-reparent-relative-manual.json",
+    "logic_record": "docs/batches/017-reparent-pro.md",
+    "source_license_notes": [
+      "Original source copyright Dmitrii Kolpakov 2020; no open-source grant. New implementation is independent."
+    ]
+  },
+  {
+    "source_id": "8bee2fc3bc40",
+    "source_name": "reParentPro",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
+    "source_sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
+    "new_tool_id": "animation.reparent_manual_complete",
+    "entrypoint": "ubik_maya_tools.features.reparent_proxy:complete_manual_reparent_proxy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-reparent-relative-manual.json",
+    "ui_validation_report": "reports/validation/ui017-reparent-relative-manual.json",
+    "logic_record": "docs/batches/017-reparent-pro.md",
+    "source_license_notes": [
+      "Original source copyright Dmitrii Kolpakov 2020; no open-source grant. New implementation is independent."
+    ]
+  },
+  {
+    "source_id": "8bee2fc3bc40",
+    "source_name": "reParentPro",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
+    "source_sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
+    "new_tool_id": "animation.reparent_manual_cancel",
+    "entrypoint": "ubik_maya_tools.features.reparent_proxy:cancel_manual_reparent_proxy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-reparent-relative-manual.json",
+    "ui_validation_report": "reports/validation/ui017-reparent-relative-manual.json",
+    "logic_record": "docs/batches/017-reparent-pro.md",
+    "source_license_notes": [
+      "Original source copyright Dmitrii Kolpakov 2020; no open-source grant. New implementation is independent."
+    ]
   }
 ]

@@ -140,7 +140,7 @@
         331,
         549
       ],
-      "new_entry": null
+      "new_entry": "animation.reparent_manual_prepare; animation.reparent_manual_complete; animation.reparent_manual_cancel"
     },
     "relative": {
       "input": "controls followed by target control",
@@ -149,7 +149,7 @@
         554,
         738
       ],
-      "new_entry": null
+      "new_entry": "animation.reparent_relative"
     },
     "freeze_main": {
       "input": "first master and following controls",
@@ -195,11 +195,17 @@
   "scene_report": "reports/validation/batch017-reparent-proxy.json",
   "gui_report": "reports/validation/ui017-reparent-proxy.json",
   "remaining": [
-    "manual pivot",
-    "relative target",
     "freeze main",
     "three-control IK",
     "locator sizing",
     "source parity for anim-layer option and nonredundant-key filter"
+  ],
+  "scene_reports": [
+    "reports/validation/batch017-reparent-proxy.json",
+    "reports/validation/batch017-reparent-relative-manual.json"
+  ],
+  "gui_reports": [
+    "reports/validation/ui017-reparent-proxy.json",
+    "reports/validation/ui017-reparent-relative-manual.json"
   ]
 }

@@ -1,6 +1,6 @@
 # 当前验证状态
 
-工程累计完成并验证206个动作，完整覆盖60项来源，部分覆盖3项来源。下文按批次与轮次保留历史记录，当前数量以`config/development-state.json`为准。
+工程累计完成并验证210个动作，完整覆盖60项来源，部分覆盖3项来源。下文按批次与轮次保留历史记录，当前数量以`config/development-state.json`为准。
 
 主要支持版本为 Maya 2025。第一批 8 个场景操作已经通过 11 项集中检查。检查包含实际场景结果、Undo、选择恢复、复合属性默认值、多 shape、锁定和连接属性、重名、引用节点、非法输入与依赖循环。
 
@@ -150,4 +150,4 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 补偿组选中后还原控制器通过8组独立场景检查，覆盖附着、检查、选中约束与补偿组、切换帧跳转、时间区间、解除、销毁和撤销。报告为`reports/validation/batch017-space-snap-selection.json`。本地烘焙的常数通道关键帧清理通过8组检查：静止通道只保留一个关键帧，移动通道保留逐帧关键帧，世界姿态、撤销重做和保存重开通过。报告为`reports/validation/batch017-space-curve-cleanup.json`。非恒定冗余关键帧清理仍待完成。
 
-reParent Pro 首轮三个入口通过24组Maya 2025独立场景检查和5组真实工作台检查。场景检查覆盖负缩放与关节朝向、原有偏移矩阵、动画代理编辑、固定姿态、命名空间、引用和锁定拒绝、额外子对象保护、失败回滚、撤销重做及保存重开。工作台实际点击创建、检查和烘焙清理按钮。报告为`reports/validation/batch017-reparent-proxy.json`与`reports/validation/ui017-reparent-proxy.json`；截图为`reports/images/workbench-reparent-proxy.png`。手动枢轴、相对目标、固定主控和IK流程仍待迁移。
+reParent Pro 首轮三个入口通过24组Maya 2025独立场景检查和5组真实工作台检查。场景检查覆盖负缩放与关节朝向、原有偏移矩阵、动画代理编辑、固定姿态、命名空间、引用和锁定拒绝、额外子对象保护、失败回滚、撤销重做及保存重开。工作台实际点击创建、检查和烘焙清理按钮。报告为`reports/validation/batch017-reparent-proxy.json`与`reports/validation/ui017-reparent-proxy.json`；截图为`reports/images/workbench-reparent-proxy.png`。第二轮相对目标与手动枢轴通过24组独立场景检查和6组真实工作台检查，报告为`reports/validation/batch017-reparent-relative-manual.json`与`reports/validation/ui017-reparent-relative-manual.json`；截图为`reports/images/workbench-reparent-manual.png`。固定主控、IK和定位器尺寸流程仍待迁移。

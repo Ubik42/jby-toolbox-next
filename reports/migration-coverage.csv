@@ -6,7 +6,7 @@ f59bc558d337,CurveFilter,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/
 fe83d3c0fda4,HyperScene场景管理工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py,待读取实际逻辑,,
 2160309b3589,pfx成长插件,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel,待读取实际逻辑,,
 5edc74ecc2ca,pose2Shelf,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pose2Shelf.mel,待读取实际逻辑,,
-8bee2fc3bc40,reParentPro,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel,部分迁移；普通代理 固定姿态 检查和烘焙清理已通过Maya2025场景与GUI；手动 相对 固定主控 IK待完成,animation.reparent_create;animation.reparent_inspect;animation.reparent_bake_delete,docs/batches/017-reparent-pro.md
+8bee2fc3bc40,reParentPro,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel,部分迁移；普通代理 固定姿态 检查 烘焙清理 相对目标 手动枢轴已通过Maya2025场景与GUI；固定主控 IK和定位器尺寸待完成,animation.reparent_create;animation.reparent_inspect;animation.reparent_bake_delete;animation.reparent_relative;animation.reparent_manual_prepare;animation.reparent_manual_complete;animation.reparent_manual_cancel,docs/batches/017-reparent-pro.md
 429adebfd36c,springMagic,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py,完整迁移，Maya2025场景与GUI已验证,animation.bake;pose.copy;pose.paste;workbench.shelf;spring.wind;spring.capsules;spring.plane;spring.environment;spring.environment_remove;spring.controller_bind;spring.controller_inspect;spring.controller_clear;spring.bake;spring.pose_reset;spring.bind_pose;workbench.script_editor,docs/batches/016-springmagic-pose-editor-completion.md
 23b604905062,studiolibrary,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/studiolibrary.py,待读取实际逻辑,,
 010038714180,tweenMachine,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/tweenMachine.py,待读取实际逻辑,,

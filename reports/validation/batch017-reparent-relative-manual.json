@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "passed": [
+    "relative-proxy-parented-to-last-target",
+    "relative-proxy-records-target",
+    "relative-create-undo-restores-source-animation",
+    "relative-create-redo-restores-proxy",
+    "relative-proxy-preserves-original-world-animation",
+    "relative-target-edit-moves-controller",
+    "relative-bake-removes-proxy-from-target",
+    "relative-bake-preserves-edited-world-animation",
+    "relative-bake-survives-save-reopen",
+    "relative-descendant-target-rejected-before-writes",
+    "manual-prepare-selects-editable-proxy",
+    "manual-prepare-leaves-source-animation",
+    "manual-complete-records-offset-and-identity",
+    "manual-complete-undo-restores-pending-source",
+    "manual-complete-redo-restores-driven-proxy",
+    "manual-complete-keeps-user-pivot",
+    "manual-complete-preserves-world-animation",
+    "manual-pivot-edit-drives-controller",
+    "manual-bake-preserves-edited-world-animation",
+    "manual-cancel-removes-only-pending-proxy",
+    "manual-cancel-preserves-source-curves",
+    "manual-cancel-undo-restores-pending-proxy",
+    "manual-cancel-redo-removes-pending-proxy",
+    "manual-keyed-pending-proxy-rejected-before-writes"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

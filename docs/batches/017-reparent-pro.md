@@ -10,6 +10,8 @@
 
 首轮独立实现位于 `src/ubik_maya_tools/features/reparent_proxy.py`。工具先逐帧采样控制器的完整世界矩阵，再把平移、旋转、缩放和剪切写入可编辑定位器。定位器通过矩阵节点驱动控制器。矩阵计算使用控制器静态本地矩阵的逆矩阵和其父级世界逆矩阵，所以负缩放、非均匀缩放与关节朝向不会被普通父子约束的旋转分解破坏。代理、矩阵节点与控制器通过双向消息属性记录身份。固定姿态使用同一关系，但代理不写动画曲线。检查入口读取这些关系；烘焙清理入口先采样结果，再还原控制器原有偏移矩阵，只删除本工具拥有的节点。
 
-三个入口分别为 `animation.reparent_create`、`animation.reparent_inspect` 和 `animation.reparent_bake_delete`。来源目前属于部分迁移。手动枢轴、相对目标、固定主控、三控制器 IK 和定位器尺寸尚未接入；作者新版的额外功能也不属于已读旧版的验收范围。来源覆盖状态必须以实际场景和工作台报告为准。
+首轮三个入口分别为 `animation.reparent_create`、`animation.reparent_inspect` 和 `animation.reparent_bake_delete`。第二轮接入 `animation.reparent_relative`、`animation.reparent_manual_prepare`、`animation.reparent_manual_complete` 和 `animation.reparent_manual_cancel`。相对目标模式把代理放进目标层级，并把控制器的原有世界动画写为目标局部动画。目标后续移动时，代理和控制器会跟随。手动模式先生成可编辑定位器，用户移动或旋转定位器后，再执行完成操作。工具计算定位器与控制器的固定矩阵偏移，并逐帧转移控制器世界动画。取消操作仅删除待完成定位器，保留原动画。来源目前属于部分迁移。固定主控、三控制器 IK 和定位器尺寸尚未接入；作者新版的额外功能也不属于已读旧版的验收范围。来源覆盖状态必须以实际场景和工作台报告为准。
 
 首轮 Maya 2025 独立场景报告通过 24 组检查，包含负缩放与非均匀缩放父级、关节朝向、静态偏移矩阵、动画代理编辑、固定姿态、批量命名空间、撤销重做、保存重开、额外子对象保护、引用和锁定拒绝，以及第二个控制器失败时整批回滚。真实工作台报告通过 5 组检查，实际点击创建、检查和烘焙清理按钮，并验证结果、截图和撤销重做。报告分别为 `reports/validation/batch017-reparent-proxy.json` 与 `reports/validation/ui017-reparent-proxy.json`；截图为 `reports/images/workbench-reparent-proxy.png`。
+
+第二轮 Maya 2025 独立场景报告通过 24 组检查。检查覆盖相对目标移动后的跟随、负缩放关节、代理烘焙与保存重开、循环目标拒绝、手动定位器调整、固定偏移、完成与取消的撤销重做、原动画保留，以及已设关键帧的待完成定位器拒绝。原有代理模式回归检查再次通过 24 组。真实工作台通过 6 组检查，实际点击四个新入口。报告为 `reports/validation/batch017-reparent-relative-manual.json` 与 `reports/validation/ui017-reparent-relative-manual.json`；截图为 `reports/images/workbench-reparent-manual.png`。

@@ -296,5 +296,9 @@ def builtin_registry():
         ('animation.reparent_create','创建可编辑动画代理','create_reparent_proxy'),
         ('animation.reparent_inspect','检查控制器动画代理','inspect_reparent_proxy'),
         ('animation.reparent_bake_delete','烘焙并移除动画代理','bake_delete_reparent_proxy'),
+        ('animation.reparent_relative','创建相对目标动画代理','create_relative_reparent_proxy'),
+        ('animation.reparent_manual_prepare','准备手动枢轴代理','prepare_manual_reparent_proxy'),
+        ('animation.reparent_manual_complete','完成手动枢轴代理','complete_manual_reparent_proxy'),
+        ('animation.reparent_manual_cancel','取消手动枢轴代理','cancel_manual_reparent_proxy'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.reparent_proxy:'+function,('8bee2fc3bc40',),status='ready'))
     return registry

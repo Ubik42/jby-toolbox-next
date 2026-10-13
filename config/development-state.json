@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 63,
   "source_entry_read": 2,
-  "implemented_actions": 206,
-  "verified_actions": 206,
+  "implemented_actions": 210,
+  "verified_actions": 210,
   "covered_sources": 60,
   "active_batch": "017-animation-editing",
-  "next_step": "Continue reParentPro manual pivot, relative, freeze-main and IK workflows; finish ZV nonconstant curve cleanup and investigate CurveFilter readable source.",
+  "next_step": "Continue reParentPro freeze-main, IK, and locator sizing; finish ZV nonconstant curve cleanup and investigate CurveFilter readable source.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -453,8 +453,8 @@
     {
       "id": "017-animation-editing",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 18,
-      "newly_added_actions": 18,
+      "actions": 22,
+      "newly_added_actions": 22,
       "reused_actions": 0,
       "mapped_sources": 4,
       "fully_mapped_sources": 2,
@@ -466,8 +466,8 @@
         "8bee2fc3bc40"
       ],
       "source_lines": 3653,
-      "scene_checks": 207,
-      "ui_check_groups": 66,
+      "scene_checks": 231,
+      "ui_check_groups": 72,
       "reports": [
         "reports/validation/batch017-offsets.json",
         "reports/validation/batch017-anchor.json",
@@ -481,7 +481,8 @@
         "reports/validation/batch017-space-reference-bake.json",
         "reports/validation/batch017-space-snap-selection.json",
         "reports/validation/batch017-space-curve-cleanup.json",
-        "reports/validation/batch017-reparent-proxy.json"
+        "reports/validation/batch017-reparent-proxy.json",
+        "reports/validation/batch017-reparent-relative-manual.json"
       ],
       "ui_reports": [
         "reports/validation/ui017-offsets.json",
@@ -495,7 +496,8 @@
         "reports/validation/ui017-space-rigid.json",
         "reports/validation/ui017-space-rigid-bake.json",
         "reports/validation/ui017-space-reference-bake.json",
-        "reports/validation/ui017-reparent-proxy.json"
+        "reports/validation/ui017-reparent-proxy.json",
+        "reports/validation/ui017-reparent-relative-manual.json"
       ],
       "reading_report": "reports/source-audit/offset-keys-reading.json",
       "logic_record": "docs/batches/017-keyframe-offsets.md",
@@ -514,10 +516,10 @@
     }
   ],
   "remaining_unmapped_sources": 162,
-  "ui_integrated_actions": 203,
+  "ui_integrated_actions": 210,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "reparent-pro-core-scene-and-gui-validated-source-partial",
+    "status": "reparent-pro-relative-manual-scene-and-gui-validated-source-partial",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -526,10 +528,10 @@
       "fb49bea0a26f"
     ],
     "fully_read_sources": 4,
-    "ready_actions_added": 18,
+    "ready_actions_added": 22,
     "source_coverage_added": 2,
     "remaining": [
-      "Finish reParentPro manual pivot, relative target, freeze-main, and three-control IK modes",
+      "Finish reParentPro freeze-main, three-control IK, and locator sizing modes",
       "Finish ZvParentMaster nonconstant curve cleanup and remaining source behavior audit",
       "CurveFilter readable source or independent behavior research"
     ],

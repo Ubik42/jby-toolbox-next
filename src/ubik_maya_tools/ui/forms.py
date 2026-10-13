@@ -787,5 +787,13 @@ FORMS['animation.reparent_bake_delete']=[('start','烘焙开始帧（留空使�
 HELP['animation.reparent_create']='选择本地控制器或骨骼。转移动画会在指定范围逐帧采样完整世界变换，并创建可编辑代理；固定姿态会让控制器在父级运动时保持当前世界姿态。工具清除控制器原有的变换关键帧，再用代理矩阵驱动控制器。请先确认采样范围覆盖需要保留的动画。整个创建操作可以撤销。引用、锁定、实例和已有外部通道输入会被拒绝。'
 HELP['animation.reparent_inspect']='选择由本工具创建代理的控制器。工具列出代理、矩阵节点和代理关键帧。该操作只读取场景。'
 HELP['animation.reparent_bake_delete']='选择由本工具创建代理的控制器。工具按指定范围采样代理驱动后的完整世界变换，把动画写回控制器，然后只删除本工具的代理和矩阵节点。工具还原原有偏移矩阵，并核对逐帧世界姿态。采样范围外的动画不会自动重建；整批操作可以撤销。'
-for _id in ('animation.reparent_create','animation.reparent_inspect','animation.reparent_bake_delete'):
-    SOURCES[_id]='Dmitrii Kolpakov · reParent Pro 1.5.1（原包2020年源码，无开放许可声明）；本工程独立重建世界矩阵代理、固定姿态和烘焙清理。作者新版2.6.7为单独授权产品，本工程未安装或复制。'
+FORMS['animation.reparent_relative']=[('target','相对目标（留空使用最后所选对象）','source','',''),('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
+FORMS['animation.reparent_manual_prepare']=[]
+FORMS['animation.reparent_manual_complete']=[('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
+FORMS['animation.reparent_manual_cancel']=[]
+HELP['animation.reparent_relative']='选择一个或多个控制器，并把最后选中的对象作为相对目标；也可以单独填写目标。工具先记录控制器世界动画，再把代理放到目标层级下。创建时控制器的世界姿态保持不变；后续移动目标会带动代理和控制器。目标位于控制器子层级时，工具会在修改前拒绝，以防依赖循环。'
+HELP['animation.reparent_manual_prepare']='选择一个或多个本地控制器。工具创建定位器并自动选中它们，暂时不修改控制器动画。请在Maya视窗中移动或旋转定位器，把它们放到所需枢轴位置，然后执行“完成手动枢轴代理”。'
+HELP['animation.reparent_manual_complete']='选择待完成的定位器，或重新选择对应控制器。工具把当前定位器位置作为手动枢轴，逐帧转移控制器世界动画，同时保留定位器与控制器之间的固定偏移。完成前请确认采样范围覆盖需要保留的动画。整个操作可以撤销。'
+HELP['animation.reparent_manual_cancel']='选择待完成的定位器或对应控制器。工具只删除本次准备的定位器，保留控制器原有动画；取消操作可以撤销。'
+for _id in ('animation.reparent_create','animation.reparent_inspect','animation.reparent_bake_delete','animation.reparent_relative','animation.reparent_manual_prepare','animation.reparent_manual_complete','animation.reparent_manual_cancel'):
+    SOURCES[_id]='Dmitrii Kolpakov · reParent Pro 1.5.1（原包2020年源码，无开放许可声明）；本工程独立重建世界矩阵代理、固定姿态、相对目标、手动枢轴和烘焙清理。作者新版2.6.7为单独授权产品，本工程未安装或复制。'
