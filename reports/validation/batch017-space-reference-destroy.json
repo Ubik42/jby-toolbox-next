@@ -7,7 +7,7 @@
     "reference-revert-redo-removes-constraint",
     "reference-revert-restores-source-animation",
     "reference-revert-survives-save-reopen",
-    "reference-bake-rejected-before-writes",
+    "reference-revert-keeps-source-curve",
     "prepared-legacy-reference-records-rest",
     "prepared-legacy-reference-reverts",
     "referenced-hierarchy-without-rest-rejected",

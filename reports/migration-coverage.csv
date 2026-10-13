@@ -18,7 +18,7 @@ f50136f30181,拍屏HUD_ShotMask,MST5_2022_07_29_11_03_06/resource/tools/MSTools/
 0811f40495d7,拍屏王,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏王.mst5,待读取实际逻辑,,
 f24768b1cc19,摄像机抖动工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/摄像机抖动工具.mel,待读取实际逻辑,,
 c23695f5be36,神级真实摄像机,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/神级真实摄像机.py,待读取实际逻辑,,
-4360df10e52e,约束管理工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,部分迁移，10个空间切换入口已在Maya2025场景和界面验证；引用恢复、经典刚体状态切换及烘焙已通过，引用动画烘焙与源码细节待完成,animation.space_prepare;animation.space_attach;animation.space_detach;animation.space_inspect;animation.space_keys_select;animation.space_key_jump;animation.space_intervals;animation.space_repair;animation.space_destroy;animation.space_adopt_legacy,docs/batches/017-zv-parent-master-reading.md
+4360df10e52e,约束管理工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,部分迁移，10个空间切换入口已在Maya2025场景和界面验证；引用恢复、经典刚体状态切换及烘焙已通过，引用动画层烘焙已通过场景验证；源码细节待完成,animation.space_prepare;animation.space_attach;animation.space_detach;animation.space_inspect;animation.space_keys_select;animation.space_key_jump;animation.space_intervals;animation.space_repair;animation.space_destroy;animation.space_adopt_legacy,docs/batches/017-zv-parent-master-reading.md
 fb49bea0a26f,脚步定位工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py,完整迁移，Maya2025场景与GUI已验证,animation.anchor_transform,docs/batches/017-anchor-transform.md
 b42b68baedef,选择当前所有子控制器,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel,Maya2025已验证,controller.select_children,docs/batches/001-general-utilities.md
 28ce93d905a6,飘带动画工具,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel,Maya2025已验证,animation.overlap;animation.overlap_cleanup,docs/batches/012-tail-and-ribbon-tools.md

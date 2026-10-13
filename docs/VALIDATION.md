@@ -144,3 +144,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 经典刚体空间切换通过30组Maya 2025独立场景检查和5组真实窗口检查。附着时刚体进入被动状态，六个被动姿态通道获得阶梯关键帧；关键帧选择入口同时选中刚体曲线；解除时刚体恢复主动状态；恢复原层级时工具清除本次创建的刚体曲线并还原附着前状态。检查覆盖世界姿态、改换驱动目标、撤销重做、保存重开、已有刚体动画和缺失原状态记录的写前保护，以及普通与引用控制器的原有流程回归。报告为`reports/validation/batch017-space-rigid.json`及`reports/validation/ui017-space-rigid.json`；截图为`reports/images/workbench-space-rigid.png`。
 
 经典刚体烘焙通过14组Maya 2025独立场景检查和4组真实窗口检查。工具逐帧采样移动平台上的刚体，移除刚体和选择节点，把结果写成控制器的直接动画曲线。检查覆盖主动与被动时段、共用求解器上的其他刚体、空置独立求解器清理、撤销重做、保存重开、锁定通道的写前拒绝和中途失败后的整次恢复。GUI按钮完成实际烘焙并显示结果。报告为`reports/validation/batch017-space-rigid-bake.json`及`reports/validation/ui017-space-rigid-bake.json`；截图为`reports/images/workbench-space-rigid-bake.png`。引用控制器烘焙仍待验收。
+
+引用控制器烘焙通过10组Maya 2025独立场景检查。来源骨架具有负缩放、非均匀缩放、关节朝向、旋转轴和来源关键帧。覆盖动画层保持指定范围内的逐帧世界姿态，范围外还原来源动画。撤销、重做和保存重开通过。报告为`reports/validation/batch017-space-reference-bake.json`。
+界面验证脚本`validation/gui017-space-reference-bake.py`已经准备。此次Maya图形启动未执行验证脚本，尚无通过报告；该项保持待验收。

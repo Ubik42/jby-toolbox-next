@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "passed": [
+    "reference-bake-preserves-prepared-hierarchy",
+    "reference-bake-creates-local-override-layer",
+    "reference-bake-keeps-source-curve",
+    "reference-bake-restores-current-time",
+    "reference-bake-cleans-temporary-duplicate",
+    "reference-bake-undo-restores-constraint-and-removes-layer",
+    "reference-bake-redo-restores-layer-and-removes-constraint",
+    "reference-bake-preserves-world-samples",
+    "reference-bake-keeps-original-outside-range",
+    "reference-bake-survives-save-reopen"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

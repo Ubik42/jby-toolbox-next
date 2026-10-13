@@ -59,10 +59,8 @@ cmds.file(str(host),open=True,force=True)
 control=long('hero:control')
 handle,snap=tool._control_nodes(control)
 check('reference-revert-survives-save-reopen',tool._constraint(handle) is None and all(close(pose(control,time),matrix) for time,matrix in baseline.items()))
-try:tool.destroy_parent_space(mode='bake',nodes=[control])
-except ValueError:pass
-else:raise AssertionError('referenced source curves require a separate bake path')
-check('reference-bake-rejected-before-writes',tool._control_nodes(control) is not None)
+source_curves=cmds.listConnections(control+'.translateX',source=True,destination=False,type='animCurve') or []
+check('reference-revert-keeps-source-curve',len(source_curves)==1 and cmds.referenceQuery(source_curves[0],isNodeReferenced=True))
 
 fresh()
 old_control=cmds.createNode('transform',name='oldControl')
