@@ -1775,24 +1775,26 @@
       "animation.space_key_jump",
       "animation.space_intervals",
       "animation.space_repair",
-      "animation.space_destroy"
+      "animation.space_destroy",
+      "animation.space_adopt_legacy"
     ],
     "source_implementation_complete": false,
     "remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ],
     "scene_report": "reports/validation/batch017-space-switch.json",
     "ui_report": "reports/validation/ui017-space-switch.json",
     "additional_scene_reports": [
       "reports/validation/batch017-space-events.json",
-      "reports/validation/batch017-space-destroy.json"
+      "reports/validation/batch017-space-destroy.json",
+      "reports/validation/batch017-space-legacy.json"
     ],
     "additional_ui_reports": [
       "reports/validation/ui017-space-events.json",
       "reports/validation/ui017-space-destroy.json",
-      "reports/validation/ui017-space-live-timeline.json"
+      "reports/validation/ui017-space-live-timeline.json",
+      "reports/validation/ui017-space-legacy.json"
     ]
   }
 ]

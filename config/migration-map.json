@@ -5686,8 +5686,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5714,8 +5713,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5742,8 +5740,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5770,8 +5767,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5798,8 +5794,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5826,8 +5821,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5854,8 +5848,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5882,8 +5875,7 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   },
   {
@@ -5910,8 +5902,34 @@
     "source_implementation_complete": false,
     "source_remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
-      "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
+    ]
+  },
+  {
+    "source_id": "4360df10e52e",
+    "source_name": "约束管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py",
+    "source_sha256": "701130b64a6b120db4bcb54b9a4d59a3beb104b1ef79b42e3559bbe526f6ce67",
+    "new_tool_id": "animation.space_adopt_legacy",
+    "entrypoint": "ubik_maya_tools.features.space_switch:adopt_legacy_space_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-space-legacy.json",
+    "ui_validation_report": "reports/validation/ui017-space-legacy.json",
+    "logic_record": "docs/batches/017-zv-parent-master-reading.md",
+    "function_coverage_report": "reports/source-audit/zv-parent-master-reading.json",
+    "source_license_notes": [
+      "Paolo Dominici, ZV Parent Master 1.3.2; MIT text retained; independent implementation"
+    ],
+    "source_implementation_complete": false,
+    "source_remaining_workflows": [
+      "rigid-body active/passive state and bake behavior",
+      "destroy referenced prebuilt _PH/_SN hierarchy safely"
     ]
   }
 ]

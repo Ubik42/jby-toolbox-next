@@ -109,6 +109,85 @@ def _create_groups(control, allowed):
     return control, handle, snap
 
 
+def _legacy_plan(control):
+    """Identify a local ZV hierarchy by DAG relation, suffix and constraint wiring."""
+    cmds=commands()
+    if _control_nodes(control):
+        return None
+    _preflight_control(control)
+    snap=(cmds.listRelatives(control,parent=True,fullPath=True) or [None])[0]
+    handle=(cmds.listRelatives(snap,parent=True,fullPath=True) or [None])[0] if snap else None
+    if not handle or cmds.nodeType(snap)!='transform' or cmds.nodeType(handle)!='transform':
+        raise ValueError('控制器没有旧版父级控制组与补偿组：'+control)
+    names=[control.rsplit('|',1)[-1],snap.rsplit('|',1)[-1],handle.rsplit('|',1)[-1]]
+    namespace=names[0].rsplit(':',1)[0]+':' if ':' in names[0] else ''
+    leaf=names[0].rsplit(':',1)[-1]
+    bases=[leaf]
+    if leaf.endswith('_CTRL'):bases.append(leaf[:-5])
+    if not any(names[1]==namespace+base+'_SN' and names[2]==namespace+base+'_PH' for base in bases):
+        raise ValueError('旧版父级组名称或命名空间与控制器不匹配：'+control)
+    if any(node_edit_reason(node,allow_referenced=True) for node in (snap,handle)):
+        raise ValueError('旧版父级组已锁定：'+control)
+    if any(cmds.attributeQuery(attr,node=node,exists=True) for node,attr in ((snap,'ubikSpaceSnap'),(handle,'ubikSpaceHandle'),(handle,'ubikSpaceConstraint'))):
+        raise ValueError('旧版层级已有部分身份标记，需要先检查场景：'+control)
+    if set(cmds.listRelatives(snap,children=True,fullPath=True) or [])!={control}:
+        raise ValueError('旧版补偿组含有其他子对象：'+snap)
+    children=cmds.listRelatives(handle,children=True,fullPath=True) or []
+    constraints=[node for node in children if cmds.nodeType(node)=='parentConstraint']
+    if len(constraints)>1 or set(children)-set([snap]+constraints):
+        raise ValueError('旧版父级控制组含有不明子对象或多个约束：'+handle)
+    constraint=constraints[0] if constraints else None
+    if constraint:
+        if node_edit_reason(constraint):
+            raise ValueError('旧版父子约束不可编辑：'+constraint)
+        constraint_leaf=constraint.rsplit('|',1)[-1].rsplit(':',1)[-1]
+        expected_names={base+'_PH_PC' for base in bases}
+        expected_names.update(namespace.replace(':','_')+base+'_PH_PC' for base in bases if namespace)
+        if constraint_leaf not in expected_names:
+            raise ValueError('旧版父子约束名称与预期不符：'+constraint)
+        driven=[]
+        for attr in CHANNELS:
+            incoming=cmds.listConnections(handle+'.'+attr,source=True,destination=False,plugs=True) or []
+            for plug in incoming:
+                source=(cmds.ls(plug.split('.',1)[0],long=True) or [None])[0]
+                if source!=constraint:
+                    raise ValueError('旧版父级通道存在其他输入连接：'+handle+'.'+attr)
+                driven.append(plug)
+        if not driven:
+            raise ValueError('旧版父子约束没有驱动父级控制组：'+constraint)
+        if not _target_data(constraint):
+            raise ValueError('旧版父子约束没有目标：'+constraint)
+    return (_uuid(control),_uuid(snap),_uuid(handle),_uuid(constraint) if constraint else None)
+
+
+def adopt_legacy_space_controls(nodes=None):
+    """Mark verified local ZV Parent Master hierarchies without rebuilding animation."""
+    cmds=commands()
+    plans=[]
+    result=SpaceResult()
+    for control in resolve_nodes(nodes):
+        plan=_legacy_plan(control)
+        if plan:plans.append(plan)
+        else:result.skipped[control]='控制器已经由本工程管理。'
+    with atomic_undo_group('接管旧版父级切换层级'):
+        for control_id,snap_id,handle_id,constraint_id in plans:
+            control,snap,handle=_node(control_id),_node(snap_id),_node(handle_id)
+            original=_world(control)
+            _marker(snap,'ubikSpaceSnap')
+            _marker(handle,'ubikSpaceHandle')
+            if constraint_id:
+                constraint=_node(constraint_id)
+                cmds.addAttr(handle,longName='ubikSpaceConstraint',attributeType='message')
+                cmds.connectAttr(constraint+'.message',handle+'.ubikSpaceConstraint')
+            if not _matches(_world(control),original):
+                raise RuntimeError('接管旧版层级时控制器姿态改变，修改已撤销：'+control)
+            result.changed.append(control)
+            result.details.append({'control':control,'handle':handle,'snap':snap,
+                                   'constraint':_node(constraint_id) if constraint_id else None})
+    result.message=f'已接管 {len(result.changed)} 个旧版父级切换控制器。'
+    return result
+
+
 def prepare_space_controls(translation=True, rotation=True, nodes=None):
     """Insert the two transform groups while preserving local control animation."""
     cmds = commands()

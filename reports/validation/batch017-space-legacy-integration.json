@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "tools": 203,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 234,
+  "scene_groups_added": 21,
+  "ui_groups_added": 5,
+  "batch_scene_groups": 102,
+  "batch_ui_groups": 45,
+  "source_workflows_remaining": [
+    "rigid-body active/passive state and bake behavior",
+    "destroy referenced prebuilt _PH/_SN hierarchy safely"
+  ],
+  "mirror_hashes_verified": {
+    "docs/batches/017-zv-parent-master-reading.md": "c2a99d30aa1afc7eefe13e1b23fdc50e9b8142f8a86de851c3cb1720a24b4138",
+    "reports/validation/batch017-space-legacy.json": "6788467cbd98b20adb943b79297b8079864d1698ef471dae18516083dc956abb",
+    "reports/validation/ui017-space-legacy.json": "f7f838fb726e6d2b56cc4283ead9d164b301848cd6edfd98d376630c4a5f27ad",
+    "reports/images/workbench-space-legacy.png": "17e8429e14d159f799ee8f9939aaa63509539273d7faa0887c3811174f6c3f05",
+    "reports/source-audit/zv-parent-master-reading.json": "e816e9b2097af06928b55c1112fa2c7cd2ed25add0dd3f6602e8af9c34561249",
+    "reports/migration-coverage.csv": "5e07823a43d8d2b69eefc97aef0b448d2e2b1b4990bb55c14117a96da6c1835f",
+    "config/development-state.json": "6f651fcb7607505cc1beda7375a6a1ce44a8b639449c6777b1ca7154f8706446"
+  },
+  "legacy_executed": false
+}

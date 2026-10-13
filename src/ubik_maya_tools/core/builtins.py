@@ -290,5 +290,6 @@ def builtin_registry():
         ('animation.space_intervals','查看父级切换时间区间','inspect_space_intervals'),
         ('animation.space_repair','修复父级切换帧跳变','repair_space_snap'),
         ('animation.space_destroy','恢复或烘焙后移除父级切换','destroy_parent_space'),
+        ('animation.space_adopt_legacy','接管旧版父级切换层级','adopt_legacy_space_controls'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.space_switch:'+function,('4360df10e52e',),status='ready'))
     return registry

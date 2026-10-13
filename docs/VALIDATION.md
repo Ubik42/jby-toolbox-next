@@ -135,4 +135,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 恢复或烘焙后销毁流程通过13组独立场景检查和4组真实窗口检查。检查核对骨骼方向、原局部动画、烘焙后的世界矩阵、整次撤销、额外子对象与锁定通道预检。工作台实际执行了恢复与烘焙按钮，核对了全部202个入口与采样步长参数。报告为`reports/validation/batch017-space-destroy.json`及`reports/validation/ui017-space-destroy.json`；截图为`reports/images/workbench-space-destroy.png`。
 
-彩色时间条的实时更新又通过7组真实窗口检查。检查实际移动约束权重关键帧、撤销、修改范围、移动当前帧，并在区间右键菜单选中驱动物体。工具切换后，专用刷新定时器已停止。报告为`reports/validation/ui017-space-live-timeline.json`；截图为`reports/images/workbench-space-live-timeline.png`。该来源仍需验证刚体、引用层级销毁和旧层级转换。
+彩色时间条的实时更新又通过7组真实窗口检查。检查实际移动约束权重关键帧、撤销、修改范围、移动当前帧，并在区间右键菜单选中驱动物体。工具切换后，专用刷新定时器已停止。报告为`reports/validation/ui017-space-live-timeline.json`；截图为`reports/images/workbench-space-live-timeline.png`。
+
+旧版层级接管通过21组独立场景检查和5组真实窗口检查。场景检查用Maya命令构造旧式`_PH`、`_SN`和`_PC`关系，核对世界姿态、动画、目标切换、解除、恢复、伪造结构拒绝和撤销重做。引用层级的身份标记通过宿主场景引用编辑写入，保存重开后再次执行切换与解除。工作台核对全部203个入口，并实际点击本地与引用层级接管。报告为`reports/validation/batch017-space-legacy.json`及`reports/validation/ui017-space-legacy.json`；截图为`reports/images/workbench-space-legacy.png`。刚体行为和引用层级销毁仍待验收。
