@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 59,
-  "source_entry_read": 1,
-  "implemented_actions": 188,
-  "verified_actions": 188,
-  "covered_sources": 58,
+  "source_logic_read_full": 60,
+  "source_entry_read": 2,
+  "implemented_actions": 192,
+  "verified_actions": 192,
+  "covered_sources": 59,
   "active_batch": "017-animation-editing",
-  "next_step": "Batch017 animation editing: fully read CurveFilter, animation frame offsets, constraint management, reParentPro and foot placement sources; implement related workflows and continue remaining source coverage",
+  "next_step": "Continue batch017: research readable CurveFilter upstream; fully read and migrate ZvParentMaster, reParentPro and rjAnchorTransform actual implementations.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -449,13 +449,38 @@
       ],
       "fully_mapped_sources": 1,
       "function_audit_report": "reports/source-audit/springmagic-function-coverage.json"
+    },
+    {
+      "id": "017-animation-editing",
+      "status": "in-progress-partially-scene-and-gui-validated",
+      "actions": 4,
+      "newly_added_actions": 4,
+      "reused_actions": 0,
+      "mapped_sources": 1,
+      "fully_mapped_sources": 1,
+      "fully_read_sources": 1,
+      "source_ids": [
+        "14e584c4840a"
+      ],
+      "source_lines": 462,
+      "scene_checks": 19,
+      "ui_check_groups": 9,
+      "reports": [
+        "reports/validation/batch017-offsets.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui017-offsets.json"
+      ],
+      "reading_report": "reports/source-audit/offset-keys-reading.json",
+      "logic_record": "docs/batches/017-keyframe-offsets.md",
+      "entry_only_sources": 1
     }
   ],
-  "remaining_unmapped_sources": 166,
-  "ui_integrated_actions": 188,
+  "remaining_unmapped_sources": 165,
+  "ui_integrated_actions": 192,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "queued-for-full-reading",
+    "status": "offset-workflow-scene-and-gui-validated-remaining-sources-in-progress",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -463,14 +488,16 @@
       "8bee2fc3bc40",
       "fb49bea0a26f"
     ],
-    "fully_read_sources": 0,
-    "ready_actions_added": 0,
-    "source_coverage_added": 0,
+    "fully_read_sources": 1,
+    "ready_actions_added": 4,
+    "source_coverage_added": 1,
     "remaining": [
-      "full actual source reading and dependent implementation tracing",
-      "animation editing workflows and real Maya2025 scene/UI validation"
+      "CurveFilter readable upstream/source research",
+      "ZvParentMaster full implementation reading and migration",
+      "reParentPro full implementation reading and migration",
+      "rjAnchorTransform full implementation reading and migration"
     ]
   },
   "partially_covered_sources": 1,
-  "remaining_not_fully_covered_sources": 167
+  "remaining_not_fully_covered_sources": 166
 }

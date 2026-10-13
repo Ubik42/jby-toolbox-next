@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "passed": [
+    "all192-tool-form-parameter-help-source-and-callable-registration",
+    "native-stagger-form-execution-and-scene-undo",
+    "native-channelbox-selection-filters-value-offset",
+    "native-selected-key-range-form-and-active-selection",
+    "native-infinity-form-real-animation-outside-key-range",
+    "native-select-all-time-curves-action",
+    "all-five-native-graph-layouts-open-through-workbench",
+    "native-graph-infinity-show-toggle-hide",
+    "native-chinese-offset-form-render"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI",
+  "display_mode": "secondary-screen-lower-half-nonactivating-native-ui",
+  "screen_area": [
+    -2160,
+    906,
+    2160,
+    1884
+  ],
+  "last_error": null,
+  "last_parameters": {
+    "layout": "window",
+    "infinity": "hide"
+  },
+  "channel_diagnostic": {
+    "channels": [
+      "tx"
+    ],
+    "parameters": {
+      "amount": 3.0,
+      "change": "value",
+      "mode": "uniform",
+      "order": "selection",
+      "scope": "all",
+      "attributes": null,
+      "seed": 0
+    },
+    "tx": [
+      3.0,
+      6.0,
+      10.0
+    ],
+    "ry": [
+      0.0,
+      3.0000000000000004,
+      7.0
+    ],
+    "status": "工具已偏移 1 条曲线。随机种子为 0。"
+  },
+  "native_layout_panels": {
+    "window": [
+      "modelPanel4",
+      "outlinerPanel1",
+      "graphEditor1"
+    ],
+    "Persp/Graph": [
+      "modelPanel1",
+      "modelPanel4",
+      "outlinerPanel1",
+      "graphEditor1"
+    ],
+    "Persp/Graph/Outliner": [
+      "modelPanel1",
+      "modelPanel4",
+      "outlinerPanel1",
+      "outlinerPanel2",
+      "graphEditor1"
+    ],
+    "Persp/Graph/Hypergraph": [
+      "modelPanel1",
+      "modelPanel4",
+      "outlinerPanel1",
+      "graphEditor1",
+      "hyperGraphPanel2"
+    ],
+    "Persp/Outliner": [
+      "modelPanel1",
+      "modelPanel4",
+      "outlinerPanel1",
+      "graphEditor1",
+      "hyperGraphPanel2"
+    ]
+  },
+  "graph_before_toggle": {
+    "graphEditor1GraphEd": true
+  },
+  "graph_after_toggle": {
+    "graphEditor1GraphEd": false
+  }
+}

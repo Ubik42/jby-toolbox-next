@@ -1196,5 +1196,33 @@
       "docs/batches/016-springmagic-pose-editor-completion.md"
     ],
     "function_coverage_report": "reports/source-audit/springmagic-function-coverage.json"
+  },
+  {
+    "source_id": "14e584c4840a",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel",
+    "sha256": "db49bf4fdf664c852da2dad2f4a91cf890217948db00757fe25095f189a9bd2f",
+    "logic_read_full": true,
+    "source_lines": 462,
+    "implementation_status": "fully-mapped-scene-and-gui-validated",
+    "source_author": "Carlos Rico Adega",
+    "source_license_notes": [
+      "MIT, preserved locally"
+    ],
+    "logic_record": "docs/batches/017-keyframe-offsets.md",
+    "function_coverage_report": "reports/source-audit/offset-keys-reading.json",
+    "remaining_workflows": []
+  },
+  {
+    "source_id": "f59bc558d337",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py",
+    "sha256": "878ac397b4eb2cf69a840c28f046b4b929f8e221abe31b16985dd98a72b92d46",
+    "logic_read_full": false,
+    "entry_read": true,
+    "source_lines": 5,
+    "implementation_status": "entry-only-missing-readable-implementation",
+    "reading_report": "reports/source-audit/curve-filter-entry.json",
+    "remaining_workflows": [
+      "author article/upstream research and readable implementation; local dependency only pyc"
+    ]
   }
 ]

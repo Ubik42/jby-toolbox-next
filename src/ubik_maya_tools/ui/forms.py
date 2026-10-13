@@ -742,3 +742,14 @@ HELP['workbench.script_editor']='工具打开Maya自带的脚本编辑器，或�
 SOURCES['spring.pose_reset']='Yanbin Bai · springMagic 30400，源码1112–1136行；skinMagic的springStraightCmd调用相同流程。新实现保留明确的原方向清零模式，并提供保留方向的旋转清零与骨链拉直。'
 SOURCES['spring.bind_pose']='Yanbin Bai · springMagic 30400，源码1109–1136行；原GoToBindPose对应Maya2025原生dagPose恢复。skinMagic的springSetCmd调用相同流程。'
 SOURCES['workbench.script_editor']='Yanbin Bai · springMagic源码302–310行与skinMagic的dockScriptEditorCmd；新实现使用Maya2025原生ScriptEditor面板和workspaceControl，保留已有编辑内容。'
+
+FORMS['animation.offset_keys']=[('amount','偏移量（负值向前或降低）','float',1.,-100000.,100000.),('change','偏移类型','choice','time',[('关键帧时间','time'),('关键帧数值','value')]),('mode','偏移分配','choice','uniform',[('所有对象相同','uniform'),('逐对象递增','stagger'),('逐对象随机','random')]),('order','对象顺序','choice','selection',[('当前选择顺序','selection'),('反转选择顺序','reverse'),('名称顺序','name'),('反转名称顺序','name_reverse'),('随机顺序','random')]),('scope','关键帧范围','choice','auto',[('优先使用选中的关键帧','auto'),('对象全部关键帧','all'),('仅选中的关键帧','selected')]),('attributes','通道名称','optional_words','','留空使用通道盒选择；通道盒无选择时处理全部通道'),('seed','随机种子','int',0,0,2147483647)]
+FORMS['animation.infinity']=[('side','延伸方向','choice','both',[('前后两侧','both'),('动画开始之前','pre'),('动画结束之后','post')]),('mode','延伸方式','choice','cycle',[('固定数值','constant'),('线性','linear'),('循环','cycle'),('循环并累加数值','cycleRelative'),('往返','oscillate')]),('attributes','通道名称','optional_words','','留空使用通道盒选择'),('scope','曲线来源','choice','all',[('所选对象或曲线','all'),('优先使用选中关键帧的曲线','auto'),('仅选中关键帧的曲线','selected')])]
+FORMS['animation.select_time_curves']=[]
+FORMS['workbench.graph_editor']=[('layout','编辑器布局','choice','window',[('独立曲线窗口','window'),('透视与曲线','Persp/Graph'),('透视、曲线与大纲','Persp/Graph/Outliner'),('透视、曲线与超级图','Persp/Graph/Hypergraph'),('透视与大纲','Persp/Outliner')]),('infinity','延伸曲线显示','choice','keep',[('保留当前设置','keep'),('显示','show'),('隐藏','hide'),('切换','toggle')])]
+HELP['animation.offset_keys']='用户选择对象、动画曲线或曲线编辑器中的关键帧。自动范围优先处理选中的关键帧，其次使用通道盒选中的通道。逐对象递增从一倍偏移开始。随机时间采用整数帧；随机数值保留原工具的偏移量加一采样范围。固定种子可以重复随机结果。名称排序使用完整路径。工具在关键帧重合或共享曲线要求不同偏移时提示原因，整次操作支持撤销。'
+HELP['animation.infinity']='用户选择对象或动画曲线，设置关键帧范围外的数值变化。循环累加会按首尾数值差逐周期叠加；往返会交替正放和倒放。用户可以单独设置前侧或后侧。工具支持通道筛选与整次撤销。'
+HELP['animation.select_time_curves']='工具选择当前场景全部以时间为输入的动画曲线。驱动关键帧曲线使用属性数值作为输入，因此保留原选择工具的时间曲线范围。用户可以撤销选择操作。'
+HELP['workbench.graph_editor']='工具打开 Maya 原生曲线编辑器或指定的组合布局。用户可以显示、隐藏或切换曲线在关键帧范围外的延伸。工具需要 Maya 图形界面。'
+for _id in ('animation.offset_keys','animation.infinity','animation.select_time_curves','workbench.graph_editor'):
+    SOURCES[_id]='Carlos Rico Adega，Offset Keyframes 1.1.0（2015）；原始 MEL 附 MIT 许可。工程独立实现 Python 场景操作。'

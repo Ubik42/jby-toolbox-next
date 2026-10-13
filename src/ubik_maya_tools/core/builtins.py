@@ -273,4 +273,10 @@ def builtin_registry():
     registry.register(ToolSpec('spring.pose_reset','清零骨骼姿态或拉直骨链','动画','ubik_maya_tools.features.spring_poses:reset_spring_pose',('429adebfd36c','47347b6fa191'),status='ready'))
     registry.register(ToolSpec('spring.bind_pose','恢复骨骼绑定姿态','动画','ubik_maya_tools.features.spring_poses:restore_spring_bind_pose',('429adebfd36c','47347b6fa191'),status='ready'))
     registry.register(ToolSpec('workbench.script_editor','打开或停靠Maya脚本编辑器','场景','ubik_maya_tools.host.script_editor:open_script_editor',('429adebfd36c','47347b6fa191'),status='ready'))
+    for tool_id,label,module,function in (
+        ('animation.offset_keys','偏移动画时间或关键帧数值','features.keyframe_offsets','offset_keyframes'),
+        ('animation.infinity','设置动画曲线前后延伸','features.keyframe_offsets','set_curve_infinity'),
+        ('animation.select_time_curves','选择场景全部时间动画曲线','features.keyframe_offsets','select_time_curves'),
+        ('workbench.graph_editor','打开曲线编辑器与延伸显示','host.graph_editor','show_graph_editor'),
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.'+module+':'+function,('14e584c4840a',),status='ready'))
     return registry

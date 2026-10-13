@@ -5545,5 +5545,97 @@
     "source_remaining_workflows": [
       "additional renderer-specific validation requires compatible plugins"
     ]
+  },
+  {
+    "source_id": "14e584c4840a",
+    "source_name": "动画帧偏移工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel",
+    "source_sha256": "db49bf4fdf664c852da2dad2f4a91cf890217948db00757fe25095f189a9bd2f",
+    "new_tool_id": "animation.offset_keys",
+    "entrypoint": "ubik_maya_tools.features.keyframe_offsets:offset_keyframes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-offsets.json",
+    "ui_validation_report": "reports/validation/ui017-offsets.json",
+    "logic_record": "docs/batches/017-keyframe-offsets.md",
+    "source_license_notes": [
+      "Carlos Rico Adega, MIT text retained in docs/licenses/offset-keyframes-MIT.txt"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "14e584c4840a",
+    "source_name": "动画帧偏移工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel",
+    "source_sha256": "db49bf4fdf664c852da2dad2f4a91cf890217948db00757fe25095f189a9bd2f",
+    "new_tool_id": "animation.infinity",
+    "entrypoint": "ubik_maya_tools.features.keyframe_offsets:set_curve_infinity",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-offsets.json",
+    "ui_validation_report": "reports/validation/ui017-offsets.json",
+    "logic_record": "docs/batches/017-keyframe-offsets.md",
+    "source_license_notes": [
+      "Carlos Rico Adega, MIT text retained in docs/licenses/offset-keyframes-MIT.txt"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "14e584c4840a",
+    "source_name": "动画帧偏移工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel",
+    "source_sha256": "db49bf4fdf664c852da2dad2f4a91cf890217948db00757fe25095f189a9bd2f",
+    "new_tool_id": "animation.select_time_curves",
+    "entrypoint": "ubik_maya_tools.features.keyframe_offsets:select_time_curves",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-offsets.json",
+    "ui_validation_report": "reports/validation/ui017-offsets.json",
+    "logic_record": "docs/batches/017-keyframe-offsets.md",
+    "source_license_notes": [
+      "Carlos Rico Adega, MIT text retained in docs/licenses/offset-keyframes-MIT.txt"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
+  },
+  {
+    "source_id": "14e584c4840a",
+    "source_name": "动画帧偏移工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel",
+    "source_sha256": "db49bf4fdf664c852da2dad2f4a91cf890217948db00757fe25095f189a9bd2f",
+    "new_tool_id": "workbench.graph_editor",
+    "entrypoint": "ubik_maya_tools.host.graph_editor:show_graph_editor",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/ui017-offsets.json",
+    "ui_validation_report": "reports/validation/ui017-offsets.json",
+    "logic_record": "docs/batches/017-keyframe-offsets.md",
+    "source_license_notes": [
+      "Carlos Rico Adega, MIT text retained in docs/licenses/offset-keyframes-MIT.txt"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
   }
 ]
