@@ -1483,7 +1483,7 @@
     "source_lines": 1060,
     "entry_lines": 3,
     "implementation_lines": 1057,
-    "implementation_status": "full-source-read-migration-pending",
+    "implementation_status": "partially-mapped-scene-and-gui-validated",
     "source_author": "Paolo Dominici",
     "source_license_notes": [
       "MIT license in original lines 1–22"
@@ -1502,7 +1502,7 @@
             "start_line": 79,
             "end_line": 84,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "partially-implemented"
           },
           {
             "name": "_getObjNameFromSnapGroup",
@@ -1516,42 +1516,42 @@
             "start_line": 95,
             "end_line": 102,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_getSnapGroup",
             "start_line": 103,
             "end_line": 110,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_getParentConstraint",
             "start_line": 111,
             "end_line": 118,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_getWorldLocation",
             "start_line": 119,
             "end_line": 123,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_setWorldLocation",
             "start_line": 124,
             "end_line": 133,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_getActiveAttachTarget",
             "start_line": 134,
             "end_line": 144,
             "workflow": "身份和对象查询",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_cleanCurves",
@@ -1572,14 +1572,14 @@
             "start_line": 186,
             "end_line": 189,
             "workflow": "曲线清理与刚体状态",
-            "implementation_status": "pending"
+            "implementation_status": "partially-implemented"
           },
           {
             "name": "_getCtrlsFromSelection",
             "start_line": 190,
             "end_line": 222,
             "workflow": "曲线清理与刚体状态",
-            "implementation_status": "pending"
+            "implementation_status": "partially-implemented"
           },
           {
             "name": "_getRigidBody",
@@ -1621,7 +1621,7 @@
             "start_line": 278,
             "end_line": 310,
             "workflow": "控制器预备层级",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_fixThis",
@@ -1649,35 +1649,35 @@
             "start_line": 474,
             "end_line": 499,
             "workflow": "约束建立与增加目标",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "_addTarget",
             "start_line": 500,
             "end_line": 518,
             "workflow": "约束建立与增加目标",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "createParentGroups",
             "start_line": 519,
             "end_line": 547,
             "workflow": "准备与附着",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "attach",
             "start_line": 548,
             "end_line": 649,
             "workflow": "准备与附着",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "detach",
             "start_line": 650,
             "end_line": 694,
             "workflow": "解除附着",
-            "implementation_status": "pending"
+            "implementation_status": "implemented-and-scene-gui-validated"
           },
           {
             "name": "destroy",
@@ -1712,7 +1712,7 @@
             "start_line": 849,
             "end_line": 886,
             "workflow": "界面和时间条",
-            "implementation_status": "pending"
+            "implementation_status": "partially-implemented"
           },
           {
             "name": "timeline",
@@ -1726,7 +1726,7 @@
             "start_line": 924,
             "end_line": 1020,
             "workflow": "界面和时间条",
-            "implementation_status": "pending"
+            "implementation_status": "partially-implemented"
           },
           {
             "name": "pmScriptJob",
@@ -1765,6 +1765,23 @@
           }
         ]
       }
-    ]
+    ],
+    "new_tools": [
+      "animation.space_prepare",
+      "animation.space_attach",
+      "animation.space_detach",
+      "animation.space_inspect"
+    ],
+    "source_implementation_complete": false,
+    "remaining_workflows": [
+      "fix snap after retiming current or range",
+      "constraint-key selection and next or previous navigation",
+      "colored parent interval timeline",
+      "destroy by revert or bake including joint orientation",
+      "rigid-body active/passive state and bake behavior",
+      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+    ],
+    "scene_report": "reports/validation/batch017-space-switch.json",
+    "ui_report": "reports/validation/ui017-space-switch.json"
   }
 ]

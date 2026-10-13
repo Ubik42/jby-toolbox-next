@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "tools": 197,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 228,
+  "source_workflows_remaining": [
+    "fix snap after retiming current or range",
+    "constraint-key selection and next or previous navigation",
+    "colored parent interval timeline",
+    "destroy by revert or bake including joint orientation",
+    "rigid-body active/passive state and bake behavior",
+    "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+  ],
+  "scene_groups": 12,
+  "ui_groups": 6,
+  "mirror_hashes_verified": 10,
+  "legacy_executed": false
+}

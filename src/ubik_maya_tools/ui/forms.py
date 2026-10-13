@@ -757,3 +757,14 @@ for _id in ('animation.offset_keys','animation.infinity','animation.select_time_
 FORMS['animation.anchor_transform']=[('driver','跟随的驱动物体（留空固定在世界中）','source','','载入驱动物体后，再选择需要固定的控制器或骨骼'),('range_mode','时间范围','choice','selected',[('时间轴选区','selected'),('手动起止帧','manual'),('播放范围','playback')]),('start','开始帧','float',1.,-100000.,100000.),('end','结束帧（包含）','float',24.,-100000.,100000.),('sample','采样间隔','float',1.,.001,10000.),('driver_mode','驱动计算方式','choice','relative',[('保持相对驱动物体的位置','relative'),('按原工具矩阵顺序计算','legacy')]),('skip_uneditable','跳过锁定或受驱动的通道','bool',False),('include_shear','写入保持世界姿态所需的错切','bool',True)]
 HELP['animation.anchor_transform']='用户选择脚部控制器、物体或骨骼，并指定需要固定的时间段。驱动物体留空时，工具保持范围首帧的世界姿态；填写驱动物体后，工具保持首帧的相对姿态。工具逐采样时刻写入位置、旋转、缩放与错切关键帧，并保留范围外关键帧。时间轴选区使用Maya显示的实际选中帧，手动结束帧包含在范围内。跳过不可编辑通道可能导致部分固定。操作支持整次撤销。'
 SOURCES['animation.anchor_transform']='Robert Joosten · rjAnchorTransform 0.1.0 · 原包附GPL-3.0许可；作者上游为maya-anchor-transform 0.1.1；工程独立实现矩阵求解与关键帧写入。'
+
+FORMS['animation.space_prepare']=[('translation','允许平移跟随','bool',True),('rotation','允许旋转跟随','bool',True)]
+FORMS['animation.space_attach']=[('target','驱动物体（留空时使用最后选择）','source','','载入驱动物体后，再选择要附着的控制器'),('translation','新控制器允许平移跟随','bool',True),('rotation','新控制器允许旋转跟随','bool',True)]
+FORMS['animation.space_detach']=[]
+FORMS['animation.space_inspect']=[]
+HELP['animation.space_prepare']='选择控制器。工具在其上方创建父级控制组和补偿组，并保留控制器的现有动画。引用控制器需要先在来源场景准备这些组。两个方向不能同时关闭。操作可以整次撤销。'
+HELP['animation.space_attach']='选择需要附着的控制器，再指定驱动物体。首次操作会创建父级控制组、补偿组与父子约束。后续操作可以切换到另一驱动物体。工具在当前帧用阶梯关键帧切换约束权重，并补偿控制器位置。控制器自身的动画保持可编辑。操作可以整次撤销。'
+HELP['animation.space_detach']='选择已经附着的控制器。工具在当前帧把目标权重设为零，并用补偿组关键帧保持控制器位置。此前的附着关键帧保留。操作可以整次撤销。'
+HELP['animation.space_inspect']='选择控制器。工具列出父级控制组、补偿组、当前驱动物体，以及各个目标的权重和切换关键帧。该操作只读取场景。'
+for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect'):
+    SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组和阶梯权重切换。原工具的烘焙、刚体、跳变修复和时间区间仍待迁移。'

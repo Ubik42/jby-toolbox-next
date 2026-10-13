@@ -4,11 +4,11 @@
   "source_total": 225,
   "source_logic_read_full": 62,
   "source_entry_read": 2,
-  "implemented_actions": 193,
-  "verified_actions": 193,
+  "implemented_actions": 197,
+  "verified_actions": 197,
   "covered_sources": 60,
   "active_batch": "017-animation-editing",
-  "next_step": "Continue batch017: implement the fully read ZvParentMaster constraint-switch system, then read reParentPro and continue CurveFilter source research.",
+  "next_step": "Finish ZV Parent Master fix-snap, destroy/bake, key navigation and timeline; then fully read reParentPro and investigate CurveFilter.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -453,10 +453,10 @@
     {
       "id": "017-animation-editing",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 5,
-      "newly_added_actions": 5,
+      "actions": 9,
+      "newly_added_actions": 9,
       "reused_actions": 0,
-      "mapped_sources": 2,
+      "mapped_sources": 3,
       "fully_mapped_sources": 2,
       "fully_read_sources": 3,
       "source_ids": [
@@ -465,15 +465,17 @@
         "4360df10e52e"
       ],
       "source_lines": 2292,
-      "scene_checks": 41,
-      "ui_check_groups": 17,
+      "scene_checks": 53,
+      "ui_check_groups": 23,
       "reports": [
         "reports/validation/batch017-offsets.json",
-        "reports/validation/batch017-anchor.json"
+        "reports/validation/batch017-anchor.json",
+        "reports/validation/batch017-space-switch.json"
       ],
       "ui_reports": [
         "reports/validation/ui017-offsets.json",
-        "reports/validation/ui017-anchor.json"
+        "reports/validation/ui017-anchor.json",
+        "reports/validation/ui017-space-switch.json"
       ],
       "reading_report": "reports/source-audit/offset-keys-reading.json",
       "logic_record": "docs/batches/017-keyframe-offsets.md",
@@ -485,14 +487,15 @@
       "additional_reading_reports": [
         "reports/source-audit/anchor-transform-reading.json",
         "reports/source-audit/zv-parent-master-reading.json"
-      ]
+      ],
+      "partially_mapped_sources": 1
     }
   ],
-  "remaining_unmapped_sources": 164,
-  "ui_integrated_actions": 193,
+  "remaining_unmapped_sources": 163,
+  "ui_integrated_actions": 197,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "offset-and-anchor-workflows-validated-remaining-constraint-sources-in-progress",
+    "status": "space-switch-core-scene-and-gui-validated-remaining-workflows-pending",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -501,14 +504,15 @@
       "fb49bea0a26f"
     ],
     "fully_read_sources": 3,
-    "ready_actions_added": 5,
+    "ready_actions_added": 9,
     "source_coverage_added": 2,
     "remaining": [
-      "ZvParentMaster full workflow implementation and Maya 2025 validation",
+      "Finish ZvParentMaster fix-snap, destroy/bake, navigation and target timeline",
       "reParentPro full source reading and migration",
-      "CurveFilter readable source or author workflow research"
-    ]
+      "CurveFilter readable source or independent behavior research"
+    ],
+    "partially_covered_sources_added": 1
   },
-  "partially_covered_sources": 1,
+  "partially_covered_sources": 2,
   "remaining_not_fully_covered_sources": 165
 }

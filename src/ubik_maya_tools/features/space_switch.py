@@ -1,0 +1,325 @@
+"""Undoable parent-space switching for Maya 2025.
+
+Workflow reference: Paolo Dominici, ZV Parent Master 1.3.2 (MIT).
+This module is an independent implementation; the legacy package is never loaded.
+"""
+from dataclasses import dataclass, field
+
+from ..host.scene import commands, resolve_nodes, node_edit_reason, atomic_undo_group
+
+AXES = 'XYZ'
+CHANNELS = tuple(kind + axis for kind in ('translate', 'rotate') for axis in AXES)
+
+
+@dataclass
+class SpaceResult:
+    changed: list = field(default_factory=list)
+    skipped: dict = field(default_factory=dict)
+    message: str = ''
+    details: list = field(default_factory=list)
+
+
+def _uuid(node):
+    return commands().ls(node, uuid=True)[0]
+
+
+def _node(uuid):
+    found = commands().ls(uuid, long=True) or []
+    if len(found) != 1:
+        raise ValueError('操作期间节点已删除或身份不唯一。')
+    return found[0]
+
+
+def _world(node):
+    return list(commands().xform(node, query=True, worldSpace=True, matrix=True))
+
+
+def _matches(left, right, tolerance=1e-5):
+    return all(abs(a-b) <= tolerance for a,b in zip(left,right))
+
+
+def _marker(node, name):
+    cmds = commands()
+    if not cmds.attributeQuery(name, node=node, exists=True):
+        cmds.addAttr(node, longName=name, attributeType='bool', defaultValue=True)
+
+
+def _control_nodes(control):
+    cmds = commands()
+    snap = (cmds.listRelatives(control, parent=True, fullPath=True) or [None])[0]
+    handle = (cmds.listRelatives(snap, parent=True, fullPath=True) or [None])[0] if snap else None
+    if not snap or not handle or not cmds.attributeQuery('ubikSpaceSnap', node=snap, exists=True) or not cmds.attributeQuery('ubikSpaceHandle', node=handle, exists=True):
+        return None
+    if not cmds.getAttr(snap+'.ubikSpaceSnap') or not cmds.getAttr(handle+'.ubikSpaceHandle'):
+        return None
+    return handle, snap
+
+
+def _constraint(handle):
+    cmds = commands()
+    if not cmds.attributeQuery('ubikSpaceConstraint', node=handle, exists=True):
+        return None
+    connections = cmds.listConnections(handle+'.ubikSpaceConstraint', source=True, destination=False, type='parentConstraint') or []
+    return (cmds.ls(connections[0], long=True) or [None])[0] if connections else None
+
+
+def _preflight_control(control, *, prepare=False):
+    cmds = commands()
+    if cmds.nodeType(control) not in ('transform','joint') or node_edit_reason(control, allow_referenced=not prepare):
+        raise ValueError('控制器需要是未锁定的变换节点或骨骼：'+control)
+    if prepare and cmds.referenceQuery(control, isNodeReferenced=True):
+        raise ValueError('引用控制器需要先在来源场景创建父级控制组和补偿组：'+control)
+    selection = None
+    try:
+        from maya.api import OpenMaya as om
+        selection = om.MSelectionList()
+        selection.add(control)
+        if selection.getDagPath(0).isInstanced():
+            raise ValueError('实例控制器共享动画通道，不能创建独立切换层级：'+control)
+    finally:
+        del selection
+
+
+def _available(control, translation, rotation):
+    cmds = commands()
+    allowed = {}
+    for kind, enabled in (('translate',translation),('rotate',rotation)):
+        for axis in AXES:
+            attr = kind+axis
+            allowed[attr] = bool(enabled and not cmds.getAttr(control+'.'+attr, lock=True))
+    if not any(allowed.values()):
+        raise ValueError('控制器没有可用于空间切换的平移或旋转轴：'+control)
+    return allowed
+
+
+def _create_groups(control, allowed):
+    cmds = commands()
+    control_id = _uuid(control)
+    leaf = control.rsplit('|',1)[-1].rsplit(':',1)[-1]
+    snap = cmds.group(control, name=':'+leaf+'_SN')
+    snap_id = _uuid(snap)
+    handle = cmds.group(snap, name=':'+leaf+'_PH')
+    handle_id = _uuid(handle)
+    control, snap, handle = _node(control_id), _node(snap_id), _node(handle_id)
+    _marker(snap,'ubikSpaceSnap')
+    _marker(handle,'ubikSpaceHandle')
+    for attr,enabled in allowed.items():
+        if not enabled:
+            cmds.setAttr(handle+'.'+attr, lock=True)
+    return control, handle, snap
+
+
+def prepare_space_controls(translation=True, rotation=True, nodes=None):
+    """Insert the two transform groups while preserving local control animation."""
+    cmds = commands()
+    controls = resolve_nodes(nodes)
+    controls.sort(key=lambda node:(node.count('|'),node))
+    plans = []
+    for control in controls:
+        if _control_nodes(control):
+            continue
+        _preflight_control(control,prepare=True)
+        plans.append((_uuid(control),_available(control,translation,rotation),_world(control)))
+    result = SpaceResult()
+    with atomic_undo_group('准备父级切换控制器'):
+        for identity,allowed,world in plans:
+            control,handle,snap = _create_groups(_node(identity),allowed)
+            if not _matches(_world(control),world):
+                raise RuntimeError('创建切换层级后控制器位置发生变化：'+control)
+            result.changed.append(control)
+            result.details.append({'control':control,'handle':handle,'snap':snap})
+    result.message = f'已准备 {len(result.changed)} 个控制器。'
+    return result
+
+
+def _key(plug, time, value):
+    cmds = commands()
+    existing = cmds.keyframe(plug, query=True, time=(time,time), timeChange=True) or []
+    if any(abs(frame-time)<1e-8 for frame in existing):
+        cmds.keyframe(plug, edit=True, time=(time,time), valueChange=value)
+    else:
+        cmds.setKeyframe(plug, time=(time,), value=value)
+    cmds.keyTangent(plug, edit=True, time=(time,time), outTangentType='step')
+
+
+def _target_data(constraint):
+    cmds = commands()
+    targets = cmds.parentConstraint(constraint, query=True, targetList=True) or []
+    aliases = cmds.parentConstraint(constraint, query=True, weightAliasList=True) or []
+    if len(targets) != len(aliases):
+        raise RuntimeError('父子约束的目标和权重数量不一致。')
+    return list(zip(targets,aliases))
+
+
+def _active(constraint):
+    cmds = commands()
+    return [target for target,alias in _target_data(constraint) if cmds.getAttr(constraint+'.'+alias) > .5]
+
+
+def _switch(control, target, start, time):
+    cmds = commands()
+    control_id = _uuid(control)
+    handle,snap = _control_nodes(control)
+    if not handle:
+        raise ValueError('控制器尚未创建空间切换层级：'+control)
+    handle_id,snap_id = _uuid(handle),_uuid(snap)
+    original_control,original_snap = _world(control),_world(snap)
+    initial_snap_values = {attr:cmds.getAttr(snap+'.'+attr,time=start) for attr in CHANNELS}
+    constraint = _constraint(handle)
+    first_constraint = constraint is None
+    if first_constraint and target is None:
+        raise ValueError('控制器还没有可解除的附着目标：'+control)
+    if first_constraint:
+        rest_translate = cmds.getAttr(handle+'.translate')[0]
+        rest_rotate = cmds.getAttr(handle+'.rotate')[0]
+        available = [attr for attr in CHANNELS if not cmds.getAttr(handle+'.'+attr, lock=True)]
+        skip_t = [axis.lower() for axis in AXES if 'translate'+axis not in available]
+        skip_r = [axis.lower() for axis in AXES if 'rotate'+axis not in available]
+        if len(skip_t) == len(skip_r) == 3:
+            raise ValueError('父级控制组没有可用于约束的通道：'+handle)
+        constraint = cmds.parentConstraint(target,handle,maintainOffset=False,
+                                           skipTranslate=skip_t,skipRotate=skip_r,
+                                           name=':ubikSpaceParentConstraint')[0]
+        cmds.setAttr(constraint+'.restTranslate',*rest_translate)
+        cmds.setAttr(constraint+'.restRotate',*rest_rotate)
+        if not cmds.attributeQuery('ubikSpaceConstraint',node=handle,exists=True):
+            cmds.addAttr(handle,longName='ubikSpaceConstraint',attributeType='message')
+        cmds.connectAttr(constraint+'.message',handle+'.ubikSpaceConstraint')
+    data = _target_data(constraint)
+    target_ids = {_uuid(found): alias for found,alias in data}
+    if target and _uuid(target) not in target_ids:
+        cmds.parentConstraint(target,handle,edit=True,maintainOffset=False,weight=0)
+        data = _target_data(constraint)
+        target_ids = {_uuid(found): alias for found,alias in data}
+    if target and _uuid(target) not in target_ids:
+        raise RuntimeError('目标未成功加入父子约束。')
+    if first_constraint and time > start:
+        for _,alias in data:
+            _key(constraint+'.'+alias,start,0.)
+        for attr in CHANNELS:
+            _key(snap+'.'+attr,start,initial_snap_values[attr])
+    if not first_constraint and target:
+        alias = target_ids[_uuid(target)]
+        times = cmds.keyframe(constraint+'.'+alias,query=True,timeChange=True) or []
+        if not times and time > start:
+            _key(constraint+'.'+alias,start,0.)
+    for found,alias in data:
+        value = 1. if target and _uuid(found)==_uuid(target) else 0.
+        _key(constraint+'.'+alias,time,value)
+    for found,alias in data:
+        expected = 1. if target and _uuid(found)==_uuid(target) else 0.
+        actual = cmds.getAttr(constraint+'.'+alias)
+        if abs(actual-expected)>1e-8:
+            raise RuntimeError('切换帧约束权重与目标状态不一致，修改已撤销。')
+    # Changing weights moves PH. Compensate with SN while keeping the control's own keys intact.
+    snap = _node(snap_id)
+    cmds.xform(snap, worldSpace=True, matrix=original_snap)
+    for attr in CHANNELS:
+        _key(snap+'.'+attr,time,cmds.getAttr(snap+'.'+attr))
+    control,handle = _node(control_id),_node(handle_id)
+    if not _matches(_world(control),original_control):
+        raise RuntimeError('切换后控制器世界姿态未能保持，修改已撤销：'+control)
+    return {'control':control,'handle':handle,'snap':snap,'constraint':constraint,
+            'target':target or '', 'time':time}
+
+
+def switch_parent_space(target='', nodes=None, time=None, translation=True, rotation=True):
+    """Attach selected controls to a target at the current frame without a pop."""
+    cmds = commands()
+    controls = resolve_nodes(nodes)
+    if target:
+        target = resolve_nodes([target])[0]
+    else:
+        if len(controls) < 2:
+            raise ValueError('请选择控制器和最后一个驱动物体，或填写驱动物体。')
+        target = controls.pop()
+    if cmds.nodeType(target) not in ('transform','joint'):
+        raise ValueError('驱动物体需要是变换节点或骨骼。')
+    if time is None:
+        time = cmds.currentTime(query=True)
+    elif abs(time-cmds.currentTime(query=True))>1e-8:
+        raise ValueError('切换时间需要与Maya当前帧一致。')
+    start = cmds.playbackOptions(query=True, animationStartTime=True)
+    identities = [_uuid(control) for control in controls if control != target]
+    if not identities:
+        raise ValueError('选择中没有需要切换的控制器。')
+    target_id = _uuid(target)
+    plans = []
+    for identity in identities:
+        control = _node(identity)
+        _preflight_control(control)
+        if target.startswith(control+'|'):
+            raise ValueError('驱动物体位于控制器的子层级中，会形成循环。')
+        if _control_nodes(control) is None and cmds.referenceQuery(control,isNodeReferenced=True):
+            raise ValueError('引用控制器需要先在来源场景创建切换层级：'+control)
+        plans.append((identity, _available(control,translation,rotation),_world(control)))
+    plans.sort(key=lambda item:_node(item[0]).count('|'))
+    result = SpaceResult()
+    with atomic_undo_group('切换父级空间'):
+        for identity,allowed,original in plans:
+            control = _node(identity)
+            if not _control_nodes(control):
+                _create_groups(control,allowed)
+                control = _node(identity)
+            detail = _switch(control,_node(target_id),start,time)
+            if not _matches(_world(_node(identity)),original):
+                raise RuntimeError('多对象切换后控制器世界姿态改变，修改已撤销。')
+            result.changed.append(detail['control'])
+            result.details.append(detail)
+    result.message = f'已将 {len(result.changed)} 个控制器附着到 {_node(target_id)}。'
+    return result
+
+
+def detach_parent_space(nodes=None, time=None):
+    """Return selected controls to their original parent space at this frame."""
+    cmds = commands()
+    controls = resolve_nodes(nodes)
+    if time is None:
+        time = cmds.currentTime(query=True)
+    elif abs(time-cmds.currentTime(query=True))>1e-8:
+        raise ValueError('解除时间需要与Maya当前帧一致。')
+    identities = [_uuid(control) for control in controls]
+    for control in controls:
+        _preflight_control(control)
+        nodes_for_control = _control_nodes(control)
+        if not nodes_for_control or not _constraint(nodes_for_control[0]):
+            raise ValueError('控制器没有本工具建立的父级约束：'+control)
+    result = SpaceResult()
+    with atomic_undo_group('解除父级空间'):
+        for identity in identities:
+            control = _node(identity)
+            handle,_ = _control_nodes(control)
+            constraint = _constraint(handle)
+            if not _active(constraint):
+                result.skipped[control] = '当前帧已是自由状态。'
+                continue
+            detail = _switch(control,None,0.,time)
+            result.changed.append(detail['control'])
+            result.details.append(detail)
+    result.message = f'已解除 {len(result.changed)} 个控制器的附着。'
+    return result
+
+
+def inspect_parent_space(nodes=None):
+    """Read the active target and step-keyed weight channels."""
+    cmds = commands()
+    result = SpaceResult()
+    for control in resolve_nodes(nodes):
+        nodes_for_control = _control_nodes(control)
+        if not nodes_for_control:
+            result.skipped[control] = '控制器尚未准备空间切换。'
+            continue
+        handle,snap = nodes_for_control
+        constraint = _constraint(handle)
+        targets = []
+        if constraint:
+            for target,alias in _target_data(constraint):
+                plug = constraint+'.'+alias
+                targets.append({'target':target,'weight':cmds.getAttr(plug),
+                                'key_times':cmds.keyframe(plug,query=True,timeChange=True) or []})
+        result.changed.append(control)
+        result.details.append({'control':control,'handle':handle,'snap':snap,
+                               'constraint':constraint,'active_targets':_active(constraint) if constraint else [],
+                               'targets':targets})
+    result.message = f'已检查 {len(result.details)} 个控制器。'
+    return result

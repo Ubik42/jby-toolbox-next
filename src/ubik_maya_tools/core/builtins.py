@@ -280,4 +280,10 @@ def builtin_registry():
         ('workbench.graph_editor','打开曲线编辑器与延伸显示','host.graph_editor','show_graph_editor'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.'+module+':'+function,('14e584c4840a',),status='ready'))
     registry.register(ToolSpec('animation.anchor_transform','固定脚步或对象的世界位置','动画','ubik_maya_tools.features.anchor_transform:anchor_transforms',('fb49bea0a26f',),status='ready'))
+    for tool_id,label,function in (
+        ('animation.space_prepare','准备控制器父级切换层级','prepare_space_controls'),
+        ('animation.space_attach','附着或切换控制器父级','switch_parent_space'),
+        ('animation.space_detach','解除控制器父级附着','detach_parent_space'),
+        ('animation.space_inspect','检查控制器父级与切换关键帧','inspect_parent_space'),
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.space_switch:'+function,('4360df10e52e',),status='ready'))
     return registry

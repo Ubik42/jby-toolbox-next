@@ -558,6 +558,14 @@ class ToolWindow(QtWidgets.QMainWindow):
                     for key,label in labels.items():
                         if key in data:QtWidgets.QTreeWidgetItem(root,[label+('（'+data['dimension_unit']+'）' if key in {'length','radius','width','depth'} and data.get('dimension_unit') else ''),str(data[key])])
                     root.setExpanded(True)
+                elif self.current_tool_id=='animation.space_inspect':
+                    data=next(item for item in result.details if item['control']==node)
+                    active='、'.join(target.rsplit('|',1)[-1] for target in data['active_targets']) or '自由状态'
+                    root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],'当前父级：'+active]);root.setToolTip(0,node)
+                    for target in data['targets']:
+                        times='、'.join(f'{time:g}' for time in target['key_times']) or '无关键帧'
+                        QtWidgets.QTreeWidgetItem(root,[target['target'].rsplit('|',1)[-1],f"权重 {target['weight']:g} · 切换帧 {times}"])
+                    root.setExpanded(True)
                 else:self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             for node,reason in result.skipped.items():
                 self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
