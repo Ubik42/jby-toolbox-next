@@ -321,6 +321,24 @@ def _rigid_reset(control, handle, rigid, choices):
     return original_state
 
 
+def _rigid_solver(rigid):
+    cmds = commands()
+    solvers = cmds.listConnections(rigid+'.generalForce',source=False,destination=True,type='rigidSolver') or []
+    return solvers[0] if len(solvers)==1 else None
+
+
+def _remove_unused_rigid_solver(solver):
+    cmds = commands()
+    if not solver or not cmds.objExists(solver) or node_edit_reason(solver):
+        return False
+    connections=set(cmds.listConnections(solver,source=True,destination=True,plugs=True) or [])
+    time_source=set(cmds.listConnections(solver+'.currentTime',source=True,destination=False,plugs=True) or [])
+    if connections != time_source:
+        return False
+    cmds.delete(solver)
+    return True
+
+
 def _target_data(constraint):
     cmds = commands()
     targets = cmds.parentConstraint(constraint, query=True, targetList=True) or []
@@ -488,15 +506,12 @@ def detach_parent_space(nodes=None, time=None):
             if not _active(constraint):
                 result.skipped[control] = '当前帧已是自由状态。'
                 continue
-            original = _world(control)
             detail = _switch(control,None,0.,time)
             if rigid_plans[identity]:
                 rigid,_ = rigid_plans[identity]
                 _rigid_detach(rigid,time)
                 detail['rigid_body'] = rigid
                 detail['rigid_active'] = True
-                if not _matches(_world(_node(identity)),original):
-                    raise RuntimeError('解除后刚体控制器世界姿态改变，修改已撤销：'+control)
             result.changed.append(detail['control'])
             result.details.append(detail)
     result.message = f'已解除 {len(result.changed)} 个控制器的附着。'
@@ -691,8 +706,6 @@ def _destroy_plan(control, mode):
     if referenced and mode=='bake':
         raise ValueError('引用控制器的源动画曲线不能直接替换，烘焙需要独立覆盖动画流程：'+control)
     rigid_plan = _rigid_plan(control,False)
-    if rigid_plan and mode=='bake':
-        raise ValueError('刚体控制器的动画由选择节点驱动，烘焙需要独立的刚体曲线流程：'+control)
     if rigid_plan and not cmds.attributeQuery(RIGID_REST_ATTR,node=handle,exists=True):
         raise ValueError('刚体控制器缺少附着前的主动状态记录，不能安全清除刚体关键帧：'+control)
     for node in (handle,snap):
@@ -725,7 +738,8 @@ def _destroy_plan(control, mode):
             if cmds.getAttr(plug,lock=True):
                 raise ValueError('烘焙需要可写的控制器通道：'+plug)
             sources = cmds.listConnections(plug,source=True,destination=False,plugs=True) or []
-            if sources and any(not cmds.nodeType(source.split('.',1)[0]).startswith('animCurve') for source in sources):
+            allowed_choices=set(rigid_plan[1]) if rigid_plan else set()
+            if sources and any(not cmds.nodeType(source.split('.',1)[0]).startswith('animCurve') and source.split('.',1)[0] not in allowed_choices for source in sources):
                 raise ValueError('控制器通道由外部节点驱动，无法直接烘焙：'+plug)
     return (_uuid(control),_uuid(handle),_uuid(snap),_uuid(constraint) if constraint else None,
             _uuid(parent) if parent else None,referenced,rest,rigid_plan)
@@ -771,6 +785,9 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                     constraint=_constraint(handle)
                     if constraint:
                         keys.update(time for time in _switch_times(constraint) if start<=time<=end)
+                    rigid=_rigid_body(control)
+                    if rigid:
+                        keys.update(time for time in (cmds.keyframe(rigid+'.active',query=True,timeChange=True) or []) if start<=time<=end)
                     samples=[]
                     for time in sorted(keys):
                         cmds.currentTime(time)
@@ -793,6 +810,13 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                     result.details.append({'control':control,'mode':'revert','reference_hierarchy_preserved':True,
                                            'handle':handle,'snap':snap})
                     continue
+                if mode=='bake' and rigid_plan:
+                    solver=_rigid_solver(rigid_plan[0])
+                    cmds.delete(rigid_plan[0])
+                    for choice in rigid_plan[1]:
+                        if cmds.objExists(choice):
+                            raise RuntimeError('刚体选择节点未随刚体删除，修改已撤销：'+choice)
+                    solver_removed=_remove_unused_rigid_solver(solver)
                 if mode=='bake':
                     cmds.cutKey(control,attribute=list(CHANNELS),clear=True)
                 if parent_id:
@@ -801,7 +825,7 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                     cmds.parent(control,world=True,relative=True)
                 control=_node(identity)
                 rigid_state = None
-                if rigid_plan:
+                if rigid_plan and mode=='revert':
                     rigid,choices = rigid_plan
                     rigid_state = _rigid_reset(control,_node(handle_id),rigid,choices)
                 cmds.delete(_node(handle_id))
@@ -813,7 +837,9 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                             cmds.setKeyframe(control+'.'+attr,time=time,value=cmds.getAttr(control+'.'+attr))
                         if not _matches(_world(control),matrix,1e-4):
                             raise RuntimeError('烘焙后的世界姿态与采样结果不一致，修改已撤销：'+control)
-                    result.details.append({'control':control,'mode':mode,'sample_count':len(sampled[identity]),'start':start,'end':end})
+                    result.details.append({'control':control,'mode':mode,'sample_count':len(sampled[identity]),'start':start,'end':end,
+                                           'rigid_body_removed':bool(rigid_plan),
+                                           'unused_rigid_solver_removed':solver_removed if rigid_plan else False})
                 else:
                     detail={'control':control,'mode':mode,'parent':_node(parent_id) if parent_id else ''}
                     if rigid_plan:

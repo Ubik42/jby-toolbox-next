@@ -457,15 +457,16 @@
   "scene_report": "reports/validation/batch017-space-switch.json",
   "gui_report": "reports/validation/ui017-space-switch.json",
   "remaining_workflows": [
-    "rigid-body animation bake through choice-driven channels",
-    "referenced control bake with independent override animation"
+    "referenced control bake with independent override animation",
+    "baked-curve cleanup and snap-group selection parity"
   ],
   "additional_scene_reports": [
     "reports/validation/batch017-space-events.json",
     "reports/validation/batch017-space-destroy.json",
     "reports/validation/batch017-space-legacy.json",
     "reports/validation/batch017-space-reference-destroy.json",
-    "reports/validation/batch017-space-rigid.json"
+    "reports/validation/batch017-space-rigid.json",
+    "reports/validation/batch017-space-rigid-bake.json"
   ],
   "additional_gui_reports": [
     "reports/validation/ui017-space-events.json",
@@ -473,6 +474,7 @@
     "reports/validation/ui017-space-live-timeline.json",
     "reports/validation/ui017-space-legacy.json",
     "reports/validation/ui017-space-reference-destroy.json",
-    "reports/validation/ui017-space-rigid.json"
+    "reports/validation/ui017-space-rigid.json",
+    "reports/validation/ui017-space-rigid-bake.json"
   ]
 }

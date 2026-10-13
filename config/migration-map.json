@@ -5685,8 +5685,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ]
   },
   {
@@ -5712,8 +5712,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ],
     "additional_validation_reports": [
       "reports/validation/batch017-space-rigid.json"
@@ -5745,8 +5745,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ],
     "additional_validation_reports": [
       "reports/validation/batch017-space-rigid.json"
@@ -5778,8 +5778,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ]
   },
   {
@@ -5805,8 +5805,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ],
     "additional_validation_reports": [
       "reports/validation/batch017-space-rigid.json"
@@ -5838,8 +5838,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ]
   },
   {
@@ -5865,8 +5865,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ]
   },
   {
@@ -5892,8 +5892,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ]
   },
   {
@@ -5919,16 +5919,18 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ],
     "additional_validation_reports": [
       "reports/validation/batch017-space-reference-destroy.json",
-      "reports/validation/batch017-space-rigid.json"
+      "reports/validation/batch017-space-rigid.json",
+      "reports/validation/batch017-space-rigid-bake.json"
     ],
     "additional_ui_validation_reports": [
       "reports/validation/ui017-space-reference-destroy.json",
-      "reports/validation/ui017-space-rigid.json"
+      "reports/validation/ui017-space-rigid.json",
+      "reports/validation/ui017-space-rigid-bake.json"
     ]
   },
   {
@@ -5954,8 +5956,8 @@
     ],
     "source_implementation_complete": false,
     "source_remaining_workflows": [
-      "rigid-body animation bake through choice-driven channels",
-      "referenced control bake with independent override animation"
+      "referenced control bake with independent override animation",
+      "baked-curve cleanup and snap-group selection parity"
     ]
   }
 ]

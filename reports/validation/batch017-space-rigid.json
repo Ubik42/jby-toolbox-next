@@ -25,7 +25,7 @@
     "rejected-rigid-scene-untouched",
     "preexisting-passive-animation-rejected",
     "rejected-passive-scene-untouched",
-    "rigid-bake-rejected-before-writes",
+    "missing-rigid-rest-refuses-bake",
     "rejected-rigid-bake-preserves-attachment",
     "missing-rigid-rest-refuses-retarget",
     "missing-rigid-rest-refuses-detach",

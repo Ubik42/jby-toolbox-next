@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "tools": 203,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 234,
+  "scene_groups_added": 14,
+  "ui_groups_added": 4,
+  "batch_scene_groups": 157,
+  "batch_ui_groups": 57,
+  "source_workflows_remaining": [
+    "referenced control bake with independent override animation",
+    "baked-curve cleanup and snap-group selection parity"
+  ],
+  "mirror_hashes_verified": {
+    "docs/batches/017-zv-parent-master-reading.md": "64226e1b0c3cbb557e9a474a047410d1d0ff4b391b20890923f5af450eb52cf9",
+    "reports/validation/batch017-space-rigid-bake.json": "f3614ec20ff8b3ec7269f71390984e0658a6c09ff5e5ff4a18fcb363459c1adf",
+    "reports/validation/ui017-space-rigid-bake.json": "96479287ab645398c0bf4222c66018888de187a9d7e575b6717184d6c68ad9d3",
+    "reports/images/workbench-space-rigid-bake.png": "bbb3683804cac6616e608ffced1def803969600491581ebe3ef3233a3300e208",
+    "reports/source-audit/zv-parent-master-reading.json": "f79dfdf7af35cd71634ee1701c4a6a63fbe7c60714de8b818597f8b94d46ea0e",
+    "reports/migration-coverage.csv": "32f60bcf37370ceacfb7f218abad88c78b9ccc883940bc749e8b8bd9fd8181f7",
+    "config/development-state.json": "bc51e3d4707b5614e1999701aebe0fce5a33d12bd68c8b772aca4a68630519db"
+  },
+  "legacy_executed": false
+}

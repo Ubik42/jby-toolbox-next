@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-bake-button-removes-rigid-and-space-hierarchy",
+    "native-bake-button-writes-six-direct-curves",
+    "rigid-bake-result-render",
+    "native-rigid-bake-undo-restores-network"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}
