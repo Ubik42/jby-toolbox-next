@@ -133,4 +133,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 新增切换帧流程通过15组独立场景检查和6组真实窗口检查。工作台核对当时全部201个入口，实际点击切换帧跳转、关键帧选择、区间查看和跳变修复。图形会话绘制了彩色时间条，截图为`reports/images/workbench-space-intervals.png`。报告为`reports/validation/batch017-space-events.json`与`reports/validation/ui017-space-events.json`。
 
-恢复或烘焙后销毁流程通过13组独立场景检查和4组真实窗口检查。检查核对骨骼方向、原局部动画、烘焙后的世界矩阵、整次撤销、额外子对象与锁定通道预检。工作台实际执行了恢复与烘焙按钮，核对了全部202个入口与采样步长参数。报告为`reports/validation/batch017-space-destroy.json`及`reports/validation/ui017-space-destroy.json`；截图为`reports/images/workbench-space-destroy.png`。该来源的刚体、引用层级销毁、旧层级转换与时间条自动刷新仍待验收。
+恢复或烘焙后销毁流程通过13组独立场景检查和4组真实窗口检查。检查核对骨骼方向、原局部动画、烘焙后的世界矩阵、整次撤销、额外子对象与锁定通道预检。工作台实际执行了恢复与烘焙按钮，核对了全部202个入口与采样步长参数。报告为`reports/validation/batch017-space-destroy.json`及`reports/validation/ui017-space-destroy.json`；截图为`reports/images/workbench-space-destroy.png`。
+
+彩色时间条的实时更新又通过7组真实窗口检查。检查实际移动约束权重关键帧、撤销、修改范围、移动当前帧，并在区间右键菜单选中驱动物体。工具切换后，专用刷新定时器已停止。报告为`reports/validation/ui017-space-live-timeline.json`；截图为`reports/images/workbench-space-live-timeline.png`。该来源仍需验证刚体、引用层级销毁和旧层级转换。

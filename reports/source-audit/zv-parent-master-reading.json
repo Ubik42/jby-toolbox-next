@@ -112,7 +112,7 @@
         1057
       ],
       "behavior": "旧 Maya 命令界面、彩色目标区间、脚本回调；迁移至统一 PySide6 工作台。",
-      "implementation_status": "partially-implemented"
+      "implementation_status": "implemented-and-scene-gui-validated"
     }
   ],
   "functions": [
@@ -331,56 +331,56 @@
       "start_line": 849,
       "end_line": 886,
       "workflow": "界面和时间条",
-      "implementation_status": "partially-implemented"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "timeline",
       "start_line": 887,
       "end_line": 923,
       "workflow": "界面和时间条",
-      "implementation_status": "partially-implemented"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_refrTimeForm",
       "start_line": 924,
       "end_line": 1020,
       "workflow": "界面和时间条",
-      "implementation_status": "partially-implemented"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "pmScriptJob",
       "start_line": 1021,
       "end_line": 1028,
       "workflow": "界面和时间条",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "pmScriptJobCmd",
       "start_line": 1029,
       "end_line": 1032,
       "workflow": "界面和时间条",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_crop",
       "start_line": 1033,
       "end_line": 1040,
       "workflow": "界面和时间条",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_getColor",
       "start_line": 1041,
       "end_line": 1049,
       "workflow": "界面和时间条",
-      "implementation_status": "partially-implemented"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_getTimelineWinSize",
       "start_line": 1050,
       "end_line": 1057,
       "workflow": "界面和时间条",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     }
   ],
   "call_graph": {
@@ -458,8 +458,7 @@
   "remaining_workflows": [
     "rigid-body active/passive state and bake behavior",
     "destroy referenced prebuilt _PH/_SN hierarchy safely",
-    "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion",
-    "refresh colored parent timeline when scene keys or time change"
+    "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
   ],
   "additional_scene_reports": [
     "reports/validation/batch017-space-events.json",
@@ -467,6 +466,7 @@
   ],
   "additional_gui_reports": [
     "reports/validation/ui017-space-events.json",
-    "reports/validation/ui017-space-destroy.json"
+    "reports/validation/ui017-space-destroy.json",
+    "reports/validation/ui017-space-live-timeline.json"
   ]
 }

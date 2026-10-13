@@ -1781,8 +1781,7 @@
     "remaining_workflows": [
       "rigid-body active/passive state and bake behavior",
       "destroy referenced prebuilt _PH/_SN hierarchy safely",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion",
-      "refresh colored parent timeline when scene keys or time change"
+      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
     ],
     "scene_report": "reports/validation/batch017-space-switch.json",
     "ui_report": "reports/validation/ui017-space-switch.json",
@@ -1792,7 +1791,8 @@
     ],
     "additional_ui_reports": [
       "reports/validation/ui017-space-events.json",
-      "reports/validation/ui017-space-destroy.json"
+      "reports/validation/ui017-space-destroy.json",
+      "reports/validation/ui017-space-live-timeline.json"
     ]
   }
 ]

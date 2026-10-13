@@ -72,6 +72,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         self._refresh_requested=False
         self.rename_timer=QtCore.QTimer(self);self.rename_timer.setSingleShot(True);self.rename_timer.setInterval(120);self.rename_timer.timeout.connect(self.preview_names)
         self.refresh_timer=QtCore.QTimer(self);self.refresh_timer.setSingleShot(True);self.refresh_timer.setInterval(40);self.refresh_timer.timeout.connect(self.refresh_selection)
+        self.space_timer=QtCore.QTimer(self);self.space_timer.setInterval(500);self.space_timer.timeout.connect(self.refresh_space_timeline)
+        self.space_timeline_ids=[]
         central = QtWidgets.QWidget()
         self.setCentralWidget(central)
         layout = QtWidgets.QVBoxLayout(central)
@@ -199,6 +201,8 @@ class ToolWindow(QtWidgets.QMainWindow):
         if self.tools.count():
             self.tools.setCurrentRow(row)
         else:
+            self.space_timer.stop()
+            self.space_timeline_ids=[]
             self.close_inspector()
             self.rename_timer.stop()
             self.stop_drawing()
@@ -225,6 +229,8 @@ class ToolWindow(QtWidgets.QMainWindow):
     def _tool_changed(self, current, previous):
         if not current:
             return
+        self.space_timer.stop()
+        self.space_timeline_ids=[]
         self.close_inspector()
         self.rename_timer.stop()
         self.rename_auto=None
@@ -325,7 +331,11 @@ class ToolWindow(QtWidgets.QMainWindow):
         if spec.id=='animation.space_intervals':
             from .space_timeline import SpaceTimeline
             self.space_timeline=SpaceTimeline(self)
+            self.space_timeline.target_selected.connect(self.select_space_timeline_node)
+            self.space_timeline.control_selected.connect(self.select_space_timeline_node)
+            self.space_timeline.repair_requested.connect(self.repair_space_timeline_control)
             form.addRow('父级时间区间',self.space_timeline)
+            self.space_timer.start()
         self.scroll.setWidget(container)
         is_rename = spec.id=='name.rename'
         self.drawing_stop.setVisible(spec.id=='joint.draw')
@@ -573,14 +583,13 @@ class ToolWindow(QtWidgets.QMainWindow):
                     root.setExpanded(True)
                 elif self.current_tool_id=='animation.space_intervals':
                     data=next(item for item in result.details if item['control']==node)
-                    root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],f"{len(data['intervals'])} 段父级区间"]);root.setToolTip(0,node)
-                    for interval in data['intervals']:
-                        target='、'.join(item.rsplit('|',1)[-1] for item in interval['targets']) or '自由状态'
-                        QtWidgets.QTreeWidgetItem(root,[f"{interval['start']:g}–{interval['end_exclusive']:g}（不含右端）",target])
-                    root.setExpanded(True)
+                    self.add_space_interval_rows(data)
                 else:self.add_result(node.rsplit('|',1)[-1],'已完成',node)
             if self.current_tool_id=='animation.space_intervals' and self.space_timeline:
                 self.space_timeline.set_records(result.details)
+                from maya import cmds
+                self.space_timeline_ids=[cmds.ls(item['control'],uuid=True)[0] for item in result.details]
+                self.space_timeline.set_current_time(cmds.currentTime(query=True))
             for node,reason in result.skipped.items():
                 self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
             self.display_weight_rows(getattr(result,'weights',{}))
@@ -594,6 +603,62 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.refresh_selection()
         except Exception as exc:
             self.show_error(str(exc))
+
+    def add_space_interval_rows(self,data):
+        node=data['control']
+        root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],f"{len(data['intervals'])} 段父级区间"])
+        root.setToolTip(0,node)
+        for interval in data['intervals']:
+            target='、'.join(item.rsplit('|',1)[-1] for item in interval['targets']) or '自由状态'
+            QtWidgets.QTreeWidgetItem(root,[f"{interval['start']:g}–{interval['end_exclusive']:g}（不含右端）",target])
+        root.setExpanded(True)
+
+    def refresh_space_timeline(self):
+        if self.closing or self.current_tool_id!='animation.space_intervals' or not self.space_timeline:
+            return
+        from maya import cmds
+        self.space_timeline.set_current_time(cmds.currentTime(query=True))
+        if not self.space_timeline_ids:
+            return
+        try:
+            controls=[]
+            for identity in self.space_timeline_ids:
+                found=cmds.ls(identity,long=True) or []
+                if len(found)!=1:raise ValueError('原控制器已从场景移除。')
+                controls.append(found[0])
+            from ..features.space_switch import inspect_space_intervals
+            result=inspect_space_intervals(nodes=controls,**self.parameters())
+        except (ValueError,RuntimeError) as exc:
+            if '原控制器已从场景移除' in str(exc):
+                self.space_timeline_ids=[]
+                self.space_timeline.set_records([])
+                self.result.clear()
+            self.status.setText('父级时间条需要有效场景与范围：'+str(exc))
+            return
+        if result.details!=self.space_timeline.records:
+            self.space_timeline.set_records(result.details)
+            self.result.clear()
+            for data in result.details:self.add_space_interval_rows(data)
+            self.status.setText('父级时间区间已随场景更新。')
+
+    def select_space_timeline_node(self,node):
+        try:
+            from maya import cmds
+            from ..host.scene import atomic_undo_group
+            if not cmds.objExists(node):raise ValueError('时间条中的对象已从场景移除。')
+            with atomic_undo_group('选择父级时间条对象',restore_selection=False):
+                cmds.select(node,replace=True)
+            self.refresh_selection()
+            self.status.setText('已选择 '+node.rsplit('|',1)[-1]+'。')
+        except Exception as exc:self.show_error(str(exc))
+
+    def repair_space_timeline_control(self,control):
+        try:
+            from ..features.space_switch import repair_space_snap
+            result=repair_space_snap(range_mode='playback',nodes=[control])
+            self.status.setText(result.message)
+            self.refresh_space_timeline()
+        except Exception as exc:self.show_error(str(exc))
 
     def select_spring_proxies(self):
         try:
@@ -678,7 +743,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             stream.write(json.dumps(row,ensure_ascii=False)+'\n')
 
     def closeEvent(self,event):
-        self.closing=True;self.rename_timer.stop();self.refresh_timer.stop();self.close_inspector()
+        self.closing=True;self.rename_timer.stop();self.refresh_timer.stop();self.space_timer.stop();self.close_inspector()
         if hasattr(self,'events'):self.events.close()
         self.stop_drawing()
         self.stop_weights()

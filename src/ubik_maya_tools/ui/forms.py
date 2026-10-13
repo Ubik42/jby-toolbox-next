@@ -773,7 +773,7 @@ HELP['animation.space_detach']='选择已经附着的控制器。工具在当前
 HELP['animation.space_inspect']='选择控制器。工具列出父级控制组、补偿组、当前驱动物体，以及各个目标的权重和切换关键帧。该操作只读取场景。'
 HELP['animation.space_keys_select']='选择控制器。工具同时选中父级约束和补偿组。用户可以在Maya时间轴或曲线编辑器中一起移动两类切换关键帧。选择操作支持撤销。'
 HELP['animation.space_key_jump']='选择控制器。工具根据实际约束权重关键帧跳转到上一或下一切换帧。当前方向没有关键帧时会说明原因。时间位置变化支持撤销。'
-HELP['animation.space_intervals']='选择控制器。工具按播放范围或手动起止帧显示自由状态与各个驱动物体占用的时间区间。右侧端点不属于该区间；下一条区间从该帧开始。该操作只读取场景。'
+HELP['animation.space_intervals']='选择控制器。工具按播放范围或手动起止帧显示自由状态与各个驱动物体占用的时间区间。右侧端点不属于该区间；下一条区间从该帧开始。打开时间条后，当前帧、切换关键帧、撤销和范围输入会自动刷新。右键单击彩色区间可以选择驱动物体、选择控制器或修复播放范围内的切换跳变。'
 HELP['animation.space_repair']='用户一起移动了父级约束和补偿组的切换关键帧后，可以选择控制器并修复当前帧或播放范围。工具临时还原切换前的父级关系，计算该帧应保持的世界位置，然后重写补偿关键帧。工具保留当前时间和选择，整批修复支持撤销。'
 HELP['animation.space_destroy']='选择本工具准备过的控制器。恢复模式删除父级约束和两层工具组，保留控制器原有局部动画。烘焙模式按动画范围逐帧记录世界姿态，移除工具组后写入控制器的平移与旋转关键帧。烘焙会替换这些通道的原关键帧，范围外动画需要单独处理。引用层级、额外子对象、锁定通道或非动画曲线输入会被拒绝。整批操作可以撤销。'
 for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect','animation.space_keys_select','animation.space_key_jump','animation.space_intervals','animation.space_repair','animation.space_destroy'):

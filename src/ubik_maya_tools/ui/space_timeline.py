@@ -8,9 +8,14 @@ COLORS = ('#6fb7ee','#ed9c64','#98d68b','#db8bdd','#e6cd70','#73d5d1','#e88eac')
 
 
 class SpaceTimeline(QtWidgets.QWidget):
+    target_selected=QtCore.Signal(str)
+    control_selected=QtCore.Signal(str)
+    repair_requested=QtCore.Signal(str)
+
     def __init__(self, parent=None):
         super().__init__(parent)
         self.records=[]
+        self.current_time=None
         self.setMouseTracking(True)
         self.setAccessibleName('父级目标时间区间图')
         self.setMinimumHeight(92)
@@ -25,6 +30,11 @@ class SpaceTimeline(QtWidgets.QWidget):
         self.setMinimumHeight(max(92,32+len(records)*38))
         self.updateGeometry()
         self.update()
+
+    def set_current_time(self,time):
+        if self.current_time!=time:
+            self.current_time=time
+            self.update()
 
     def _color(self,targets):
         if not targets:return QtGui.QColor('#596675')
@@ -50,7 +60,7 @@ class SpaceTimeline(QtWidgets.QWidget):
             for item in row['intervals']:
                 left=x+width*(item['start']-start)/span
                 right=x+width*(item['end_exclusive']-start)/span
-                segments.append((QtCore.QRectF(left,y,max(right-left,1),25),item))
+                segments.append((QtCore.QRectF(left,y,max(right-left,1),25),item,row['control']))
         return segments
 
     def paintEvent(self,event):
@@ -69,7 +79,7 @@ class SpaceTimeline(QtWidgets.QWidget):
         for index,row in enumerate(self.records):
             label=row['control'].rsplit('|',1)[-1]
             painter.drawText(8,25+index*38,130,25,QtCore.Qt.AlignmentFlag.AlignVCenter,label)
-        for rect,item in self._segments():
+        for rect,item,_ in self._segments():
             painter.setPen(QtCore.Qt.PenStyle.NoPen)
             painter.setBrush(self._color(item['targets']))
             painter.drawRoundedRect(rect,3,3)
@@ -78,11 +88,31 @@ class SpaceTimeline(QtWidgets.QWidget):
                 text='、'.join(target.rsplit('|',1)[-1] for target in item['targets']) or '自由'
                 painter.drawText(rect.adjusted(5,0,-5,0),QtCore.Qt.AlignmentFlag.AlignCenter,
                                  painter.fontMetrics().elidedText(text,QtCore.Qt.TextElideMode.ElideRight,int(rect.width()-10)))
+        if self.current_time is not None and start<=self.current_time<end:
+            marker=x+width*(self.current_time-start)/max(end-start,1e-8)
+            painter.setPen(QtGui.QPen(QtGui.QColor('#ffcf58'),2))
+            painter.drawLine(QtCore.QPointF(marker,20),QtCore.QPointF(marker,22+len(self.records)*38))
 
     def mouseMoveEvent(self,event):
-        for rect,item in self._segments():
+        for rect,item,_ in self._segments():
             if rect.contains(event.position()):
                 text='、'.join(item['targets']) or '自由状态'
                 self.setToolTip(f"{item['start']:g} 至 {item['end_exclusive']:g}（右侧不含）\n{text}")
                 return
         self.setToolTip('')
+
+    def contextMenuEvent(self,event):
+        for rect,item,control in self._segments():
+            if not rect.contains(event.pos()):continue
+            menu=QtWidgets.QMenu(self)
+            target=item['targets'][0] if len(item['targets'])==1 else None
+            select_target=menu.addAction('选择驱动物体') if target else None
+            select_control=menu.addAction('选择控制器')
+            fix=menu.addAction('修复播放范围内切换跳变')
+            chosen=menu.exec(event.globalPos())
+            if chosen==select_target:self.target_selected.emit(target)
+            elif chosen==select_control:self.control_selected.emit(control)
+            elif chosen==fix:self.repair_requested.emit(control)
+            event.accept()
+            return
+        super().contextMenuEvent(event)
