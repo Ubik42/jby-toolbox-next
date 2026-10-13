@@ -340,7 +340,17 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.widgets['search'][1].textChanged.connect(self.update_rename_fields)
             self.update_rename_fields()
             self.invalidate_preview()
+        if spec.id=='animation.anchor_transform':
+            self.widgets['range_mode'][1].currentIndexChanged.connect(self.update_anchor_fields)
+            self.widgets['driver'][1].textChanged.connect(self.update_anchor_fields)
+            self.update_anchor_fields()
         if self.inspector:self.inspector.refresh(force=True)
+
+    def update_anchor_fields(self,*args):
+        if self.current_tool_id!='animation.anchor_transform':return
+        manual=self.widgets['range_mode'][1].currentData()=='manual'
+        for name in ('start','end'):self.widgets[name][1].setEnabled(manual)
+        self.widgets['driver_mode'][1].setEnabled(bool(self.widgets['driver'][1].text().strip()))
 
     def update_rename_fields(self,*args):
         if self.current_tool_id!='name.rename':return

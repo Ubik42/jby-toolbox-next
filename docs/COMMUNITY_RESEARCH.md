@@ -19,3 +19,5 @@ GitHub 的 `Jinbaoyang maya` 与 `MS_Toolkit maya` 仓库搜索结果为 0。`MS
 2026-10-11 蒙皮批次发现包内独立工具的作者重构：[Perry Leijten 的 SkinningTools v5](https://peerke.gumroad.com/l/SkinTools_v5)。作者发布页的 5.0.20240512 记录明确写出 Maya 2025 和 Maya 2024 支持。[作者源码仓库](https://github.com/peerke88/SkinningTools) 的 README 明确说明该仓库重构原 SkinningTools，目标包括 Python 3 和场景逻辑分离。这项上游对应原包中的 skinningTool，属于单项工具的现成参考。
 
 本机参考副本为 D:/3D/_tools/_reference/_maya/SkinningTools-upstream，固定提交为 2d712f9dd844112d7457324b85e6c351e60f66b1。开发者静态读取 UI/qt_util.py，确认它导入 PySide6 和 shiboken6。Maya/plugin 目录包含 averageWeightPerryCpp、smoothBrushRodCpp 和 skinToolWeightsCpp 的 Maya 2025 二进制目录。开发者没有运行这些二进制，也没有安装上游工具。该工具的完整功能、各组件许可和 Maya 2025 实际效果仍待核对。
+
+2026-10-12 核对脚步定位工具作者上游。原rjAnchorTransform地址重定向到 [maya-anchor-transform](https://github.com/robertjoosten/maya-anchor-transform)。本机固定提交为c0ca52f7638dfb942331cbc15b980f6c50c5a7e3，日期2020-03-20，版本0.1.1。实际命令与辅助模块仍包含PySide/PySide2、unicode和long。工程保留GPL-3.0来源许可，并独立实现Maya2025矩阵与关键帧流程。该上游作为静态参考，未安装或运行。

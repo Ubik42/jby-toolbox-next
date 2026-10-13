@@ -10,8 +10,8 @@
   "source_sha256": "a06ee6579f8c514afa5ccbfe12a39f95def58b233a154d609e668b5a82a0a106",
   "reference_root": "D:/3D/_tools/_reference/_maya/jby-toolbox-4.3.18",
   "catalog": "reports/source-audit/tool-catalog.json",
-  "implemented_tools": 192,
-  "maya_validated_tools": 192,
+  "implemented_tools": 193,
+  "maya_validated_tools": 193,
   "next_batch": "017-animation-editing",
   "minimum_maya": "2025",
   "qt_runtime_by_maya": {
@@ -68,5 +68,23 @@
       "native_scene_dependency": "while-controller-binding-is-live",
       "result_bake_removes_plugin_nodes": true
     }
-  ]
+  ],
+  "anchor_upstream_reference": {
+    "url": "https://github.com/robertjoosten/maya-anchor-transform",
+    "local_path": "D:\\3D\\_tools\\_reference\\_maya\\maya-anchor-transform-upstream",
+    "commit": "c0ca52f7638dfb942331cbc15b980f6c50c5a7e3",
+    "commit_date": "2020-03-20",
+    "version": "0.1.1",
+    "static_read_files": [
+      "scripts/anchorTransform/__init__.py",
+      "scripts/anchorTransform/commands.py",
+      "scripts/anchorTransform/utils.py"
+    ],
+    "qt": "PySide/PySide2",
+    "python2_identifiers": [
+      "unicode",
+      "long"
+    ],
+    "runtime_validated": false
+  }
 }

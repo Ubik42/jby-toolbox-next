@@ -753,3 +753,7 @@ HELP['animation.select_time_curves']='工具选择当前场景全部以时间为
 HELP['workbench.graph_editor']='工具打开 Maya 原生曲线编辑器或指定的组合布局。用户可以显示、隐藏或切换曲线在关键帧范围外的延伸。工具需要 Maya 图形界面。'
 for _id in ('animation.offset_keys','animation.infinity','animation.select_time_curves','workbench.graph_editor'):
     SOURCES[_id]='Carlos Rico Adega，Offset Keyframes 1.1.0（2015）；原始 MEL 附 MIT 许可。工程独立实现 Python 场景操作。'
+
+FORMS['animation.anchor_transform']=[('driver','跟随的驱动物体（留空固定在世界中）','source','','载入驱动物体后，再选择需要固定的控制器或骨骼'),('range_mode','时间范围','choice','selected',[('时间轴选区','selected'),('手动起止帧','manual'),('播放范围','playback')]),('start','开始帧','float',1.,-100000.,100000.),('end','结束帧（包含）','float',24.,-100000.,100000.),('sample','采样间隔','float',1.,.001,10000.),('driver_mode','驱动计算方式','choice','relative',[('保持相对驱动物体的位置','relative'),('按原工具矩阵顺序计算','legacy')]),('skip_uneditable','跳过锁定或受驱动的通道','bool',False),('include_shear','写入保持世界姿态所需的错切','bool',True)]
+HELP['animation.anchor_transform']='用户选择脚部控制器、物体或骨骼，并指定需要固定的时间段。驱动物体留空时，工具保持范围首帧的世界姿态；填写驱动物体后，工具保持首帧的相对姿态。工具逐采样时刻写入位置、旋转、缩放与错切关键帧，并保留范围外关键帧。时间轴选区使用Maya显示的实际选中帧，手动结束帧包含在范围内。跳过不可编辑通道可能导致部分固定。操作支持整次撤销。'
+SOURCES['animation.anchor_transform']='Robert Joosten · rjAnchorTransform 0.1.0 · 原包附GPL-3.0许可；作者上游为maya-anchor-transform 0.1.1；工程独立实现矩阵求解与关键帧写入。'

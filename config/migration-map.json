@@ -5637,5 +5637,29 @@
     ],
     "source_implementation_complete": true,
     "source_remaining_workflows": []
+  },
+  {
+    "source_id": "fb49bea0a26f",
+    "source_name": "脚步定位工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py",
+    "source_sha256": "09cd2b33791fe9c866ea384c1fe04e4e600105c0184503f7adb91e8bca824e1d",
+    "new_tool_id": "animation.anchor_transform",
+    "entrypoint": "ubik_maya_tools.features.anchor_transform:anchor_transforms",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "017-animation-editing",
+    "validation_report": "reports/validation/batch017-anchor.json",
+    "ui_validation_report": "reports/validation/ui017-anchor.json",
+    "logic_record": "docs/batches/017-anchor-transform.md",
+    "function_coverage_report": "reports/source-audit/anchor-transform-reading.json",
+    "source_license_notes": [
+      "Robert Joosten; original package GPL-3.0 license retained; independently implemented matrix and native-key workflow"
+    ],
+    "source_implementation_complete": true,
+    "source_remaining_workflows": []
   }
 ]

@@ -1,0 +1,261 @@
+{
+  "source_id": "fb49bea0a26f",
+  "entry_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py",
+  "entry_sha256": "09cd2b33791fe9c866ea384c1fe04e4e600105c0184503f7adb91e8bca824e1d",
+  "entry_lines": 2,
+  "entry_read": true,
+  "logic_read_full": true,
+  "implementation_lines": 768,
+  "declaration_count": 27,
+  "files": [
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rjAnchorTransform/__init__.py",
+      "sha256": "07da37460d1400d4c94db22273bbc80c253128191c3ed0b9ee452e9a758fe2a1",
+      "lines": 207,
+      "full_text_read": true,
+      "declarations": [
+        {
+          "name": "anchorSelection",
+          "start_line": 64,
+          "end_line": 95,
+          "disposition": "anchor_transforms selection, explicit skip option and whole-operation undo",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "anchorTransform",
+          "start_line": 97,
+          "end_line": 207,
+          "disposition": "anchor_transforms sampled desired matrices and native key writes",
+          "new_tool": "animation.anchor_transform"
+        }
+      ]
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rjAnchorTransform/utils.py",
+      "sha256": "6d8b0a5442eaeb6b00080edb57af3ae04b7f2ba1d59e89ecf4666786b617a908",
+      "lines": 332,
+      "full_text_read": true,
+      "declarations": [
+        {
+          "name": "UndoChunkContext.__enter__",
+          "start_line": 28,
+          "end_line": 29,
+          "disposition": "host.scene.atomic_undo_group",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "UndoChunkContext.__exit__",
+          "start_line": 31,
+          "end_line": 32,
+          "disposition": "host.scene.atomic_undo_group",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "mayaWindow",
+          "start_line": 45,
+          "end_line": 54,
+          "disposition": "host.qt and unified ToolWindow",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "getMayaTimeline",
+          "start_line": 56,
+          "end_line": 63,
+          "disposition": "anchor_range selected timeline mode",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "findIcon",
+          "start_line": 67,
+          "end_line": 96,
+          "disposition": "unified workbench styling; original standalone icon is not required",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "displayConfirmDialog",
+          "start_line": 100,
+          "end_line": 129,
+          "disposition": "explicit skip_uneditable form option and skipped-channel result",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "getInvalidAttributes",
+          "start_line": 138,
+          "end_line": 181,
+          "disposition": "_channel_reason with exact compound connection handling",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "getMatrix",
+          "start_line": 185,
+          "end_line": 206,
+          "disposition": "_matrix with explicit frame zero and full instance path",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "decomposeMatrix",
+          "start_line": 208,
+          "end_line": 247,
+          "disposition": "core.anchor_matrices.solve_channels and compose_channels",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "getInTangent",
+          "start_line": 251,
+          "end_line": 275,
+          "disposition": "_boundary_tangent incoming boundary data",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "getOutTangent",
+          "start_line": 277,
+          "end_line": 301,
+          "disposition": "_boundary_tangent nearest outgoing boundary data",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "applyEulerFilter",
+          "start_line": 305,
+          "end_line": 329,
+          "disposition": "closest Euler solution over written samples; outside rotation keys retained",
+          "new_tool": "animation.anchor_transform"
+        }
+      ]
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/rjAnchorTransform/ui.py",
+      "sha256": "f21f46630879d7581e5531ccda2cec216095c650ca1d9a794d4930bdb41c72c1",
+      "lines": 229,
+      "full_text_read": true,
+      "declarations": [
+        {
+          "name": "divider",
+          "start_line": 7,
+          "end_line": 17,
+          "disposition": "unified workbench form layout",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "TimeInput.__init__",
+          "start_line": 22,
+          "end_line": 43,
+          "disposition": "start/end numeric form widgets",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "TimeInput.value",
+          "start_line": 48,
+          "end_line": 49,
+          "disposition": "ToolWindow.parameters",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "DriverInput.__init__",
+          "start_line": 54,
+          "end_line": 82,
+          "disposition": "driver source form and selection loader",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "DriverInput.transform",
+          "start_line": 87,
+          "end_line": 89,
+          "disposition": "resolve_nodes driver validation",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "DriverInput.setTransform",
+          "start_line": 93,
+          "end_line": 95,
+          "disposition": "ToolWindow source loader button",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "AnchorTransformWidget.__init__",
+          "start_line": 100,
+          "end_line": 157,
+          "disposition": "animation.anchor_transform unified form",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "AnchorTransformWidget.setManualInputField",
+          "start_line": 161,
+          "end_line": 163,
+          "disposition": "ToolWindow.update_anchor_fields",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "AnchorTransformWidget.getFrameRangeFromTimeControl",
+          "start_line": 167,
+          "end_line": 188,
+          "disposition": "anchor_range selected range excluding right boundary",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "AnchorTransformWidget.getFrameRangeFromUI",
+          "start_line": 190,
+          "end_line": 200,
+          "disposition": "anchor_range manual inclusive range",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "AnchorTransformWidget.getFrameRange",
+          "start_line": 202,
+          "end_line": 210,
+          "disposition": "anchor_range dispatch",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "AnchorTransformWidget.doAnchor",
+          "start_line": 214,
+          "end_line": 225,
+          "disposition": "registered animation.anchor_transform invocation",
+          "new_tool": "animation.anchor_transform"
+        },
+        {
+          "name": "show",
+          "start_line": 227,
+          "end_line": 229,
+          "disposition": "unified workbench entry",
+          "new_tool": "animation.anchor_transform"
+        }
+      ]
+    }
+  ],
+  "author": "Robert Joosten",
+  "package_version": "0.1.0",
+  "license": "GPL-3.0 license file supplied in original package",
+  "license_sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+  "legacy_executed": false,
+  "source_implementation_complete": true,
+  "remaining_workflows": [],
+  "upstream": {
+    "url": "https://github.com/robertjoosten/maya-anchor-transform",
+    "local_path": "D:\\3D\\_tools\\_reference\\_maya\\maya-anchor-transform-upstream",
+    "commit": "c0ca52f7638dfb942331cbc15b980f6c50c5a7e3",
+    "commit_date": "2020-03-20",
+    "version": "0.1.1",
+    "static_read_files": [
+      "scripts/anchorTransform/__init__.py",
+      "scripts/anchorTransform/commands.py",
+      "scripts/anchorTransform/utils.py"
+    ],
+    "qt": "PySide/PySide2",
+    "python2_identifiers": [
+      "unicode",
+      "long"
+    ],
+    "runtime_validated": false
+  },
+  "differences": [
+    "Full Maya pivot, rotate-axis, joint-orient, inverse-scale, offsetParentMatrix and shear compensation.",
+    "Correct object-relative matrix order is the default; original left-multiplied driver order remains an explicit option.",
+    "Frame zero is explicit; timeline right edge is excluded while manual end is included.",
+    "All input samples are collected before writes; selected ancestor changes are included when solving child channels.",
+    "Whole-operation rollback replaces per-object chunks; explicit skip option replaces modal confirmation.",
+    "Euler continuity applies only to new samples; original outside keys are retained.",
+    "Nearest end tangent and fixed tangent parameters are preserved; stale interior subframe keys are replaced."
+  ],
+  "scene_report": "reports/validation/batch017-anchor.json",
+  "ui_report": "reports/validation/ui017-anchor.json"
+}

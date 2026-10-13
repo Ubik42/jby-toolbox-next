@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "tools": 193,
+  "mapping_rows": 224,
+  "sources_fully_read": 61,
+  "sources_fully_covered": 60,
+  "partial_sources": 1,
+  "entry_only_sources": 2,
+  "scene_groups": 22,
+  "ui_groups": 8,
+  "source_declarations": 27,
+  "source_lines": 770,
+  "legacy_executed": false,
+  "owned_gui_pids": [
+    43676,
+    13804
+  ],
+  "owned_maya_processes_remaining": 0,
+  "final_gui_pid": 13804
+}

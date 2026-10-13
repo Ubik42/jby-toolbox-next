@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 60,
+  "source_logic_read_full": 61,
   "source_entry_read": 2,
-  "implemented_actions": 192,
-  "verified_actions": 192,
-  "covered_sources": 59,
+  "implemented_actions": 193,
+  "verified_actions": 193,
+  "covered_sources": 60,
   "active_batch": "017-animation-editing",
-  "next_step": "Continue batch017: research readable CurveFilter upstream; fully read and migrate ZvParentMaster, reParentPro and rjAnchorTransform actual implementations.",
+  "next_step": "Continue batch017: fully read and migrate ZvParentMaster constraint workflow and reParentPro; research readable CurveFilter upstream.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -453,34 +453,43 @@
     {
       "id": "017-animation-editing",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 4,
-      "newly_added_actions": 4,
+      "actions": 5,
+      "newly_added_actions": 5,
       "reused_actions": 0,
-      "mapped_sources": 1,
-      "fully_mapped_sources": 1,
-      "fully_read_sources": 1,
+      "mapped_sources": 2,
+      "fully_mapped_sources": 2,
+      "fully_read_sources": 2,
       "source_ids": [
-        "14e584c4840a"
+        "14e584c4840a",
+        "fb49bea0a26f"
       ],
-      "source_lines": 462,
-      "scene_checks": 19,
-      "ui_check_groups": 9,
+      "source_lines": 1232,
+      "scene_checks": 41,
+      "ui_check_groups": 17,
       "reports": [
-        "reports/validation/batch017-offsets.json"
+        "reports/validation/batch017-offsets.json",
+        "reports/validation/batch017-anchor.json"
       ],
       "ui_reports": [
-        "reports/validation/ui017-offsets.json"
+        "reports/validation/ui017-offsets.json",
+        "reports/validation/ui017-anchor.json"
       ],
       "reading_report": "reports/source-audit/offset-keys-reading.json",
       "logic_record": "docs/batches/017-keyframe-offsets.md",
-      "entry_only_sources": 1
+      "entry_only_sources": 1,
+      "additional_logic_records": [
+        "docs/batches/017-anchor-transform.md"
+      ],
+      "additional_reading_reports": [
+        "reports/source-audit/anchor-transform-reading.json"
+      ]
     }
   ],
-  "remaining_unmapped_sources": 165,
-  "ui_integrated_actions": 192,
+  "remaining_unmapped_sources": 164,
+  "ui_integrated_actions": 193,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "offset-workflow-scene-and-gui-validated-remaining-sources-in-progress",
+    "status": "offset-and-anchor-workflows-validated-remaining-constraint-sources-in-progress",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -488,16 +497,15 @@
       "8bee2fc3bc40",
       "fb49bea0a26f"
     ],
-    "fully_read_sources": 1,
-    "ready_actions_added": 4,
-    "source_coverage_added": 1,
+    "fully_read_sources": 2,
+    "ready_actions_added": 5,
+    "source_coverage_added": 2,
     "remaining": [
-      "CurveFilter readable upstream/source research",
       "ZvParentMaster full implementation reading and migration",
       "reParentPro full implementation reading and migration",
-      "rjAnchorTransform full implementation reading and migration"
+      "CurveFilter readable upstream/source research"
     ]
   },
   "partially_covered_sources": 1,
-  "remaining_not_fully_covered_sources": 166
+  "remaining_not_fully_covered_sources": 165
 }

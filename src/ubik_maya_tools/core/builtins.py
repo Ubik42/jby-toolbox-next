@@ -279,4 +279,5 @@ def builtin_registry():
         ('animation.select_time_curves','选择场景全部时间动画曲线','features.keyframe_offsets','select_time_curves'),
         ('workbench.graph_editor','打开曲线编辑器与延伸显示','host.graph_editor','show_graph_editor'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.'+module+':'+function,('14e584c4840a',),status='ready'))
+    registry.register(ToolSpec('animation.anchor_transform','固定脚步或对象的世界位置','动画','ubik_maya_tools.features.anchor_transform:anchor_transforms',('fb49bea0a26f',),status='ready'))
     return registry

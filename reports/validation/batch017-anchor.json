@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "passed": [
+    "world-anchor-frame-zero-current-time-selection-and-full-undo-redo",
+    "all-six-rotation-orders-pivots-rotate-axis-joint-orientation-and-live-scale-compensation",
+    "animated-driver-translation-rotation-scale-relative-mode-and-original-multiplication-mode",
+    "offset-parent-matrix-and-inherits-transform-disabled",
+    "parent-child-batch-topological-compensation-including-selected-joint-parent-scale",
+    "selected-ancestor-through-unselected-intermediate-transform",
+    "locked-channel-full-preflight-and-explicit-partial-anchor",
+    "partially-editable-selected-parent-uses-actual-matrix-for-child",
+    "constraint-input-kept-and-explicit-skip-writes-only-editable-channels",
+    "meter-and-radian-channel-conversion",
+    "singular-intermediate-scale-preflight",
+    "mirrored-negative-scale-world-matrix",
+    "required-shear-cannot-be-silently-discarded",
+    "driver-descendant-cycle-preflight",
+    "fractional-sampling-removes-stale-interior-subframes-and-preserves-outside-keys",
+    "negative-playback-range-inclusive-end",
+    "mid-write-failure-restores-original-curves-node-identities-and-animation",
+    "referenced-rig-new-local-animation-and-undo",
+    "boundary-fixed-tangent-angles-and-weights-preserved",
+    "instanced-target-path-rejected-before-shared-channel-edits",
+    "namespaced-targets-with-same-leaf-name",
+    "shared-input-curve-preflight-preserves-unselected-consumer"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-standalone"
+}

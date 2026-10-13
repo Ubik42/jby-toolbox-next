@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "passed": [
+    "all193-tool-forms-help-provenance-and-callable-registration",
+    "native-range-and-driver-parameter-enable-states",
+    "native-manual-frame-zero-world-anchor-and-undo",
+    "native-driver-load-button-and-moving-platform-world-result",
+    "native-playback-range-inclusive-key-count",
+    "native-explicit-skip-option-reports-partial-anchor",
+    "native-shift-drag-time-slider-range-and-exclusive-right-edge-anchor",
+    "native-chinese-anchor-form-render"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI",
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null,
+  "timeline_widget": [
+    "TtimeControl",
+    1645,
+    72
+  ],
+  "timeline_range": [
+    2.0,
+    8.0
+  ]
+}
