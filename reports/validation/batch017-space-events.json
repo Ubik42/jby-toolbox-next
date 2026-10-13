@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-weight-curves-expose-all-switch-events",
+    "navigate-next-uses-next-actual-weight-key",
+    "navigate-previous-uses-previous-actual-weight-key",
+    "select-both-snap-and-constraint-for-native-retiming",
+    "selection-undo-restores-controller",
+    "half-open-parent-interval-boundaries",
+    "parent-interval-targets-and-free-spaces",
+    "native-retime-moves-both-weight-and-snap-keys",
+    "retimed-parent-animation-produces-visible-pop-before-repair",
+    "repair-current-event-removes-parent-switch-pop",
+    "repair-preserves-current-time",
+    "repair-undo-restores-original-pop",
+    "repair-redo-restores-compensation",
+    "non-event-current-frame-rejected-without-writes",
+    "playback-range-repair-keeps-current-frame-and-event-times"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

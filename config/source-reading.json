@@ -1770,18 +1770,26 @@
       "animation.space_prepare",
       "animation.space_attach",
       "animation.space_detach",
-      "animation.space_inspect"
+      "animation.space_inspect",
+      "animation.space_keys_select",
+      "animation.space_key_jump",
+      "animation.space_intervals",
+      "animation.space_repair"
     ],
     "source_implementation_complete": false,
     "remaining_workflows": [
-      "fix snap after retiming current or range",
-      "constraint-key selection and next or previous navigation",
-      "colored parent interval timeline",
       "destroy by revert or bake including joint orientation",
       "rigid-body active/passive state and bake behavior",
-      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion"
+      "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion",
+      "refresh colored parent timeline when scene keys or time change"
     ],
     "scene_report": "reports/validation/batch017-space-switch.json",
-    "ui_report": "reports/validation/ui017-space-switch.json"
+    "ui_report": "reports/validation/ui017-space-switch.json",
+    "additional_scene_reports": [
+      "reports/validation/batch017-space-events.json"
+    ],
+    "additional_ui_reports": [
+      "reports/validation/ui017-space-events.json"
+    ]
   }
 ]

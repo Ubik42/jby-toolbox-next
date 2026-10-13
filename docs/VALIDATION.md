@@ -129,4 +129,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 工程已通过12组Maya 2025场景检查。检查涵盖控制器现有动画、附着前后的世界姿态、两次目标切换、解除、同帧覆盖已有权重关键帧、旋转专用控制器、骨骼方向、同名命名空间、预先准备层级的引用骨架、多控制器操作和中途写入失败的整次撤销。场景报告为`reports/validation/batch017-space-switch.json`。
 
-工程已通过6组Maya 2025图形检查。工作台核对了全部197个注册入口，并实际点击准备、驱动物体载入、附着、检查和解除操作。工作台截图为`reports/images/workbench-space-switch.png`，图形报告为`reports/validation/ui017-space-switch.json`。这组证据只覆盖ZV Parent Master的已迁移操作；跳变修复、烘焙、刚体与时间条仍未验收。
+工程已通过6组Maya 2025图形检查。工作台核对了当时全部197个注册入口，并实际点击准备、驱动物体载入、附着、检查和解除操作。工作台截图为`reports/images/workbench-space-switch.png`，图形报告为`reports/validation/ui017-space-switch.json`。
+
+新增切换帧流程通过15组独立场景检查和6组真实窗口检查。工作台核对全部201个入口，实际点击切换帧跳转、关键帧选择、区间查看和跳变修复。图形会话绘制了彩色时间条，截图为`reports/images/workbench-space-intervals.png`。报告为`reports/validation/batch017-space-events.json`与`reports/validation/ui017-space-events.json`。这组证据覆盖源工具的切换帧编辑；烘焙、刚体、旧层级转换与时间条自动刷新仍待验收。

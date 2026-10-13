@@ -285,5 +285,9 @@ def builtin_registry():
         ('animation.space_attach','附着或切换控制器父级','switch_parent_space'),
         ('animation.space_detach','解除控制器父级附着','detach_parent_space'),
         ('animation.space_inspect','检查控制器父级与切换关键帧','inspect_parent_space'),
+        ('animation.space_keys_select','选择父级约束与补偿关键帧','select_space_keys'),
+        ('animation.space_key_jump','跳转父级切换关键帧','navigate_space_key'),
+        ('animation.space_intervals','查看父级切换时间区间','inspect_space_intervals'),
+        ('animation.space_repair','修复父级切换帧跳变','repair_space_snap'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.space_switch:'+function,('4360df10e52e',),status='ready'))
     return registry

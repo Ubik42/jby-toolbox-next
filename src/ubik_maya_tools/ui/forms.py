@@ -762,9 +762,17 @@ FORMS['animation.space_prepare']=[('translation','允许平移跟随','bool',Tru
 FORMS['animation.space_attach']=[('target','驱动物体（留空时使用最后选择）','source','','载入驱动物体后，再选择要附着的控制器'),('translation','新控制器允许平移跟随','bool',True),('rotation','新控制器允许旋转跟随','bool',True)]
 FORMS['animation.space_detach']=[]
 FORMS['animation.space_inspect']=[]
+FORMS['animation.space_keys_select']=[]
+FORMS['animation.space_key_jump']=[('direction','跳转方向','choice','next',[('下一切换帧','next'),('上一切换帧','previous')])]
+FORMS['animation.space_intervals']=[('start','开始帧（留空使用播放范围）','optional_number','',''),('end','结束帧（留空使用播放范围）','optional_number','','')]
+FORMS['animation.space_repair']=[('range_mode','修复范围','choice','current',[('当前切换帧','current'),('播放范围内全部切换帧','playback')])]
 HELP['animation.space_prepare']='选择控制器。工具在其上方创建父级控制组和补偿组，并保留控制器的现有动画。引用控制器需要先在来源场景准备这些组。两个方向不能同时关闭。操作可以整次撤销。'
 HELP['animation.space_attach']='选择需要附着的控制器，再指定驱动物体。首次操作会创建父级控制组、补偿组与父子约束。后续操作可以切换到另一驱动物体。工具在当前帧用阶梯关键帧切换约束权重，并补偿控制器位置。控制器自身的动画保持可编辑。操作可以整次撤销。'
 HELP['animation.space_detach']='选择已经附着的控制器。工具在当前帧把目标权重设为零，并用补偿组关键帧保持控制器位置。此前的附着关键帧保留。操作可以整次撤销。'
 HELP['animation.space_inspect']='选择控制器。工具列出父级控制组、补偿组、当前驱动物体，以及各个目标的权重和切换关键帧。该操作只读取场景。'
-for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect'):
-    SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组和阶梯权重切换。原工具的烘焙、刚体、跳变修复和时间区间仍待迁移。'
+HELP['animation.space_keys_select']='选择控制器。工具同时选中父级约束和补偿组。用户可以在Maya时间轴或曲线编辑器中一起移动两类切换关键帧。选择操作支持撤销。'
+HELP['animation.space_key_jump']='选择控制器。工具根据实际约束权重关键帧跳转到上一或下一切换帧。当前方向没有关键帧时会说明原因。时间位置变化支持撤销。'
+HELP['animation.space_intervals']='选择控制器。工具按播放范围或手动起止帧显示自由状态与各个驱动物体占用的时间区间。右侧端点不属于该区间；下一条区间从该帧开始。该操作只读取场景。'
+HELP['animation.space_repair']='用户一起移动了父级约束和补偿组的切换关键帧后，可以选择控制器并修复当前帧或播放范围。工具临时还原切换前的父级关系，计算该帧应保持的世界位置，然后重写补偿关键帧。工具保留当前时间和选择，整批修复支持撤销。'
+for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect','animation.space_keys_select','animation.space_key_jump','animation.space_intervals','animation.space_repair'):
+    SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组、阶梯权重切换和跳变修复。原工具的烘焙、刚体及旧场景转换仍待迁移。'

@@ -245,6 +245,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         form.setFieldGrowthPolicy(QtWidgets.QFormLayout.FieldGrowthPolicy.ExpandingFieldsGrow)
         self.widgets = {}
         self.source_loaders = {}
+        self.space_timeline = None
         for definition in FORMS[spec.id]:
             name, label, kind, default, *extra = definition
             if kind == 'retention':
@@ -321,6 +322,10 @@ class ToolWindow(QtWidgets.QMainWindow):
         if spec.id=='weight.inspect':
             from .skin_inspector import SkinInspector
             self.inspector=SkinInspector(self);form.addRow(self.inspector)
+        if spec.id=='animation.space_intervals':
+            from .space_timeline import SpaceTimeline
+            self.space_timeline=SpaceTimeline(self)
+            form.addRow('父级时间区间',self.space_timeline)
         self.scroll.setWidget(container)
         is_rename = spec.id=='name.rename'
         self.drawing_stop.setVisible(spec.id=='joint.draw')
@@ -566,7 +571,16 @@ class ToolWindow(QtWidgets.QMainWindow):
                         times='、'.join(f'{time:g}' for time in target['key_times']) or '无关键帧'
                         QtWidgets.QTreeWidgetItem(root,[target['target'].rsplit('|',1)[-1],f"权重 {target['weight']:g} · 切换帧 {times}"])
                     root.setExpanded(True)
+                elif self.current_tool_id=='animation.space_intervals':
+                    data=next(item for item in result.details if item['control']==node)
+                    root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],f"{len(data['intervals'])} 段父级区间"]);root.setToolTip(0,node)
+                    for interval in data['intervals']:
+                        target='、'.join(item.rsplit('|',1)[-1] for item in interval['targets']) or '自由状态'
+                        QtWidgets.QTreeWidgetItem(root,[f"{interval['start']:g}–{interval['end_exclusive']:g}（不含右端）",target])
+                    root.setExpanded(True)
                 else:self.add_result(node.rsplit('|',1)[-1],'已完成',node)
+            if self.current_tool_id=='animation.space_intervals' and self.space_timeline:
+                self.space_timeline.set_records(result.details)
             for node,reason in result.skipped.items():
                 self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
             self.display_weight_rows(getattr(result,'weights',{}))

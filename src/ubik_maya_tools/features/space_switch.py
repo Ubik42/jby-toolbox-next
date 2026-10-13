@@ -323,3 +323,143 @@ def inspect_parent_space(nodes=None):
                                'targets':targets})
     result.message = f'已检查 {len(result.details)} 个控制器。'
     return result
+
+
+def _switch_times(constraint):
+    """Read actual step-key times from every target weight channel."""
+    cmds = commands()
+    times = set()
+    for _,alias in _target_data(constraint):
+        times.update(cmds.keyframe(constraint+'.'+alias,query=True,timeChange=True) or [])
+    return sorted(times)
+
+
+def _managed_controls(nodes):
+    cmds = commands()
+    records = []
+    for control in resolve_nodes(nodes):
+        pair = _control_nodes(control)
+        if not pair:
+            raise ValueError('控制器尚未准备空间切换层级：'+control)
+        handle,snap = pair
+        constraint = _constraint(handle)
+        if not constraint:
+            raise ValueError('控制器没有本工具建立的父级约束：'+control)
+        records.append((control,snap,constraint))
+    return records
+
+
+def select_space_keys(nodes=None):
+    """Select both constraint weights and snap channels for native retiming."""
+    cmds = commands()
+    records = _managed_controls(nodes)
+    targets = list(dict.fromkeys(item for _,snap,constraint in records for item in (snap,constraint)))
+    result = SpaceResult()
+    with atomic_undo_group('选择父级切换关键帧',restore_selection=False):
+        cmds.select(targets,replace=True)
+        result.changed.extend(targets)
+    result.message = f'已选择 {len(records)} 个控制器的约束与补偿节点。'
+    return result
+
+
+def navigate_space_key(direction='next',nodes=None):
+    """Move to the nearest recorded switch event on selected controls."""
+    cmds = commands()
+    if direction not in ('next','previous'):
+        raise ValueError('跳转方向必须为下一帧或上一帧。')
+    records = _managed_controls(nodes)
+    current = cmds.currentTime(query=True)
+    times = sorted(set(time for _,_,constraint in records for time in _switch_times(constraint)))
+    candidates = [time for time in times if time>current+1e-8] if direction=='next' else [time for time in times if time<current-1e-8]
+    if not candidates:
+        raise ValueError('当前方向没有其他切换关键帧。')
+    target = candidates[0] if direction=='next' else candidates[-1]
+    with atomic_undo_group('跳转父级切换帧',restore_selection=False):
+        cmds.currentTime(target)
+    result = SpaceResult(changed=[control for control,_,_ in records],message=f'已跳转到第 {target:g} 帧。')
+    result.details.append({'time':target,'direction':direction})
+    return result
+
+
+def inspect_space_intervals(nodes=None,start=None,end=None):
+    """Return parent assignments over half-open timeline intervals."""
+    cmds = commands()
+    if start is None:start=cmds.playbackOptions(query=True,minTime=True)
+    if end is None:end=cmds.playbackOptions(query=True,maxTime=True)
+    if end<start:raise ValueError('结束帧不能小于开始帧。')
+    result=SpaceResult()
+    for control,_,constraint in _managed_controls(nodes):
+        boundaries=[start]+[time for time in _switch_times(constraint) if start<time<=end]+[end+1.]
+        boundaries=sorted(set(boundaries))
+        intervals=[]
+        for left,right in zip(boundaries,boundaries[1:]):
+            if right<=left:continue
+            sample=left+min((right-left)*.5,1e-4)
+            active=[]
+            for target,alias in _target_data(constraint):
+                if cmds.getAttr(constraint+'.'+alias,time=sample)>.5:active.append(target)
+            intervals.append({'start':left,'end_exclusive':right,'targets':active})
+        result.changed.append(control)
+        result.details.append({'control':control,'intervals':intervals})
+    result.message=f'已读取 {len(result.details)} 个控制器的父级时间区间。'
+    return result
+
+
+def repair_space_snap(range_mode='current',nodes=None):
+    """Recalculate snap compensation at moved parent-weight switch keys."""
+    cmds=commands()
+    if range_mode not in ('current','playback'):
+        raise ValueError('修复范围必须为当前帧或播放范围。')
+    records=_managed_controls(nodes)
+    original_time=cmds.currentTime(query=True)
+    lower=cmds.playbackOptions(query=True,minTime=True)
+    upper=cmds.playbackOptions(query=True,maxTime=True)
+    plans=[]
+    for control,snap,constraint in records:
+        if node_edit_reason(constraint):
+            raise ValueError('约束节点不可编辑：'+constraint)
+        for attr in CHANNELS:
+            if cmds.getAttr(snap+'.'+attr,lock=True):
+                raise ValueError('补偿组通道已锁定：'+snap+'.'+attr)
+        times=_switch_times(constraint)
+        candidates=[time for time in times if (abs(time-original_time)<1e-8 if range_mode=='current' else lower<=time<=upper)]
+        for time in candidates:
+            earlier=[value for value in times if value<time-1e-8]
+            if not earlier:
+                continue
+            prior=time-min(1e-4,(time-earlier[-1])*.25)
+            weights=[]
+            for target,alias in _target_data(constraint):
+                plug=constraint+'.'+alias
+                previous=cmds.getAttr(plug,time=prior)
+                current=cmds.getAttr(plug,time=time)
+                weights.append((plug,previous,current))
+            if all(abs(previous-current)<1e-8 for _,previous,current in weights):
+                continue
+            snap_before={attr:cmds.getAttr(snap+'.'+attr,time=prior) for attr in CHANNELS}
+            plans.append((_uuid(control),_uuid(snap),_uuid(constraint),time,weights,snap_before))
+    if not plans:
+        raise ValueError('范围内没有需要修复的父级切换关键帧。')
+    plans.sort(key=lambda row:(row[3],_node(row[0]).count('|')))
+    result=SpaceResult()
+    with atomic_undo_group('修复父级切换帧'):
+        try:
+            for control_id,snap_id,constraint_id,time,weights,snap_before in plans:
+                control,snap,constraint=_node(control_id),_node(snap_id),_node(constraint_id)
+                cmds.currentTime(time)
+                for plug,previous,_ in weights:_key(plug,time,previous)
+                for attr,value in snap_before.items():_key(snap+'.'+attr,time,value)
+                expected_control=_world(control)
+                desired_snap=_world(snap)
+                for plug,_,current in weights:_key(plug,time,current)
+                cmds.xform(snap,worldSpace=True,matrix=desired_snap)
+                for attr in CHANNELS:_key(snap+'.'+attr,time,cmds.getAttr(snap+'.'+attr))
+                if not _matches(_world(control),expected_control):
+                    raise RuntimeError('修复后控制器在切换帧仍有跳变，修改已撤销：'+control)
+                result.changed.append(control)
+                result.details.append({'control':control,'time':time,'target':_active(constraint)})
+        finally:
+            if abs(cmds.currentTime(query=True)-original_time)>1e-8:
+                cmds.currentTime(original_time)
+    result.message=f'已修复 {len(result.details)} 个父级切换帧。'
+    return result
