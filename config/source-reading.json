@@ -1802,5 +1802,20 @@
       "reports/validation/ui017-space-rigid.json",
       "reports/validation/ui017-space-rigid-bake.json"
     ]
+  },
+  {
+    "source_id": "8bee2fc3bc40",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
+    "sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
+    "logic_read_full": true,
+    "source_lines": 1361,
+    "implementation_status": "partial",
+    "logic_record": "docs/batches/017-reparent-pro.md",
+    "reading_report": "reports/source-audit/reparent-pro-reading.json",
+    "source_author": "Dmitrii Kolpakov",
+    "source_license_notes": [
+      "Original 2020 header says copyright; no open-source grant in inspected file",
+      "Official reParent Pro 2.6.7 product has a separate paid EULA"
+    ]
   }
 ]

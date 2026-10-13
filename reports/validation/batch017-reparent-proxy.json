@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "passed": [
+    "reparent-proxy-has-owned-identity",
+    "reparent-proxy-moves-animation-from-control",
+    "reparent-proxy-has-sampled-keys",
+    "reparent-proxy-restores-current-time",
+    "reparent-proxy-preserves-complex-joint-world-motion",
+    "reparent-proxy-edit-drives-control",
+    "reparent-bake-deletes-only-owned-proxy",
+    "reparent-bake-restores-original-offset-matrix",
+    "reparent-bake-restores-current-time",
+    "reparent-bake-undo-restores-proxy-network",
+    "reparent-bake-redo-removes-proxy-network",
+    "reparent-bake-preserves-edited-world-motion",
+    "reparent-bake-survives-save-reopen",
+    "reparent-pin-has-static-proxy",
+    "reparent-pin-holds-world-pose-against-parent-animation",
+    "reparent-pin-undo-restores-source-curves",
+    "reparent-locked-channel-rejected-before-writes",
+    "reparent-multiple-namespaces-get-distinct-proxies",
+    "reparent-multiple-namespaces-preserve-world-motion",
+    "reparent-multiple-namespaces-bake-cleanly",
+    "reparent-extra-proxy-child-rejected-before-delete",
+    "reparent-reference-rejected-before-writes",
+    "reparent-midbatch-failure-identified",
+    "reparent-midbatch-failure-rolls-back-both-controls"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

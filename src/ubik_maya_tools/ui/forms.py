@@ -780,3 +780,12 @@ HELP['animation.space_destroy']='选择本工具准备过的控制器。恢复�
 HELP['animation.space_adopt_legacy']='选择旧版ZV Parent Master控制器。工具核对控制器、_SN补偿组、_PH父级控制组和可选的_PC父子约束的名称、层级及驱动连接。结构相符时，工具只添加身份标记和消息连接，原动画与世界姿态保持不变。已预备的引用层级可以通过宿主场景的引用编辑接管；不完整或混杂层级会被拒绝。操作可以整次撤销。'
 for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect','animation.space_keys_select','animation.space_key_jump','animation.space_intervals','animation.space_repair','animation.space_destroy','animation.space_adopt_legacy'):
     SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组、阶梯权重切换、跳变修复、本地销毁烘焙、引用层级恢复、经典刚体状态切换与烘焙及旧场景接管。引用动画使用宿主场景的覆盖层烘焙；本地烘焙会精简常数通道关键帧。'
+
+FORMS['animation.reparent_create']=[('mode','代理方式','choice','animation',[('转移世界动画','animation'),('固定当前世界姿态','pin')]),('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
+FORMS['animation.reparent_inspect']=[]
+FORMS['animation.reparent_bake_delete']=[('start','烘焙开始帧（留空使用动画范围）','optional_number','',''),('end','烘焙结束帧（留空使用动画范围）','optional_number','',''),('sample','烘焙采样步长','float',1.,0.001,100.)]
+HELP['animation.reparent_create']='选择本地控制器或骨骼。转移动画会在指定范围逐帧采样完整世界变换，并创建可编辑代理；固定姿态会让控制器在父级运动时保持当前世界姿态。工具清除控制器原有的变换关键帧，再用代理矩阵驱动控制器。请先确认采样范围覆盖需要保留的动画。整个创建操作可以撤销。引用、锁定、实例和已有外部通道输入会被拒绝。'
+HELP['animation.reparent_inspect']='选择由本工具创建代理的控制器。工具列出代理、矩阵节点和代理关键帧。该操作只读取场景。'
+HELP['animation.reparent_bake_delete']='选择由本工具创建代理的控制器。工具按指定范围采样代理驱动后的完整世界变换，把动画写回控制器，然后只删除本工具的代理和矩阵节点。工具还原原有偏移矩阵，并核对逐帧世界姿态。采样范围外的动画不会自动重建；整批操作可以撤销。'
+for _id in ('animation.reparent_create','animation.reparent_inspect','animation.reparent_bake_delete'):
+    SOURCES[_id]='Dmitrii Kolpakov · reParent Pro 1.5.1（原包2020年源码，无开放许可声明）；本工程独立重建世界矩阵代理、固定姿态和烘焙清理。作者新版2.6.7为单独授权产品，本工程未安装或复制。'

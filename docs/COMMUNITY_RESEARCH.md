@@ -25,3 +25,5 @@ GitHub 的 `Jinbaoyang maya` 与 `MS_Toolkit maya` 仓库搜索结果为 0。`MS
 2026-10-12 核对 ZV Parent Master。原包含Paolo Dominici的1.3.2源码及MIT许可。[作者产品页](https://paolodominici.com/products/zvparentmaster/)仍介绍附着、解除、烘焙和时间条流程。[Autodesk应用商店帮助页](https://apps.autodesk.com/MAYA/en/Detail/HelpDoc?appId=3374365102069298437&appLang=en&mode=live&os=Win64)列出1.3.4，并注明修复骨骼方向在烘焙时的问题。该页面没有给出可读源码或明确的Maya2025兼容范围。本工程已完整读取旧版38个函数，后续需要检查新版许可与实际兼容性，再决定独立迁移或接入。
 
 2026-10-12 继续核对CurveFilter。原包仅提供5行入口、两个字节码文件、Qt界面文件和一条知乎文章链接。界面文件可以确认Dampen、Butterworth、Smooth、Twinner、Simplify五个选项，以及滑块和恢复按钮。该文章链接在本次网页读取中不可访问；精确搜索也没有找到作者公开的可读实现。工程没有运行或反编译字节码，目前无法据此确认五种算法的具体参数与边界行为。
+
+2026-10-13 核对 Dmitrii Kolpakov 的 [reParent Pro 作者产品页](https://dkolpakov.gumroad.com/l/reParentPro)。页面列出 2.6.7 版及分开的个人和席位授权，并把兼容版本列到 Maya 2024；页面没有确认 Maya 2025 支持。包内 1.5.1 的 MEL 文件标注作者和版权，但没有开放许可。本工程只依据静态阅读重建功能，没有安装或复制作者新版。

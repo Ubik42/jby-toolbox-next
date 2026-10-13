@@ -292,4 +292,9 @@ def builtin_registry():
         ('animation.space_destroy','恢复或烘焙后移除父级切换','destroy_parent_space'),
         ('animation.space_adopt_legacy','接管旧版父级切换层级','adopt_legacy_space_controls'),
     ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.space_switch:'+function,('4360df10e52e',),status='ready'))
+    for tool_id,label,function in (
+        ('animation.reparent_create','创建可编辑动画代理','create_reparent_proxy'),
+        ('animation.reparent_inspect','检查控制器动画代理','inspect_reparent_proxy'),
+        ('animation.reparent_bake_delete','烘焙并移除动画代理','bake_delete_reparent_proxy'),
+    ):registry.register(ToolSpec(tool_id,label,'动画','ubik_maya_tools.features.reparent_proxy:'+function,('8bee2fc3bc40',),status='ready'))
     return registry

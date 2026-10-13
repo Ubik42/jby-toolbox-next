@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-create-button-builds-editable-proxy",
+    "native-inspect-button-shows-proxy",
+    "native-bake-button-returns-edited-motion-to-control",
+    "reparent-proxy-result-render",
+    "native-reparent-bake-undo-redo"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}

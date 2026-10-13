@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 62,
+  "source_logic_read_full": 63,
   "source_entry_read": 2,
-  "implemented_actions": 203,
-  "verified_actions": 203,
+  "implemented_actions": 206,
+  "verified_actions": 206,
   "covered_sources": 60,
   "active_batch": "017-animation-editing",
-  "next_step": "Finish referenced control bake and remaining ZV Parent Master selection/curve cleanup; then fully read reParentPro and investigate CurveFilter.",
+  "next_step": "Continue reParentPro manual pivot, relative, freeze-main and IK workflows; finish ZV nonconstant curve cleanup and investigate CurveFilter readable source.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -453,20 +453,21 @@
     {
       "id": "017-animation-editing",
       "status": "in-progress-partially-scene-and-gui-validated",
-      "actions": 15,
-      "newly_added_actions": 15,
+      "actions": 18,
+      "newly_added_actions": 18,
       "reused_actions": 0,
-      "mapped_sources": 3,
+      "mapped_sources": 4,
       "fully_mapped_sources": 2,
-      "fully_read_sources": 3,
+      "fully_read_sources": 4,
       "source_ids": [
         "14e584c4840a",
         "fb49bea0a26f",
-        "4360df10e52e"
+        "4360df10e52e",
+        "8bee2fc3bc40"
       ],
-      "source_lines": 2292,
-      "scene_checks": 183,
-      "ui_check_groups": 61,
+      "source_lines": 3653,
+      "scene_checks": 207,
+      "ui_check_groups": 66,
       "reports": [
         "reports/validation/batch017-offsets.json",
         "reports/validation/batch017-anchor.json",
@@ -479,7 +480,8 @@
         "reports/validation/batch017-space-rigid-bake.json",
         "reports/validation/batch017-space-reference-bake.json",
         "reports/validation/batch017-space-snap-selection.json",
-        "reports/validation/batch017-space-curve-cleanup.json"
+        "reports/validation/batch017-space-curve-cleanup.json",
+        "reports/validation/batch017-reparent-proxy.json"
       ],
       "ui_reports": [
         "reports/validation/ui017-offsets.json",
@@ -492,27 +494,30 @@
         "reports/validation/ui017-space-reference-destroy.json",
         "reports/validation/ui017-space-rigid.json",
         "reports/validation/ui017-space-rigid-bake.json",
-        "reports/validation/ui017-space-reference-bake.json"
+        "reports/validation/ui017-space-reference-bake.json",
+        "reports/validation/ui017-reparent-proxy.json"
       ],
       "reading_report": "reports/source-audit/offset-keys-reading.json",
       "logic_record": "docs/batches/017-keyframe-offsets.md",
       "entry_only_sources": 1,
       "additional_logic_records": [
         "docs/batches/017-anchor-transform.md",
-        "docs/batches/017-zv-parent-master-reading.md"
+        "docs/batches/017-zv-parent-master-reading.md",
+        "docs/batches/017-reparent-pro.md"
       ],
       "additional_reading_reports": [
         "reports/source-audit/anchor-transform-reading.json",
-        "reports/source-audit/zv-parent-master-reading.json"
+        "reports/source-audit/zv-parent-master-reading.json",
+        "reports/source-audit/reparent-pro-reading.json"
       ],
-      "partially_mapped_sources": 1
+      "partially_mapped_sources": 2
     }
   ],
-  "remaining_unmapped_sources": 163,
+  "remaining_unmapped_sources": 162,
   "ui_integrated_actions": 203,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "reference-bake-and-snap-selection-scene-and-gui-validated-curve-cleanup-partial",
+    "status": "reparent-pro-core-scene-and-gui-validated-source-partial",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -520,16 +525,16 @@
       "8bee2fc3bc40",
       "fb49bea0a26f"
     ],
-    "fully_read_sources": 3,
-    "ready_actions_added": 15,
+    "fully_read_sources": 4,
+    "ready_actions_added": 18,
     "source_coverage_added": 2,
     "remaining": [
+      "Finish reParentPro manual pivot, relative target, freeze-main, and three-control IK modes",
       "Finish ZvParentMaster nonconstant curve cleanup and remaining source behavior audit",
-      "reParentPro full source reading and migration",
       "CurveFilter readable source or independent behavior research"
     ],
-    "partially_covered_sources_added": 1
+    "partially_covered_sources_added": 2
   },
-  "partially_covered_sources": 2,
+  "partially_covered_sources": 3,
   "remaining_not_fully_covered_sources": 165
 }

@@ -219,15 +219,18 @@
     "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
     "extension": ".mel",
     "sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
-    "status": "待迁移",
-    "logic_read": false,
+    "status": "部分迁移",
+    "logic_read": true,
     "maya_validated": false,
-    "license_status": "待核对",
-    "migration_route": "MEL逻辑转Python",
+    "license_status": "原文件有版权声明但无开放许可；作者新版为付费EULA",
+    "migration_route": "读取行为后独立Python重建",
     "imports": [],
     "source_calls": [],
     "risk_tags": [
-      "hardcoded_path"
+      "fixed_names",
+      "wildcard_cleanup",
+      "range_limited_bake",
+      "license"
     ],
     "python3_parse": "n/a",
     "source_lines": 1361,
