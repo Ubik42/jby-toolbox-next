@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "tools": 203,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 234,
+  "scene_groups_added": 30,
+  "ui_groups_added": 5,
+  "batch_scene_groups": 143,
+  "batch_ui_groups": 53,
+  "source_workflows_remaining": [
+    "rigid-body animation bake through choice-driven channels",
+    "referenced control bake with independent override animation"
+  ],
+  "mirror_hashes_verified": {
+    "docs/batches/017-zv-parent-master-reading.md": "e71186231866bfde93e4f971478e7cb7d1630992113a79be97f94f2947d2326d",
+    "reports/validation/batch017-space-rigid.json": "cd229d1c50f170fe848ba417f31c39e2614d6eac5517ad1657b977197fa7f009",
+    "reports/validation/ui017-space-rigid.json": "5c06d6c7442d2cca301ff9b432d06bfb129456db9b1b144c1d70f2e8f1f8ec03",
+    "reports/images/workbench-space-rigid.png": "0064159661f651c22ace595615976da70e5d52a6957efa2ed152c372c089a3aa",
+    "reports/source-audit/zv-parent-master-reading.json": "73e337e04b7dadb289c9ba404ebc43b0e6dbe69db110220aa17553b50457926a",
+    "reports/migration-coverage.csv": "cd320a9618fdd895380336b0a8439511ae391374825a8c1289cc4d5ab79e9e13",
+    "config/development-state.json": "eda2efe1e7f678f65ba3dcfabb24760db9707f41da382630eb532b74ad96ecef"
+  },
+  "legacy_executed": false
+}

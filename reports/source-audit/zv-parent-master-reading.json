@@ -31,7 +31,7 @@
         277
       ],
       "behavior": "清理冗余动画关键帧，切换刚体主动或被动状态；需要保留物理求解器和外部连接。",
-      "implementation_status": "pending"
+      "implementation_status": "partially-implemented"
     },
     {
       "name": "控制器预备层级",
@@ -205,35 +205,35 @@
       "start_line": 223,
       "end_line": 230,
       "workflow": "曲线清理与刚体状态",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_setRigidBodyState",
       "start_line": 231,
       "end_line": 237,
       "workflow": "曲线清理与刚体状态",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_rbDetach",
       "start_line": 238,
       "end_line": 244,
       "workflow": "曲线清理与刚体状态",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_rbAttach",
       "start_line": 245,
       "end_line": 261,
       "workflow": "曲线清理与刚体状态",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_resetRigidBody",
       "start_line": 262,
       "end_line": 277,
       "workflow": "曲线清理与刚体状态",
-      "implementation_status": "pending"
+      "implementation_status": "implemented-and-scene-gui-validated"
     },
     {
       "name": "_createParentMaster",
@@ -457,20 +457,22 @@
   "scene_report": "reports/validation/batch017-space-switch.json",
   "gui_report": "reports/validation/ui017-space-switch.json",
   "remaining_workflows": [
-    "rigid-body active/passive state and bake behavior",
+    "rigid-body animation bake through choice-driven channels",
     "referenced control bake with independent override animation"
   ],
   "additional_scene_reports": [
     "reports/validation/batch017-space-events.json",
     "reports/validation/batch017-space-destroy.json",
     "reports/validation/batch017-space-legacy.json",
-    "reports/validation/batch017-space-reference-destroy.json"
+    "reports/validation/batch017-space-reference-destroy.json",
+    "reports/validation/batch017-space-rigid.json"
   ],
   "additional_gui_reports": [
     "reports/validation/ui017-space-events.json",
     "reports/validation/ui017-space-destroy.json",
     "reports/validation/ui017-space-live-timeline.json",
     "reports/validation/ui017-space-legacy.json",
-    "reports/validation/ui017-space-reference-destroy.json"
+    "reports/validation/ui017-space-reference-destroy.json",
+    "reports/validation/ui017-space-rigid.json"
   ]
 }

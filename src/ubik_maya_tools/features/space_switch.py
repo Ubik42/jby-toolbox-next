@@ -10,6 +10,7 @@ from ..host.scene import commands, resolve_nodes, node_edit_reason, atomic_undo_
 AXES = 'XYZ'
 CHANNELS = tuple(kind + axis for kind in ('translate', 'rotate') for axis in AXES)
 REST_ATTRS = {attr: 'ubikSpaceRest' + attr[0].upper() + attr[1:] for attr in CHANNELS}
+RIGID_REST_ATTR = 'ubikSpaceRigidActiveRest'
 
 
 @dataclass
@@ -233,6 +234,93 @@ def _key(plug, time, value):
     cmds.keyTangent(plug, edit=True, time=(time,time), outTangentType='step')
 
 
+def _rigid_body(control):
+    cmds = commands()
+    try:
+        rigid = cmds.rigidBody(control, query=True, name=True)
+    except RuntimeError:
+        return None
+    if not rigid or not cmds.objExists(rigid) or cmds.nodeType(rigid) != 'rigidBody':
+        return None
+    return rigid
+
+
+def _rigid_choices(control, rigid):
+    cmds = commands()
+    choices = cmds.listConnections(control, source=True, destination=False, type='choice') or []
+    return [choice for choice in dict.fromkeys(choices)
+            if rigid+'.choice' in (cmds.listConnections(choice+'.selector',source=True,destination=False,plugs=True) or [])]
+
+
+def _rigid_plan(control, first_attachment):
+    cmds = commands()
+    rigid = _rigid_body(control)
+    if not rigid:
+        return None
+    if node_edit_reason(rigid):
+        raise ValueError('刚体节点不可编辑：'+rigid)
+    if cmds.getAttr(rigid+'.active', lock=True):
+        raise ValueError('刚体主动状态已锁定：'+rigid)
+    choices = _rigid_choices(control, rigid)
+    if len(choices) != 6:
+        raise ValueError('刚体控制器缺少六个原生选择节点：'+control)
+    active_input = cmds.listConnections(rigid+'.active',source=True,destination=False) or []
+    if first_attachment and active_input:
+        raise ValueError('刚体已有主动状态动画，无法安全记录其原始状态：'+rigid)
+    if active_input and any(not cmds.nodeType(node).startswith('animCurve') or node_edit_reason(node) for node in active_input):
+        raise ValueError('刚体主动状态输入不可编辑：'+rigid)
+    for choice in choices:
+        if node_edit_reason(choice):
+            raise ValueError('刚体选择节点不可编辑：'+choice)
+        passive_input = cmds.listConnections(choice+'.input[1]',source=True,destination=False) or []
+        if first_attachment and passive_input:
+            raise ValueError('刚体已有被动姿态动画，无法安全接管：'+choice)
+        if passive_input and any(cmds.nodeType(node).startswith('animCurve') is False or node_edit_reason(node) for node in passive_input):
+            raise ValueError('刚体被动姿态输入不可编辑：'+choice)
+    return rigid, choices
+
+
+def _rigid_attach(control, rigid, choices, start, time, original_world, first_attachment, handle):
+    cmds = commands()
+    if first_attachment:
+        original_state = cmds.getAttr(rigid+'.active')
+        cmds.addAttr(handle,longName=RIGID_REST_ATTR,attributeType='bool',defaultValue=original_state)
+        if time > start:
+            _key(rigid+'.active',start,original_state)
+    _key(rigid+'.active',time,0.)
+    cmds.dgdirty(rigid+'.active')
+    for _ in range(2):
+        cmds.xform(control,worldSpace=True,matrix=original_world)
+    cmds.setKeyframe(control,attribute=['translate','rotate'],time=time,outTangentType='step')
+    for choice in choices:
+        cmds.keyTangent(choice+'.input[1]',edit=True,time=(time,time),outTangentType='step')
+    cmds.dgdirty(rigid+'.active')
+    if cmds.getAttr(rigid+'.active'):
+        raise RuntimeError('附着后刚体未进入被动状态：'+rigid)
+
+
+def _rigid_detach(rigid, time):
+    cmds = commands()
+    _key(rigid+'.active',time,1.)
+    cmds.dgdirty(rigid+'.active')
+    if not cmds.getAttr(rigid+'.active'):
+        raise RuntimeError('解除后刚体未进入主动状态：'+rigid)
+
+
+def _rigid_reset(control, handle, rigid, choices):
+    cmds = commands()
+    original_state = cmds.getAttr(handle+'.'+RIGID_REST_ATTR)
+    cmds.cutKey(rigid,attribute='active',clear=True)
+    cmds.setAttr(rigid+'.active',original_state)
+    for choice in choices:
+        sources = cmds.listConnections(choice+'.input[1]',source=True,destination=False) or []
+        if sources:
+            cmds.delete(sources)
+    if cmds.listConnections(rigid+'.active',source=True,destination=False):
+        raise RuntimeError('刚体主动状态未能恢复：'+rigid)
+    return original_state
+
+
 def _target_data(constraint):
     cmds = commands()
     targets = cmds.parentConstraint(constraint, query=True, targetList=True) or []
@@ -343,16 +431,28 @@ def switch_parent_space(target='', nodes=None, time=None, translation=True, rota
             raise ValueError('驱动物体位于控制器的子层级中，会形成循环。')
         if _control_nodes(control) is None and cmds.referenceQuery(control,isNodeReferenced=True):
             raise ValueError('引用控制器需要先在来源场景创建切换层级：'+control)
-        plans.append((identity, _available(control,translation,rotation),_world(control)))
+        groups = _control_nodes(control)
+        first_attachment = groups is None or _constraint(groups[0]) is None
+        rigid_plan = _rigid_plan(control, first_attachment)
+        if rigid_plan and not first_attachment and not cmds.attributeQuery(RIGID_REST_ATTR,node=groups[0],exists=True):
+            raise ValueError('刚体控制器缺少本工具记录的原始主动状态，不能安全改换目标：'+control)
+        plans.append((identity, _available(control,translation,rotation),_world(control),rigid_plan))
     plans.sort(key=lambda item:_node(item[0]).count('|'))
     result = SpaceResult()
     with atomic_undo_group('切换父级空间'):
-        for identity,allowed,original in plans:
+        for identity,allowed,original,rigid_plan in plans:
             control = _node(identity)
             if not _control_nodes(control):
                 _create_groups(control,allowed)
                 control = _node(identity)
+            handle,_ = _control_nodes(control)
+            first_attachment = _constraint(handle) is None
             detail = _switch(control,_node(target_id),start,time)
+            if rigid_plan:
+                rigid,choices = rigid_plan
+                _rigid_attach(_node(identity),rigid,choices,start,time,original,first_attachment,handle)
+                detail['rigid_body'] = rigid
+                detail['rigid_active'] = False
             if not _matches(_world(_node(identity)),original):
                 raise RuntimeError('多对象切换后控制器世界姿态改变，修改已撤销。')
             result.changed.append(detail['control'])
@@ -370,11 +470,15 @@ def detach_parent_space(nodes=None, time=None):
     elif abs(time-cmds.currentTime(query=True))>1e-8:
         raise ValueError('解除时间需要与Maya当前帧一致。')
     identities = [_uuid(control) for control in controls]
+    rigid_plans = {}
     for control in controls:
         _preflight_control(control)
         nodes_for_control = _control_nodes(control)
         if not nodes_for_control or not _constraint(nodes_for_control[0]):
             raise ValueError('控制器没有本工具建立的父级约束：'+control)
+        rigid_plans[_uuid(control)] = _rigid_plan(control,False)
+        if rigid_plans[_uuid(control)] and not cmds.attributeQuery(RIGID_REST_ATTR,node=nodes_for_control[0],exists=True):
+            raise ValueError('刚体控制器缺少本工具记录的原始主动状态，不能安全解除：'+control)
     result = SpaceResult()
     with atomic_undo_group('解除父级空间'):
         for identity in identities:
@@ -384,7 +488,15 @@ def detach_parent_space(nodes=None, time=None):
             if not _active(constraint):
                 result.skipped[control] = '当前帧已是自由状态。'
                 continue
+            original = _world(control)
             detail = _switch(control,None,0.,time)
+            if rigid_plans[identity]:
+                rigid,_ = rigid_plans[identity]
+                _rigid_detach(rigid,time)
+                detail['rigid_body'] = rigid
+                detail['rigid_active'] = True
+                if not _matches(_world(_node(identity)),original):
+                    raise RuntimeError('解除后刚体控制器世界姿态改变，修改已撤销：'+control)
             result.changed.append(detail['control'])
             result.details.append(detail)
     result.message = f'已解除 {len(result.changed)} 个控制器的附着。'
@@ -440,16 +552,28 @@ def _managed_controls(nodes):
     return records
 
 
+def _rigid_key_nodes(control):
+    cmds = commands()
+    rigid = _rigid_body(control)
+    if not rigid:
+        return []
+    nodes = cmds.listConnections(rigid+'.active',source=True,destination=False,type='animCurve') or []
+    for choice in _rigid_choices(control,rigid):
+        nodes.extend(cmds.listConnections(choice+'.input[1]',source=True,destination=False,type='animCurve') or [])
+    return list(dict.fromkeys(nodes))
+
+
 def select_space_keys(nodes=None):
-    """Select both constraint weights and snap channels for native retiming."""
+    """Select constraint, snap and managed rigid curves for native retiming."""
     cmds = commands()
     records = _managed_controls(nodes)
-    targets = list(dict.fromkeys(item for _,snap,constraint in records for item in (snap,constraint)))
+    targets = list(dict.fromkeys(item for control,snap,constraint in records
+                                 for item in (snap,constraint,*_rigid_key_nodes(control))))
     result = SpaceResult()
     with atomic_undo_group('选择父级切换关键帧',restore_selection=False):
         cmds.select(targets,replace=True)
         result.changed.extend(targets)
-    result.message = f'已选择 {len(records)} 个控制器的约束与补偿节点。'
+    result.message = f'已选择 {len(records)} 个控制器的约束、补偿和可用刚体关键帧节点。'
     return result
 
 
@@ -566,6 +690,11 @@ def _destroy_plan(control, mode):
     referenced=any(cmds.referenceQuery(node,isNodeReferenced=True) for node in (control,handle,snap))
     if referenced and mode=='bake':
         raise ValueError('引用控制器的源动画曲线不能直接替换，烘焙需要独立覆盖动画流程：'+control)
+    rigid_plan = _rigid_plan(control,False)
+    if rigid_plan and mode=='bake':
+        raise ValueError('刚体控制器的动画由选择节点驱动，烘焙需要独立的刚体曲线流程：'+control)
+    if rigid_plan and not cmds.attributeQuery(RIGID_REST_ATTR,node=handle,exists=True):
+        raise ValueError('刚体控制器缺少附着前的主动状态记录，不能安全清除刚体关键帧：'+control)
     for node in (handle,snap):
         if node_edit_reason(node,allow_referenced=referenced):
             raise ValueError('父级切换层级不可编辑：'+node)
@@ -599,7 +728,7 @@ def _destroy_plan(control, mode):
             if sources and any(not cmds.nodeType(source.split('.',1)[0]).startswith('animCurve') for source in sources):
                 raise ValueError('控制器通道由外部节点驱动，无法直接烘焙：'+plug)
     return (_uuid(control),_uuid(handle),_uuid(snap),_uuid(constraint) if constraint else None,
-            _uuid(parent) if parent else None,referenced,rest)
+            _uuid(parent) if parent else None,referenced,rest,rigid_plan)
 
 
 def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None):
@@ -630,7 +759,7 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                     frame_times.append(frame)
                     frame=start+len(frame_times)*sample
                 frame_times.append(end)
-                for identity,_,_,_,_,_,_ in plans:
+                for identity,_,_,_,_,_,_,_ in plans:
                     control=_node(identity)
                     keys=set(frame_times)
                     for attr in CHANNELS:
@@ -647,7 +776,7 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                         cmds.currentTime(time)
                         samples.append((time,_world(_node(identity))))
                     sampled[identity]=samples
-            for identity,handle_id,snap_id,constraint_id,parent_id,referenced,rest in plans:
+            for identity,handle_id,snap_id,constraint_id,parent_id,referenced,rest,rigid_plan in plans:
                 control,handle=_node(identity),_node(handle_id)
                 if constraint_id:cmds.delete(_node(constraint_id))
                 if referenced:
@@ -671,6 +800,10 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                 else:
                     cmds.parent(control,world=True,relative=True)
                 control=_node(identity)
+                rigid_state = None
+                if rigid_plan:
+                    rigid,choices = rigid_plan
+                    rigid_state = _rigid_reset(control,_node(handle_id),rigid,choices)
                 cmds.delete(_node(handle_id))
                 if mode=='bake':
                     for time,matrix in sampled[identity]:
@@ -682,7 +815,10 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                             raise RuntimeError('烘焙后的世界姿态与采样结果不一致，修改已撤销：'+control)
                     result.details.append({'control':control,'mode':mode,'sample_count':len(sampled[identity]),'start':start,'end':end})
                 else:
-                    result.details.append({'control':control,'mode':mode,'parent':_node(parent_id) if parent_id else ''})
+                    detail={'control':control,'mode':mode,'parent':_node(parent_id) if parent_id else ''}
+                    if rigid_plan:
+                        detail.update(rigid_body=rigid_plan[0],rigid_active_rest=bool(rigid_state))
+                    result.details.append(detail)
                 result.changed.append(control)
         finally:
             if abs(cmds.currentTime(query=True)-original_time)>1e-8:

@@ -139,4 +139,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 旧版层级接管通过21组独立场景检查和5组真实窗口检查。场景检查用Maya命令构造旧式`_PH`、`_SN`和`_PC`关系，核对世界姿态、动画、目标切换、解除、恢复、伪造结构拒绝和撤销重做。引用层级的身份标记通过宿主场景引用编辑写入，保存重开后再次执行切换与解除。工作台核对全部203个入口，并实际点击本地与引用层级接管。报告为`reports/validation/batch017-space-legacy.json`及`reports/validation/ui017-space-legacy.json`；截图为`reports/images/workbench-space-legacy.png`。
 
-引用控制器恢复通过11组Maya 2025独立场景检查和3组真实窗口检查。来源场景准备的层级记录原始父级数值。宿主场景恢复时，工具清除本地约束和补偿关键帧，保留引用组并恢复来源动画。检查覆盖旧层级接管、缺失原值记录的写前拒绝、撤销重做和保存重开。工作台按钮完成同一恢复流程。报告为`reports/validation/batch017-space-reference-destroy.json`及`reports/validation/ui017-space-reference-destroy.json`；截图为`reports/images/workbench-space-reference-destroy.png`。刚体切换和引用控制器烘焙仍待验收。
+引用控制器恢复通过11组Maya 2025独立场景检查和3组真实窗口检查。来源场景准备的层级记录原始父级数值。宿主场景恢复时，工具清除本地约束和补偿关键帧，保留引用组并恢复来源动画。检查覆盖旧层级接管、缺失原值记录的写前拒绝、撤销重做和保存重开。工作台按钮完成同一恢复流程。报告为`reports/validation/batch017-space-reference-destroy.json`及`reports/validation/ui017-space-reference-destroy.json`；截图为`reports/images/workbench-space-reference-destroy.png`。
+
+经典刚体空间切换通过30组Maya 2025独立场景检查和5组真实窗口检查。附着时刚体进入被动状态，六个被动姿态通道获得阶梯关键帧；关键帧选择入口同时选中刚体曲线；解除时刚体恢复主动状态；恢复原层级时工具清除本次创建的刚体曲线并还原附着前状态。检查覆盖世界姿态、改换驱动目标、撤销重做、保存重开、已有刚体动画和缺失原状态记录的写前保护，以及普通与引用控制器的原有流程回归。报告为`reports/validation/batch017-space-rigid.json`及`reports/validation/ui017-space-rigid.json`；截图为`reports/images/workbench-space-rigid.png`。刚体与引用控制器的动画烘焙仍待验收。

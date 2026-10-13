@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-attach-button-makes-rigid-passive",
+    "native-key-selection-includes-rigid-curves",
+    "native-detach-button-makes-rigid-active",
+    "native-revert-button-resets-rigid-curves",
+    "rigid-result-render"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}
