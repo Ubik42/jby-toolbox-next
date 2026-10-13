@@ -131,4 +131,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 
 工程已通过6组Maya 2025图形检查。工作台核对了当时全部197个注册入口，并实际点击准备、驱动物体载入、附着、检查和解除操作。工作台截图为`reports/images/workbench-space-switch.png`，图形报告为`reports/validation/ui017-space-switch.json`。
 
-新增切换帧流程通过15组独立场景检查和6组真实窗口检查。工作台核对全部201个入口，实际点击切换帧跳转、关键帧选择、区间查看和跳变修复。图形会话绘制了彩色时间条，截图为`reports/images/workbench-space-intervals.png`。报告为`reports/validation/batch017-space-events.json`与`reports/validation/ui017-space-events.json`。这组证据覆盖源工具的切换帧编辑；烘焙、刚体、旧层级转换与时间条自动刷新仍待验收。
+新增切换帧流程通过15组独立场景检查和6组真实窗口检查。工作台核对当时全部201个入口，实际点击切换帧跳转、关键帧选择、区间查看和跳变修复。图形会话绘制了彩色时间条，截图为`reports/images/workbench-space-intervals.png`。报告为`reports/validation/batch017-space-events.json`与`reports/validation/ui017-space-events.json`。
+
+恢复或烘焙后销毁流程通过13组独立场景检查和4组真实窗口检查。检查核对骨骼方向、原局部动画、烘焙后的世界矩阵、整次撤销、额外子对象与锁定通道预检。工作台实际执行了恢复与烘焙按钮，核对了全部202个入口与采样步长参数。报告为`reports/validation/batch017-space-destroy.json`及`reports/validation/ui017-space-destroy.json`；截图为`reports/images/workbench-space-destroy.png`。该来源的刚体、引用层级销毁、旧层级转换与时间条自动刷新仍待验收。

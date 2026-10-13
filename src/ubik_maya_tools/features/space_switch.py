@@ -463,3 +463,111 @@ def repair_space_snap(range_mode='current',nodes=None):
                 cmds.currentTime(original_time)
     result.message=f'已修复 {len(result.details)} 个父级切换帧。'
     return result
+
+
+def _destroy_plan(control, mode):
+    cmds = commands()
+    _preflight_control(control)
+    pair = _control_nodes(control)
+    if not pair:
+        raise ValueError('控制器没有本工具创建的父级切换层级：'+control)
+    handle,snap = pair
+    if any(cmds.referenceQuery(node,isNodeReferenced=True) for node in (control,handle,snap)):
+        raise ValueError('引用层级不能移除；请在来源场景处理该控制器：'+control)
+    for node in (handle,snap):
+        if node_edit_reason(node):
+            raise ValueError('父级切换层级不可编辑：'+node)
+    constraint = _constraint(handle)
+    handle_children=cmds.listRelatives(handle,children=True,fullPath=True) or []
+    if set(handle_children)-({snap,constraint} if constraint else {snap}):
+        raise ValueError('父级控制组含有其他子对象，请先单独处理：'+handle)
+    if set(cmds.listRelatives(snap,children=True,fullPath=True) or []) != {control}:
+        raise ValueError('补偿组含有其他子对象，请先单独处理：'+snap)
+    if constraint and node_edit_reason(constraint):
+        raise ValueError('父级约束不可编辑：'+constraint)
+    parent = (cmds.listRelatives(handle,parent=True,fullPath=True) or [None])[0]
+    if mode == 'bake':
+        for attr in CHANNELS:
+            plug = control+'.'+attr
+            if cmds.getAttr(plug,lock=True):
+                raise ValueError('烘焙需要可写的控制器通道：'+plug)
+            sources = cmds.listConnections(plug,source=True,destination=False,plugs=True) or []
+            if sources and any(not cmds.nodeType(source.split('.',1)[0]).startswith('animCurve') for source in sources):
+                raise ValueError('控制器通道由外部节点驱动，无法直接烘焙：'+plug)
+    return (_uuid(control),_uuid(handle),_uuid(snap),_uuid(constraint) if constraint else None,
+            _uuid(parent) if parent else None)
+
+
+def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None):
+    """Remove owned space groups; optionally bake the evaluated world animation."""
+    cmds = commands()
+    if mode not in ('revert','bake'):
+        raise ValueError('销毁方式必须为恢复原层级或烘焙动画。')
+    if sample <= 0:
+        raise ValueError('烘焙采样步长必须大于零。')
+    controls = resolve_nodes(nodes)
+    plans = [_destroy_plan(control,mode) for control in controls]
+    plans.sort(key=lambda row:_node(row[0]).count('|'),reverse=True)
+    if mode == 'bake':
+        if start is None:start=cmds.playbackOptions(query=True,animationStartTime=True)
+        if end is None:end=cmds.playbackOptions(query=True,animationEndTime=True)
+        if end<start:raise ValueError('烘焙结束帧不能小于开始帧。')
+        if (end-start)/sample>10000:
+            raise ValueError('烘焙范围超过10000个采样间隔，请缩小范围或增大步长。')
+    original_time=cmds.currentTime(query=True)
+    result=SpaceResult()
+    with atomic_undo_group('销毁父级切换约束'):
+        try:
+            sampled={}
+            if mode=='bake':
+                frame_times=[]
+                frame=start
+                while frame<end-1e-8:
+                    frame_times.append(frame)
+                    frame=start+len(frame_times)*sample
+                frame_times.append(end)
+                for identity,_,_,_,_ in plans:
+                    control=_node(identity)
+                    keys=set(frame_times)
+                    for attr in CHANNELS:
+                        keys.update(time for time in (cmds.keyframe(control+'.'+attr,query=True,timeChange=True) or []) if start<=time<=end)
+                    snap=(cmds.listRelatives(control,parent=True,fullPath=True) or [None])[0]
+                    for attr in CHANNELS:
+                        keys.update(time for time in (cmds.keyframe(snap+'.'+attr,query=True,timeChange=True) or []) if start<=time<=end)
+                    handle=(cmds.listRelatives(snap,parent=True,fullPath=True) or [None])[0]
+                    constraint=_constraint(handle)
+                    if constraint:
+                        keys.update(time for time in _switch_times(constraint) if start<=time<=end)
+                    samples=[]
+                    for time in sorted(keys):
+                        cmds.currentTime(time)
+                        samples.append((time,_world(_node(identity))))
+                    sampled[identity]=samples
+            for identity,handle_id,snap_id,constraint_id,parent_id in plans:
+                control,handle=_node(identity),_node(handle_id)
+                if constraint_id:cmds.delete(_node(constraint_id))
+                if mode=='bake':
+                    cmds.cutKey(control,attribute=list(CHANNELS),clear=True)
+                if parent_id:
+                    cmds.parent(control,_node(parent_id),relative=True)
+                else:
+                    cmds.parent(control,world=True,relative=True)
+                control=_node(identity)
+                cmds.delete(_node(handle_id))
+                if mode=='bake':
+                    for time,matrix in sampled[identity]:
+                        cmds.currentTime(time)
+                        cmds.xform(control,worldSpace=True,matrix=matrix)
+                        for attr in CHANNELS:
+                            cmds.setKeyframe(control+'.'+attr,time=time,value=cmds.getAttr(control+'.'+attr))
+                        if not _matches(_world(control),matrix,1e-4):
+                            raise RuntimeError('烘焙后的世界姿态与采样结果不一致，修改已撤销：'+control)
+                    result.details.append({'control':control,'mode':mode,'sample_count':len(sampled[identity]),'start':start,'end':end})
+                else:
+                    result.details.append({'control':control,'mode':mode,'parent':_node(parent_id) if parent_id else ''})
+                result.changed.append(control)
+        finally:
+            if abs(cmds.currentTime(query=True)-original_time)>1e-8:
+                cmds.currentTime(original_time)
+    result.message=f'已按{("烘焙" if mode=="bake" else "恢复")}方式移除 {len(result.changed)} 个控制器的父级切换层级。'
+    return result

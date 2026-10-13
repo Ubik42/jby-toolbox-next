@@ -1774,22 +1774,25 @@
       "animation.space_keys_select",
       "animation.space_key_jump",
       "animation.space_intervals",
-      "animation.space_repair"
+      "animation.space_repair",
+      "animation.space_destroy"
     ],
     "source_implementation_complete": false,
     "remaining_workflows": [
-      "destroy by revert or bake including joint orientation",
       "rigid-body active/passive state and bake behavior",
+      "destroy referenced prebuilt _PH/_SN hierarchy safely",
       "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion",
       "refresh colored parent timeline when scene keys or time change"
     ],
     "scene_report": "reports/validation/batch017-space-switch.json",
     "ui_report": "reports/validation/ui017-space-switch.json",
     "additional_scene_reports": [
-      "reports/validation/batch017-space-events.json"
+      "reports/validation/batch017-space-events.json",
+      "reports/validation/batch017-space-destroy.json"
     ],
     "additional_ui_reports": [
-      "reports/validation/ui017-space-events.json"
+      "reports/validation/ui017-space-events.json",
+      "reports/validation/ui017-space-destroy.json"
     ]
   }
 ]
