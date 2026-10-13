@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-snap-selection-resolves-control-for-switch-keys",
+    "native-bake-button-preserves-reference-groups-and-writes-layer",
+    "reference-bake-result-render",
+    "native-reference-bake-undo-redo"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}

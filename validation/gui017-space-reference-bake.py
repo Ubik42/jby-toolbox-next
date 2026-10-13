@@ -82,6 +82,17 @@ def checks():
         cmds.setAttr(driver + '.translateX', 8)
         cmds.currentTime(5)
         tool.switch_parent_space(target=driver, nodes=[control])
+        constraint = tool._constraint(handle)
+        cmds.select(snap)
+        window.choose_tool('animation.space_keys_select')
+        QTest.qWait(50)
+        report['last_error'] = None
+        window.apply.click()
+        QTest.qWait(100)
+        assert report['last_error'] is None, report['last_error']
+        selected = cmds.ls(selection=True, long=True) or []
+        assert snap in selected and constraint in selected
+        report['passed'].append('native-snap-selection-resolves-control-for-switch-keys')
         cmds.select(control)
         window.choose_tool('animation.space_destroy')
         mode = window.widgets['mode'][1]

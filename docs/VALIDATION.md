@@ -146,4 +146,6 @@ Qt 与工程基础检查位于 reports/preparation-pyside6.json。检查已使�
 经典刚体烘焙通过14组Maya 2025独立场景检查和4组真实窗口检查。工具逐帧采样移动平台上的刚体，移除刚体和选择节点，把结果写成控制器的直接动画曲线。检查覆盖主动与被动时段、共用求解器上的其他刚体、空置独立求解器清理、撤销重做、保存重开、锁定通道的写前拒绝和中途失败后的整次恢复。GUI按钮完成实际烘焙并显示结果。报告为`reports/validation/batch017-space-rigid-bake.json`及`reports/validation/ui017-space-rigid-bake.json`；截图为`reports/images/workbench-space-rigid-bake.png`。引用控制器烘焙仍待验收。
 
 引用控制器烘焙通过10组Maya 2025独立场景检查。来源骨架具有负缩放、非均匀缩放、关节朝向、旋转轴和来源关键帧。覆盖动画层保持指定范围内的逐帧世界姿态，范围外还原来源动画。撤销、重做和保存重开通过。报告为`reports/validation/batch017-space-reference-bake.json`。
-界面验证脚本`validation/gui017-space-reference-bake.py`已经准备。此次Maya图形启动未执行验证脚本，尚无通过报告；该项保持待验收。
+真实Maya 2025工作台的引用烘焙通过4组检查：选中补偿组后选择切换关键帧、按钮创建宿主覆盖层、结果显示、撤销重做。报告为`reports/validation/ui017-space-reference-bake.json`，截图为`reports/images/workbench-space-reference-bake.png`。
+
+补偿组选中后还原控制器通过8组独立场景检查，覆盖附着、检查、选中约束与补偿组、切换帧跳转、时间区间、解除、销毁和撤销。报告为`reports/validation/batch017-space-snap-selection.json`。本地烘焙的常数通道关键帧清理通过8组检查：静止通道只保留一个关键帧，移动通道保留逐帧关键帧，世界姿态、撤销重做和保存重开通过。报告为`reports/validation/batch017-space-curve-cleanup.json`。非恒定冗余关键帧清理仍待完成。

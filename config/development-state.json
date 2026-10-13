@@ -465,8 +465,8 @@
         "4360df10e52e"
       ],
       "source_lines": 2292,
-      "scene_checks": 167,
-      "ui_check_groups": 57,
+      "scene_checks": 183,
+      "ui_check_groups": 61,
       "reports": [
         "reports/validation/batch017-offsets.json",
         "reports/validation/batch017-anchor.json",
@@ -477,7 +477,9 @@
         "reports/validation/batch017-space-reference-destroy.json",
         "reports/validation/batch017-space-rigid.json",
         "reports/validation/batch017-space-rigid-bake.json",
-        "reports/validation/batch017-space-reference-bake.json"
+        "reports/validation/batch017-space-reference-bake.json",
+        "reports/validation/batch017-space-snap-selection.json",
+        "reports/validation/batch017-space-curve-cleanup.json"
       ],
       "ui_reports": [
         "reports/validation/ui017-offsets.json",
@@ -489,7 +491,8 @@
         "reports/validation/ui017-space-legacy.json",
         "reports/validation/ui017-space-reference-destroy.json",
         "reports/validation/ui017-space-rigid.json",
-        "reports/validation/ui017-space-rigid-bake.json"
+        "reports/validation/ui017-space-rigid-bake.json",
+        "reports/validation/ui017-space-reference-bake.json"
       ],
       "reading_report": "reports/source-audit/offset-keys-reading.json",
       "logic_record": "docs/batches/017-keyframe-offsets.md",
@@ -509,7 +512,7 @@
   "ui_integrated_actions": 203,
   "current_batch_progress": {
     "id": "017-animation-editing",
-    "status": "reference-bake-scene-validated-gui-and-source-parity-pending",
+    "status": "reference-bake-and-snap-selection-scene-and-gui-validated-curve-cleanup-partial",
     "source_ids": [
       "f59bc558d337",
       "14e584c4840a",
@@ -521,7 +524,7 @@
     "ready_actions_added": 15,
     "source_coverage_added": 2,
     "remaining": [
-      "Validate ZvParentMaster referenced control bake in Maya GUI, then finish source selection/curve cleanup",
+      "Finish ZvParentMaster nonconstant curve cleanup and remaining source behavior audit",
       "reParentPro full source reading and migration",
       "CurveFilter readable source or independent behavior research"
     ],

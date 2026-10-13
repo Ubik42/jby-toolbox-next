@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "snap-selection-attaches-child-control",
+    "snap-selection-inspects-child-control",
+    "snap-selection-selects-constraint-and-snap",
+    "snap-selection-navigates-switch-time",
+    "snap-selection-reads-parent-intervals",
+    "snap-selection-detaches-child-control",
+    "snap-selection-destroys-local-hierarchy",
+    "snap-selection-destroy-undo-restores-hierarchy"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

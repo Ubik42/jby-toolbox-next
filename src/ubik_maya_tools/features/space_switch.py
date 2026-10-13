@@ -74,6 +74,22 @@ def _control_nodes(control):
     return handle, snap
 
 
+def _space_controls(nodes):
+    """Resolve controls selected directly or through their marked snap groups."""
+    cmds = commands()
+    controls = []
+    for node in resolve_nodes(nodes):
+        if cmds.attributeQuery('ubikSpaceSnap', node=node, exists=True) and cmds.getAttr(node+'.ubikSpaceSnap'):
+            children = cmds.listRelatives(node, children=True, fullPath=True) or []
+            candidates = [child for child in children if cmds.nodeType(child) in ('transform', 'joint')]
+            if len(candidates) == 1:
+                pair = _control_nodes(candidates[0])
+                if pair and pair[1] == node:
+                    node = candidates[0]
+        controls.append(node)
+    return list(dict.fromkeys(controls))
+
+
 def _constraint(handle):
     cmds = commands()
     if not cmds.attributeQuery('ubikSpaceConstraint', node=handle, exists=True):
@@ -441,6 +457,7 @@ def switch_parent_space(target='', nodes=None, time=None, translation=True, rota
         if len(controls) < 2:
             raise ValueError('请选择控制器和最后一个驱动物体，或填写驱动物体。')
         target = controls.pop()
+    controls = _space_controls(controls)
     if cmds.nodeType(target) not in ('transform','joint'):
         raise ValueError('驱动物体需要是变换节点或骨骼。')
     if time is None:
@@ -493,7 +510,7 @@ def switch_parent_space(target='', nodes=None, time=None, translation=True, rota
 def detach_parent_space(nodes=None, time=None):
     """Return selected controls to their original parent space at this frame."""
     cmds = commands()
-    controls = resolve_nodes(nodes)
+    controls = _space_controls(nodes)
     if time is None:
         time = cmds.currentTime(query=True)
     elif abs(time-cmds.currentTime(query=True))>1e-8:
@@ -533,7 +550,7 @@ def inspect_parent_space(nodes=None):
     """Read the active target and step-keyed weight channels."""
     cmds = commands()
     result = SpaceResult()
-    for control in resolve_nodes(nodes):
+    for control in _space_controls(nodes):
         nodes_for_control = _control_nodes(control)
         if not nodes_for_control:
             result.skipped[control] = '控制器尚未准备空间切换。'
@@ -566,7 +583,7 @@ def _switch_times(constraint):
 def _managed_controls(nodes):
     cmds = commands()
     records = []
-    for control in resolve_nodes(nodes):
+    for control in _space_controls(nodes):
         pair = _control_nodes(control)
         if not pair:
             raise ValueError('控制器尚未准备空间切换层级：'+control)
@@ -800,6 +817,28 @@ def _bake_referenced_control(control,samples,start,end):
     return layer
 
 
+def _prune_constant_bake_curves(control, samples):
+    """Keep one key for channels that are constant over the complete bake."""
+    cmds = commands()
+    removed = 0
+    for attr in CHANNELS:
+        plug = control + '.' + attr
+        times = cmds.keyframe(plug, query=True, timeChange=True) or []
+        values = cmds.keyframe(plug, query=True, valueChange=True) or []
+        if len(times) < 2 or len(times) != len(values):
+            continue
+        if max(values) - min(values) > 1e-8:
+            continue
+        cmds.cutKey(plug, time=(times[1], times[-1]), clear=True)
+        removed += len(times) - 1
+    if removed:
+        for time, matrix in samples:
+            cmds.currentTime(time)
+            if not _matches(_world(control), matrix, 1e-4):
+                raise RuntimeError('精简常数烘焙曲线后世界姿态改变，修改已撤销：'+control)
+    return removed
+
+
 def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None):
     """Remove owned space groups; optionally bake the evaluated world animation."""
     cmds = commands()
@@ -807,7 +846,7 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
         raise ValueError('销毁方式必须为恢复原层级或烘焙动画。')
     if sample <= 0:
         raise ValueError('烘焙采样步长必须大于零。')
-    controls = resolve_nodes(nodes)
+    controls = _space_controls(nodes)
     plans = [_destroy_plan(control,mode) for control in controls]
     plans.sort(key=lambda row:_node(row[0]).count('|'),reverse=True)
     if mode == 'bake':
@@ -887,7 +926,9 @@ def destroy_parent_space(mode='revert',start=None,end=None,sample=1.,nodes=None)
                             cmds.setKeyframe(control+'.'+attr,time=time,value=cmds.getAttr(control+'.'+attr))
                         if not _matches(_world(control),matrix,1e-4):
                             raise RuntimeError('烘焙后的世界姿态与采样结果不一致，修改已撤销：'+control)
+                    removed_keys = _prune_constant_bake_curves(control, sampled[identity])
                     result.details.append({'control':control,'mode':mode,'sample_count':len(sampled[identity]),'start':start,'end':end,
+                                           'removed_redundant_keys':removed_keys,
                                            'rigid_body_removed':bool(rigid_plan),
                                            'unused_rigid_solver_removed':solver_removed if rigid_plan else False})
                 else:
