@@ -2,13 +2,13 @@
   "stage": "development",
   "target_maya": "2025",
   "source_total": 225,
-  "source_logic_read_full": 61,
+  "source_logic_read_full": 62,
   "source_entry_read": 2,
   "implemented_actions": 193,
   "verified_actions": 193,
   "covered_sources": 60,
   "active_batch": "017-animation-editing",
-  "next_step": "Continue batch017: fully read and migrate ZvParentMaster constraint workflow and reParentPro; research readable CurveFilter upstream.",
+  "next_step": "Continue batch017: implement the fully read ZvParentMaster constraint-switch system, then read reParentPro and continue CurveFilter source research.",
   "batches": [
     {
       "id": "001-general-utilities",
@@ -458,12 +458,13 @@
       "reused_actions": 0,
       "mapped_sources": 2,
       "fully_mapped_sources": 2,
-      "fully_read_sources": 2,
+      "fully_read_sources": 3,
       "source_ids": [
         "14e584c4840a",
-        "fb49bea0a26f"
+        "fb49bea0a26f",
+        "4360df10e52e"
       ],
-      "source_lines": 1232,
+      "source_lines": 2292,
       "scene_checks": 41,
       "ui_check_groups": 17,
       "reports": [
@@ -478,10 +479,12 @@
       "logic_record": "docs/batches/017-keyframe-offsets.md",
       "entry_only_sources": 1,
       "additional_logic_records": [
-        "docs/batches/017-anchor-transform.md"
+        "docs/batches/017-anchor-transform.md",
+        "docs/batches/017-zv-parent-master-reading.md"
       ],
       "additional_reading_reports": [
-        "reports/source-audit/anchor-transform-reading.json"
+        "reports/source-audit/anchor-transform-reading.json",
+        "reports/source-audit/zv-parent-master-reading.json"
       ]
     }
   ],
@@ -497,13 +500,13 @@
       "8bee2fc3bc40",
       "fb49bea0a26f"
     ],
-    "fully_read_sources": 2,
+    "fully_read_sources": 3,
     "ready_actions_added": 5,
     "source_coverage_added": 2,
     "remaining": [
-      "ZvParentMaster full implementation reading and migration",
-      "reParentPro full implementation reading and migration",
-      "CurveFilter readable upstream/source research"
+      "ZvParentMaster full workflow implementation and Maya 2025 validation",
+      "reParentPro full source reading and migration",
+      "CurveFilter readable source or author workflow research"
     ]
   },
   "partially_covered_sources": 1,

@@ -1474,5 +1474,297 @@
       "runtime_validated": false
     },
     "remaining_workflows": []
+  },
+  {
+    "source_id": "4360df10e52e",
+    "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py",
+    "sha256": "701130b64a6b120db4bcb54b9a4d59a3beb104b1ef79b42e3559bbe526f6ce67",
+    "logic_read_full": true,
+    "source_lines": 1060,
+    "entry_lines": 3,
+    "implementation_lines": 1057,
+    "implementation_status": "full-source-read-migration-pending",
+    "source_author": "Paolo Dominici",
+    "source_license_notes": [
+      "MIT license in original lines 1–22"
+    ],
+    "logic_record": "docs/batches/017-zv-parent-master-reading.md",
+    "function_coverage_report": "reports/source-audit/zv-parent-master-reading.json",
+    "implementation_files": [
+      {
+        "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ZvParentMaster.py",
+        "sha256": "5a6ce7a72a315cf76791e561c1d4c2213bbaaf288244cc4840bd817839c41a82",
+        "lines": 1057,
+        "full_text_read": true,
+        "declarations": [
+          {
+            "name": "_getObjName",
+            "start_line": 79,
+            "end_line": 84,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getObjNameFromSnapGroup",
+            "start_line": 85,
+            "end_line": 94,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getParentHandle",
+            "start_line": 95,
+            "end_line": 102,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getSnapGroup",
+            "start_line": 103,
+            "end_line": 110,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getParentConstraint",
+            "start_line": 111,
+            "end_line": 118,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getWorldLocation",
+            "start_line": 119,
+            "end_line": 123,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_setWorldLocation",
+            "start_line": 124,
+            "end_line": 133,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getActiveAttachTarget",
+            "start_line": 134,
+            "end_line": 144,
+            "workflow": "身份和对象查询",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_cleanCurves",
+            "start_line": 145,
+            "end_line": 180,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_printParents",
+            "start_line": 181,
+            "end_line": 185,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_setRootNamespace",
+            "start_line": 186,
+            "end_line": 189,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getCtrlsFromSelection",
+            "start_line": 190,
+            "end_line": 222,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getRigidBody",
+            "start_line": 223,
+            "end_line": 230,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_setRigidBodyState",
+            "start_line": 231,
+            "end_line": 237,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_rbDetach",
+            "start_line": 238,
+            "end_line": 244,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_rbAttach",
+            "start_line": 245,
+            "end_line": 261,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_resetRigidBody",
+            "start_line": 262,
+            "end_line": 277,
+            "workflow": "曲线清理与刚体状态",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_createParentMaster",
+            "start_line": 278,
+            "end_line": 310,
+            "workflow": "控制器预备层级",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_fixThis",
+            "start_line": 311,
+            "end_line": 359,
+            "workflow": "修复切换帧跳变",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_bakeObj",
+            "start_line": 360,
+            "end_line": 417,
+            "workflow": "解除前烘焙",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_applyBakedAnimation",
+            "start_line": 418,
+            "end_line": 473,
+            "workflow": "解除前烘焙",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_createParentConstraint",
+            "start_line": 474,
+            "end_line": 499,
+            "workflow": "约束建立与增加目标",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_addTarget",
+            "start_line": 500,
+            "end_line": 518,
+            "workflow": "约束建立与增加目标",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "createParentGroups",
+            "start_line": 519,
+            "end_line": 547,
+            "workflow": "准备与附着",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "attach",
+            "start_line": 548,
+            "end_line": 649,
+            "workflow": "准备与附着",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "detach",
+            "start_line": 650,
+            "end_line": 694,
+            "workflow": "解除附着",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "destroy",
+            "start_line": 695,
+            "end_line": 759,
+            "workflow": "销毁约束",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "fixSnap",
+            "start_line": 760,
+            "end_line": 776,
+            "workflow": "修复、选择与关键帧导航",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "selectConstraintNodes",
+            "start_line": 777,
+            "end_line": 828,
+            "workflow": "修复、选择与关键帧导航",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "navigate",
+            "start_line": 829,
+            "end_line": 848,
+            "workflow": "修复、选择与关键帧导航",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "ZvParentMaster",
+            "start_line": 849,
+            "end_line": 886,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "timeline",
+            "start_line": 887,
+            "end_line": 923,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_refrTimeForm",
+            "start_line": 924,
+            "end_line": 1020,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "pmScriptJob",
+            "start_line": 1021,
+            "end_line": 1028,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "pmScriptJobCmd",
+            "start_line": 1029,
+            "end_line": 1032,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_crop",
+            "start_line": 1033,
+            "end_line": 1040,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getColor",
+            "start_line": 1041,
+            "end_line": 1049,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          },
+          {
+            "name": "_getTimelineWinSize",
+            "start_line": 1050,
+            "end_line": 1057,
+            "workflow": "界面和时间条",
+            "implementation_status": "pending"
+          }
+        ]
+      }
+    ]
   }
 ]

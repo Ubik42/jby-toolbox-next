@@ -21,3 +21,7 @@ GitHub 的 `Jinbaoyang maya` 与 `MS_Toolkit maya` 仓库搜索结果为 0。`MS
 本机参考副本为 D:/3D/_tools/_reference/_maya/SkinningTools-upstream，固定提交为 2d712f9dd844112d7457324b85e6c351e60f66b1。开发者静态读取 UI/qt_util.py，确认它导入 PySide6 和 shiboken6。Maya/plugin 目录包含 averageWeightPerryCpp、smoothBrushRodCpp 和 skinToolWeightsCpp 的 Maya 2025 二进制目录。开发者没有运行这些二进制，也没有安装上游工具。该工具的完整功能、各组件许可和 Maya 2025 实际效果仍待核对。
 
 2026-10-12 核对脚步定位工具作者上游。原rjAnchorTransform地址重定向到 [maya-anchor-transform](https://github.com/robertjoosten/maya-anchor-transform)。本机固定提交为c0ca52f7638dfb942331cbc15b980f6c50c5a7e3，日期2020-03-20，版本0.1.1。实际命令与辅助模块仍包含PySide/PySide2、unicode和long。工程保留GPL-3.0来源许可，并独立实现Maya2025矩阵与关键帧流程。该上游作为静态参考，未安装或运行。
+
+2026-10-12 核对 ZV Parent Master。原包含Paolo Dominici的1.3.2源码及MIT许可。[作者产品页](https://paolodominici.com/products/zvparentmaster/)仍介绍附着、解除、烘焙和时间条流程。[Autodesk应用商店帮助页](https://apps.autodesk.com/MAYA/en/Detail/HelpDoc?appId=3374365102069298437&appLang=en&mode=live&os=Win64)列出1.3.4，并注明修复骨骼方向在烘焙时的问题。该页面没有给出可读源码或明确的Maya2025兼容范围。本工程已完整读取旧版38个函数，后续需要检查新版许可与实际兼容性，再决定独立迁移或接入。
+
+2026-10-12 继续核对CurveFilter。原包仅提供5行入口、两个字节码文件、Qt界面文件和一条知乎文章链接。界面文件可以确认Dampen、Butterworth、Smooth、Twinner、Simplify五个选项，以及滑块和恢复按钮。该文章链接在本次网页读取中不可访问；精确搜索也没有找到作者公开的可读实现。工程没有运行或反编译字节码，目前无法据此确认五种算法的具体参数与边界行为。

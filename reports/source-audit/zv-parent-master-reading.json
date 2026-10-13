@@ -1,0 +1,444 @@
+{
+  "source_id": "4360df10e52e",
+  "source_name": "约束管理工具",
+  "entry_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py",
+  "entry_sha256": "701130b64a6b120db4bcb54b9a4d59a3beb104b1ef79b42e3559bbe526f6ce67",
+  "entry_lines": 3,
+  "implementation_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/ZvParentMaster.py",
+  "implementation_sha256": "5a6ce7a72a315cf76791e561c1d4c2213bbaaf288244cc4840bd817839c41a82",
+  "implementation_lines": 1057,
+  "source_lines": 1060,
+  "function_count": 38,
+  "full_text_read": true,
+  "logic_implemented": false,
+  "source_author": "Paolo Dominici",
+  "source_version": "1.3.2",
+  "source_license": "MIT license in original lines 1–22",
+  "workflows": [
+    {
+      "name": "身份和对象查询",
+      "lines": [
+        79,
+        144
+      ],
+      "behavior": "从选择还原控制器、父级控制组、补偿组和当前驱动对象；改名与命名空间需要稳定身份。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "曲线清理与刚体状态",
+      "lines": [
+        145,
+        277
+      ],
+      "behavior": "清理冗余动画关键帧，切换刚体主动或被动状态；需要保留物理求解器和外部连接。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "控制器预备层级",
+      "lines": [
+        278,
+        309
+      ],
+      "behavior": "在控制器上方创建父级控制组与补偿组；按原控制器可用通道限制约束轴。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "修复切换帧跳变",
+      "lines": [
+        311,
+        359
+      ],
+      "behavior": "读取切换关键帧，删除旧切换并按当前父级重建补偿；活动范围可批量处理。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "解除前烘焙",
+      "lines": [
+        360,
+        473
+      ],
+      "behavior": "采样被约束控制器的世界动画，再将结果写回控制器；骨骼方向和引用输入需单独验证。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "约束建立与增加目标",
+      "lines": [
+        474,
+        518
+      ],
+      "behavior": "创建父子约束并跳过不可用轴；后续目标添加到同一约束，权重由阶梯关键帧控制。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "准备与附着",
+      "lines": [
+        519,
+        649
+      ],
+      "behavior": "创建准备层级；最后一个选择为驱动对象，其他对象附着并保持切换帧世界姿态。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "解除附着",
+      "lines": [
+        650,
+        694
+      ],
+      "behavior": "将所有约束权重置零，写补偿组阶梯关键帧并保持世界姿态。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "销毁约束",
+      "lines": [
+        695,
+        759
+      ],
+      "behavior": "在恢复原层级和保留烘焙动画之间显式选择，移除工具节点。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "修复、选择与关键帧导航",
+      "lines": [
+        760,
+        848
+      ],
+      "behavior": "修复跳变，选择约束及补偿组，跳转上一或下一切换帧。",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "界面和时间条",
+      "lines": [
+        849,
+        1057
+      ],
+      "behavior": "旧 Maya 命令界面、彩色目标区间、脚本回调；迁移至统一 PySide6 工作台。",
+      "implementation_status": "pending"
+    }
+  ],
+  "functions": [
+    {
+      "name": "_getObjName",
+      "start_line": 79,
+      "end_line": 84,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getObjNameFromSnapGroup",
+      "start_line": 85,
+      "end_line": 94,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getParentHandle",
+      "start_line": 95,
+      "end_line": 102,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getSnapGroup",
+      "start_line": 103,
+      "end_line": 110,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getParentConstraint",
+      "start_line": 111,
+      "end_line": 118,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getWorldLocation",
+      "start_line": 119,
+      "end_line": 123,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_setWorldLocation",
+      "start_line": 124,
+      "end_line": 133,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getActiveAttachTarget",
+      "start_line": 134,
+      "end_line": 144,
+      "workflow": "身份和对象查询",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_cleanCurves",
+      "start_line": 145,
+      "end_line": 180,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_printParents",
+      "start_line": 181,
+      "end_line": 185,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_setRootNamespace",
+      "start_line": 186,
+      "end_line": 189,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getCtrlsFromSelection",
+      "start_line": 190,
+      "end_line": 222,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getRigidBody",
+      "start_line": 223,
+      "end_line": 230,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_setRigidBodyState",
+      "start_line": 231,
+      "end_line": 237,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_rbDetach",
+      "start_line": 238,
+      "end_line": 244,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_rbAttach",
+      "start_line": 245,
+      "end_line": 261,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_resetRigidBody",
+      "start_line": 262,
+      "end_line": 277,
+      "workflow": "曲线清理与刚体状态",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_createParentMaster",
+      "start_line": 278,
+      "end_line": 310,
+      "workflow": "控制器预备层级",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_fixThis",
+      "start_line": 311,
+      "end_line": 359,
+      "workflow": "修复切换帧跳变",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_bakeObj",
+      "start_line": 360,
+      "end_line": 417,
+      "workflow": "解除前烘焙",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_applyBakedAnimation",
+      "start_line": 418,
+      "end_line": 473,
+      "workflow": "解除前烘焙",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_createParentConstraint",
+      "start_line": 474,
+      "end_line": 499,
+      "workflow": "约束建立与增加目标",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_addTarget",
+      "start_line": 500,
+      "end_line": 518,
+      "workflow": "约束建立与增加目标",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "createParentGroups",
+      "start_line": 519,
+      "end_line": 547,
+      "workflow": "准备与附着",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "attach",
+      "start_line": 548,
+      "end_line": 649,
+      "workflow": "准备与附着",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "detach",
+      "start_line": 650,
+      "end_line": 694,
+      "workflow": "解除附着",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "destroy",
+      "start_line": 695,
+      "end_line": 759,
+      "workflow": "销毁约束",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "fixSnap",
+      "start_line": 760,
+      "end_line": 776,
+      "workflow": "修复、选择与关键帧导航",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "selectConstraintNodes",
+      "start_line": 777,
+      "end_line": 828,
+      "workflow": "修复、选择与关键帧导航",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "navigate",
+      "start_line": 829,
+      "end_line": 848,
+      "workflow": "修复、选择与关键帧导航",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "ZvParentMaster",
+      "start_line": 849,
+      "end_line": 886,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "timeline",
+      "start_line": 887,
+      "end_line": 923,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_refrTimeForm",
+      "start_line": 924,
+      "end_line": 1020,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "pmScriptJob",
+      "start_line": 1021,
+      "end_line": 1028,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "pmScriptJobCmd",
+      "start_line": 1029,
+      "end_line": 1032,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_crop",
+      "start_line": 1033,
+      "end_line": 1040,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getColor",
+      "start_line": 1041,
+      "end_line": 1049,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    },
+    {
+      "name": "_getTimelineWinSize",
+      "start_line": 1050,
+      "end_line": 1057,
+      "workflow": "界面和时间条",
+      "implementation_status": "pending"
+    }
+  ],
+  "call_graph": {
+    "attach": [
+      "_getCtrlsFromSelection",
+      "_createParentMaster",
+      "_getWorldLocation",
+      "_getParentConstraint",
+      "_getActiveAttachTarget",
+      "_addTarget",
+      "_createParentConstraint",
+      "_setWorldLocation",
+      "_rbAttach",
+      "pmScriptJobCmd"
+    ],
+    "detach": [
+      "_getCtrlsFromSelection",
+      "_getSnapGroup",
+      "_getWorldLocation",
+      "_getParentConstraint",
+      "_getActiveAttachTarget",
+      "_setWorldLocation",
+      "_rbDetach"
+    ],
+    "destroy": [
+      "_getCtrlsFromSelection",
+      "_bakeObj",
+      "_applyBakedAnimation",
+      "_resetRigidBody"
+    ],
+    "fixSnap": [
+      "_getCtrlsFromSelection",
+      "_fixThis",
+      "attach",
+      "detach"
+    ],
+    "timeline": [
+      "_getCtrlsFromSelection",
+      "_getTimelineWinSize",
+      "_refrTimeForm",
+      "pmScriptJob"
+    ]
+  },
+  "upstream": {
+    "author_page": "https://paolodominici.com/products/zvparentmaster/",
+    "autodesk_help": "https://apps.autodesk.com/MAYA/en/Detail/HelpDoc?appId=3374365102069298437&appLang=en&mode=live&os=Win64",
+    "autodesk_version_listed": "1.3.4",
+    "version_note": "Fixed joint orient issue when baking joints",
+    "maya_2025_support_confirmed": false,
+    "source_inspected": false,
+    "runtime_validated": false
+  },
+  "next_implementation": [
+    "Create identifiable PH/SN hierarchy and read existing referenced hierarchy",
+    "Attach, retarget, detach with step weights and sampled world-pose preservation",
+    "Fix snapped frames after retiming; select/edit switch keys and inspect parent intervals",
+    "Destroy by revert or bake, including joint orient, locked channels, reference and rigid-body cases",
+    "Integrate native timeline and PySide6 workbench, then validate GUI, Undo, failures"
+  ],
+  "legacy_executed": false
+}
