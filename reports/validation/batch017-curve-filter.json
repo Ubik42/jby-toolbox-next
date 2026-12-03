@@ -1,0 +1,14 @@
+{
+ "maya": "2025",
+ "passed": [
+  "dampen-100-flattens-to-mean",
+  "dampen-undo-restores",
+  "twinner-selected-key-between-neighbours",
+  "twinner-other-keys-untouched",
+  "smooth-moves-key-to-neighbour-average",
+  "simplify-removes-keys",
+  "simplify-undo-restores-keys",
+  "butterworth-runs-and-keeps-curves",
+  "empty-selection-rejected"
+ ]
+}

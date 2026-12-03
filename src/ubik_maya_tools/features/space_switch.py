@@ -818,19 +818,38 @@ def _bake_referenced_control(control,samples,start,end):
 
 
 def _prune_constant_bake_curves(control, samples):
-    """Keep one key for channels that are constant over the complete bake."""
+    """ZvParentMaster _cleanCurves (lines 145-180): drop keys inside flat holds and flat ends.
+
+    Constant channels keep one key (the original replaced them by a static value,
+    which would lose the channel's key for later edits)."""
     cmds = commands()
     removed = 0
+    tolerance = 1e-4
     for attr in CHANNELS:
         plug = control + '.' + attr
         times = cmds.keyframe(plug, query=True, timeChange=True) or []
         values = cmds.keyframe(plug, query=True, valueChange=True) or []
         if len(times) < 2 or len(times) != len(values):
             continue
-        if max(values) - min(values) > 1e-8:
+        if max(values) - min(values) <= 1e-8:
+            cmds.cutKey(plug, time=(times[1], times[-1]), clear=True)
+            removed += len(times) - 1
             continue
-        cmds.cutKey(plug, time=(times[1], times[-1]), clear=True)
-        removed += len(times) - 1
+        in_angles = cmds.keyTangent(plug, query=True, inAngle=True) or []
+        out_angles = cmds.keyTangent(plug, query=True, outAngle=True) or []
+        flat = lambda a, b: abs(values[b]-values[a]) < tolerance and abs(in_angles[b]-out_angles[a]) < tolerance
+        drop = [times[i] for i in range(1, len(times)-1) if flat(i-1, i) and flat(i, i+1)]
+        kept = [i for i in range(len(times)) if times[i] not in drop]
+        if len(kept) > 2 and flat(kept[0], kept[1]):
+            drop.append(times[kept[0]])
+        if len(kept) > 2 and flat(kept[-2], kept[-1]):
+            drop.append(times[kept[-1]])
+        if drop:
+            # Freeze current tangent angles so removing hold keys cannot reshape neighbours.
+            cmds.keyTangent(plug, edit=True, inTangentType='fixed', outTangentType='fixed')
+        for time in drop:
+            cmds.cutKey(plug, time=(time, time), clear=True)
+        removed += len(drop)
     if removed:
         for time, matrix in samples:
             cmds.currentTime(time)

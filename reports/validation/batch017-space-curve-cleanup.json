@@ -8,7 +8,9 @@
     "curve-cleanup-undo-restores-constraint",
     "curve-cleanup-redo-restores-pruned-curves",
     "curve-cleanup-preserves-world-samples",
-    "curve-cleanup-survives-save-reopen"
+    "curve-cleanup-survives-save-reopen",
+    "hold-interior-keys-removed",
+    "hold-cleanup-preserves-world-samples"
   ],
   "host": "Maya2025-standalone",
   "legacy_executed": false

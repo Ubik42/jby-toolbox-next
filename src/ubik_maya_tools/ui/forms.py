@@ -803,3 +803,6 @@ SOURCES['animation.reparent_freeze_main']='Dmitrii Kolpakov · reParent Pro 1.5.
 FORMS['animation.reparent_ik']=[('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.),('follow_parent','代理跟随上段控制器的父级','bool',False),('locator_scale','定位器尺寸倍数','float',1.,0.01,100.)]
 HELP['animation.reparent_ik']='按顺序选择上段、中段和末端三个 FK 控制器。工具建立临时 IK 骨链、末端定位器和极向量定位器，并把原有动画采样到定位器上。编辑末端或极向量定位器即可用 IK 方式调整手臂或腿；完成后用“烘焙并移除动画代理”写回三个控制器。上段和中段控制器绕骨链的扭转会按 IK 平面对齐。三个控制器共线时工具会在修改前拒绝。'
 SOURCES['animation.reparent_ik']='Dmitrii Kolpakov · reParent Pro 1.5.1 的 IK 模式（原包源码 932–1258 行，无开放许可声明）；本工程用矩阵代理独立重建，并处理零长度与共线输入。'
+FORMS['animation.curve_filter']=[('mode','过滤方式','choice','smooth',[('平滑 · 向相邻关键帧平均值靠拢','smooth'),('减幅 · 向平均值缩放','dampen'),('中间帧 · 在前后关键帧之间插值','twinner'),('精简 · 删除冗余关键帧','simplify'),('Butterworth 低通','butterworth')]),('strength','强度（0–100）','float',50.,-1.,100.),('start','开始帧（仅对象模式，可留空）','optional_number','',''),('end','结束帧（仅对象模式，可留空）','optional_number','','')]
+HELP['animation.curve_filter']='在曲线编辑器选择关键帧后执行，只处理所选关键帧；没有选择关键帧时，处理所选对象的全部动画曲线，可用开始和结束帧限定范围。强度越大效果越强。中间帧方式中 0 表示贴近前一关键帧，100 表示贴近后一关键帧。原版的 Revert 按钮由 Maya 撤销代替。引用或锁定的动画曲线会被拒绝。'
+SOURCES['animation.curve_filter']='JAY JMS · CurveFilter（原包仅有 Python 2 字节码，无可读源码与许可声明）。本工程根据界面和字节码中的名称独立定义五种过滤方式，不声称与原算法逐项一致。'

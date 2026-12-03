@@ -39,3 +39,6 @@
 引用控制器烘焙已通过10组Maya 2025独立场景检查。来源骨架带有负缩放、非均匀缩放、关节朝向、旋转轴和来源动画。工具在宿主场景保留引用层级与来源曲线，清除本地约束，还原补偿组全部记录的变换数值，并将范围内世界姿态写入独立覆盖动画层。检查覆盖逐帧世界姿态、范围外来源动画、撤销重做和保存重开。Maya切换时会自动改写补偿组的枢轴平移，因此只还原六个平移与旋转值会使范围外姿态偏移。旧准备场景如果缺少完整原值记录，工具会在修改前拒绝销毁。报告位于`reports/validation/batch017-space-reference-bake.json`。
 
 真实Maya 2025工作台的引用烘焙通过4组检查，覆盖补偿组选择切换关键帧、按钮烘焙、结果渲染和撤销重做。报告位于`reports/validation/ui017-space-reference-bake.json`，截图位于`reports/images/workbench-space-reference-bake.png`。补偿组选择行为另通过8组独立场景检查；本地烘焙常数通道关键帧清理通过8组独立场景检查，包含逐帧世界姿态、撤销重做与保存重开。报告分别位于`reports/validation/batch017-space-snap-selection.json`和`reports/validation/batch017-space-curve-cleanup.json`。
+
+烘焙曲线精简现已按原文件 145–180 行的 _cleanCurves 规则处理非恒定曲线。前后数值和切线角都一致的保持段内部关键帧会被删除，首尾的平坦关键帧也会删除。删除前工具把切线改为固定角度，避免邻近关键帧的自动切线变形；常数通道保留一个关键帧，不改为静态值。曲线清理脚本新增两项保持段检查并通过。_printParents 只打印调试信息，不迁移。该来源现为完整覆盖。
+

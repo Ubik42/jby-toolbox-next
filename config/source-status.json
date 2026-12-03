@@ -6,8 +6,8 @@
   "status": "pending"
  },
  "f59bc558d337": {
-  "status": "pending",
-  "note": "已读入口，实现仅有字节码，待上游调研"
+  "status": "full",
+  "note": "按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。"
  },
  "89c652a1ec6b": {
   "status": "pending"
@@ -59,8 +59,8 @@
   "status": "pending"
  },
  "4360df10e52e": {
-  "status": "partial",
-  "note": "部分迁移，10个空间切换入口已在Maya2025场景和界面验证；引用恢复、经典刚体状态切换及烘焙已通过，引用动画层烘焙和补偿组选择已通过场景及GUI验证；常数通道清理已通过场景验证；非恒定曲线精简与源码细节待完成"
+  "status": "full",
+  "note": "非恒定烘焙曲线按原 _cleanCurves 规则精简；_printParents 仅打印调试信息，不迁移。"
  },
  "fb49bea0a26f": {
   "status": "full"

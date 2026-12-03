@@ -56,6 +56,23 @@ cmds.file(str(scene), open=True, force=True)
 control = cmds.ls('control', long=True)[0]
 check('curve-cleanup-survives-save-reopen', len(cmds.keyframe(control+'.translateY', query=True, timeChange=True) or []) == 1 and all(matches(world(control, time), matrix) for time, matrix in samples.items()))
 
+cmds.file(new=True, force=True)
+cmds.playbackOptions(animationStartTime=1, animationEndTime=20)
+control = cmds.createNode('transform', name='holdControl')
+driver = cmds.createNode('transform', name='holdDriver')
+for time, value in ((1, 0), (8, 5), (14, 5), (20, 10)):
+    cmds.setKeyframe(driver+'.translateX', time=time, value=value)
+cmds.keyTangent(driver, inTangentType='linear', outTangentType='linear')
+cmds.currentTime(1)
+tool.switch_parent_space(target=driver, nodes=[control])
+control = cmds.ls('holdControl', long=True)[0]
+samples = {time: world(control, time) for time in range(1, 21)}
+tool.destroy_parent_space(mode='bake', start=1, end=20, nodes=[control])
+control = cmds.ls('holdControl', long=True)[0]
+held = [t for t in cmds.keyframe(control+'.translateX', query=True, timeChange=True) if 8 < t < 14]
+check('hold-interior-keys-removed', not held)
+check('hold-cleanup-preserves-world-samples', all(matches(world(control, time), matrix) for time, matrix in samples.items()))
+
 report = {'status': 'passed', 'passed': passed, 'host': 'Maya2025-standalone', 'legacy_executed': False}
 (ROOT / 'reports/validation/batch017-space-curve-cleanup.json').write_text(
     json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

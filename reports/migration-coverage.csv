@@ -1,6 +1,6 @@
 ﻿source_id,source_name,category,source_path,status,note,new_tools
 780d5481508e,BH动画残影神器,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel,待处理,,
-f59bc558d337,CurveFilter,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py,待处理,已读入口，实现仅有字节码，待上游调研,
+f59bc558d337,CurveFilter,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py,已完整覆盖,按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。,animation.curve_filter
 89c652a1ec6b,HUD信息设置工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HUD信息设置工具.mel,待处理,,
 fe83d3c0fda4,HyperScene场景管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py,待处理,,
 2160309b3589,pfx成长插件,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel,待处理,,
@@ -29,7 +29,7 @@ c23695f5be36,神级真实摄像机,动画,MST5_2022_07_29_11_03_06/resource/tool
 bf2f6c60ba72,粒子爆炸工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子爆炸工具.mel,待处理,,
 35958e2a86c9,粒子轨迹生成曲线动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子轨迹生成曲线动画工具.mel,待处理,,
 2a71424391f9,粒子龙卷风工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子龙卷风工具.mel,待处理,,
-4360df10e52e,约束管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,部分覆盖,部分迁移，10个空间切换入口已在Maya2025场景和界面验证；引用恢复、经典刚体状态切换及烘焙已通过，引用动画层烘焙和补偿组选择已通过场景及GUI验证；常数通道清理已通过场景验证；非恒定曲线精简与源码细节待完成,animation.space_prepare animation.space_attach animation.space_detach animation.space_inspect animation.space_keys_select animation.space_key_jump animation.space_intervals animation.space_repair animation.space_destroy animation.space_adopt_legacy
+4360df10e52e,约束管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,已完整覆盖,非恒定烘焙曲线按原 _cleanCurves 规则精简；_printParents 仅打印调试信息，不迁移。,animation.space_prepare animation.space_attach animation.space_detach animation.space_inspect animation.space_keys_select animation.space_key_jump animation.space_intervals animation.space_repair animation.space_destroy animation.space_adopt_legacy
 029a393016bf,缩放延迟表达式工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/缩放延迟表达式工具.mel,待处理,,
 fb49bea0a26f,脚步定位工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py,已完整覆盖,,animation.anchor_transform
 a848d41093f5,路径生长动力学动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/路径生长动力学动画工具.mel,待处理,,

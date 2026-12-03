@@ -277,6 +277,7 @@ TOOLS = (
     ('animation.reparent_manual_cancel', '取消手动枢轴代理', '动画', 'features.reparent_proxy:cancel_manual_reparent_proxy', ('8bee2fc3bc40',)),
     ('animation.reparent_freeze_main', '固定主控并烘焙跟随控制器', '动画', 'features.reparent_proxy:freeze_main_control', ('8bee2fc3bc40',)),
     ('animation.reparent_ik', '创建三控制器 IK 动画代理', '动画', 'features.reparent_proxy:create_ik_reparent_proxy', ('8bee2fc3bc40',)),
+    ('animation.curve_filter', '过滤动画曲线', '动画', 'features.curve_filter:filter_curves', ('f59bc558d337',)),
 )
 
 
