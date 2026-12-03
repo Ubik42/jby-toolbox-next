@@ -458,6 +458,19 @@ TOOLS = (
     ('model.curve_array', '沿曲线阵列模型', '建模', 'features.model_generators:array_on_curve', ('28ce3e29d430',)),
     ('model.place_on_components', '沿法线放置模型', '建模', 'features.model_parts:place_on_components', ('81b037125ae2', 'b1b88a1c7ca7')),
     ('model.hardware_part', '生成机械零件', '建模', 'features.model_parts:create_part', ('b1b88a1c7ca7', '81b037125ae2')),
+    # features.ari_uv / ari_modeling (batch 030 Ari UV tools)
+    ('uv.ratio', '按模型边长比例排列 UV', '建模', 'features.ari_uv:uv_ratio', ('631db94e269e',)),
+    ('uv.gridding', 'UV 网格化', '建模', 'features.ari_uv:uv_gridding', ('631db94e269e',)),
+    ('uv.fit', 'UV 壳适配到参考范围', '建模', 'features.ari_uv:uv_fit', ('631db94e269e',)),
+    ('uv.shell_transform', 'UV 壳原位旋转与翻转', '建模', 'features.ari_uv:uv_shell_transform', ('631db94e269e',)),
+    ('uv.pixel_scale', '按像素缩放 UV 壳', '建模', 'features.ari_uv:uv_pixel_scale', ('631db94e269e',)),
+    ('uv.select_flipped', '选择翻转或扭曲的 UV 面', '建模', 'features.ari_uv:uv_select_flipped', ('631db94e269e',)),
+    ('uv.edge_texel_density', '按所选边检查或统一纹素密度', '建模', 'features.ari_uv:uv_edge_texel_density', ('631db94e269e',)),
+    ('uv.snap_sew', 'UV 接缝吸附缝合', '建模', 'features.ari_uv:uv_snap_sew', ('631db94e269e',)),
+    ('mesh.grow_edge_ring', '按步数扩展环形边', '建模', 'features.ari_modeling:grow_edge_ring', ('631db94e269e',)),
+    ('material.select_linked', '材质与物体互选', '建模', 'features.ari_modeling:select_material_linked', ('631db94e269e',)),
+    ('mesh.select_special_edges', '选择折痕边或平面硬边', '建模', 'features.ari_modeling:select_special_edges', ('631db94e269e',)),
+    ('mesh.center_crossing', '跨越中心的面', '建模', 'features.ari_modeling:center_crossing_faces', ('631db94e269e',)),
 )
 
 

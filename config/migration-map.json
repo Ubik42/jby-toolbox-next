@@ -10006,5 +10006,245 @@
     "source_license_notes": [
       "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
     ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.ratio",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_ratio",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.gridding",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_gridding",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.fit",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_fit",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.shell_transform",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_shell_transform",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.pixel_scale",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_pixel_scale",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.select_flipped",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_select_flipped",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.edge_texel_density",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_edge_texel_density",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.snap_sew",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_snap_sew",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "mesh.grow_edge_ring",
+    "entrypoint": "ubik_maya_tools.features.ari_modeling:grow_edge_ring",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "material.select_linked",
+    "entrypoint": "ubik_maya_tools.features.ari_modeling:select_material_linked",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "mesh.select_special_edges",
+    "entrypoint": "ubik_maya_tools.features.ari_modeling:select_special_edges",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "mesh.center_crossing",
+    "entrypoint": "ubik_maya_tools.features.ari_modeling:center_crossing_faces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "030-ari-uv",
+    "validation_report": "reports/validation/batch030-ari-uv.json",
+    "logic_record": "docs/batches/030-ari-uv.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
   }
 ]

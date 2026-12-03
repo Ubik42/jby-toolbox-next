@@ -1,7 +1,7 @@
 {
  "631db94e269e": {
-  "status": "decided",
-  "decision": "入口只是 Ari 工具启动器（工具架、explorer.exe、网页、source 脚本）。它调用的 AriTools/MST_DATA/scripts/Ari*.mel 约 25 个脚本、15000 行，属于建模与 UV 套件（AriUVRatio、AriUVGridding、AriUVFit 等），不在绑定与通用工具范围；UV 传递、检查与棋盘格由 uv.transfer、uv.select_problem_faces、uv.checker_material 覆盖。"
+  "status": "partial",
+  "note": "已迁移 AriUVRatio、AriUVGridding、AriUVFit（适配、随机适配、旋转与翻转）、AriUVPixelScale、AriUVReversSelector、AriUVScaleChecker（边测量与 UV 壳缩放）、AriUVAdsorption、AriUVAdsorptionMove、AriSelectEdgeRing、AriSelectMaterialAndObject、AriPolygonCounter 的折痕边与平面硬边、AriMirror 的跨中心面检查与修正。未迁移：AriUVFit 的参考范围列表窗口、预览图与 SavePlane 平面导出（改为表单参数，导出平面为辅助功能）以及固定距离移动（Maya UV 工具包已有）；AriUVScaleChecker 按 UV 缩放模型的三种模式（通过缩放几何体匹配密度，不属于 UV 操作）与实时 scriptJob；AriUVGridding 只移动所选 UV 的旧模式（改为整壳网格化）；AriUVExtract（与 Maya UV 工具包“创建壳”相同）；AriMirror 主体（Maya 网格>镜像与 mesh.mirror_combine、mesh.delete_half 已覆盖）；AriSymmetryChecker（mesh.mirror_shape、mesh.center_vertices、target.check_symmetry 与 Maya 对称化已覆盖）；AriPolygonCounter 其余计数（mesh.select_components、mesh.select_edges 已覆盖）；AriRenamer（name.rename 已覆盖）；AriWindowPositionReset（workbench.recover_windows 已覆盖）；AriCompactToolSettings、AriSceneOpener、AriWindowAllClose 及各 *Options.mel（纯界面辅助）；UV工具集.mel 启动器（只打开网页和 source 脚本）。"
  },
  "780d5481508e": {
   "status": "full",
