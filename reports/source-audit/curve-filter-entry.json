@@ -38,10 +38,5 @@
     "Filter/CurveFilter.py",
     "Filter/CurveFilterFunctions.py"
   ],
-  "article_url": "https://zhuanlan.zhihu.com/p/35805631",
-  "article_access_result": "2026-10-12 web read inaccessible; exact title and file-name searches yielded no readable implementation",
-  "static_ui_modes": ["Dampen", "Butterworth", "Smooth", "Twinner", "Simplify"],
-  "static_ui_controls": ["slider", "Revert", "two direction buttons"],
-  "implementation_details_confirmed": false,
-  "next_action": "Seek readable author source or independently specify and validate each curve-filter behavior; do not claim original-algorithm equivalence from UI names alone."
+  "next_action": "Read author public article and search readable upstream; no source or implementation coverage claimed."
 }

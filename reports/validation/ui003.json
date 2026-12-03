@@ -1,11 +1,5 @@
 {
   "mode": "Maya 2025 GUI",
-  "status": "passed",
-  "maya_version": "2025",
-  "passed": [
-    "all-16-form-defaults-and-labels",
-    "fk-hierarchy-button-result-and-undo",
-    "insert-and-mirror-buttons-and-undo",
-    "curve-generation-and-rebuild-buttons-and-undo"
-  ]
+  "status": "failed",
+  "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\ui003.py\", line 19, in run\n    assert cmds.about(version=True)=='2025'\n           ^^^^^^^^^^\nAttributeError: module 'maya.cmds' has no attribute 'about'\n"
 }
