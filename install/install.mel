@@ -1,0 +1,11 @@
+// Drag this file into the Maya 2025 viewport to install the unified toolbox.
+// It runs install/install.py next to this file; nothing from the original toolbox is loaded.
+global proc ubikInstallFromHere() {
+    string $here = `whatIs ubikInstallFromHere`;
+    $here = substitute("Mel procedure found in: ", $here, "");
+    $here = dirname($here);
+    python("import runpy, sys; sys.argv=['install.py']; runpy.run_path(r'" + $here + "/install.py', run_name='__main__')");
+    python("import sys; sys.path.insert(0, r'" + dirname($here) + "/src')");
+    python("from ubik_maya_tools.ui.window import show; show()");
+}
+ubikInstallFromHere();
