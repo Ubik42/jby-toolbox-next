@@ -6166,5 +6166,85 @@
     "source_license_notes": [
       "Bytecode-only original by JAY JMS; no readable source or license; behaviour independently specified."
     ]
+  },
+  {
+    "source_id": "159a7a60a8f9",
+    "source_name": "解锁initialShadingGroup节点",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/解锁initialShadingGroup节点.mst5",
+    "source_sha256": "5b695ab1d3865072f48c891b130cc354804bb1a98cdce969c1bbe712469c4ac8",
+    "new_tool_id": "scene.unlock_initial_shading",
+    "entrypoint": "ubik_maya_tools.features.scene_repairs:unlock_initial_shading_group",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "026-scope-decisions",
+    "validation_report": "reports/validation/batch026-scene-repairs.json",
+    "logic_record": "docs/batches/026-scope-decisions.md",
+    "source_license_notes": [
+      "Encrypted .mst5 payload not decrypted; behaviour rebuilt from the tool name."
+    ]
+  },
+  {
+    "source_id": "bd738e86aab6",
+    "source_name": "获取法线朝里的面",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/获取法线朝里的面.mst5",
+    "source_sha256": "221dedf68b1a3b4d024c50da11dbf2a08aa7efcafed61a139c0dd54af3fd93e5",
+    "new_tool_id": "mesh.select_inward_faces",
+    "entrypoint": "ubik_maya_tools.features.scene_repairs:select_inward_faces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "026-scope-decisions",
+    "validation_report": "reports/validation/batch026-scene-repairs.json",
+    "logic_record": "docs/batches/026-scope-decisions.md",
+    "source_license_notes": [
+      "Encrypted .mst5 payload not decrypted; behaviour rebuilt from the tool name."
+    ]
+  },
+  {
+    "source_id": "0c9ef92780c3",
+    "source_name": "找回丢失的窗口",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/找回丢失的窗口.mst5",
+    "source_sha256": "834332322477e32a4f6f9c3c377b3490aad132f4262deaf9745a3bb453a0fc27",
+    "new_tool_id": "workbench.recover_windows",
+    "entrypoint": "ubik_maya_tools.features.scene_repairs:recover_offscreen_windows",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "026-scope-decisions",
+    "validation_report": "reports/validation/batch026-scene-repairs.json",
+    "logic_record": "docs/batches/026-scope-decisions.md",
+    "source_license_notes": [
+      "Encrypted .mst5 payload not decrypted; behaviour rebuilt from the tool name."
+    ]
+  },
+  {
+    "source_id": "90f455d5f1bf",
+    "source_name": "alembic路径修改器",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/alembic路径修改器.mst5",
+    "source_sha256": "a3b3161302aea70114ab5a15f33c2656cd00559a2511e924513a453f2ed7aa1f",
+    "new_tool_id": "scene.alembic_paths",
+    "entrypoint": "ubik_maya_tools.features.scene_repairs:edit_alembic_paths",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "026-scope-decisions",
+    "validation_report": "reports/validation/batch026-scene-repairs.json",
+    "logic_record": "docs/batches/026-scope-decisions.md",
+    "source_license_notes": [
+      "Encrypted .mst5 payload not decrypted; behaviour rebuilt from the tool name."
+    ]
   }
 ]

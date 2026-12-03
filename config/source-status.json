@@ -29,7 +29,8 @@
   "status": "full"
  },
  "23b604905062": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "Studio Library（Kurt Rathjen，LGPL）为独立发行的姿态与动画库，作者当前版本支持 Maya 2025；请安装 studiolibrary.com 的当前版本。姿态复制与文件保存另由 pose.* 覆盖。"
  },
  "010038714180": {
   "status": "pending"
@@ -50,7 +51,8 @@
   "status": "pending"
  },
  "0811f40495d7": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；拍屏功能由第 021 批的拍屏入口覆盖。"
  },
  "f24768b1cc19": {
   "status": "pending"
@@ -72,13 +74,15 @@
   "status": "full"
  },
  "b1b88a1c7ca7": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "3DCG 机械零件为建模零件库脚本（2103 行），不属于绑定与通用工具范围；不迁移。"
  },
  "656c041bcbb7": {
   "status": "pending"
  },
  "df713ef8d2cf": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "DS Marvelous Designer Retopo Toolkit 为针对 MD 布料的第三方重拓扑套件，依赖旧 Qt 与 API 1.0；不属于绑定与通用工具范围，不迁移。"
  },
  "f21fb877078c": {
   "status": "pending"
@@ -96,7 +100,8 @@
   "status": "pending"
  },
  "a7e1256790c3": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "HardMesh 为商业 .mll 插件，原包只有二进制；请购买作者当前版本。"
  },
  "fabb0cfd94c1": {
   "status": "pending"
@@ -105,67 +110,85 @@
   "status": "pending"
  },
  "ae30c810264b": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "MayaToRizomUV 为连接外部程序 RizomUV 的桥接工具，依赖外部程序；请安装 RizomUV 官方桥接。"
  },
  "8e4e5efcc57d": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "AMT Mesh Blend 为第三方建模资产工具，依赖其素材库；不迁移。"
  },
  "c0a69133c98c": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "NitroPoly 2.0 为大型第三方建模套件（2041 行，调用外部程序），不属于绑定与通用工具范围；不迁移。"
  },
  "16499c10ea6d": {
   "status": "pending"
  },
  "fd944c4c2dcc": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "同 SHAPES Brush，不迁移。"
  },
  "93f3422d37e3": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。"
  },
  "28ce3e29d430": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "TreadCreator 为第三方履带建模生成器（1893 行）；履带绑定由第 019 批的链条履带工具处理，建模部分不迁移。"
  },
  "0c2dfdb66860": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "ziRail（vertexture.org）为商业拓扑插件，依赖 .mll，许可见作者网站；不迁移。"
  },
  "8da89c175487": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "ziSpread 为商业 .mll 插件；不迁移。"
  },
  "8dd03fcf3020": {
   "status": "pending"
  },
  "e2eb9769f1f5": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "braid（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
  },
  "dd4bbd641e74": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "CreasePlus 为独立发行的硬表面建模插件，请安装作者当前版本；不属于绑定与通用工具范围。"
  },
  "1bbb67a540f7": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "CreasePlus 2.8 同上；依赖其自带节点插件，不迁移。"
  },
  "c5587105e495": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "GS CurveTools 为 George Sladkovsky 的商业插件，需购买作者当前版本；不迁移。"
  },
  "72b3b628f1f9": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "GS Toolbox 为 George Sladkovsky 的独立发行建模工具集，请安装作者当前版本；不迁移。"
  },
  "f476f35539da": {
   "status": "pending"
  },
  "81b037125ae2": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "rapidScrews 为第三方螺丝建模生成器，不属于绑定与通用工具范围；不迁移。"
  },
  "ffa47293a5a0": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "spPaint3d（Sebastien Paviot，2011）为旧版绘制放置插件，Maya 原生 MASH 与 Paint Effects 可替代；不属于绑定与通用工具范围。"
  },
  "ba98c37ce2d0": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "speedCut+ 汉化版同上；不迁移。"
  },
  "d5d5cee45824": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "speedCut 1.62 为大型第三方硬表面建模套件（5054 行，PyMEL），不属于绑定与通用工具范围；请使用作者当前版本。"
  },
  "af1b07502182": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "spiral（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
  },
  "a34a164ce39d": {
   "status": "pending"
@@ -174,10 +197,12 @@
   "status": "pending"
  },
  "0389fbfa84e6": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "QuadRemesher（Exoside）为商业重拓扑插件，带 EULA 与外部引擎；请安装作者当前版本。"
  },
  "6d0d41fd27cb": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "wire 线缆生成为第三方节点插件（wireMeshCreatorNode，旧 API），不属于绑定与通用工具范围；Maya 原生 Sweep Mesh 可替代。"
  },
  "caa5273d12d7": {
   "status": "pending"
@@ -198,10 +223,12 @@
   "status": "pending"
  },
  "4461c8a22d2f": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "hairStripsGen（Abhishek Karmakar）实现只有 .pyc，属毛发建模；Maya 原生 Sweep Mesh 可替代，不迁移。"
  },
  "92cab6c6757c": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；属建模切割工具，行为细节无法确认，Maya 原生多切割工具可替代。"
  },
  "2ce6ef7df84d": {
   "status": "pending"
@@ -216,13 +243,15 @@
   "status": "pending"
  },
  "159a7a60a8f9": {
-  "status": "pending"
+  "status": "full",
+  "note": "按名称行为重建；原加密载荷未读取。"
  },
  "785c6f803ecd": {
   "status": "pending"
  },
  "638455e24648": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "DMC_DrawSlitEdgeCtx 为第三方交互建模上下文工具，无开放许可，不属于绑定与通用工具范围；不迁移。"
  },
  "3cfb88fd3c94": {
   "status": "pending"
@@ -237,19 +266,24 @@
   "status": "pending"
  },
  "0a784b9fd672": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "Everything 文件搜索外部程序，不是 Maya 工具；请从 voidtools 官网安装当前版本。"
  },
  "de700c04e392": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "ScreenToGif 外部录屏程序，不是 Maya 工具；请从作者官网安装当前版本。"
  },
  "90f455d5f1bf": {
-  "status": "pending"
+  "status": "full",
+  "note": "按名称行为重建；原加密载荷未读取。"
  },
  "cfac93faf12b": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "Windows 外部程序（clickcharts 图表软件），不是 Maya 工具；不迁移。"
  },
  "3431243b03e8": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "修改 Windows 更新设置的外部程序，不是 Maya 工具，且涉及系统设置；不迁移。"
  },
  "ce24eaf48260": {
   "status": "pending"
@@ -267,22 +301,26 @@
   "status": "pending"
  },
  "6425037a4237": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；场景打包请用 Maya 原生“文件 > 存档场景”。"
  },
  "0c9ef92780c3": {
-  "status": "pending"
+  "status": "full",
+  "note": "按名称行为重建；原加密载荷未读取。"
  },
  "4893cc7c8ba2": {
   "status": "pending"
  },
  "dc8704662253": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "Windows 外部程序（文件恢复），不是 Maya 工具；不迁移。"
  },
  "21689bfbd872": {
   "status": "pending"
  },
  "348d1e61fd2b": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "外部杀毒程序（.exe）；Maya 场景病毒清理由第 022 批的查杀入口覆盖。"
  },
  "df0fd38479f5": {
   "status": "pending"
@@ -291,13 +329,16 @@
   "status": "pending"
  },
  "82dd112197d0": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "Windows 外部程序（.exe），不是 Maya 工具；不迁移。"
  },
  "bd738e86aab6": {
-  "status": "pending"
+  "status": "full",
+  "note": "按名称行为重建；原加密载荷未读取。"
  },
  "71a9ebdca073": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "Windows 外部程序（按键显示），不是 Maya 工具；不迁移。"
  },
  "333d11363e84": {
   "status": "pending"
@@ -330,13 +371,15 @@
   "status": "pending"
  },
  "377dc38a83b3": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；名称无法确定具体渲染行为。"
  },
  "54fc14c3681b": {
   "status": "pending"
  },
  "43191e37b601": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；XGen 动力学辅助行为细节无法确认，不属于绑定与通用工具范围。"
  },
  "41f35cb01768": {
   "status": "pending"
@@ -348,7 +391,8 @@
   "status": "pending"
  },
  "a37c5e2ce502": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；毛发面片取线行为细节无法确认，第 024 批的曲线提取工具覆盖多边形取线。"
  },
  "82fc0404d1fc": {
   "status": "pending"
@@ -357,7 +401,8 @@
   "status": "pending"
  },
  "8bfbc148a84e": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，不解密；属毛发生成，行为细节无法确认，可用 XGen 或第 024 批的曲线提取工具。"
  },
  "36640bee7f95": {
   "status": "full"
@@ -375,7 +420,8 @@
   "status": "pending"
  },
  "107a2b105a61": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "专有 .rs7 载荷，无法读取；控制器创建功能由 controller.*、kk.*、mz.*、jt.* 等工具覆盖。"
  },
  "53a239f9588f": {
   "status": "full"
@@ -387,16 +433,16 @@
   "status": "full"
  },
  "48e879ff1fdb": {
-  "status": "pending",
-  "note": "仅入口已读"
+  "status": "decided",
+  "decision": "ngSkinTools 为商业/独立发行的分层蒙皮插件，原包只含旧版 .mll；请安装 ngskintools.com 的 ngSkinTools2（支持 Maya 2025）。常用权重编辑由 weight.* 覆盖。"
  },
  "47347b6fa191": {
   "status": "partial",
   "note": "Maya2025部分已验证"
  },
  "23a4beee929d": {
-  "status": "pending",
-  "note": "入口与实际依赖已追踪"
+  "status": "decided",
+  "decision": "SkinningTools（Perry Leijten，GPL）作者新版 v5 支持 PySide6 与 Maya 2025，已固定参考 D:/3D/_tools/_reference/_maya/SkinningTools-upstream；请直接安装作者新版。本工程的 weight.*、skin.* 覆盖其常用操作。"
  },
  "4cedb4101547": {
   "status": "pending"
@@ -430,7 +476,8 @@
   "status": "pending"
  },
  "6eee08a4732e": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "加密 .mst5 载荷，按约定不解密；名称只说明批量生成挂件毛囊，行为细节无法确认。毛囊附着可用 attachment.follicle。"
  },
  "7729a8c0f17e": {
   "status": "full"
@@ -457,7 +504,8 @@
   "status": "full"
  },
  "7b930dd84c56": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_cut_tool），没有可读实现；不加载旧二进制，不迁移。"
  },
  "19c20bb23123": {
   "status": "pending"
@@ -466,10 +514,12 @@
   "status": "pending"
  },
  "205eeb40eb77": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_lost_textures_finder）；丢失贴图查找由第 025 批的贴图路径管理工具覆盖。"
  },
  "d13c852b472d": {
-  "status": "pending"
+  "status": "decided",
+  "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_batch_attr_set）；批量属性设置由 attribute.batch_scalar 与 attribute.batch_vector 覆盖。"
  },
  "cffc628a75ff": {
   "status": "pending"

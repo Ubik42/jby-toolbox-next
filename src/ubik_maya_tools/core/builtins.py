@@ -278,6 +278,11 @@ TOOLS = (
     ('animation.reparent_freeze_main', '固定主控并烘焙跟随控制器', '动画', 'features.reparent_proxy:freeze_main_control', ('8bee2fc3bc40',)),
     ('animation.reparent_ik', '创建三控制器 IK 动画代理', '动画', 'features.reparent_proxy:create_ik_reparent_proxy', ('8bee2fc3bc40',)),
     ('animation.curve_filter', '过滤动画曲线', '动画', 'features.curve_filter:filter_curves', ('f59bc558d337',)),
+    # features.scene_repairs
+    ('scene.unlock_initial_shading', '解锁默认着色组', '场景', 'features.scene_repairs:unlock_initial_shading_group', ('159a7a60a8f9',)),
+    ('mesh.select_inward_faces', '选择法线朝里的面', '场景', 'features.scene_repairs:select_inward_faces', ('bd738e86aab6',)),
+    ('workbench.recover_windows', '找回屏幕外的窗口', '场景', 'features.scene_repairs:recover_offscreen_windows', ('0c9ef92780c3',)),
+    ('scene.alembic_paths', '查看或替换 Alembic 缓存路径', '场景', 'features.scene_repairs:edit_alembic_paths', ('90f455d5f1bf',)),
 )
 
 

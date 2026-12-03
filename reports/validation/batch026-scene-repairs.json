@@ -1,0 +1,12 @@
+{
+ "maya": "2025",
+ "passed": [
+  "shading-group-unlocked",
+  "inward-face-found",
+  "probe-removed",
+  "alembic-preview-does-not-write",
+  "alembic-path-replaced",
+  "alembic-undo",
+  "window-recovery-needs-gui"
+ ]
+}
