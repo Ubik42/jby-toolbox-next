@@ -1,0 +1,17 @@
+{
+ "maya": "2025",
+ "passed": [
+  "freeze-undo-restores-main-animation",
+  "freeze-main-static",
+  "freeze-follower-world-kept",
+  "freeze-needs-two-controls",
+  "locator-size-from-bbox",
+  "ik-undo-removes-rig",
+  "ik-end-matches",
+  "ik-middle-position-matches",
+  "ik-end-edit-drives-arm",
+  "ik-bake-removes-rig",
+  "ik-bake-keeps-edited-motion",
+  "ik-collinear-rejected-before-writes"
+ ]
+}

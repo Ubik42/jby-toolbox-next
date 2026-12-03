@@ -15,3 +15,7 @@
 首轮 Maya 2025 独立场景报告通过 24 组检查，包含负缩放与非均匀缩放父级、关节朝向、静态偏移矩阵、动画代理编辑、固定姿态、批量命名空间、撤销重做、保存重开、额外子对象保护、引用和锁定拒绝，以及第二个控制器失败时整批回滚。真实工作台报告通过 5 组检查，实际点击创建、检查和烘焙清理按钮，并验证结果、截图和撤销重做。报告分别为 `reports/validation/batch017-reparent-proxy.json` 与 `reports/validation/ui017-reparent-proxy.json`；截图为 `reports/images/workbench-reparent-proxy.png`。
 
 第二轮 Maya 2025 独立场景报告通过 24 组检查。检查覆盖相对目标移动后的跟随、负缩放关节、代理烘焙与保存重开、循环目标拒绝、手动定位器调整、固定偏移、完成与取消的撤销重做、原动画保留，以及已设关键帧的待完成定位器拒绝。原有代理模式回归检查再次通过 24 组。真实工作台通过 6 组检查，实际点击四个新入口。报告为 `reports/validation/batch017-reparent-relative-manual.json` 与 `reports/validation/ui017-reparent-relative-manual.json`；截图为 `reports/images/workbench-reparent-manual.png`。
+
+第三轮接入 `animation.reparent_freeze_main` 与 `animation.reparent_ik`，并为所有代理定位器加入尺寸规则。固定主控逐帧记录跟随控制器的世界矩阵，把第一个控制器固定在当前帧，再把跟随控制器烘焙回原世界动画。IK 模式建立临时 IK 骨链，末端定位器和极向量定位器承载采样动画；三个控制器经矩阵代理跟随骨链。极向量位置沿用原文件 1016–1028 行的比例公式，零长度和共线输入在写入前拒绝。烘焙清理入口会自动带上同一 IK 代理的三个控制器，并删除整个临时骨链。定位器尺寸按原文件 1261–1361 行处理：有形状时取包围盒平均边长，骨骼取到子级或父级距离的两倍。原版针对 Advanced Skeleton 和特定控制器名称的固定尺寸属于外部绑定的特例，没有迁移。
+
+Maya 2025 场景脚本 `validation/batch017-reparent-freeze-ik.py` 通过 12 项检查（报告 `reports/validation/batch017-reparent-freeze-ik.json`），原有两组代理脚本回归通过。reParent Pro 来源现为完整覆盖。

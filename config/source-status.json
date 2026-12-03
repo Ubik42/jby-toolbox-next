@@ -22,8 +22,8 @@
   "status": "pending"
  },
  "8bee2fc3bc40": {
-  "status": "partial",
-  "note": "部分迁移；普通代理 固定姿态 检查 烘焙清理 相对目标 手动枢轴已通过Maya2025场景与GUI；固定主控 IK和定位器尺寸待完成"
+  "status": "full",
+  "note": "Bake on anim layer 选项在旧版流程中未被读取，不作为功能迁移。"
  },
  "429adebfd36c": {
   "status": "full"

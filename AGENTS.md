@@ -1,15 +1,27 @@
 # 工程要求
 
-用户指定主要支持版本为 Maya 2025。工程使用宿主自带 Python 3.11、PySide6 与 shiboken6。开发者应通过 host/qt.py 使用 Qt。Maya 2024 适配任务已撤销。
+目标宿主为 Maya 2025，使用宿主自带的 Python 3.11、PySide6 与 shiboken6。Qt 只通过 `host/qt.py` 使用。
 
-开发者应先读取 README、docs/RESEARCH.md、docs/MIGRATION_PLAN.md 和 config/project.json。原包清单位于 reports/source-audit。开发者应按工具读取真实源码和依赖，并记录来源路径与行号。
+## 数据来源
 
-开发者应把 UI、场景操作、数据算法和宿主接口分开。新代码使用 maya.cmds；需要批量数据访问时使用 maya.api.OpenMaya。开发者应核对每次 API 写入的 Undo 行为。
+- 已注册工具：`src/ubik_maya_tools/core/builtins.py` 中的 `TOOLS` 表。
+- 界面参数、说明和来源文字：`src/ubik_maya_tools/ui/forms.py` 的 `FORMS`、`HELP`、`SOURCES`。
+- 来源到工具的映射：`config/migration-map.json`。
+- 每个来源的状态：`config/source-status.json`，取值为 `full`、`partial`、`decided`（附 `decision` 说明）或 `pending`。
+- 原包清单：`reports/source-audit/tool-catalog.json`。
 
-开发者不得执行原包安装器、userSetup、二进制文件或专有格式载荷。开发者不得把旧 scripts 目录加入新工程的运行路径。原包资料只供读取与对照。
+计数不手工维护。修改上述文件后运行 `python scripts/project_status.py --write`，它会检查一致性，并重新生成 `reports/migration-coverage.csv` 与 `config/development-state.json` 的 `summary`。
 
-开发者应保留各工具的作者与许可记录。开发者应把只有启动脚本的工具追到实际实现文件。开发者不得用“入口已转换”代表“功能已迁移”。
+## 实现规则
 
-每批应完成一组相关功能并保存结果。场景测试使用临时场景和项目专属配置。测试应验证实际结果、撤销和关键错误输入。开发者应按工作区规则管理本任务创建的 Maya 窗口。
+- 读取旧工具的实际实现后再迁移，在批次记录中写明来源路径与关键行号。
+- UI、场景操作和算法分开。使用 `maya.cmds`，批量数据访问使用 `maya.api.OpenMaya`。
+- 使用完整节点路径，处理重名、命名空间、引用、锁定和已有连接。每个入口用 `atomic_undo_group` 包成一次撤销。
+- 不执行旧安装器、userSetup、二进制或专有载荷，不把旧 scripts 目录加入运行路径。
+- 保留作者与许可记录。复制上游代码前核对许可，否则独立实现。
 
-记录应区分已扫描、已完整读逻辑、已实现、已验证和待处理。开发者应保留失败证据，并在批次结束时更新迁移清单与下一批计划。
+## 验证
+
+- 提交前运行 `python scripts/project_status.py`。
+- 每批新增功能写一个 mayapy 场景脚本（`validation/`），通过 `pwsh scripts/mayapy.ps1 <脚本>` 运行，检查主要结果、撤销和关键错误输入即可。
+- 不要求每批单独做 GUI 点击验证；界面变更较大时再做一次工作台冒烟检查。

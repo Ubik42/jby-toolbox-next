@@ -781,13 +781,13 @@ HELP['animation.space_adopt_legacy']='选择旧版ZV Parent Master控制器。�
 for _id in ('animation.space_prepare','animation.space_attach','animation.space_detach','animation.space_inspect','animation.space_keys_select','animation.space_key_jump','animation.space_intervals','animation.space_repair','animation.space_destroy','animation.space_adopt_legacy'):
     SOURCES[_id]='Paolo Dominici · ZV Parent Master 1.3.2（原包MIT许可）；本工程独立实现父级控制组、补偿组、阶梯权重切换、跳变修复、本地销毁烘焙、引用层级恢复、经典刚体状态切换与烘焙及旧场景接管。引用动画使用宿主场景的覆盖层烘焙；本地烘焙会精简常数通道关键帧。'
 
-FORMS['animation.reparent_create']=[('mode','代理方式','choice','animation',[('转移世界动画','animation'),('固定当前世界姿态','pin')]),('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
+FORMS['animation.reparent_create']=[('mode','代理方式','choice','animation',[('转移世界动画','animation'),('固定当前世界姿态','pin')]),('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.),('locator_scale','定位器尺寸倍数','float',1.,0.01,100.)]
 FORMS['animation.reparent_inspect']=[]
 FORMS['animation.reparent_bake_delete']=[('start','烘焙开始帧（留空使用动画范围）','optional_number','',''),('end','烘焙结束帧（留空使用动画范围）','optional_number','',''),('sample','烘焙采样步长','float',1.,0.001,100.)]
 HELP['animation.reparent_create']='选择本地控制器或骨骼。转移动画会在指定范围逐帧采样完整世界变换，并创建可编辑代理；固定姿态会让控制器在父级运动时保持当前世界姿态。工具清除控制器原有的变换关键帧，再用代理矩阵驱动控制器。请先确认采样范围覆盖需要保留的动画。整个创建操作可以撤销。引用、锁定、实例和已有外部通道输入会被拒绝。'
 HELP['animation.reparent_inspect']='选择由本工具创建代理的控制器。工具列出代理、矩阵节点和代理关键帧。该操作只读取场景。'
 HELP['animation.reparent_bake_delete']='选择由本工具创建代理的控制器。工具按指定范围采样代理驱动后的完整世界变换，把动画写回控制器，然后只删除本工具的代理和矩阵节点。工具还原原有偏移矩阵，并核对逐帧世界姿态。采样范围外的动画不会自动重建；整批操作可以撤销。'
-FORMS['animation.reparent_relative']=[('target','相对目标（留空使用最后所选对象）','source','',''),('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
+FORMS['animation.reparent_relative']=[('target','相对目标（留空使用最后所选对象）','source','',''),('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.),('locator_scale','定位器尺寸倍数','float',1.,0.01,100.)]
 FORMS['animation.reparent_manual_prepare']=[]
 FORMS['animation.reparent_manual_complete']=[('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
 FORMS['animation.reparent_manual_cancel']=[]
@@ -797,3 +797,9 @@ HELP['animation.reparent_manual_complete']='选择待完成的定位器，或重
 HELP['animation.reparent_manual_cancel']='选择待完成的定位器或对应控制器。工具只删除本次准备的定位器，保留控制器原有动画；取消操作可以撤销。'
 for _id in ('animation.reparent_create','animation.reparent_inspect','animation.reparent_bake_delete','animation.reparent_relative','animation.reparent_manual_prepare','animation.reparent_manual_complete','animation.reparent_manual_cancel'):
     SOURCES[_id]='Dmitrii Kolpakov · reParent Pro 1.5.1（原包2020年源码，无开放许可声明）；本工程独立重建世界矩阵代理、固定姿态、相对目标、手动枢轴和烘焙清理。作者新版2.6.7为单独授权产品，本工程未安装或复制。'
+FORMS['animation.reparent_freeze_main']=[('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.)]
+HELP['animation.reparent_freeze_main']='先选主控制器，再选一个或多个跟随控制器。工具逐帧记录跟随控制器的世界变换，把主控制器固定在当前帧姿态并清除它的平移旋转关键帧，然后把跟随控制器重新烘焙为原有世界动画。整个操作可以撤销。'
+SOURCES['animation.reparent_freeze_main']='Dmitrii Kolpakov · reParent Pro 1.5.1 的 Freeze main 流程（原包源码 744–925 行，无开放许可声明）；本工程按世界矩阵独立重建。'
+FORMS['animation.reparent_ik']=[('start','采样开始帧（留空使用动画范围）','optional_number','',''),('end','采样结束帧（留空使用动画范围）','optional_number','',''),('sample','采样步长','float',1.,0.001,100.),('follow_parent','代理跟随上段控制器的父级','bool',False),('locator_scale','定位器尺寸倍数','float',1.,0.01,100.)]
+HELP['animation.reparent_ik']='按顺序选择上段、中段和末端三个 FK 控制器。工具建立临时 IK 骨链、末端定位器和极向量定位器，并把原有动画采样到定位器上。编辑末端或极向量定位器即可用 IK 方式调整手臂或腿；完成后用“烘焙并移除动画代理”写回三个控制器。上段和中段控制器绕骨链的扭转会按 IK 平面对齐。三个控制器共线时工具会在修改前拒绝。'
+SOURCES['animation.reparent_ik']='Dmitrii Kolpakov · reParent Pro 1.5.1 的 IK 模式（原包源码 932–1258 行，无开放许可声明）；本工程用矩阵代理独立重建，并处理零长度与共线输入。'
