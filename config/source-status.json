@@ -1,0 +1,684 @@
+{
+ "631db94e269e": {
+  "status": "pending"
+ },
+ "780d5481508e": {
+  "status": "pending"
+ },
+ "f59bc558d337": {
+  "status": "pending",
+  "note": "已读入口，实现仅有字节码，待上游调研"
+ },
+ "89c652a1ec6b": {
+  "status": "pending"
+ },
+ "fe83d3c0fda4": {
+  "status": "pending"
+ },
+ "2160309b3589": {
+  "status": "pending"
+ },
+ "5edc74ecc2ca": {
+  "status": "pending"
+ },
+ "8bee2fc3bc40": {
+  "status": "partial",
+  "note": "部分迁移；普通代理 固定姿态 检查 烘焙清理 相对目标 手动枢轴已通过Maya2025场景与GUI；固定主控 IK和定位器尺寸待完成"
+ },
+ "429adebfd36c": {
+  "status": "full"
+ },
+ "23b604905062": {
+  "status": "pending"
+ },
+ "010038714180": {
+  "status": "pending"
+ },
+ "14e584c4840a": {
+  "status": "full"
+ },
+ "73c74ae899c8": {
+  "status": "pending"
+ },
+ "b782c1919eb8": {
+  "status": "full"
+ },
+ "f50136f30181": {
+  "status": "pending"
+ },
+ "9946684cf631": {
+  "status": "pending"
+ },
+ "0811f40495d7": {
+  "status": "pending"
+ },
+ "f24768b1cc19": {
+  "status": "pending"
+ },
+ "c23695f5be36": {
+  "status": "pending"
+ },
+ "4360df10e52e": {
+  "status": "partial",
+  "note": "部分迁移，10个空间切换入口已在Maya2025场景和界面验证；引用恢复、经典刚体状态切换及烘焙已通过，引用动画层烘焙和补偿组选择已通过场景及GUI验证；常数通道清理已通过场景验证；非恒定曲线精简与源码细节待完成"
+ },
+ "fb49bea0a26f": {
+  "status": "full"
+ },
+ "b42b68baedef": {
+  "status": "full"
+ },
+ "28ce93d905a6": {
+  "status": "full"
+ },
+ "b1b88a1c7ca7": {
+  "status": "pending"
+ },
+ "656c041bcbb7": {
+  "status": "pending"
+ },
+ "df713ef8d2cf": {
+  "status": "pending"
+ },
+ "f21fb877078c": {
+  "status": "pending"
+ },
+ "dc98c4e4be85": {
+  "status": "pending"
+ },
+ "db0fcef256ac": {
+  "status": "pending"
+ },
+ "0ee91be70fe9": {
+  "status": "pending"
+ },
+ "13ac9d904ceb": {
+  "status": "pending"
+ },
+ "a7e1256790c3": {
+  "status": "pending"
+ },
+ "fabb0cfd94c1": {
+  "status": "pending"
+ },
+ "737e02da53c2": {
+  "status": "pending"
+ },
+ "ae30c810264b": {
+  "status": "pending"
+ },
+ "8e4e5efcc57d": {
+  "status": "pending"
+ },
+ "c0a69133c98c": {
+  "status": "pending"
+ },
+ "16499c10ea6d": {
+  "status": "pending"
+ },
+ "fd944c4c2dcc": {
+  "status": "pending"
+ },
+ "93f3422d37e3": {
+  "status": "pending"
+ },
+ "28ce3e29d430": {
+  "status": "pending"
+ },
+ "0c2dfdb66860": {
+  "status": "pending"
+ },
+ "8da89c175487": {
+  "status": "pending"
+ },
+ "8dd03fcf3020": {
+  "status": "pending"
+ },
+ "e2eb9769f1f5": {
+  "status": "pending"
+ },
+ "dd4bbd641e74": {
+  "status": "pending"
+ },
+ "1bbb67a540f7": {
+  "status": "pending"
+ },
+ "c5587105e495": {
+  "status": "pending"
+ },
+ "72b3b628f1f9": {
+  "status": "pending"
+ },
+ "f476f35539da": {
+  "status": "pending"
+ },
+ "81b037125ae2": {
+  "status": "pending"
+ },
+ "ffa47293a5a0": {
+  "status": "pending"
+ },
+ "ba98c37ce2d0": {
+  "status": "pending"
+ },
+ "d5d5cee45824": {
+  "status": "pending"
+ },
+ "af1b07502182": {
+  "status": "pending"
+ },
+ "a34a164ce39d": {
+  "status": "pending"
+ },
+ "855ad1db67d3": {
+  "status": "pending"
+ },
+ "0389fbfa84e6": {
+  "status": "pending"
+ },
+ "6d0d41fd27cb": {
+  "status": "pending"
+ },
+ "caa5273d12d7": {
+  "status": "pending"
+ },
+ "58a0e72ec07b": {
+  "status": "pending"
+ },
+ "cf9b0ad9819e": {
+  "status": "pending"
+ },
+ "6c1df67d30b0": {
+  "status": "pending"
+ },
+ "9fda350e9d32": {
+  "status": "pending"
+ },
+ "9609b05704e9": {
+  "status": "pending"
+ },
+ "4461c8a22d2f": {
+  "status": "pending"
+ },
+ "92cab6c6757c": {
+  "status": "pending"
+ },
+ "2ce6ef7df84d": {
+  "status": "pending"
+ },
+ "50810041d9d0": {
+  "status": "pending"
+ },
+ "8a0b44240b72": {
+  "status": "pending"
+ },
+ "d158ed7ad4bc": {
+  "status": "pending"
+ },
+ "159a7a60a8f9": {
+  "status": "pending"
+ },
+ "785c6f803ecd": {
+  "status": "pending"
+ },
+ "638455e24648": {
+  "status": "pending"
+ },
+ "3cfb88fd3c94": {
+  "status": "pending"
+ },
+ "70aa1130e5e9": {
+  "status": "full"
+ },
+ "d9105e1fb3ed": {
+  "status": "pending"
+ },
+ "b6c6c38bef93": {
+  "status": "pending"
+ },
+ "0a784b9fd672": {
+  "status": "pending"
+ },
+ "de700c04e392": {
+  "status": "pending"
+ },
+ "90f455d5f1bf": {
+  "status": "pending"
+ },
+ "cfac93faf12b": {
+  "status": "pending"
+ },
+ "3431243b03e8": {
+  "status": "pending"
+ },
+ "ce24eaf48260": {
+  "status": "pending"
+ },
+ "8f263c00a2ac": {
+  "status": "pending"
+ },
+ "10f686198a81": {
+  "status": "pending"
+ },
+ "c69d929eaf8a": {
+  "status": "pending"
+ },
+ "50d0fb308b88": {
+  "status": "pending"
+ },
+ "6425037a4237": {
+  "status": "pending"
+ },
+ "0c9ef92780c3": {
+  "status": "pending"
+ },
+ "4893cc7c8ba2": {
+  "status": "pending"
+ },
+ "dc8704662253": {
+  "status": "pending"
+ },
+ "21689bfbd872": {
+  "status": "pending"
+ },
+ "348d1e61fd2b": {
+  "status": "pending"
+ },
+ "df0fd38479f5": {
+  "status": "pending"
+ },
+ "c7e6ae57d9c6": {
+  "status": "pending"
+ },
+ "82dd112197d0": {
+  "status": "pending"
+ },
+ "bd738e86aab6": {
+  "status": "pending"
+ },
+ "71a9ebdca073": {
+  "status": "pending"
+ },
+ "333d11363e84": {
+  "status": "pending"
+ },
+ "89a5a1c51cc9": {
+  "status": "pending"
+ },
+ "4b706c0a06ef": {
+  "status": "pending"
+ },
+ "fa8f582b6764": {
+  "status": "pending"
+ },
+ "d912cca9f828": {
+  "status": "pending"
+ },
+ "6e2c7ce56a51": {
+  "status": "pending"
+ },
+ "44d318dd4742": {
+  "status": "pending"
+ },
+ "67ce51ce74c2": {
+  "status": "pending"
+ },
+ "fb7408d0f4ab": {
+  "status": "pending"
+ },
+ "b9fbfff3e5cd": {
+  "status": "pending"
+ },
+ "377dc38a83b3": {
+  "status": "pending"
+ },
+ "54fc14c3681b": {
+  "status": "pending"
+ },
+ "43191e37b601": {
+  "status": "pending"
+ },
+ "41f35cb01768": {
+  "status": "pending"
+ },
+ "78d41345607b": {
+  "status": "pending"
+ },
+ "6497cc872d22": {
+  "status": "pending"
+ },
+ "a37c5e2ce502": {
+  "status": "pending"
+ },
+ "82fc0404d1fc": {
+  "status": "pending"
+ },
+ "7053a57c6d20": {
+  "status": "pending"
+ },
+ "8bfbc148a84e": {
+  "status": "pending"
+ },
+ "36640bee7f95": {
+  "status": "full"
+ },
+ "359c0896d133": {
+  "status": "full"
+ },
+ "9ccd0726928f": {
+  "status": "full"
+ },
+ "b305c24b58c2": {
+  "status": "full"
+ },
+ "9b3c4f03c0ba": {
+  "status": "pending"
+ },
+ "107a2b105a61": {
+  "status": "pending"
+ },
+ "53a239f9588f": {
+  "status": "full"
+ },
+ "f2b3a349bc73": {
+  "status": "full"
+ },
+ "64e2a8805552": {
+  "status": "full"
+ },
+ "48e879ff1fdb": {
+  "status": "pending",
+  "note": "仅入口已读"
+ },
+ "47347b6fa191": {
+  "status": "partial",
+  "note": "Maya2025部分已验证"
+ },
+ "23a4beee929d": {
+  "status": "pending",
+  "note": "入口与实际依赖已追踪"
+ },
+ "4cedb4101547": {
+  "status": "pending"
+ },
+ "ca29f265f828": {
+  "status": "pending",
+  "note": "仅入口已读"
+ },
+ "b0cf50ccb9e2": {
+  "status": "full"
+ },
+ "67d7b878bebe": {
+  "status": "pending"
+ },
+ "cf4b75d53fdc": {
+  "status": "full"
+ },
+ "fc248ab6bd43": {
+  "status": "full"
+ },
+ "974df7fe071b": {
+  "status": "full"
+ },
+ "6ad59aa3b024": {
+  "status": "full"
+ },
+ "36a822b78b22": {
+  "status": "pending"
+ },
+ "467a522fbd77": {
+  "status": "pending"
+ },
+ "6eee08a4732e": {
+  "status": "pending"
+ },
+ "7729a8c0f17e": {
+  "status": "full"
+ },
+ "917316625e67": {
+  "status": "full"
+ },
+ "84f46dfb8a10": {
+  "status": "pending"
+ },
+ "ce19683f7322": {
+  "status": "pending"
+ },
+ "5085df9c7437": {
+  "status": "pending"
+ },
+ "df7cc0569966": {
+  "status": "full"
+ },
+ "21b94f3f396a": {
+  "status": "pending"
+ },
+ "6eee680f3809": {
+  "status": "full"
+ },
+ "7b930dd84c56": {
+  "status": "pending"
+ },
+ "19c20bb23123": {
+  "status": "pending"
+ },
+ "e26f9b4a41e7": {
+  "status": "pending"
+ },
+ "205eeb40eb77": {
+  "status": "pending"
+ },
+ "d13c852b472d": {
+  "status": "pending"
+ },
+ "cffc628a75ff": {
+  "status": "pending"
+ },
+ "8e0e2552d404": {
+  "status": "pending"
+ },
+ "4c7c22d79c60": {
+  "status": "pending"
+ },
+ "7f35172f6d41": {
+  "status": "pending"
+ },
+ "5022e79cff65": {
+  "status": "pending"
+ },
+ "9d371485e060": {
+  "status": "pending"
+ },
+ "55afc9240c6a": {
+  "status": "pending"
+ },
+ "5c54fd296da1": {
+  "status": "pending"
+ },
+ "39ffa2a3c70e": {
+  "status": "pending"
+ },
+ "bf2f6c60ba72": {
+  "status": "pending"
+ },
+ "35958e2a86c9": {
+  "status": "pending"
+ },
+ "2a71424391f9": {
+  "status": "pending"
+ },
+ "029a393016bf": {
+  "status": "pending"
+ },
+ "a848d41093f5": {
+  "status": "pending"
+ },
+ "50b3b24e43d2": {
+  "status": "pending"
+ },
+ "7e2e85a16821": {
+  "status": "pending"
+ },
+ "53f8382b85e9": {
+  "status": "pending"
+ },
+ "620bbc8e012c": {
+  "status": "pending"
+ },
+ "3e924dca6772": {
+  "status": "pending"
+ },
+ "ce04f31bc47c": {
+  "status": "pending"
+ },
+ "fb7f0f304360": {
+  "status": "pending"
+ },
+ "314d7b7b7139": {
+  "status": "pending"
+ },
+ "968c98395a69": {
+  "status": "pending"
+ },
+ "087f4de744af": {
+  "status": "pending"
+ },
+ "a6d6c41bd7c1": {
+  "status": "pending"
+ },
+ "a89a66ca656a": {
+  "status": "pending"
+ },
+ "98b7b56049b6": {
+  "status": "pending"
+ },
+ "ff5c04928bf5": {
+  "status": "full"
+ },
+ "19444dde1c35": {
+  "status": "full"
+ },
+ "489ec9201e93": {
+  "status": "full"
+ },
+ "f7c7081b728c": {
+  "status": "full"
+ },
+ "05f9ec9cfd4e": {
+  "status": "pending"
+ },
+ "488cecdc7c5c": {
+  "status": "pending"
+ },
+ "297725cd9397": {
+  "status": "pending"
+ },
+ "71ffda1573ce": {
+  "status": "full"
+ },
+ "9d26ef39282c": {
+  "status": "full"
+ },
+ "8f6eb45d35aa": {
+  "status": "full"
+ },
+ "0e364c97a9b3": {
+  "status": "full"
+ },
+ "126de9243de7": {
+  "status": "full"
+ },
+ "166f0f92fb80": {
+  "status": "full"
+ },
+ "cc4edc9a8ce9": {
+  "status": "full"
+ },
+ "f3d4b673c2c3": {
+  "status": "full"
+ },
+ "4e74640d19a3": {
+  "status": "full"
+ },
+ "09dc98e59918": {
+  "status": "full"
+ },
+ "9b0d2c638b43": {
+  "status": "full"
+ },
+ "aad16d661ee9": {
+  "status": "full"
+ },
+ "0a1a7d0bac1e": {
+  "status": "full"
+ },
+ "0770a86c8486": {
+  "status": "full"
+ },
+ "81bd7cc4cb43": {
+  "status": "full"
+ },
+ "426b7d6e22ea": {
+  "status": "full"
+ },
+ "bf9827947146": {
+  "status": "full"
+ },
+ "c40979e6dfe2": {
+  "status": "full"
+ },
+ "3df506b0afb6": {
+  "status": "full"
+ },
+ "9e5d5e3516a9": {
+  "status": "full"
+ },
+ "cef1ed70b33a": {
+  "status": "full"
+ },
+ "54a853b1e6d2": {
+  "status": "pending"
+ },
+ "d637f4463cae": {
+  "status": "full"
+ },
+ "9aab3e8eaa16": {
+  "status": "full"
+ },
+ "7c6134ff2415": {
+  "status": "full"
+ },
+ "b30eb019506c": {
+  "status": "pending"
+ },
+ "3d9013aeefa7": {
+  "status": "full"
+ },
+ "61009c187292": {
+  "status": "full"
+ },
+ "df55d5b8f4fa": {
+  "status": "full"
+ },
+ "90a1fc724f91": {
+  "status": "full"
+ },
+ "21ba5372b843": {
+  "status": "full"
+ },
+ "2f0d19ae39b4": {
+  "status": "full"
+ },
+ "3af0c21efea0": {
+  "status": "pending"
+ },
+ "c5a1cbb5e19a": {
+  "status": "full"
+ },
+ "e388a9b8993e": {
+  "status": "full"
+ },
+ "2ba4eb41a84b": {
+  "status": "full"
+ }
+}
