@@ -521,6 +521,24 @@ TOOLS = (
     ('rig.face_cheeks', '面部鼓腮与脸颊控制', '绑定', 'features.face_parts:create_cheek_rig', ('5085df9c7437',)),
     ('rig.face_tongue', '面部舌头关节链', '绑定', 'features.face_parts:create_tongue_rig', ('5085df9c7437',)),
     ('rig.face_teeth', '面部上下牙控制', '绑定', 'features.face_parts:create_teeth_rig', ('5085df9c7437',)),
+    # features.hard_surface / hard_surface_cutter_tools / hard_surface_connect / hard_surface_slit（批次 036 硬表面补齐：CreasePlus、speedCut、NitroPoly、切缝）
+    ('mesh.hard_bevel_live', '实时硬边倒角', '建模', 'features.hard_surface:hard_bevel_live', ('1bbb67a540f7',)),
+    ('mesh.bake_history_node', '烘焙历史节点', '建模', 'features.hard_surface:bake_history_node', ('dd4bbd641e74',)),
+    ('mesh.clear_custom_attrs', '清理自定义属性', '建模', 'features.hard_surface:clear_custom_attributes', ('dd4bbd641e74', '1bbb67a540f7')),
+    ('mesh.cutter_draw', '按坐标绘制切割模型', '建模', 'features.hard_surface_cutter_tools:draw_cutter', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.cutter_draw_tool', '切割模型绘制工具', '建模', 'features.hard_surface_cutter_tools:cutter_draw_tool', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.cutter_align', '对齐切割模型', '建模', 'features.hard_surface_cutter_tools:align_cutters', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.cutter_gap', '切割模型面板缝', '建模', 'features.hard_surface_cutter_tools:cutter_gap', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.cutter_scrape', '刮削切割模型', '建模', 'features.hard_surface_cutter_tools:scrape_cutter', ('d5d5cee45824',)),
+    ('mesh.cutter_combine', '合并切割模型', '建模', 'features.hard_surface_cutter_tools:combine_cutters', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.cutter_retarget', '更换切割栈基础模型', '建模', 'features.hard_surface_cutter_tools:retarget_stack', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.cutter_bevel_bake', '切割栈倒角烘焙', '建模', 'features.hard_surface_cutter_tools:bevel_bake', ('d5d5cee45824', 'ba98c37ce2d0')),
+    ('mesh.corner_45', '45 度斜角', '建模', 'features.hard_surface_connect:corner_45', ('c0a69133c98c',)),
+    ('mesh.edge_extend', '边界补面', '建模', 'features.hard_surface_connect:edge_extend', ('c0a69133c98c',)),
+    ('mesh.special_connect', '拐角与环形连接', '建模', 'features.hard_surface_connect:special_connect', ('c0a69133c98c',)),
+    ('mesh.cut_and_stitch', '切割缝合', '建模', 'features.hard_surface_connect:cut_and_stitch', ('c0a69133c98c',)),
+    ('mesh.view_planar', '沿视图压平', '建模', 'features.hard_surface_connect:flatten_to_view', ('c0a69133c98c',)),
+    ('mesh.topology_select', '拓扑选择', '建模', 'features.hard_surface_connect:topology_select', ('c0a69133c98c',)),
 )
 
 

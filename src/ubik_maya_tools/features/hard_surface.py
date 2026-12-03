@@ -651,3 +651,201 @@ def curve_slice(axis='y', soft_angle=40.0, nodes=None):
     result.message = f'已切出 {len(result.changed)} 个部分。'
     return result
 
+
+
+# ---------------------------------------------------------------- batch 036: live hard bevel, history bake, attrs
+
+LIVE_LINK = 'hsHbLiveResult'
+
+
+def _live_pair(node):
+    """(cage, result) when node is either side of a live hard bevel, else None."""
+    cmds = commands()
+    if cmds.attributeQuery(LIVE_LINK, node=node, exists=True):
+        found = cmds.listConnections(f'{node}.{LIVE_LINK}', source=True, destination=False) or []
+        if found:
+            return node, cmds.ls(found[0], long=True)[0]
+    for plug in cmds.listConnections(node + '.message', plugs=True, source=False, destination=True) or []:
+        owner, attr = plug.split('.', 1)
+        if attr == LIVE_LINK:
+            return cmds.ls(owner, long=True)[0], node
+    return None
+
+
+def hard_bevel_live(action='create', offset=0.15, segments=1, mitering='auto', chamfer=True, nodes=None):
+    """Hard-edge bevel that follows later edits of the source mesh (the cage).
+
+    creasePlusHBevelLive (CreasePlusCore.py 1059-1194) keeps the original shape as a cage and
+    feeds it through polyBevel3; the plugin node CpHeIds (CreasePlusNodes.py 379-465) recomputes
+    the hard-edge id list whenever the vertex/face/normal count changes. Maya 2025 polyBevel3 has
+    filterHardEdges: with inputComponents 'e[*]' the node itself bevels only the current hard
+    edges, so topology and hard/soft edits on the cage update the result without a plugin.
+    The result follows the cage through cage.worldMatrix -> result.offsetParentMatrix (the
+    original connects translate/rotate/scale). bake = creasePlusBakeHBL (Core 856-900): delete the
+    bevel history, drop the cage and leave the result in its place; remove deletes the result.
+    """
+    cmds = commands()
+    if action not in ('create', 'bake', 'remove'):
+        raise ValueError('请选择操作。')
+    if offset < 0 or segments < 1 or mitering not in MITERING:
+        raise ValueError('偏移不能为负，段数至少为 1，并选择斜接方式。')
+    items = transforms(nodes, 'mesh', '请选择模型。')
+    result = ModelingResult()
+    if action != 'create':
+        pairs = list(dict.fromkeys(p for p in (_live_pair(n) for n in items) if p))
+        if not pairs:
+            raise ValueError('所选模型不是实时硬边倒角的源模型或结果。')
+        require_editable([n for p in pairs for n in p])
+        with atomic_undo_group('实时硬边倒角', restore_selection=False):
+            for cage, live in pairs:
+                if action == 'remove':
+                    shape = shapes(cage, 'mesh')[0]
+                    cmds.delete(live)
+                    cmds.setAttr(shape + '.overrideShading', 1)
+                    cmds.setAttr(shape + '.overrideEnabled', 0)
+                    for name in (LIVE_LINK,) + BEVEL_ATTRS:
+                        if cmds.attributeQuery(name, node=cage, exists=True):
+                            cmds.deleteAttr(cage, attribute=name)
+                    result.changed.append(cage)
+                    continue
+                name = cage.rsplit('|', 1)[-1]
+                parent = cmds.listRelatives(cage, parent=True, fullPath=True)
+                matrix = cmds.xform(live, query=True, worldSpace=True, matrix=True)
+                cmds.disconnectAttr(cage + '.worldMatrix[0]', live + '.offsetParentMatrix')
+                cmds.setAttr(live + '.offsetParentMatrix', [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1],
+                             type='matrix')
+                cmds.xform(live, worldSpace=True, matrix=matrix)
+                cmds.delete(live, constructionHistory=True)
+                live_id = commands().ls(live, uuid=True)[0]
+                cmds.delete(cage)
+                live = cmds.ls(live_id, long=True)[0]
+                if parent and cmds.objExists(parent[0]):
+                    live = cmds.parent(live, parent[0])[0]
+                live = cmds.ls(cmds.rename(live, name), long=True)[0]
+                result.changed.append(live)
+            cmds.select(result.changed)
+        result.message = f'已处理 {len(result.changed)} 个实时硬边倒角（{action}）。'
+        return result
+    for node in items:
+        if _live_pair(node):
+            raise ValueError(f'{node} 已经是实时硬边倒角的一部分。')
+    require_editable(items)
+    with atomic_undo_group('实时硬边倒角', restore_selection=False):
+        for cage in items:
+            shape = shapes(cage, 'mesh')[0]
+            name = cage.rsplit('|', 1)[-1].rsplit(':', 1)[-1]
+            live = cmds.createNode('transform', name=name + '_hbLive')
+            live_shape = cmds.createNode('mesh', name=name + '_hbLiveShape', parent=live)
+            bevel = cmds.createNode('polyBevel3', name='hsLiveBevel#')
+            for attr, value in (('offsetAsFraction', 0), ('autoFit', 1), ('chamfer', chamfer), ('segments', segments),
+                                ('offset', offset), ('worldSpace', 1), ('smoothingAngle', 180),
+                                ('subdivideNgons', 1), ('mitering', MITERING[mitering]), ('angleTolerance', 180),
+                                ('mergeVertices', 1), ('mergeVertexTolerance', 1e-4), ('filterHardEdges', 1)):
+                cmds.setAttr(f'{bevel}.{attr}', value)
+            cmds.setAttr(bevel + '.inputComponents', 1, 'e[*]', type='componentList')
+            cmds.connectAttr(shape + '.outMesh', bevel + '.inputPolymesh')
+            cmds.connectAttr(shape + '.worldMatrix[0]', bevel + '.inputMatrix')
+            cmds.connectAttr(bevel + '.output', live_shape + '.inMesh')
+            cmds.connectAttr(cage + '.worldMatrix[0]', live + '.offsetParentMatrix')
+            engines = cmds.listConnections(shape, type='shadingEngine') or ['initialShadingGroup']
+            cmds.sets(live_shape, edit=True, forceElement=engines[0])
+            for attr, value in (('overrideEnabled', 1), ('overrideShading', 0), ('overrideColor', 5)):
+                cmds.setAttr(f'{shape}.{attr}', value)
+            if not cmds.attributeQuery(LIVE_LINK, node=cage, exists=True):
+                cmds.addAttr(cage, longName=LIVE_LINK, attributeType='message')
+            cmds.connectAttr(live + '.message', f'{cage}.{LIVE_LINK}', force=True)
+            plug = _add_attr(cage, 'hOffset', attributeType='double', minValue=0, defaultValue=offset)
+            cmds.setAttr(plug, offset)
+            cmds.connectAttr(plug, bevel + '.offset', force=True)
+            plug = _add_attr(cage, 'hDivisions', attributeType='long', minValue=1, defaultValue=segments)
+            cmds.setAttr(plug, segments)
+            cmds.connectAttr(plug, bevel + '.segments', force=True)
+            plug = _add_attr(cage, 'hMitering', attributeType='enum', enumName='Auto=0:Uniform=1:Patch=2:Radial=3:None=4')
+            cmds.setAttr(plug, MITERING[mitering])
+            cmds.connectAttr(plug, bevel + '.mitering', force=True)
+            result.changed.append(cage)
+            result.details.append({'cage': cage, 'result': cmds.ls(live, long=True)[0], 'bevel': bevel})
+        cmds.select(result.changed)
+    result.message = f'已为 {len(result.changed)} 个模型建立实时硬边倒角；编辑源模型（线框显示）即可更新结果。'
+    return result
+
+
+def bake_history_node(node='', nodes=None):
+    """Freeze everything up to a history node into an intermediate mesh; later history stays live.
+
+    cpNodBaker (CreasePlus.mel 156-202): take the plug the node feeds, insert a new mesh shape
+    between node and that plug, delete the new shape's history and make it intermediate. Used to
+    bake a boolean (or any operation) without losing the nodes added after it.
+    """
+    cmds = commands()
+    if node:
+        names = node.split() if isinstance(node, str) else list(node)
+    else:
+        names = cmds.ls(selection=True) if nodes is None else (cmds.ls(nodes) if nodes else [])
+        names = [n for n in names or [] if not cmds.ls(n, dag=True)]
+    found = cmds.ls(names) or []
+    if not found:
+        raise ValueError('请填写或选择一个历史节点（例如 polyCBoolOp、polyBevel3）。')
+    work = []
+    for history in found:
+        pairs = cmds.listConnections(history, source=False, destination=True, plugs=True, connections=True) or []
+        link = next(((s, d) for s, d in zip(pairs[0::2], pairs[1::2]) if cmds.getAttr(s, type=True) == 'mesh'), None)
+        if not link:
+            raise ValueError(f'{history} 没有直接连接到下游的模型数据，请直接删除历史。')
+        shape = next((n for n in cmds.ls(cmds.listHistory(history, future=True) or [], long=True)
+                      if cmds.nodeType(n) == 'mesh' and not cmds.getAttr(n + '.intermediateObject')), None)
+        if not shape:
+            raise ValueError(f'{history} 的下游没有可见的多边形形状。')
+        owner = cmds.listRelatives(shape, parent=True, fullPath=True)[0]
+        require_editable([owner, history])
+        work.append((history, link, owner, shape))
+    result = ModelingResult()
+    with atomic_undo_group('烘焙历史节点'):
+        for history, (source, target), owner, shape in work:
+            baked = cmds.createNode('mesh', name=shape.rsplit('|', 1)[-1] + 'Baked#', parent=owner)
+            cmds.disconnectAttr(source, target)
+            cmds.connectAttr(source, baked + '.inMesh')
+            cmds.connectAttr(baked + '.outMesh', target)
+            cmds.delete(baked, constructionHistory=True)
+            cmds.setAttr(baked + '.intermediateObject', 1)
+            result.changed.append(owner)
+            result.details.append({'node': history, 'baked': cmds.ls(baked, long=True)[0]})
+    result.message = f'已烘焙 {len(result.changed)} 个历史节点及其上游，之后的历史保留。'
+    return result
+
+
+def clear_custom_attributes(nodes=None):
+    """Delete all user-defined attributes on the selected objects (cpCleanAttrs, CreasePlus.mel 893-905).
+
+    Components resolve to their objects. Locked attributes are skipped and reported.
+    """
+    cmds = commands()
+    items = cmds.ls(selection=True, long=True) if nodes is None else (cmds.ls(nodes, long=True) if nodes else [])
+    owners = []
+    for item in cmds.ls(items or [], objectsOnly=True, long=True) or []:
+        if cmds.objectType(item, isAType='shape'):
+            item = cmds.listRelatives(item, parent=True, fullPath=True)[0]
+        owners.append(item)
+    owners = list(dict.fromkeys(owners))
+    if not owners:
+        raise ValueError('请选择物体或其组件。')
+    require_editable(owners)
+    result = ModelingResult()
+    with atomic_undo_group('清理自定义属性'):
+        for owner in owners:
+            removed = []
+            for attr in cmds.listAttr(owner, userDefined=True) or []:
+                if '.' in attr or not cmds.attributeQuery(attr, node=owner, exists=True):
+                    continue
+                if cmds.attributeQuery(attr, node=owner, listParent=True):
+                    continue
+                if cmds.getAttr(f'{owner}.{attr}', lock=True):
+                    result.skipped[f'{owner}.{attr}'] = '属性已锁定。'
+                    continue
+                cmds.deleteAttr(owner, attribute=attr)
+                removed.append(attr)
+            if removed:
+                result.changed.append(owner)
+                result.details.append({'node': owner, 'removed': removed})
+    result.message = f'已清理 {len(result.changed)} 个物体的自定义属性。'
+    return result

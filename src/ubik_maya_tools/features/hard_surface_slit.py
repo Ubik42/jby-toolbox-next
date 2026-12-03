@@ -29,11 +29,15 @@ def parse_points(text):
     return [tuple(values[i:i + 3]) for i in range(0, len(values), 3)]
 
 
-def crossing_points(node, points, snap=0.02):
+def crossing_points(node, points, snap=0.02, ends_snap=None, vertex=False, extend_ends=False):
     """Edge crossings [(edge id, fraction)] of a surface stroke, in stroke order.
 
     The stroke is sampled densely; whenever the closest face changes the shared edge of the two
-    faces is crossed (Split_by_CV 250-309). Fractions within `snap` of an end snap to 0 or 1.
+    faces is crossed (Split_by_CV 250-309). Fractions within `snap` of an end snap to 0 or 1;
+    ends_snap applies a wider snap to the first and last crossing (Split_by_CV 283-299: 15 % for
+    the first, 10 % for the last); vertex snaps every crossing to the nearer end (Ctrl+Shift,
+    snapP 5). extend_ends adds the border edge where a stroke that starts or ends off the mesh
+    enters it (DSlE_C 108-127 extrapolates the curve ends that miss the mesh).
     """
     from maya.api import OpenMaya as om
     path = mesh_path(node)
@@ -70,19 +74,75 @@ def crossing_points(node, points, snap=0.02):
         mid = om.MVector((samples[i - 1] + om.MVector(samples[i])) * .5 * inv)
         axis = p1 - p0
         t = min(1.0, max(0.0, ((mid - p0) * axis) / (axis * axis)))
-        t = 0.0 if t < snap else 1.0 if t > 1 - snap else t
         if result and result[-1][0] == edge:
             continue
         result.append((edge, t))
+    if extend_ends and result:
+        for end, first in ((samples[0], True), (samples[-1], False)):
+            edge = _entry_edge(fn, poly, inv, local, end)
+            if edge and all(edge[0] != e for e, _ in result):
+                result.insert(0 if first else len(result), edge)
+    count = len(result)
+    for i, (edge, t) in enumerate(result):
+        limit = snap
+        if ends_snap is not None and i in (0, count - 1):
+            limit = ends_snap[0] if i == 0 else ends_snap[1]
+        if vertex:
+            t = 0.0 if t < .5 else 1.0
+        else:
+            t = 0.0 if t < limit else 1.0 if t > 1 - limit else t
+        result[i] = (edge, t)
     return result
 
 
-def slit_edges(points='', gap=0.0, nodes=None):
+def _entry_edge(fn, poly, inv, local, point):
+    """(border edge, fraction) nearest an off-mesh stroke end, or None when the end is on the mesh."""
+    from maya.api import OpenMaya as om
+    hit, face = fn.getClosestPoint(point, om.MSpace.kWorld)
+    if hit.distanceTo(point) < 1e-6:
+        return None
+    hit = om.MVector(hit * inv)
+    poly.setIndex(face)
+    best = None
+    for edge in poly.getEdges():
+        if len(_edge_face_count(fn, edge)) != 1:
+            continue
+        v0, v1 = fn.getEdgeVertices(edge)
+        p0, p1 = om.MVector(local[v0]), om.MVector(local[v1])
+        axis = p1 - p0
+        t = min(1.0, max(0.0, ((hit - p0) * axis) / (axis * axis)))
+        gap = (p0 + axis * t - hit).length() / max(axis.length(), 1e-9)
+        if best is None or gap < best[0]:
+            best = (gap, edge, t)
+    if best is None or best[0] > 1e-3:
+        return None
+    return best[1], best[2]
+
+
+def _edge_face_count(fn, edge):
+    from maya.api import OpenMaya as om
+    it = om.MItMeshEdge(fn.dagPath())
+    it.setIndex(edge)
+    return it.getConnectedFaces()
+
+
+SNAP = {'near': (0.02, None, False), 'ends': (0.02, (0.15, 0.10), False), 'vertex': (0.02, None, True),
+        'none': (0.0, None, False)}
+
+
+def slit_edges(points='', gap=0.0, snap='near', mode='slit', extend_ends=True, remove_smaller=False,
+               clean_ngons=False, nodes=None):
     """Split a mesh along a stroke of world points and optionally open it as a gap.
 
     points: 'x y z; x y z; ...' on or near the surface (at least two). gap > 0 splits the new
     edges (polySplitEdge) and moves each side half the gap away from the cut, as slitEdgeB does
     with soft-select moves; gap 0 only inserts the edges.
+    snap: 'near' 2 % at every crossing; 'ends' the original default (first 15 %, last 10 %);
+    'vertex' every crossing to the nearer vertex (Ctrl+Shift); 'none' no snap (Ctrl).
+    mode 'loop' is the Shift variant: insert with edge flow, soft edges, no split (Split_by_CV
+    mod 1, polySplit -ief 1 -sma 180). remove_smaller: when the split cuts the mesh in two, delete
+    the part with fewer faces (slitEdgeB 577-590). clean_ngons: triangulate and re-quad faces with
+    more than four sides along the cut (slitEdgeB 591-609).
     """
     from maya.api import OpenMaya as om
     cmds = commands()
@@ -91,58 +151,140 @@ def slit_edges(points='', gap=0.0, nodes=None):
         raise ValueError('至少需要两个点。')
     if gap < 0:
         raise ValueError('缝隙宽度不能为负。')
+    if snap not in SNAP or mode not in ('slit', 'loop'):
+        raise ValueError('请选择吸附方式和切割方式。')
     items = transforms(nodes, 'mesh', '请选择要切缝的模型。')
     if len(items) != 1:
         raise ValueError('请只选择一个模型。')
     node = items[0]
     require_editable([node])
-    crossings = crossing_points(node, stroke)
+    near, ends, vertex = SNAP[snap]
+    crossings = crossing_points(node, stroke, snap=near, ends_snap=ends, vertex=vertex, extend_ends=extend_ends)
     if len(crossings) < 2:
         raise ValueError('笔画在模型上没有跨过至少两条边。')
     result = ModelingResult()
     with atomic_undo_group('切缝'):
         before = cmds.polyEvaluate(node, vertex=True)
+        snapped = [_edge_end(node, e, t) for e, t in crossings if t in (0.0, 1.0)]
         try:
-            cmds.polySplit(node, insertpoint=crossings, smoothingangle=0, constructionHistory=False)
+            if mode == 'loop':
+                cmds.polySplit(node, insertpoint=crossings, insertWithEdgeFlow=True, smoothingangle=180,
+                               constructionHistory=False)
+            else:
+                cmds.polySplit(node, insertpoint=crossings, smoothingangle=0, constructionHistory=False)
         except RuntimeError as error:
             raise ValueError(f'无法沿笔画切割（路径需连续经过相邻面）：{error}')
         after = cmds.polyEvaluate(node, vertex=True)
         new_vertices = [f'{node}.vtx[{i}]' for i in range(before, after)]
-        if not new_vertices:
+        path_vertices = new_vertices + [f'{node}.vtx[{i}]' for i in snapped]
+        if not path_vertices:
             raise ValueError('切割没有生成新边。')
-        cut = cmds.ls(cmds.polyListComponentConversion(new_vertices, toEdge=True, internal=True), flatten=True)
+        cut = cmds.ls(cmds.polyListComponentConversion(path_vertices, toEdge=True, internal=True), flatten=True)
         details = {'mesh': node, 'crossings': len(crossings), 'edges': len(cut)}
-        if gap > 0 and cut:
-            path_points = [om.MVector(*cmds.xform(v, query=True, worldSpace=True, translation=True))
-                           for v in new_vertices]
+        path_points = [om.MVector(*cmds.xform(v, query=True, worldSpace=True, translation=True))
+                       for v in path_vertices]
+        if mode == 'slit' and (gap > 0 or remove_smaller) and cut:
+            shells = cmds.polyEvaluate(node, shell=True)
             cmds.polySplitEdge(cut, operation=1, constructionHistory=False)
-            path = mesh_path(node)
-            fn = om.MFnMesh(path)
-            world = fn.getPoints(om.MSpace.kWorld)
-            vit = om.MItMeshVertex(path)
-            moves = {}
-            for index in range(fn.numVertices):
-                p = om.MVector(world[index])
-                if not any((p - q).length() < 1e-6 for q in path_points):
-                    continue
-                vit.setIndex(index)
-                if not vit.onBoundary():
-                    continue
-                centre = om.MVector()
-                faces = vit.getConnectedFaces()
-                for face in faces:
-                    centre += _face_centre(fn, face)
-                centre /= len(faces)
-                direction = centre - p
-                if direction.length() > 1e-9:
-                    moves[index] = p + direction.normal() * (gap * .5)
-            for index, point in moves.items():
-                cmds.xform(f'{node}.vtx[{index}]', worldSpace=True, translation=(point.x, point.y, point.z))
-            details['opened'] = len(moves)
+            if remove_smaller and cmds.polyEvaluate(node, shell=True) > shells:
+                details['removed'] = _remove_smaller(node, path_points)
+        if clean_ngons:
+            details['cleaned'] = _clean_ngons(node, path_points)
+        if mode == 'slit' and gap > 0 and cut and not details.get('removed'):
+            details['opened'] = _open_gap(node, path_points, gap)
         result.changed.append(node)
         result.details.append(details)
     result.message = f'已沿笔画切出 {details["edges"]} 条边。'
     return result
+
+
+def _edge_end(node, edge, t):
+    from maya.api import OpenMaya as om
+    v0, v1 = om.MFnMesh(mesh_path(node)).getEdgeVertices(edge)
+    return v0 if t == 0.0 else v1
+
+
+def _on_path(point, path_points):
+    return any((point - q).length() < 1e-6 for q in path_points)
+
+
+def _open_gap(node, path_points, gap):
+    """Move border vertices on the cut half the gap toward the centre of their faces (slitEdgeB)."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    path = mesh_path(node)
+    fn = om.MFnMesh(path)
+    world = fn.getPoints(om.MSpace.kWorld)
+    vit = om.MItMeshVertex(path)
+    moves = {}
+    for index in range(fn.numVertices):
+        p = om.MVector(world[index])
+        if not _on_path(p, path_points):
+            continue
+        vit.setIndex(index)
+        if not vit.onBoundary():
+            continue
+        centre = om.MVector()
+        faces = vit.getConnectedFaces()
+        for face in faces:
+            centre += _face_centre(fn, face)
+        centre /= len(faces)
+        direction = centre - p
+        if direction.length() > 1e-9:
+            moves[index] = p + direction.normal() * (gap * .5)
+    for index, point in moves.items():
+        cmds.xform(f'{node}.vtx[{index}]', worldSpace=True, translation=(point.x, point.y, point.z))
+    return len(moves)
+
+
+def _remove_smaller(node, path_points):
+    """Delete the shell with fewer faces among those touching the cut."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    path = mesh_path(node)
+    fn = om.MFnMesh(path)
+    world = fn.getPoints(om.MSpace.kWorld)
+    on_cut = {i for i in range(fn.numVertices) if _on_path(om.MVector(world[i]), path_points)}
+    it = om.MItMeshPolygon(path)
+    neighbours, seeds = {}, []
+    while not it.isDone():
+        neighbours[it.index()] = list(it.getConnectedFaces())
+        if on_cut & set(it.getVertices()):
+            seeds.append(it.index())
+        it.next()
+    shells, seen = [], set()
+    for seed in seeds:
+        if seed in seen:
+            continue
+        shell, frontier = {seed}, [seed]
+        while frontier:
+            frontier = [n for f in frontier for n in neighbours[f] if n not in shell]
+            shell.update(frontier)
+        seen |= shell
+        shells.append(shell)
+    if len(shells) < 2:
+        return 0
+    smaller = min(shells, key=len)
+    cmds.delete([f'{node}.f[{f}]' for f in sorted(smaller)])
+    return len(smaller)
+
+
+def _clean_ngons(node, path_points):
+    """Triangulate and re-quad faces with more than four vertices that touch the cut."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    path = mesh_path(node)
+    fn = om.MFnMesh(path)
+    world = fn.getPoints(om.MSpace.kWorld)
+    on_cut = {i for i in range(fn.numVertices) if _on_path(om.MVector(world[i]), path_points)}
+    count = fn.numPolygons
+    ids = [f for f in range(count) if len(fn.getPolygonVertices(f)) > 4 and on_cut & set(fn.getPolygonVertices(f))]
+    if ids:
+        cmds.polyTriangulate([f'{node}.f[{f}]' for f in ids], constructionHistory=False)
+        total = om.MFnMesh(mesh_path(node)).numPolygons
+        tris = [f'{node}.f[{f}]' for f in ids + list(range(count, total))]
+        cmds.polyQuad(tris, angle=30, keepHardEdges=True, constructionHistory=False)
+    return len(ids)
 
 
 def _face_centre(fn, face):
@@ -155,7 +297,7 @@ def _face_centre(fn, face):
 
 
 def _surface_point(x, y):
-    """Closest hit of the view ray with the target mesh (DSlE_C 84-107 projects from the camera)."""
+    """(hit, ray): closest hit of the view ray with the target mesh (DSlE_C 84-107), or (None, ray)."""
     from maya.api import OpenMaya as om
     from maya.api import OpenMayaUI as omui
     origin, direction = om.MPoint(), om.MVector()
@@ -163,55 +305,93 @@ def _surface_point(x, y):
     fn = om.MFnMesh(mesh_path(_STATE['node']))
     hit = fn.closestIntersection(om.MFloatPoint(origin), om.MFloatVector(direction), om.MSpace.kWorld, 1e7, False)
     if hit is None or hit[2] < 0:
-        return None
-    return (hit[0].x, hit[0].y, hit[0].z)
+        return None, (origin, direction)
+    return (hit[0].x, hit[0].y, hit[0].z), (origin, direction)
+
+
+def _ray_point_near(ray, point):
+    """Point of the ray closest to a world point: an off-mesh stroke end at the depth of the mesh."""
+    from maya.api import OpenMaya as om
+    origin, direction = ray
+    direction = direction.normal()
+    t = (om.MVector(*point) - om.MVector(origin)) * direction
+    p = om.MVector(origin) + direction * t
+    return (p.x, p.y, p.z)
 
 
 def _on_drag(flag):
     cmds = commands()
     x, y, _ = cmds.draggerContext(CONTEXT, query=True, **{flag: True})
-    point = _surface_point(x, y)
+    point, ray = _surface_point(x, y)
     if point:
         _STATE['points'].append(point)
+        _STATE['trail'] = None
+    elif _STATE['points']:
+        _STATE['trail'] = ray
+    elif _STATE.get('lead') is None:
+        _STATE['lead'] = ray
 
 
 def _on_press():
-    _STATE['points'] = []
+    _STATE.update(points=[], lead=None, trail=None)
     _on_drag('anchorPoint')
 
 
 def _on_release():
+    """Modifiers as in DSlE_C (150-154): Ctrl+Shift snaps to vertices, Ctrl does not snap,
+    Shift inserts an edge loop path without opening it."""
     cmds = commands()
     points = _STATE.get('points', [])
-    _STATE['points'] = []
+    lead, trail = _STATE.get('lead'), _STATE.get('trail')
+    _STATE.update(points=[], lead=None, trail=None)
+    if not points:
+        return
+    if lead:
+        points.insert(0, _ray_point_near(lead, points[0]))
+    if trail:
+        points.append(_ray_point_near(trail, points[-1]))
     if len(points) < 2:
         return
+    modifiers = cmds.getModifiers()
+    options = dict(gap=_STATE['gap'], snap=_STATE['snap'], mode='slit', remove_smaller=_STATE['remove_smaller'],
+                   clean_ngons=_STATE['clean_ngons'])
+    if modifiers & 4 and modifiers & 1:
+        options['snap'] = 'vertex'
+    elif modifiers & 4:
+        options['snap'] = 'none'
+    elif modifiers & 1:
+        options['mode'] = 'loop'
     try:
-        slit_edges(points=points, gap=_STATE['gap'], nodes=[_STATE['node']])
+        slit_edges(points=points, nodes=[_STATE['node']], **options)
     except ValueError as error:
         cmds.warning(str(error))
     cmds.select(_STATE['node'])
 
 
-def slit_draw_tool(gap=0.0, nodes=None):
+def slit_draw_tool(gap=0.0, snap='near', remove_smaller=False, clean_ngons=False, nodes=None):
     """Viewport tool: drag a stroke across the selected mesh to cut a slit (DrawSlitEdgeCtx 15-19).
 
-    Each stroke is one undo step (slit_edges). The Ctrl/Shift/Alt snapping variants of the
-    original are not kept; ends snap to vertices within 2 % of an edge.
+    Each stroke is one undo step (slit_edges). Strokes that start or end off the mesh reach the
+    border. Hold Ctrl+Shift on release to snap to vertices, Ctrl for no snap, Shift to insert an
+    edge path with edge flow instead of a slit (helpString of DrawSlitEdgeCtx).
     """
     cmds = commands()
     if gap < 0:
         raise ValueError('缝隙宽度不能为负。')
+    if snap not in SNAP:
+        raise ValueError('请选择吸附方式。')
     items = transforms(nodes, 'mesh', '请选择要切缝的模型。')
     if len(items) != 1:
         raise ValueError('请只选择一个模型。')
     require_editable(items)
     if cmds.about(batch=True):
         raise RuntimeError('切缝绘制工具需要 Maya 图形界面。')
-    _STATE.update(node=items[0], gap=gap, points=[])
+    _STATE.update(node=items[0], gap=gap, snap=snap, remove_smaller=remove_smaller, clean_ngons=clean_ngons,
+                  points=[], lead=None, trail=None)
     if cmds.draggerContext(CONTEXT, exists=True):
         cmds.deleteUI(CONTEXT)
     cmds.draggerContext(CONTEXT, pressCommand=_on_press, dragCommand=lambda: _on_drag('dragPoint'),
                         releaseCommand=_on_release, cursor='crossHair', space='screen', name=CONTEXT)
     cmds.setToolTo(CONTEXT)
-    return ModelingResult(details=[CONTEXT], message='切缝工具已启用：在模型上拖动画线切缝，按 Q 退出。')
+    return ModelingResult(details=[CONTEXT], message='切缝工具已启用：在模型上拖动画线切缝，按 Q 退出。'
+                                                     'Ctrl+Shift 吸附顶点，Ctrl 不吸附，Shift 只插入边。')

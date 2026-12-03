@@ -11646,5 +11646,505 @@
     "source_license_notes": [
       "The face plug-in has no author or licence text. Behaviour re-implemented independently; the driver values and mouth-shape offsets of lip.py are recorded as data; no code or preset weight files copied."
     ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.hard_bevel_live",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_bevel_live",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.bake_history_node",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:bake_history_node",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.clear_custom_attrs",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:clear_custom_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.clear_custom_attrs",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:clear_custom_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_draw",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:draw_cutter",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_draw",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:draw_cutter",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_draw_tool",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:cutter_draw_tool",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_draw_tool",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:cutter_draw_tool",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_align",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:align_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_align",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:align_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_gap",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:cutter_gap",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_gap",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:cutter_gap",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_scrape",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:scrape_cutter",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_combine",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:combine_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_combine",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:combine_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_retarget",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:retarget_stack",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_retarget",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:retarget_stack",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_bevel_bake",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:bevel_bake",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_bevel_bake",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutter_tools:bevel_bake",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.corner_45",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_connect:corner_45",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.edge_extend",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_connect:edge_extend",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.special_connect",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_connect:special_connect",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.cut_and_stitch",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_connect:cut_and_stitch",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.view_planar",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_connect:flatten_to_view",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.topology_select",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_connect:topology_select",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "036-hard-surface-gaps",
+    "validation_report": "reports/validation/batch036-hard-surface-gaps.json",
+    "logic_record": "docs/batches/036-hard-surface-gaps.md",
+    "source_license_notes": [
+      "No open license (CreasePlus: do-not-modify/distribute header and EULA; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license). Behaviour independently reimplemented with maya.cmds / maya.api.OpenMaya."
+    ]
   }
 ]

@@ -136,8 +136,8 @@
   "decision": "AMT Mesh Blend 为第三方建模资产工具，依赖其素材库；不迁移。"
  },
  "c0a69133c98c": {
-  "status": "partial",
-  "note": "已实现：spaceloop/straightloop/circle/relaxLoop/centerloop/makePlanar/geoPoly → mesh.edge_loop_shape；bevelModifier → mesh.bevel_profile；UniConnector/softEdgeConnect/flowConnect → mesh.smart_connect；UniRemover → mesh.smart_remove；CombineClean/detatchClean → mesh.combine_detach；basepivot/worldPivot/moveToOrigin/UnFreezeTranslate → mesh.quick_pivot。合并：dotLoop/dotRing → mesh.select_every_nth_edge，hardEdge 选择 → mesh.select_edges，grow/shrink loop/ring、组件模式切换为 Maya 自带命令。未迁移：corner45、edgeExtend、cutAndStitch、endConnect、cornerConnect、distConnect、vertexToEdge、connectToVertex、viewPlanar（按摄像机压平）、uvEdge/faceBorderSel 选择。外部程序调用只有帮助按钮打开网页（第 2032 行），不迁移。"
+  "status": "full",
+  "note": "已实现：边环整形 → mesh.edge_loop_shape；bevelModifier → mesh.bevel_profile；UniConnector/softEdgeConnect/flowConnect → mesh.smart_connect；UniRemover → mesh.smart_remove；CombineClean/detatchClean → mesh.combine_detach；枢轴 → mesh.quick_pivot；corner45 → mesh.corner_45；edgeExtend → mesh.edge_extend；cornerConnect/connectCorner/endConnect/distConnect/vertexToEdge/connectToVertex → mesh.special_connect；cutAndStitch → mesh.cut_and_stitch；viewPlanar → mesh.view_planar；uvEdge/faceBorderSel/pointTopoint → mesh.topology_select。合并：dotLoop/dotRing → mesh.select_every_nth_edge；hardEdge → mesh.select_edges；grow/shrink loop/ring、组件模式切换、growFace 为 Maya 自带命令。不迁移：帮助按钮用 os.startfile 打开网页（2032 行）、热键生成与界面。"
  },
  "16499c10ea6d": {
   "status": "full",
@@ -172,12 +172,12 @@
   "note": "三股 8 字截面编织线与管道模型已迁移；反转改为只反转取样方向，不修改原曲线；截面标架改为平行移动。"
  },
  "dd4bbd641e74": {
-  "status": "partial",
-  "note": "已实现：cpHbevel/spPhysicalCrease → mesh.hard_bevel；cpTransferBevel → mesh.hard_bevel_copy；spCreasePreset/spNoCrease/spLevel/spSmartLvl → mesh.crease_edges；spSmoothOs/smoothSg → mesh.subd_smooth；cpMirror → mesh.live_mirror；BoolOp 切换 → mesh.boolean_operation；cpmakeUV → mesh.hard_edge_uv；cpAttachCurve/cpCloseCurve/cpCurveBool/cpCurveMultiply → curve.hard_surface_edit；cpCurveCham → curve.corner_bevel；cpMeshSlicer → mesh.curve_slice；cpTglBox/cpTglBoolv → mesh.cutter_display。合并到已有工具：cpDisplayBool/cpKeepBool → mesh.boolean（保留切割体），cpPanelBool → mesh.boolean_split，cpHedgeSel → mesh.select_edges，cpQsmooth（软边 30°）→ mesh.normal_state，cpHardDisplay → mesh.edge_display，spShowCreaseEd 为 Maya 自带折痕集编辑器。未迁移：cpNodBaker（把历史节点烘焙为中间模型）、cpInstanceBool（实例切割体）、cpCleanAttrs、dragAttrContext 循环调参；cpGoz/cpShapeShifter 调用外部 GoZ/ShapeShifter，不迁移。"
+  "status": "full",
+  "note": "已实现：cpHbevel/spPhysicalCrease → mesh.hard_bevel；cpTransferBevel → mesh.hard_bevel_copy；spCreasePreset/spNoCrease/spLevel/spSmartLvl → mesh.crease_edges；spSmoothOs/smoothSg → mesh.subd_smooth；cpMirror → mesh.live_mirror；BoolOp 切换 → mesh.boolean_operation；cpmakeUV → mesh.hard_edge_uv；曲线工具 → curve.hard_surface_edit / curve.corner_bevel；cpMeshSlicer → mesh.curve_slice；cpTglBox/cpTglBoolv → mesh.cutter_display；cpNodBaker → mesh.bake_history_node；cpCleanAttrs → mesh.clear_custom_attrs。合并到已有工具：cpDisplayBool/cpKeepBool/cpInstanceBool（保留可编辑切割体的实时布尔）→ mesh.boolean 保留历史方式与 mesh.boolean_operation；cpPanelBool → mesh.boolean_split；cpHedgeSel → mesh.select_edges；cpQsmooth → mesh.normal_state；cpHardDisplay → mesh.edge_display。cpAttrSwitch 的拖动上下文只是循环切换布尔方式，由 mesh.boolean_operation 的参数代替。不迁移：cpGoz、cpShapeShifter 调用外部程序 GoZ（ZBrush）与 ShapeShifter，无法在本工程内实现。"
  },
  "1bbb67a540f7": {
-  "status": "partial",
-  "note": "与 MEL 版相同的功能已实现（见 dd4bbd641e74），另有 creasePlusToggleEdgeSmooth 合并到 mesh.normal_state（软/硬边），CpCurveToPoly 节点改为 curve.hard_surface_edit 的一次性转面，CpCurveBevel 节点改为 curve.corner_bevel 的一次性改写，creasePlusCurveDoubleCvs → curve.hard_surface_edit。未迁移：creasePlusHBevelLive 依赖插件节点 CpHeIds（硬边编号实时计算），Maya 原生节点无法替代，使用 mesh.hard_bevel 后重复执行代替；creasePlusCurveRebuild 原实现未完成（只生成定位器）；creasePlusBakeHBL 随 Live 功能一并不迁移。"
+  "status": "full",
+  "note": "与 MEL 版相同的功能由同一组工具实现（见 dd4bbd641e74）；creasePlusToggleEdgeSmooth → mesh.normal_state；CpCurveToPoly、creasePlusCurveDoubleCvs → curve.hard_surface_edit；CpCurveBevel → curve.corner_bevel；creasePlusHBevelLive 与 creasePlusBakeHBL → mesh.hard_bevel_live（Maya 2025 polyBevel3 的 filterHardEdges 加 inputComponents e[*] 原生实现实时硬边倒角，不需要插件节点 CpHeIds）；cPcleanAttrs → mesh.clear_custom_attrs。creasePlusCurveRebuild 原实现未完成（只生成定位器），没有可迁移的行为。GoZ/ShapeShifter 外部程序部分不迁移。"
  },
  "c5587105e495": {
   "status": "decided",
@@ -200,12 +200,12 @@
   "decision": "spPaint3d（Sebastien Paviot，2011）为旧版绘制放置插件，Maya 原生 MASH 与 Paint Effects 可替代；不属于绑定与通用工具范围。"
  },
  "ba98c37ce2d0": {
-  "status": "partial",
-  "note": "speedCut+ 1.0.2 为 speedCut 早期版本，功能为 1.62 的子集，按 d5d5cee45824 的同一组工具迁移（mesh.cutter_stack / cutter_add / cutter_display / cutter_array / cutter_mirror / cutter_bake）。未迁移部分同 1.62：视图绘制切割盒、makeSelPanel 面板切割、倒角预览、对齐工具。"
+  "status": "full",
+  "note": "speedCut+ 1.0.2 是 speedCut 早期汉化版，函数为 1.62 的子集，迁移到同一组工具（见 d5d5cee45824）；makeSelPanel/makeSelPanelNoCap/removePanel → mesh.cutter_gap（含去端面方式）；preBevelToggle 预览 → mesh.cutter_bevel_bake。界面（textField 基础模型、按钮）不迁移。"
  },
  "d5d5cee45824": {
-  "status": "partial",
-  "note": "已实现：setCutterBaseMesh → mesh.cutter_stack（减去/合并/后切三级布尔链，空链用 transformGeometry 直通，不用占位方块）；cutterType/fixBoolNodeConnection/useOwnCutterShape → mesh.cutter_add；hide/show/hideUnSelected → mesh.cutter_display；instLinearAdd/instRadAdd → mesh.cutter_array（静态副本）；cutterMirrorOver → mesh.cutter_mirror；bakeCutter/freeResultMesh → mesh.cutter_bake；QBoxBevel → mesh.hard_bevel；QBoxSmooth → mesh.subd_smooth；boolSymmetry → mesh.live_mirror。未迁移：视图拖动绘制切割盒与吸附网格（goPressCutter/onDragCutter/makeDrawBlock/snapGridCamera 等交互上下文）、对齐与排列（alignCutterToBase/evenObjLineUp/borderAlginBBox）、面板缝 makeGap、scrapeCutter、倒角管理器预览（boolPreBevel/bevelPreviewLockFace 等）、combineSelCutters、多基础模型菜单与 reTarget、阵列表达式实时调整；烘焙后的恢复改用 Maya 撤销。"
+  "status": "full",
+  "note": "已实现：setCutterBaseMesh → mesh.cutter_stack；cutterType/fixBoolNodeConnection/useOwnCutterShape → mesh.cutter_add；显示 → mesh.cutter_display；instLinearAdd/instRadAdd → mesh.cutter_array；cutterMirrorOver → mesh.cutter_mirror；bakeCutter/freeResultMesh → mesh.cutter_bake；QBoxBevel → mesh.hard_bevel；QBoxSmooth → mesh.subd_smooth；boolSymmetry → mesh.live_mirror；goPressCutter/onDragCutter 与 goPressDraw/makeDrawBlock/snapGridCamera → mesh.cutter_draw（纯函数，网格吸附）与 mesh.cutter_draw_tool（视图上下文）；alignSelCutter/alignLastCutter/alignCutterToBase/evenObjLineUp → mesh.cutter_align；makeGap/removeGap → mesh.cutter_gap；scrapeCutter → mesh.cutter_scrape；combineSelCutters → mesh.cutter_combine；reTarget → mesh.cutter_retarget；倒角管理器（preCheckBevelByVolumn、cutUpdate、bevelPreviewLockFace、addPreBevelEdge、boolPreNonBevel、publishFinal）→ mesh.cutter_bevel_bake。不迁移的纯界面：多基础模型下拉菜单（checkBaseMeshList 只维护 optionMenu 条目，本工程按选择确定切割栈，多个切割栈可并存）、倒角管理器的左右列表与滑块、按钮配色、显示层整理；restoreCutter 由 Maya 撤销代替。"
  },
  "af1b07502182": {
   "status": "full",
@@ -284,8 +284,8 @@
   "note": "mesh.texture_thumbnail_update，增加明确的开启和关闭选项。"
  },
  "638455e24648": {
-  "status": "partial",
-  "note": "拆分为纯函数 mesh.slit_edges（世界坐标笔画 → 求经过的边 → polySplit → 可选 polySplitEdge 拆开并向两侧移开半个缝宽）和视图工具 mesh.slit_draw_tool（draggerContext 采集射线命中点，松开时调用纯函数）。未迁移：Ctrl/Shift/Alt 吸附与加环边变体、按摄像机投影曲线时的端点外推、slitEdgeB 对闭合切缝删除较小一侧与端部三角面重排（577-609）、软选择推开。"
+  "status": "full",
+  "note": "拆为纯函数 mesh.slit_edges（世界坐标笔画 → 经过的边 → polySplit → 可选拆开推开）与视图工具 mesh.slit_draw_tool。修饰键变体：Ctrl+Shift 吸附顶点、Ctrl 不吸附、Shift 按边流插入软边（snap/mode 参数，视图工具松开时读取修饰键）；原版默认首尾放宽吸附（ends）；笔画端点在模型外时切到边界（对应曲线端点外推）；切成两块时删除较小一侧并把切口旁多边面重排为四边面（slitEdgeB 577-609）。原版用软选择推开两侧，这里按所属面中心方向移动半个缝宽。"
  },
  "3cfb88fd3c94": {
   "status": "full",
