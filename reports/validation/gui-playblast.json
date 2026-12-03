@@ -1,0 +1,12 @@
+{
+ "passed": [
+  "capture-frames",
+  "mask-capture",
+  "mask-border-visible",
+  "mask-size",
+  "mask-removed",
+  "hud-capture",
+  "hud-cleaned"
+ ],
+ "failed": {}
+}
