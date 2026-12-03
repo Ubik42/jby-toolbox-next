@@ -6586,5 +6586,365 @@
     "source_license_notes": [
       "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
     ]
+  },
+  {
+    "source_id": "4c7c22d79c60",
+    "source_name": "时间包裹工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/时间包裹工具.mel",
+    "source_sha256": "377af95928c1db97cb992ba46db8573fc216f9a5b65bbde562f69d677dd64dc0",
+    "new_tool_id": "animation.time_warp",
+    "entrypoint": "ubik_maya_tools.features.procedural_animation:time_warp",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "7e2e85a16821",
+    "source_name": "随机表达式动画工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/随机表达式动画工具.mel",
+    "source_sha256": "0610e2b11b89d4bd16a05dbc1577bb502dd6672e7adeb03feed8974660787949",
+    "new_tool_id": "animation.noise_expression",
+    "entrypoint": "ubik_maya_tools.features.procedural_animation:noise_expression",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "cffc628a75ff",
+    "source_name": "位移延迟表达式工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/位移延迟表达式工具.mel",
+    "source_sha256": "66c18108eb9df31031349bbe3684c5a7470928dc86c5abb6c9d0da14e673f725",
+    "new_tool_id": "animation.delay_expression",
+    "entrypoint": "ubik_maya_tools.features.procedural_animation:delay_expression",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "029a393016bf",
+    "source_name": "缩放延迟表达式工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/缩放延迟表达式工具.mel",
+    "source_sha256": "0c704df1dcab7ea476bebaf78e683245730f79528b032b4fa2225d4ba5df3aa8",
+    "new_tool_id": "animation.delay_expression",
+    "entrypoint": "ubik_maya_tools.features.procedural_animation:delay_expression",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "010038714180",
+    "source_name": "tweenMachine",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/tweenMachine.py",
+    "source_sha256": "79846653d8aeb476361ac8e94234d8dde8d12c67abcb533eecb0875fa2654b1d",
+    "new_tool_id": "animation.tween_key",
+    "entrypoint": "ubik_maya_tools.features.procedural_animation:tween_key",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "f24768b1cc19",
+    "source_name": "摄像机抖动工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/摄像机抖动工具.mel",
+    "source_sha256": "0f1422e51ffb0b2a2f5d646c46478b1d6b5a8da317f114773c396b74a25a4d80",
+    "new_tool_id": "camera.shake",
+    "entrypoint": "ubik_maya_tools.features.procedural_animation:camera_shake",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "50b3b24e43d2",
+    "source_name": "镜像角色动画曲线工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel",
+    "source_sha256": "ede13b24386dc2e0859b3de922aee520abab71b7f018bd2b532b4a067cbfa7b1",
+    "new_tool_id": "animation.mirror_pair",
+    "entrypoint": "ubik_maya_tools.features.mirror_animation:pair_mirror_objects",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "50b3b24e43d2",
+    "source_name": "镜像角色动画曲线工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel",
+    "source_sha256": "ede13b24386dc2e0859b3de922aee520abab71b7f018bd2b532b4a067cbfa7b1",
+    "new_tool_id": "animation.mirror_select",
+    "entrypoint": "ubik_maya_tools.features.mirror_animation:select_mirror_objects",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "50b3b24e43d2",
+    "source_name": "镜像角色动画曲线工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel",
+    "source_sha256": "ede13b24386dc2e0859b3de922aee520abab71b7f018bd2b532b4a067cbfa7b1",
+    "new_tool_id": "animation.mirror_copy",
+    "entrypoint": "ubik_maya_tools.features.mirror_animation:mirror_copy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "50b3b24e43d2",
+    "source_name": "镜像角色动画曲线工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel",
+    "source_sha256": "ede13b24386dc2e0859b3de922aee520abab71b7f018bd2b532b4a067cbfa7b1",
+    "new_tool_id": "animation.mirror_shape",
+    "entrypoint": "ubik_maya_tools.features.mirror_animation:mirror_controller_shape",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "5022e79cff65",
+    "source_name": "物体动画烘培工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体动画烘培工具.mel",
+    "source_sha256": "cac1212a3cf322bb6f0d1de5476a506d6ef918f5b1432e5251cd02a1122711c0",
+    "new_tool_id": "animation.inbetween_shape_bake",
+    "entrypoint": "ubik_maya_tools.features.mesh_animation_bake:bake_inbetween_shape",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "7f35172f6d41",
+    "source_name": "模型顶点烘焙关键帧工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/模型顶点烘焙关键帧工具.mel",
+    "source_sha256": "88c096c82de81a7e5539a59e65c51841c864038eb5e980c47d8ba03606a8f868",
+    "new_tool_id": "animation.vertex_bake",
+    "entrypoint": "ubik_maya_tools.features.mesh_animation_bake:bake_vertex_keys",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "780d5481508e",
+    "source_name": "BH动画残影神器",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel",
+    "source_sha256": "580c3b1390f90c98a0fd5f5553f5414d31d1a0d6bf25bb6e52c3d5a19664120f",
+    "new_tool_id": "animation.ghost_create",
+    "entrypoint": "ubik_maya_tools.features.ghosting:create_ghosts",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "780d5481508e",
+    "source_name": "BH动画残影神器",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel",
+    "source_sha256": "580c3b1390f90c98a0fd5f5553f5414d31d1a0d6bf25bb6e52c3d5a19664120f",
+    "new_tool_id": "animation.ghost_clear",
+    "entrypoint": "ubik_maya_tools.features.ghosting:clear_ghosts",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "780d5481508e",
+    "source_name": "BH动画残影神器",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel",
+    "source_sha256": "580c3b1390f90c98a0fd5f5553f5414d31d1a0d6bf25bb6e52c3d5a19664120f",
+    "new_tool_id": "animation.ghost_display",
+    "entrypoint": "ubik_maya_tools.features.ghosting:ghost_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "780d5481508e",
+    "source_name": "BH动画残影神器",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel",
+    "source_sha256": "580c3b1390f90c98a0fd5f5553f5414d31d1a0d6bf25bb6e52c3d5a19664120f",
+    "new_tool_id": "animation.ghost_tracker",
+    "entrypoint": "ubik_maya_tools.features.ghosting:add_ghost_tracker",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "89c652a1ec6b",
+    "source_name": "HUD信息设置工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HUD信息设置工具.mel",
+    "source_sha256": "dbd0ffbb7982f22c677ad21f11d59ecf230a4f317dd935b00cc74d99e8ff5ede",
+    "new_tool_id": "scene.hud_info",
+    "entrypoint": "ubik_maya_tools.features.viewport_info:hud_info",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
+  },
+  {
+    "source_id": "5edc74ecc2ca",
+    "source_name": "pose2Shelf",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pose2Shelf.mel",
+    "source_sha256": "1901a64ddd84795eb84bd39a49359ef68597e8f82198deb0b69d0abb546bfd91",
+    "new_tool_id": "pose.to_shelf",
+    "entrypoint": "ubik_maya_tools.features.viewport_info:pose_to_shelf",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "020-animation-tools",
+    "validation_report": "reports/validation/batch020-animation-tools.json",
+    "logic_record": "docs/batches/020-animation-tools.md",
+    "source_license_notes": [
+      "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
+    ]
   }
 ]

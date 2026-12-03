@@ -3,14 +3,15 @@
   "status": "pending"
  },
  "780d5481508e": {
-  "status": "pending"
+  "status": "full",
+  "note": "创建/删除/显示/跟踪球/全部蒙皮模型已迁移；bhGhostShelf 由 pose.to_shelf 选择方式代替，bh_multiples 只服务于另一个 bhMultiples 工具，不迁移。"
  },
  "f59bc558d337": {
   "status": "full",
   "note": "按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。"
  },
  "89c652a1ec6b": {
-  "status": "pending"
+  "status": "full"
  },
  "fe83d3c0fda4": {
   "status": "pending"
@@ -19,7 +20,7 @@
   "status": "pending"
  },
  "5edc74ecc2ca": {
-  "status": "pending"
+  "status": "full"
  },
  "8bee2fc3bc40": {
   "status": "full",
@@ -33,7 +34,8 @@
   "decision": "Studio Library（Kurt Rathjen，LGPL）为独立发行的姿态与动画库，作者当前版本支持 Maya 2025；请安装 studiolibrary.com 的当前版本。姿态复制与文件保存另由 pose.* 覆盖。"
  },
  "010038714180": {
-  "status": "pending"
+  "status": "full",
+  "note": "核心 tween() 改为 animation.tween_key 的比例入口；交互滑块、按钮组、选择集数据窗口和联网更新检查属于界面，不迁移。文件无许可证文字，独立实现。"
  },
  "14e584c4840a": {
   "status": "full"
@@ -55,7 +57,8 @@
   "decision": "加密 .mst5 载荷，不解密；拍屏功能由第 021 批的拍屏入口覆盖。"
  },
  "f24768b1cc19": {
-  "status": "pending"
+  "status": "full",
+  "note": "原文件 All rights reserved，层级与通道按读取的行为独立实现，噪波公式不同于原版。"
  },
  "c23695f5be36": {
   "status": "pending"
@@ -530,19 +533,21 @@
   "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_batch_attr_set）；批量属性设置由 attribute.batch_scalar 与 attribute.batch_vector 覆盖。"
  },
  "cffc628a75ff": {
-  "status": "pending"
+  "status": "full",
+  "note": "与缩放延迟合并为 animation.delay_expression（channel=translate）。"
  },
  "8e0e2552d404": {
   "status": "pending"
  },
  "4c7c22d79c60": {
-  "status": "pending"
+  "status": "full"
  },
  "7f35172f6d41": {
-  "status": "pending"
+  "status": "full"
  },
  "5022e79cff65": {
-  "status": "pending"
+  "status": "full",
+  "note": "中间帧方式为 animation.inbetween_shape_bake；逐帧目标方式（gtBakeClothProc）由已有 animation.deformer_sequence 覆盖；“烘焙数量”多副本选项可重复执行代替。"
  },
  "9d371485e060": {
   "status": "pending"
@@ -566,16 +571,18 @@
   "status": "pending"
  },
  "029a393016bf": {
-  "status": "pending"
+  "status": "full",
+  "note": "与位移延迟合并为 animation.delay_expression（channel=scale）。"
  },
  "a848d41093f5": {
   "status": "pending"
  },
  "50b3b24e43d2": {
-  "status": "pending"
+  "status": "full",
+  "note": "配对、选择、姿态/曲线拷贝与形状镜像已迁移；原版驱动关键帧分支（520–1023 行）没有界面入口（82 行只有两个选项），不迁移。"
  },
  "7e2e85a16821": {
-  "status": "pending"
+  "status": "full"
  },
  "53f8382b85e9": {
   "status": "pending"

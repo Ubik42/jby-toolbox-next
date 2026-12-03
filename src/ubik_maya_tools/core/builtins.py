@@ -208,7 +208,7 @@ TOOLS = (
     ('skin.seam_inspect', '检查接缝来源与目标', '蒙皮', 'features.skin_seams:inspect_seam_targets', ('47347b6fa191',)),
     ('skin.seam_make', '批量绑定接缝模型', '蒙皮', 'features.skin_seams:make_seam_skin', ('47347b6fa191',)),
     # features.animation_capture
-    ('animation.deformer_sequence', '变形模型转逐帧形状动画', '动画', 'features.animation_capture:deformer_sequence', ('47347b6fa191',)),
+    ('animation.deformer_sequence', '变形模型转逐帧形状动画', '动画', 'features.animation_capture:deformer_sequence', ('47347b6fa191', '5022e79cff65')),
     ('animation.bake', '烘焙所选对象动画', '动画', 'features.animation_capture:bake_animation', ('47347b6fa191', '429adebfd36c')),
     # features.pose_clipboard
     ('pose.copy', '复制对象姿态', '动画', 'features.pose_clipboard:copy_pose', ('47347b6fa191', '429adebfd36c')),
@@ -301,6 +301,24 @@ TOOLS = (
     ('security.scan_user_scripts', '检查用户脚本目录感染文件', '安全', 'features.scene_security:scan_user_scripts', ('21689bfbd872',)),
     ('security.scan_ma_files', '批量扫描并修复 .ma 文件', '安全', 'features.scene_security:scan_ma_files', ('21689bfbd872',)),
     ('file.rename_textures', '按材质属性复制并重命名贴图', '文件', 'features.texture_rename:rename_textures', ('ce24eaf48260',)),
+    # features.procedural_animation / mirror_animation / mesh_animation_bake / ghosting / viewport_info（批次 020 动画工具）
+    ('animation.time_warp', '时间包裹动画', '动画', 'features.procedural_animation:time_warp', ('4c7c22d79c60',)),
+    ('animation.noise_expression', '创建随机噪波表达式动画', '动画', 'features.procedural_animation:noise_expression', ('7e2e85a16821',)),
+    ('animation.delay_expression', '创建位移或缩放延迟表达式', '动画', 'features.procedural_animation:delay_expression', ('cffc628a75ff', '029a393016bf')),
+    ('animation.tween_key', '按比例生成中间帧', '动画', 'features.procedural_animation:tween_key', ('010038714180',)),
+    ('camera.shake', '创建摄像机抖动绑定', '动画', 'features.procedural_animation:camera_shake', ('f24768b1cc19',)),
+    ('animation.mirror_pair', '配对左右镜像物体', '动画', 'features.mirror_animation:pair_mirror_objects', ('50b3b24e43d2',)),
+    ('animation.mirror_select', '选择镜像配对物体', '动画', 'features.mirror_animation:select_mirror_objects', ('50b3b24e43d2',)),
+    ('animation.mirror_copy', '镜像拷贝姿态或动画曲线', '动画', 'features.mirror_animation:mirror_copy', ('50b3b24e43d2',)),
+    ('animation.mirror_shape', '镜像配对控制器形状', '动画', 'features.mirror_animation:mirror_controller_shape', ('50b3b24e43d2',)),
+    ('animation.inbetween_shape_bake', '烘焙为中间帧混合变形动画', '动画', 'features.mesh_animation_bake:bake_inbetween_shape', ('5022e79cff65',)),
+    ('animation.vertex_bake', '烘焙模型顶点关键帧', '动画', 'features.mesh_animation_bake:bake_vertex_keys', ('7f35172f6d41',)),
+    ('animation.ghost_create', '生成动画残影', '动画', 'features.ghosting:create_ghosts', ('780d5481508e',)),
+    ('animation.ghost_clear', '删除动画残影', '动画', 'features.ghosting:clear_ghosts', ('780d5481508e',)),
+    ('animation.ghost_display', '设置动画残影显示', '动画', 'features.ghosting:ghost_display', ('780d5481508e',)),
+    ('animation.ghost_tracker', '创建残影跟踪球', '动画', 'features.ghosting:add_ghost_tracker', ('780d5481508e',)),
+    ('scene.hud_info', '设置视图 HUD 信息', '场景', 'features.viewport_info:hud_info', ('89c652a1ec6b',)),
+    ('pose.to_shelf', '把姿态或选择保存为工具架按钮', '动画', 'features.viewport_info:pose_to_shelf', ('5edc74ecc2ca',)),
 )
 
 
