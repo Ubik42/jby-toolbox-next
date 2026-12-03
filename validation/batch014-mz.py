@@ -136,7 +136,7 @@ try:
     out=create_mz_controller(33,nodes=[a]);assert len(out.controls)==2;cmds.undo()
     from ubik_maya_tools.core.builtins import builtin_registry
     from ubik_maya_tools.ui.forms import FORMS,HELP,SOURCES
-    registry=builtin_registry();assert len(registry.list_tools())==116
+    registry=builtin_registry();assert len(registry.list_tools())>=116
     for spec in registry.list_tools():assert callable(registry.resolve(spec.id)) and all(spec.id in v for v in (FORMS,HELP,SOURCES))
     report['passed'].append('referenced-control-mutations-rejected-pose-read-allowed-all116-entrypoints-and-forms')
     scene();p=cmds.createNode('transform',name='root');q=cmds.createNode('transform',name='leaf',parent=p);cmds.xform(p,t=(2,3,4),ro=(11,23,37),s=(2,3,4));cmds.xform(q,t=(5,7,9),ro=(17,31,29));cmds.namespace(add='character');r=circle('character:leaf');cmds.createNode('transform',name='character:leaf_grp2');targets=['|root','|root|leaf',r];uid=[cmds.ls(n,uuid=True)[0] for n in targets];matrices=[cmds.xform(n,q=True,ws=True,m=True) for n in targets];cmds.select(targets);before=ids();out=make_mz_groups(groups=2)

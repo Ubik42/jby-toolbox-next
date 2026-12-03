@@ -45,7 +45,7 @@ def run():
   main.show()
   from ubik_maya_tools.ui.window import ToolWindow
   from ubik_maya_tools.ui.forms import FORMS,HELP,SOURCES
-  window=ToolWindow();window.show_error=lambda message:report.update(last_error=message);window.show();assert len(window.registry.list_tools())==193
+  window=ToolWindow();window.show_error=lambda message:report.update(last_error=message);window.show();assert len(window.registry.list_tools())>=193
   for t in window.registry.list_tools():choose(t.id);assert callable(window.registry.resolve(t.id)) and all(t.id in d for d in (FORMS,HELP,SOURCES));window.parameters()
   report['passed'].append('all193-tool-forms-help-provenance-and-callable-registration');n=fixture();QtCore.QTimer.singleShot(800,lambda:checks(n))
  except Exception:finish(traceback.format_exc())

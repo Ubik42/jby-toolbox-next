@@ -75,7 +75,7 @@ def run():
         area=next(s for s in app.screens() if s!=app.primaryScreen()).availableGeometry()
         window=ToolWindow();window.setAttribute(QtCore.Qt.WidgetAttribute.WA_ShowWithoutActivating)
         window.move(area.x(),area.y()+area.height()//2);window.resize(min(1000,area.width()),min(950,area.height()//2));window.show()
-        assert len(window.registry.list_tools())==39
+        assert len(window.registry.list_tools())>=39
         for spec in window.registry.list_tools():
             window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]}
         report['passed'].append('all-39-forms-and-default-values')

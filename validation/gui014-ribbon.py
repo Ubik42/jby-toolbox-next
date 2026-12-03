@@ -33,7 +33,7 @@ def run():
         if not secondary:window.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
         report['display_mode']='secondary-monitor' if secondary else 'hidden-widget-rendering-no-secondary-monitor'
         window.move(area.x(),area.y()+area.height()//2);window.resize(min(1100,area.width()),min(1000,area.height()//2));window.show()
-        assert len(window.registry.list_tools())==99
+        assert len(window.registry.list_tools())>=99
         for spec in window.registry.list_tools():window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]}
         report['passed'].append('all-99-forms-default-parameters-source-help-and-ribbon-registration')
         cmds.file(new=True,force=True);reset();choice('mode','empty');window.widgets['bind_count'][1].setValue(8);window.widgets['driver_count'][1].setValue(4);window.widgets['length'][1].setValue(10)

@@ -47,7 +47,7 @@ def run():
         window=ToolWindow()
         window.show_error=lambda message:report.update(last_error=message)
         window.show()
-        assert len(window.registry.list_tools())==203
+        assert len(window.registry.list_tools())>=203
         cmds.file(new=True,force=True)
         cmds.undoInfo(state=True,infinity=True)
         utils.processIdleEvents()

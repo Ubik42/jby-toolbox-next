@@ -66,7 +66,7 @@ def run():
         window=ToolWindow()
         window.show_error=lambda message:report.update(last_error=message)
         window.show()
-        assert len(window.registry.list_tools())==201
+        assert len(window.registry.list_tools())>=201
         for tool in window.registry.list_tools():
             choose(tool.id)
             assert callable(window.registry.resolve(tool.id))

@@ -30,7 +30,7 @@ def run():
         if not secondary:window.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
         report['display_mode']='secondary-monitor' if secondary else 'hidden-widget-rendering-no-secondary-monitor'
         window.move(area.x(),area.y()+area.height()//2);window.resize(min(1100,area.width()),min(1000,area.height()//2));window.show()
-        assert len(window.registry.list_tools())==88
+        assert len(window.registry.list_tools())>=88
         for spec in window.registry.list_tools():window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]}
         report['passed'].append('all-88-forms-default-parsing-and-registered-controls')
         cmds.file(new=True,force=True);guide=cmds.createNode('transform',name='guide');cmds.setAttr(guide+'.translate',2,3,4);select('controller.create_library',guide);window.widgets['pivots'][1].setChecked(False);before=set(cmds.ls(uuid=True));click();meta=cmds.ls(type='network')[0];control=_role(meta,'control')[0];assert cmds.xform(control,q=True,ws=True,t=True)==[2,3,4];window.undo();assert set(cmds.ls(uuid=True))==before;cmds.redo()

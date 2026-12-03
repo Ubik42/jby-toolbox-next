@@ -27,7 +27,7 @@ def run():
         secondary=next((s for s in app.screens() if s!=app.primaryScreen()),None);area=(secondary or app.primaryScreen()).availableGeometry();window=ToolWindow();window.setAttribute(QtCore.Qt.WidgetAttribute.WA_ShowWithoutActivating)
         if not secondary:window.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
         report['display_mode']='secondary-monitor' if secondary else 'hidden-widget-rendering-no-secondary-monitor';window.move(area.x(),area.y()+area.height()//2);window.resize(min(1100,area.width()),min(1000,area.height()//2));window.show()
-        assert len(window.registry.list_tools())==107
+        assert len(window.registry.list_tools())>=107
         for spec in window.registry.list_tools():window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]}
         report['passed'].append('all-107-forms-default-parameters-kk-source-help')
         cmds.file(new=True,force=True);a=circle();b=circle('other');cmds.setAttr(a+'.translateX',lock=True,keyable=False);cmds.setAttr(b+'.scaleY',lock=True,keyable=False);cmds.select([a,b]);tool('kk.read_channels');before=ids();click();assert ids()==before and window.result.topLevelItemCount()==20

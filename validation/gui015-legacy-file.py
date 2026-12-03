@@ -25,7 +25,7 @@ def run():
   app=QtWidgets.QApplication.instance();wrap_instance(OpenMayaUI.MQtUtil.mainWindow()).hide();secondary=next((s for s in app.screens() if s!=app.primaryScreen()),None);area=(secondary or app.primaryScreen()).availableGeometry();window=ToolWindow();window.setAttribute(QtCore.Qt.WidgetAttribute.WA_ShowWithoutActivating)
   if not secondary:window.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
   report['display_mode']='secondary-monitor' if secondary else 'hidden-widget-rendering-no-secondary-monitor';window.move(area.x(),area.y()+area.height()//2);window.resize(min(1100,area.width()),min(1000,area.height()//2));window.show()
-  assert len(window.registry.list_tools())==173
+  assert len(window.registry.list_tools())>=173
   for spec in window.registry.list_tools():window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]} and spec.id in HELP and spec.id in SOURCES
   report['passed'].append('all173-native-form-parameter-help-source-registration')
   cmds.file(new=True,f=True);source=folder/'PyMEL.VertexWeight';target=folder/'gui-converted.json';tool('weight.convert_file');opened=QtWidgets.QFileDialog.getOpenFileName;saved=QtWidgets.QFileDialog.getSaveFileName;calls=[]

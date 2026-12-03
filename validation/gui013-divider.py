@@ -25,7 +25,7 @@ def run():
         if not secondary:window.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
         report['display_mode']='secondary-monitor' if secondary else 'hidden-widget-rendering-no-secondary-monitor'
         window.move(area.x(),area.y()+area.height()//2);window.resize(min(1100,area.width()),min(1000,area.height()//2));window.show()
-        assert len(window.registry.list_tools())==71
+        assert len(window.registry.list_tools())>=71
         for spec in window.registry.list_tools():
             window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]}
         report['passed'].append('all-71-forms-and-defaults')

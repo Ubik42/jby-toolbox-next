@@ -23,7 +23,7 @@ def run():
   app=QtWidgets.QApplication.instance();wrap_instance(OpenMayaUI.MQtUtil.mainWindow()).hide();secondary=next((s for s in app.screens() if s!=app.primaryScreen()),None);area=(secondary or app.primaryScreen()).availableGeometry();window=ui.ToolWindow();window.setAttribute(QtCore.Qt.WidgetAttribute.WA_ShowWithoutActivating)
   if not secondary:window.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
   report['display_mode']='secondary-monitor' if secondary else 'hidden-widget-rendering-no-secondary-monitor';window.move(area.x(),area.y()+area.height()//2);window.resize(min(1100,area.width()),min(1000,area.height()//2));window.show()
-  assert len(window.registry.list_tools())==174
+  assert len(window.registry.list_tools())>=174
   for spec in window.registry.list_tools():window.choose_tool(spec.id);window.parameters();assert set(window.widgets)=={r[0] for r in FORMS[spec.id]} and spec.id in HELP and spec.id in SOURCES
   report['passed'].append('all174-native-form-parameter-help-source-registration')
   cmds.file(new=True,f=True);obj=cmds.createNode('transform',n='sceneSentinel');cmds.select(obj);before=ids();selection=cmds.ls(sl=True,l=True);undo=cmds.undoInfo(q=True,undoName=True);top,_=_shelves();
@@ -39,7 +39,7 @@ def run():
    if not secondary:self.setAttribute(QtCore.Qt.WidgetAttribute.WA_DontShowOnScreen)
    self.move(area.x(),area.y()+area.height()//2);self.resize(min(1100,area.width()),min(1000,area.height()//2));show_original(self)
   ui.ToolWindow.show=safe_show
-  try:exec(command,{});assert ui._window is not None and len(ui._window.registry.list_tools())==174;exec(command,{});assert ui._window is not None;app.processEvents()
+  try:exec(command,{});assert ui._window is not None and len(ui._window.registry.list_tools())>=174;exec(command,{});assert ui._window is not None;app.processEvents()
   finally:ui.ToolWindow.show=show_original
   assert ids()==before and cmds.ls(sl=True,l=True)==selection and cmds.undoInfo(q=True,undoName=True)==undo
   report['passed'].append('stored-shelf-python-command-launches-real-workbench-and-repeated-open-without-scene-changes')

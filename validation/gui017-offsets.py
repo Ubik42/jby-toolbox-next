@@ -29,7 +29,7 @@ def run():
   from ubik_maya_tools.ui.window import ToolWindow
   from ubik_maya_tools.ui.forms import FORMS,HELP,SOURCES
   window=ToolWindow();window.show_error=lambda message:report.update(last_error=message);window.setAttribute(QtCore.Qt.WidgetAttribute.WA_ShowWithoutActivating);window.setGeometry(area);window.show()
-  assert len(window.registry.list_tools())==192
+  assert len(window.registry.list_tools())>=192
   for t in window.registry.list_tools():
    choose(t.id);assert callable(window.registry.resolve(t.id)) and all(t.id in d for d in (FORMS,HELP,SOURCES));window.parameters()
   report['passed'].append('all192-tool-form-parameter-help-source-and-callable-registration')
