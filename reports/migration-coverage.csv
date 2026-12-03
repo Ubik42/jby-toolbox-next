@@ -2,7 +2,7 @@
 780d5481508e,BH动画残影神器,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/BH动画残影神器.mel,已完整覆盖,创建/删除/显示/跟踪球/全部蒙皮模型已迁移；bhGhostShelf 由 pose.to_shelf 选择方式代替，bh_multiples 只服务于另一个 bhMultiples 工具，不迁移。,animation.ghost_create animation.ghost_clear animation.ghost_display animation.ghost_tracker
 f59bc558d337,CurveFilter,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py,已完整覆盖,按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。,animation.curve_filter
 89c652a1ec6b,HUD信息设置工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HUD信息设置工具.mel,已完整覆盖,,scene.hud_info
-fe83d3c0fda4,HyperScene场景管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py,待处理,,
+fe83d3c0fda4,HyperScene场景管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py,已完整覆盖,与 67ce51ce74c2 为同一工具的旧版本（V1.5.3 对 V1.5.6，diff 仅 91 行：缺少 GPUcache 显示开关按钮、帮助链接不同），功能映射到相同工具 id。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）,render.standin_edit render.proxy_flags scene.proxy_stats
 2160309b3589,pfx成长插件,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel,待处理,,
 5edc74ecc2ca,pose2Shelf,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pose2Shelf.mel,已完整覆盖,,pose.to_shelf
 8bee2fc3bc40,reParentPro,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel,已完整覆盖,Bake on anim layer 选项在旧版流程中未被读取，不作为功能迁移。,animation.reparent_create animation.reparent_inspect animation.reparent_bake_delete animation.reparent_relative animation.reparent_manual_prepare animation.reparent_manual_complete animation.reparent_manual_cancel animation.reparent_freeze_main animation.reparent_ik
@@ -44,7 +44,7 @@ f21fb877078c,EL_CheckerPattern,建模,MST5_2022_07_29_11_03_06/resource/tools/MS
 dc98c4e4be85,EL_CompactRenamer,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_CompactRenamer.py,已完整覆盖,Name/All 模式合并到 name.compose（单个节点不加编号、按新顺序排到最前）；Prefix、Suffix 和 Search\Replace 合并到已有 name.rename 的 prefix、suffix、replace 方式。,name.compose
 db0fcef256ac,EL_Distribute,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_Distribute.py,待处理,,
 0ee91be70fe9,EL_NthEdge,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_NthEdge.py,已完整覆盖,合并到 mesh.select_every_nth_edge 的循环、环形和边界方式。,mesh.select_every_nth_edge
-13ac9d904ceb,File Texture Manager（劲爆羊更新版）,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel,待处理,,
+13ac9d904ceb,File Texture Manager（劲爆羊更新版）,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel,已完整覆盖,分析、复制、移动、重设路径、替换根目录、过滤方式已实现；BOT 生成（makebot）、mentalray .map 与 imgcvt/imf_copy 格式转换依赖外部程序或已停产渲染器，未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）,texture.analyse texture.relocate texture.substitute_root texture.filter_type
 a7e1256790c3,HardMesh,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/HardMesh.py,已处理（不迁移或合并）,HardMesh 为商业 .mll 插件，原包只有二进制；请购买作者当前版本。,
 fabb0cfd94c1,KTools_v1.00,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel,待处理,,
 737e02da53c2,KaiJun_Fan_UV检查工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KaiJun_Fan_UV检查工具.py,已完整覆盖,uv.select_problem_faces；补充检测完全重叠或包含的面（原算法只检测边相交），跨象限改用向下取整，修正负 UV 的判断。,uv.select_problem_faces
@@ -123,24 +123,24 @@ fb7f0f304360,输出模型序列工具,杂项,MST5_2022_07_29_11_03_06/resource/t
 968c98395a69,随机摆放物体工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/随机摆放物体工具.mel,已完整覆盖,三组面板合并为一个入口的通道参数。,transform.randomize
 333d11363e84,随机选择,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/随机选择.py,已完整覆盖,自动模式（SelectionChanged scriptJob）未迁移：选择变化时会对新选择再次随机，属于实时界面行为。,select.random
 7b930dd84c56,面片切割模型工具,模型,MST5_2022_07_29_11_03_06/resource/tools/TianCG/模型/面片切割模型工具.mel,已处理（不迁移或合并）,启动脚本只加载 TianCG 的二进制 dll（tjh_cut_tool），没有可读实现；不加载旧二进制，不迁移。,
-89a5a1c51cc9,AOVsArnoldMasker,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOVsArnoldMasker.mel,待处理,,
-4b706c0a06ef,AOV管理工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOV管理工具.py,待处理,,
-fa8f582b6764,AR_RS材质球互转,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AR_RS材质球互转.py,待处理,,
-d912cca9f828,AR代理修改,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AR代理修改.mel,待处理,,
-6e2c7ce56a51,ArnoldMasks,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/ArnoldMasks.mel,待处理,,
-44d318dd4742,Arnold_ID,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/Arnold_ID.mel,待处理,,
-67ce51ce74c2,HyperScene场景管理工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/HyperScene场景管理工具.py,待处理,,
-fb7408d0f4ab,RS_AR批量设置属性,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/RS_AR批量设置属性.py,待处理,,
-19c20bb23123,Redshift小工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/TianCG/渲染/Redshift小工具.mel,待处理,,
-b9fbfff3e5cd,edgeToPSSelection,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/edgeToPSSelection.py,待处理,,
-e26f9b4a41e7,maya_Arnold_Aov分层渲染管理,渲染,MST5_2022_07_29_11_03_06/resource/tools/TianCG/渲染/maya_Arnold_Aov分层渲染管理.mel,待处理,,
+89a5a1c51cc9,AOVsArnoldMasker,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOVsArnoldMasker.mel,已完整覆盖,,render.set_mask
+4b706c0a06ef,AOV管理工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOV管理工具.py,已完整覆盖,Arnold AOV 与 Render Setup 层覆盖已实现；Redshift AOV（本机无 redshift4maya）和旧版渲染层 editRenderLayerAdjustment 模式未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）,render.aov_list render.aov_edit
+fa8f582b6764,AR_RS材质球互转,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AR_RS材质球互转.py,已处理（不迁移或合并）,工具只做 aiStandardSurface 与 RedshiftMaterial 互转（ConvertMat_AR_RS.py convertShaderAR_to_RS 54-71、convertShaderRS_to_AR 72-90），两个方向都要创建或读取 RedshiftMaterial、RedshiftNormalMap 节点；本机无法加载 redshift4maya，无法创建或验证。替代方案：material.replace_type 以模板材质替换并转移颜色和法线连接。,
+d912cca9f828,AR代理修改,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AR代理修改.mel,已完整覆盖,合并到 render.standin_edit，不再依赖 <物体>Shape 命名。,render.standin_edit
+6e2c7ce56a51,ArnoldMasks,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/ArnoldMasks.mel,已完整覆盖,物体遮罩合并到 render.id_mask（双三元 ID 属性代替 red/green/blue 三个浮点属性），材质遮罩为 render.shader_mask。,render.id_mask render.shader_mask
+44d318dd4742,Arnold_ID,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/Arnold_ID.mel,已完整覆盖,不迁移把物体放入隐藏显示层 ObjectID_temp_layer 的副作用；移除只删 ID 属性。,render.id_mask
+67ce51ce74c2,HyperScene场景管理工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/HyperScene场景管理工具.py,已完整覆盖,通用代理操作已迁移到 render.standin_edit、render.proxy_flags、scene.proxy_stats；依赖 4wgame 管线的组件属性（assShapePath、gpuShapePath 等）、Z:/RcP 资产库浏览、组件导出与组装、多态导出未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）,render.standin_edit render.proxy_flags scene.proxy_stats
+fb7408d0f4ab,RS_AR批量设置属性,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/RS_AR批量设置属性.py,已完整覆盖,属性名改为自由输入，Maya、Arnold 属性已验证；Redshift 属性在插件加载后同样可用，但本机未验证。,render.shape_attributes
+19c20bb23123,Redshift小工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/TianCG/渲染/Redshift小工具.mel,已处理（不迁移或合并）,全部功能只作用于 RedshiftAOV 节点（批量设置 fileFormat 与 filePrefix、删除全部 RedshiftAOV）。本机 Maya 2025 无法加载 redshift4maya，无法验证节点属性与枚举。没有与渲染器无关的部分。替代方案：Arnold 场景用 render.aov_edit；装有 Redshift 时可用 attribute.batch_scalar 对所选 RedshiftAOV 设置 fileFormat。,
+b9fbfff3e5cd,edgeToPSSelection,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/edgeToPSSelection.py,已处理（不迁移或合并）,edgeToPSSelection（Buliarca Cristian 2013）的核心是生成 .jsx 并用 subprocess 启动 Photoshop.exe（PhotoshopJSWrapper 66-388、edgToPSD 845-848），在已打开的 Photoshop 文档中建立路径和选区；依赖外部商业程序，且原文件不能被 Python 3 解析。替代方案：Maya UV 编辑器的 UV Snapshot（cmds.uvSnapshot）导出 UV 线框图像，再在 Photoshop 中使用。,
+e26f9b4a41e7,maya_Arnold_Aov分层渲染管理,渲染,MST5_2022_07_29_11_03_06/resource/tools/TianCG/渲染/maya_Arnold_Aov分层渲染管理.mel,已处理（不迁移或合并）,入口只加载 TianCG linkDll_<版本>.mll 并调用 tjh_Arnold_AOV_creator.dll；该 dll 以 tiancgFileHeader 开头，为加密载荷，没有可读实现，旁边的 preset.mel 只有勾选位数组而没有 AOV 名称表。插件只提供 Maya 2011-2013 版本。替代方案：render.aov_edit 的“创建”操作按名称批量创建 Arnold AOV，配合层覆盖完成分层管理。,render.aov_edit
 377dc38a83b3,前台王,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/前台王.mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；名称无法确定具体渲染行为。,
-54fc14c3681b,场景诊断工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/场景诊断工具.py,待处理,,
-087f4de744af,批量替换材质类型MEL程序小工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/批量替换材质类型MEL程序小工具.mel,待处理,,
+54fc14c3681b,场景诊断工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/场景诊断工具.py,部分覆盖,诊断与命名空间清理已实现；读取 .ass（Arnold API）和 Redshift 代理内部贴图路径与星级评分未迁移；删除未知节点复用 scene.remove_unknown。,scene.diagnose scene.merge_namespaces
+087f4de744af,批量替换材质类型MEL程序小工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/批量替换材质类型MEL程序小工具.mel,已完整覆盖,改为接管原着色组而非 hyperShade -assign，保留按面指定。,material.replace_type
 205eeb40eb77,找回丢失的贴图,渲染,MST5_2022_07_29_11_03_06/resource/tools/TianCG/渲染/找回丢失的贴图.mel,已处理（不迁移或合并）,启动脚本只加载 TianCG 的二进制 dll（tjh_lost_textures_finder）；丢失贴图查找由第 025 批的贴图路径管理工具覆盖。,
-a6d6c41bd7c1,测试渲染工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/测试渲染工具.mel,待处理,,
-a89a66ca656a,灯光创建工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/灯光创建工具.mel,待处理,,
-98b7b56049b6,烘焙法线贴图工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel,待处理,,
+a6d6c41bd7c1,测试渲染工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/测试渲染工具.mel,已完整覆盖,拆为 render.solo_lights 与 render.texture_switch；渲染依赖 Maya 界面，shadingConnection 不进入撤销。,render.solo_lights render.texture_switch
+a89a66ca656a,灯光创建工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/灯光创建工具.mel,已完整覆盖,控制点按不重复位置取用，不依赖原固定索引；非区域光不再冻结缩放。,light.array
+98b7b56049b6,烘焙法线贴图工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel,已完整覆盖,烘焙改用 surfaceSampler 切线法线与 bump2d，替代 convertSolidTx 相机空间网络；仅支持多边形。,texture.bake_normal texture.connect_normal texture.remove_normal
 43191e37b601,xgen动力学辅助器(非交互式),特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/xgen动力学辅助器(非交互式).mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；XGen 动力学辅助行为细节无法确认，不属于绑定与通用工具范围。,
 41f35cb01768,一键提取模型交界曲线,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/一键提取模型交界曲线.mel,待处理,,
 78d41345607b,从模型上提取曲线,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/从模型上提取曲线.py,待处理,,

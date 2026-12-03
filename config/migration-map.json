@@ -7526,5 +7526,565 @@
     "source_license_notes": [
       "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
     ]
+  },
+  {
+    "source_id": "a6d6c41bd7c1",
+    "source_name": "测试渲染工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/测试渲染工具.mel",
+    "source_sha256": "15e66344947a69788a1f6a784a502de89b961b6c63f3d6167a49c4512621f15a",
+    "new_tool_id": "render.solo_lights",
+    "entrypoint": "ubik_maya_tools.features.render_tools:solo_lights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "a6d6c41bd7c1",
+    "source_name": "测试渲染工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/测试渲染工具.mel",
+    "source_sha256": "15e66344947a69788a1f6a784a502de89b961b6c63f3d6167a49c4512621f15a",
+    "new_tool_id": "render.texture_switch",
+    "entrypoint": "ubik_maya_tools.features.render_tools:switch_texture_connections",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "087f4de744af",
+    "source_name": "批量替换材质类型MEL程序小工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/批量替换材质类型MEL程序小工具.mel",
+    "source_sha256": "9c888569c42c1b50d36f9e9d2c26b68ca1215af37d37fb91afbf98aa0d8db687",
+    "new_tool_id": "material.replace_type",
+    "entrypoint": "ubik_maya_tools.features.render_tools:replace_material_type",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "a89a66ca656a",
+    "source_name": "灯光创建工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/灯光创建工具.mel",
+    "source_sha256": "65704bdd147e76baa2fecbd3aa1a828256585cd31f18582af26fe719911cf554",
+    "new_tool_id": "light.array",
+    "entrypoint": "ubik_maya_tools.features.light_array:create_light_array",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "98b7b56049b6",
+    "source_name": "烘焙法线贴图工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel",
+    "source_sha256": "9d151cb53adeb08b96f057831663a9acb0acd8269fd832cec5dba9569b3712db",
+    "new_tool_id": "texture.bake_normal",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:bake_normal_map",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "98b7b56049b6",
+    "source_name": "烘焙法线贴图工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel",
+    "source_sha256": "9d151cb53adeb08b96f057831663a9acb0acd8269fd832cec5dba9569b3712db",
+    "new_tool_id": "texture.connect_normal",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:connect_normal_map",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "98b7b56049b6",
+    "source_name": "烘焙法线贴图工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel",
+    "source_sha256": "9d151cb53adeb08b96f057831663a9acb0acd8269fd832cec5dba9569b3712db",
+    "new_tool_id": "texture.remove_normal",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:remove_normal_map",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "4b706c0a06ef",
+    "source_name": "AOV管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOV管理工具.py",
+    "source_sha256": "667bfa7d23eaca81606796438a68ec2db1cfbfef919d6c92900608459820c59a",
+    "new_tool_id": "render.aov_list",
+    "entrypoint": "ubik_maya_tools.features.render_tools:list_aovs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "4b706c0a06ef",
+    "source_name": "AOV管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOV管理工具.py",
+    "source_sha256": "667bfa7d23eaca81606796438a68ec2db1cfbfef919d6c92900608459820c59a",
+    "new_tool_id": "render.aov_edit",
+    "entrypoint": "ubik_maya_tools.features.render_tools:edit_aovs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "e26f9b4a41e7",
+    "source_name": "maya_Arnold_Aov分层渲染管理",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/TianCG/渲染/maya_Arnold_Aov分层渲染管理.mel",
+    "source_sha256": "e4d5b999ad1ca2567106e2cbb6b1c64b09c43e14fa6258673d16073befd7dd63",
+    "new_tool_id": "render.aov_edit",
+    "entrypoint": "ubik_maya_tools.features.render_tools:edit_aovs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "89a5a1c51cc9",
+    "source_name": "AOVsArnoldMasker",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOVsArnoldMasker.mel",
+    "source_sha256": "abe291e5500785be0fab653cecdd69334be413043e0702a2a9c59928c84d57d3",
+    "new_tool_id": "render.set_mask",
+    "entrypoint": "ubik_maya_tools.features.render_tools:set_mask_aovs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "44d318dd4742",
+    "source_name": "Arnold_ID",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/Arnold_ID.mel",
+    "source_sha256": "3e2952c801f135df4ca578d5fd6ddc96286224e511977ee27d7419163306bf0d",
+    "new_tool_id": "render.id_mask",
+    "entrypoint": "ubik_maya_tools.features.render_tools:id_masks",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "6e2c7ce56a51",
+    "source_name": "ArnoldMasks",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/ArnoldMasks.mel",
+    "source_sha256": "318bbe7243e30b2bcce782f21af30ba34302dc4a5c734c758e3141c86f003bfc",
+    "new_tool_id": "render.id_mask",
+    "entrypoint": "ubik_maya_tools.features.render_tools:id_masks",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "6e2c7ce56a51",
+    "source_name": "ArnoldMasks",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/ArnoldMasks.mel",
+    "source_sha256": "318bbe7243e30b2bcce782f21af30ba34302dc4a5c734c758e3141c86f003bfc",
+    "new_tool_id": "render.shader_mask",
+    "entrypoint": "ubik_maya_tools.features.render_tools:shader_masks",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "fb7408d0f4ab",
+    "source_name": "RS_AR批量设置属性",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/RS_AR批量设置属性.py",
+    "source_sha256": "2f0e6d825fbe36b2946223d471e77cb75f7cf662da3da285d33a74b32ec02bad",
+    "new_tool_id": "render.shape_attributes",
+    "entrypoint": "ubik_maya_tools.features.render_tools:render_shape_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "d912cca9f828",
+    "source_name": "AR代理修改",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AR代理修改.mel",
+    "source_sha256": "b9c87715482db2766cd2141a8e3f6be6eb2f92fa7e839e4f6e27e49f32d32612",
+    "new_tool_id": "render.standin_edit",
+    "entrypoint": "ubik_maya_tools.features.render_tools:edit_standins",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "67ce51ce74c2",
+    "source_name": "HyperScene场景管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/HyperScene场景管理工具.py",
+    "source_sha256": "e42d313a177b1dbbb2ece3ad9388dd18ddc1a930c933e2ddaf8ec5e02f515d5a",
+    "new_tool_id": "render.standin_edit",
+    "entrypoint": "ubik_maya_tools.features.render_tools:edit_standins",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "fe83d3c0fda4",
+    "source_name": "HyperScene场景管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py",
+    "source_sha256": "03b9a5967f4541fa861c320a9a5d39cdadbef5726616de0650bfe83584b27301",
+    "new_tool_id": "render.standin_edit",
+    "entrypoint": "ubik_maya_tools.features.render_tools:edit_standins",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "67ce51ce74c2",
+    "source_name": "HyperScene场景管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/HyperScene场景管理工具.py",
+    "source_sha256": "e42d313a177b1dbbb2ece3ad9388dd18ddc1a930c933e2ddaf8ec5e02f515d5a",
+    "new_tool_id": "render.proxy_flags",
+    "entrypoint": "ubik_maya_tools.features.render_tools:proxy_render_flags",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "fe83d3c0fda4",
+    "source_name": "HyperScene场景管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py",
+    "source_sha256": "03b9a5967f4541fa861c320a9a5d39cdadbef5726616de0650bfe83584b27301",
+    "new_tool_id": "render.proxy_flags",
+    "entrypoint": "ubik_maya_tools.features.render_tools:proxy_render_flags",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "67ce51ce74c2",
+    "source_name": "HyperScene场景管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/HyperScene场景管理工具.py",
+    "source_sha256": "e42d313a177b1dbbb2ece3ad9388dd18ddc1a930c933e2ddaf8ec5e02f515d5a",
+    "new_tool_id": "scene.proxy_stats",
+    "entrypoint": "ubik_maya_tools.features.render_tools:proxy_statistics",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "fe83d3c0fda4",
+    "source_name": "HyperScene场景管理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py",
+    "source_sha256": "03b9a5967f4541fa861c320a9a5d39cdadbef5726616de0650bfe83584b27301",
+    "new_tool_id": "scene.proxy_stats",
+    "entrypoint": "ubik_maya_tools.features.render_tools:proxy_statistics",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "13ac9d904ceb",
+    "source_name": "File Texture Manager（劲爆羊更新版）",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel",
+    "source_sha256": "46af0c514876730b54bb431c1c9e7761a4e5810e39a5193987f8cfc4d5c1c670",
+    "new_tool_id": "texture.analyse",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:analyse_textures",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "13ac9d904ceb",
+    "source_name": "File Texture Manager（劲爆羊更新版）",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel",
+    "source_sha256": "46af0c514876730b54bb431c1c9e7761a4e5810e39a5193987f8cfc4d5c1c670",
+    "new_tool_id": "texture.relocate",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:relocate_textures",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "13ac9d904ceb",
+    "source_name": "File Texture Manager（劲爆羊更新版）",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel",
+    "source_sha256": "46af0c514876730b54bb431c1c9e7761a4e5810e39a5193987f8cfc4d5c1c670",
+    "new_tool_id": "texture.substitute_root",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:substitute_texture_root",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "13ac9d904ceb",
+    "source_name": "File Texture Manager（劲爆羊更新版）",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel",
+    "source_sha256": "46af0c514876730b54bb431c1c9e7761a4e5810e39a5193987f8cfc4d5c1c670",
+    "new_tool_id": "texture.filter_type",
+    "entrypoint": "ubik_maya_tools.features.texture_paths:set_texture_filter",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "54fc14c3681b",
+    "source_name": "场景诊断工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/场景诊断工具.py",
+    "source_sha256": "dfd4f7c6e43c3dc6cb5b03965cb832a0b422318f2727b79b51963d7ed54ed9ee",
+    "new_tool_id": "scene.diagnose",
+    "entrypoint": "ubik_maya_tools.features.scene_diagnosis:diagnose_scene",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
+  },
+  {
+    "source_id": "54fc14c3681b",
+    "source_name": "场景诊断工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/场景诊断工具.py",
+    "source_sha256": "dfd4f7c6e43c3dc6cb5b03965cb832a0b422318f2727b79b51963d7ed54ed9ee",
+    "new_tool_id": "scene.merge_namespaces",
+    "entrypoint": "ubik_maya_tools.features.scene_diagnosis:merge_namespaces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "025-render-tools",
+    "validation_report": "reports/validation/batch025-render-tools.json",
+    "logic_record": "docs/batches/025-render-tools.md",
+    "source_license_notes": [
+      "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
+    ]
   }
 ]

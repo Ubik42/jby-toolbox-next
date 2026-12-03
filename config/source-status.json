@@ -15,7 +15,8 @@
     "status": "full"
   },
   "fe83d3c0fda4": {
-    "status": "pending"
+    "status": "full",
+    "note": "与 67ce51ce74c2 为同一工具的旧版本（V1.5.3 对 V1.5.6，diff 仅 91 行：缺少 GPUcache 显示开关按钮、帮助链接不同），功能映射到相同工具 id。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）"
   },
   "2160309b3589": {
     "status": "pending"
@@ -104,7 +105,8 @@
     "note": "合并到 mesh.select_every_nth_edge 的循环、环形和边界方式。"
   },
   "13ac9d904ceb": {
-    "status": "pending"
+    "status": "full",
+    "note": "分析、复制、移动、重设路径、替换根目录、过滤方式已实现；BOT 生成（makebot）、mentalray .map 与 imgcvt/imf_copy 格式转换依赖外部程序或已停产渲染器，未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）"
   },
   "a7e1256790c3": {
     "status": "decided",
@@ -372,38 +374,47 @@
     "note": "自动模式（SelectionChanged scriptJob）未迁移：选择变化时会对新选择再次随机，属于实时界面行为。"
   },
   "89a5a1c51cc9": {
-    "status": "pending"
+    "status": "full"
   },
   "4b706c0a06ef": {
-    "status": "pending"
+    "status": "full",
+    "note": "Arnold AOV 与 Render Setup 层覆盖已实现；Redshift AOV（本机无 redshift4maya）和旧版渲染层 editRenderLayerAdjustment 模式未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）"
   },
   "fa8f582b6764": {
-    "status": "pending"
+    "status": "decided",
+    "decision": "工具只做 aiStandardSurface 与 RedshiftMaterial 互转（ConvertMat_AR_RS.py convertShaderAR_to_RS 54-71、convertShaderRS_to_AR 72-90），两个方向都要创建或读取 RedshiftMaterial、RedshiftNormalMap 节点；本机无法加载 redshift4maya，无法创建或验证。替代方案：material.replace_type 以模板材质替换并转移颜色和法线连接。"
   },
   "d912cca9f828": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 render.standin_edit，不再依赖 <物体>Shape 命名。"
   },
   "6e2c7ce56a51": {
-    "status": "pending"
+    "status": "full",
+    "note": "物体遮罩合并到 render.id_mask（双三元 ID 属性代替 red/green/blue 三个浮点属性），材质遮罩为 render.shader_mask。"
   },
   "44d318dd4742": {
-    "status": "pending"
+    "status": "full",
+    "note": "不迁移把物体放入隐藏显示层 ObjectID_temp_layer 的副作用；移除只删 ID 属性。"
   },
   "67ce51ce74c2": {
-    "status": "pending"
+    "status": "full",
+    "note": "通用代理操作已迁移到 render.standin_edit、render.proxy_flags、scene.proxy_stats；依赖 4wgame 管线的组件属性（assShapePath、gpuShapePath 等）、Z:/RcP 资产库浏览、组件导出与组装、多态导出未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）"
   },
   "fb7408d0f4ab": {
-    "status": "pending"
+    "status": "full",
+    "note": "属性名改为自由输入，Maya、Arnold 属性已验证；Redshift 属性在插件加载后同样可用，但本机未验证。"
   },
   "b9fbfff3e5cd": {
-    "status": "pending"
+    "status": "decided",
+    "decision": "edgeToPSSelection（Buliarca Cristian 2013）的核心是生成 .jsx 并用 subprocess 启动 Photoshop.exe（PhotoshopJSWrapper 66-388、edgToPSD 845-848），在已打开的 Photoshop 文档中建立路径和选区；依赖外部商业程序，且原文件不能被 Python 3 解析。替代方案：Maya UV 编辑器的 UV Snapshot（cmds.uvSnapshot）导出 UV 线框图像，再在 Photoshop 中使用。"
   },
   "377dc38a83b3": {
     "status": "decided",
     "decision": "加密 .mst5 载荷，不解密；名称无法确定具体渲染行为。"
   },
   "54fc14c3681b": {
-    "status": "pending"
+    "status": "partial",
+    "note": "诊断与命名空间清理已实现；读取 .ass（Arnold API）和 Redshift 代理内部贴图路径与星级评分未迁移；删除未知节点复用 scene.remove_unknown。"
   },
   "43191e37b601": {
     "status": "decided",
@@ -539,10 +550,12 @@
     "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_cut_tool），没有可读实现；不加载旧二进制，不迁移。"
   },
   "19c20bb23123": {
-    "status": "pending"
+    "status": "decided",
+    "decision": "全部功能只作用于 RedshiftAOV 节点（批量设置 fileFormat 与 filePrefix、删除全部 RedshiftAOV）。本机 Maya 2025 无法加载 redshift4maya，无法验证节点属性与枚举。没有与渲染器无关的部分。替代方案：Arnold 场景用 render.aov_edit；装有 Redshift 时可用 attribute.batch_scalar 对所选 RedshiftAOV 设置 fileFormat。"
   },
   "e26f9b4a41e7": {
-    "status": "pending"
+    "status": "decided",
+    "decision": "入口只加载 TianCG linkDll_<版本>.mll 并调用 tjh_Arnold_AOV_creator.dll；该 dll 以 tiancgFileHeader 开头，为加密载荷，没有可读实现，旁边的 preset.mel 只有勾选位数组而没有 AOV 名称表。插件只提供 Maya 2011-2013 版本。替代方案：render.aov_edit 的“创建”操作按名称批量创建 Arnold AOV，配合层覆盖完成分层管理。"
   },
   "205eeb40eb77": {
     "status": "decided",
@@ -629,16 +642,20 @@
     "note": "三组面板合并为一个入口的通道参数。"
   },
   "087f4de744af": {
-    "status": "pending"
+    "status": "full",
+    "note": "改为接管原着色组而非 hyperShade -assign，保留按面指定。"
   },
   "a6d6c41bd7c1": {
-    "status": "pending"
+    "status": "full",
+    "note": "拆为 render.solo_lights 与 render.texture_switch；渲染依赖 Maya 界面，shadingConnection 不进入撤销。"
   },
   "a89a66ca656a": {
-    "status": "pending"
+    "status": "full",
+    "note": "控制点按不重复位置取用，不依赖原固定索引；非区域光不再冻结缩放。"
   },
   "98b7b56049b6": {
-    "status": "pending"
+    "status": "full",
+    "note": "烘焙改用 surfaceSampler 切线法线与 bump2d，替代 convertSolidTx 相机空间网络；仅支持多边形。"
   },
   "ff5c04928bf5": {
     "status": "full"
