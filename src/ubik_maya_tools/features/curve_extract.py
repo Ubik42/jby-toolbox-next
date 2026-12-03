@@ -70,24 +70,170 @@ def _shells(faces):
     return shells
 
 
+def _edge_map(faces, shell):
+    edge_faces, vertex_edges = {}, {}
+    for f in shell:
+        for e in _edges(faces[f]):
+            edge_faces.setdefault(e, []).append(f)
+    for e in edge_faces:
+        for v in e:
+            vertex_edges.setdefault(v, set()).add(e)
+    return edge_faces, vertex_edges
+
+
+def _walk_loop(start, edge, faces, edge_faces, vertex_edges):
+    """Follow an edge loop from start along edge (toEdgeLoop, lines 604-633).
+
+    At each vertex the loop continues on the only edge that shares no face with the previous
+    edge; it stops at three-valence, pole and border vertices, or when it closes.
+    Returns (vertices, edges, closed).
+    """
+    vertices, edges = [start], [edge]
+    current = edge
+    v = next(iter(edge - {start}))
+    for _ in range(len(edge_faces) + 1):
+        vertices.append(v)
+        if v == start:
+            return vertices, edges, True
+        used = set().union(*(set(_edges(faces[f])) for f in edge_faces[current]))
+        following = [e for e in vertex_edges[v] if e not in used]
+        if len(following) != 1:
+            break
+        current = following[0]
+        edges.append(current)
+        v = next(iter(current - {v}))
+    return vertices, edges, False
+
+
+def _path_length(points, vertices):
+    return sum(math.dist(points[vertices[i]], points[vertices[i + 1]]) for i in range(len(vertices) - 1))
+
+
+def _cut_torus(points, faces, shell, edge_faces, vertex_edges):
+    """Open a torus along its shorter loop through one vertex (lines 346-362).
+
+    The faces on one side of the loop get copies of the loop vertices, so the torus becomes an
+    open tube whose two border loops coincide. Returns (points, faces) copies, or None.
+    """
+    v0 = min(v for f in shell for v in faces[f])
+    loops = []
+    for e in vertex_edges[v0]:
+        vertices, edges, closed = _walk_loop(v0, e, faces, edge_faces, vertex_edges)
+        if closed and set(edges) not in [set(x[1]) for x in loops]:
+            loops.append((vertices, edges))
+    if len(loops) != 2:
+        return None
+    vertices, edges = min(loops, key=lambda x: _path_length(points, x[0]))
+    cut = set(edges)
+    touching = {f for e in cut for f in edge_faces[e]}
+    side, stack = set(), [next(iter(touching))]
+    while stack:  # faces touching the loop, connected across non-loop edges, form one side
+        f = stack.pop()
+        if f in side:
+            continue
+        side.add(f)
+        for e in _edges(faces[f]):
+            if e not in cut:
+                stack.extend(g for g in edge_faces[e] if g in touching and g not in side)
+    if side == touching:
+        return None
+    points, faces = list(points), [list(x) for x in faces]
+    copies = {}
+    for v in dict.fromkeys(vertices):
+        copies[v] = len(points)
+        points.append(points[v])
+    for f in side:
+        faces[f] = [copies.get(v, v) for v in faces[f]]
+    return points, faces
+
+
+def _remove_quad_caps(points, faces, shell, edge_faces, vertex_edges, star3, poles, border_vertices):
+    """Remove caps filled with quads whose rim corners have three edges (lines 370-426).
+
+    From each three-valence vertex the edge loops are followed; loops that end on another
+    three-valence vertex are candidate rim sides, and every vertex keeps its two shortest (the
+    original keeps the shortest len(star3) paths). Rim sides chosen by both ends form closed rims.
+    The faces are split along the rims; a part that touches one rim, no border and no pole is
+    a cap. Returns the remaining faces, or None.
+    """
+    paths = {}
+    for v in star3:
+        found = []
+        for e in vertex_edges[v]:
+            vertices, edges, _ = _walk_loop(v, e, faces, edge_faces, vertex_edges)
+            if vertices[-1] in star3 and vertices[-1] != v:
+                found.append((_path_length(points, vertices), frozenset(edges), vertices))
+        paths[v] = sorted(found, key=lambda x: x[0])[:2]
+    rim_edges, links = set(), {}
+    for v, found in paths.items():
+        for _, edges, vertices in found:
+            if any(edges == other[1] for other in paths.get(vertices[-1], [])):
+                rim_edges |= edges
+                links.setdefault(v, set()).add(vertices[-1])
+    if not rim_edges or any(len(links.get(v, ())) != 2 for v in star3):
+        return None
+    rim_vertices, left = [], set(rim_edges)
+    while left:  # rim edges connected through shared vertices form one rim
+        rim = set(left.pop())
+        grown = True
+        while grown:
+            joined = {e for e in left if e & rim}
+            left -= joined
+            rim |= set().union(*joined) if joined else set()
+            grown = bool(joined)
+        rim_vertices.append(rim)
+    parts, seen = [], set()
+    for start in shell:
+        if start in seen:
+            continue
+        part, stack = [], [start]
+        seen.add(start)
+        while stack:
+            f = stack.pop()
+            part.append(f)
+            for e in _edges(faces[f]):
+                if e in rim_edges:
+                    continue
+                for g in edge_faces[e]:
+                    if g not in seen:
+                        seen.add(g)
+                        stack.append(g)
+        parts.append(part)
+    caps = set()
+    for part in parts:
+        verts = {v for f in part for v in faces[f]}
+        touched = [i for i, rim in enumerate(rim_vertices) if verts & rim]
+        if len(touched) == 1 and not verts & poles and not any(len(edge_faces[e]) == 1 for f in part for e in _edges(faces[f])):
+            caps.update(part)
+    if not caps or len(caps) == len(shell):
+        return None
+    return [f for f in shell if f not in caps]
+
+
 def _tube_centres(points, faces, shell):
     """Centres of successive edge rings from one open end to the other, or None.
 
     Follows createCurvesFromTubes (lines 334-490): faces with more than four vertices and faces
     touching an interior pole (more than four edges, star5) are treated as caps and removed;
-    the remaining strip must have exactly two border loops; RingByRing (lines 635-645) walks
-    from the start loop to the end loop, and CentralPosition (lines 647-655) averages each ring.
+    quad caps with three-valence rim corners (star3) are cut off along their rims; a torus
+    (no star3, pole or border) is opened along its shorter loop. The remaining strip must have
+    exactly two border loops; RingByRing (lines 635-645) walks from the start loop to the end
+    loop, and CentralPosition (lines 647-655) averages each ring.
     """
-    edge_faces = {}
-    for f in shell:
-        for e in _edges(faces[f]):
-            edge_faces.setdefault(e, []).append(f)
-    valence = {}
-    for e in edge_faces:
-        for v in e:
-            valence[v] = valence.get(v, 0) + 1
+    edge_faces, vertex_edges = _edge_map(faces, shell)
+    valence = {v: len(es) for v, es in vertex_edges.items()}
     border_vertices = {v for e, fs in edge_faces.items() if len(fs) == 1 for v in e}
     poles = {v for v, n in valence.items() if n > 4 and v not in border_vertices}
+    star3 = {v for v, n in valence.items() if n == 3 and v not in border_vertices}
+    if not star3 and not poles and not border_vertices and all(len(faces[f]) == 4 for f in shell):
+        opened = _cut_torus(points, faces, shell, edge_faces, vertex_edges)
+        if not opened:
+            return None
+        points, faces = opened
+    elif star3:
+        shell = _remove_quad_caps(points, faces, shell, edge_faces, vertex_edges, star3, poles, border_vertices)
+        if not shell:
+            return None
     body = [f for f in shell if len(faces[f]) <= 4 and not poles.intersection(faces[f])]
     if not body:
         return None
@@ -145,8 +291,8 @@ def curves_from_tubes(threshold=0.01, reverse=False, wire=False, dropoff=50.0, n
     threshold removes CVs closer than this to the previous one (lines 497-505); reverse flips
     the curve; the rotate pivot is placed on the first CV (line 507). wire=True adds a wire
     deformer from the curve to the source mesh with the dropoff distance (lines 509-521).
-    The original joints mode is covered by joint.from_curve; torus and three-valence caps
-    are reported as unsupported topology.
+    The original joints mode is covered by joint.from_curve. Open ends, pole caps, quad caps
+    with three-valence rim corners and tori are supported (batch 027 added the last two).
     """
     cmds = commands()
     if threshold < 0 or dropoff <= 0:
@@ -164,7 +310,7 @@ def curves_from_tubes(threshold=0.01, reverse=False, wire=False, dropoff=50.0, n
             for number, shell in enumerate(shells, 1):
                 centres = _tube_centres(points, faces, shell)
                 if not centres:
-                    result.skipped[f'{mesh} #{number}'] = '拓扑不是两端开口或极点封口的管状结构。'
+                    result.skipped[f'{mesh} #{number}'] = '拓扑不是管状结构（支持开口、极点封口、三价点封口和圆环）。'
                     continue
                 kept = [centres[0]]
                 for p in centres[1:]:

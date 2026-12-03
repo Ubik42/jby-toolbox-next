@@ -46,19 +46,19 @@ db0fcef256ac,EL_Distribute,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTool
 0ee91be70fe9,EL_NthEdge,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_NthEdge.py,已完整覆盖,合并到 mesh.select_every_nth_edge 的循环、环形和边界方式。,mesh.select_every_nth_edge
 13ac9d904ceb,File Texture Manager（劲爆羊更新版）,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/File Texture Manager（劲爆羊更新版）.mel,已完整覆盖,分析、复制、移动、重设路径、替换根目录、过滤方式已实现；BOT 生成（makebot）、mentalray .map 与 imgcvt/imf_copy 格式转换依赖外部程序或已停产渲染器，未迁移。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）,texture.analyse texture.relocate texture.substitute_root texture.filter_type
 a7e1256790c3,HardMesh,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/HardMesh.py,已处理（不迁移或合并）,HardMesh 为商业 .mll 插件，原包只有二进制；请购买作者当前版本。,
-fabb0cfd94c1,KTools_v1.00,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel,部分覆盖,已迁移：差集布尔、实时布尔与烘焙、差集加交集切分、硬边与平坦边选择、XYZ 归零、烘焙枢轴、世界与局部翻转、镜像复制与实例。未迁移：BoolSet 选择集及其转换、持续的选择约束模式、软硬边显示切换、命名打组、实例转物体（Maya 自带 Group 与 Convert Instance to Object 可代替）。,layout.zero_axis mesh.boolean_split mesh.boolean mesh.boolean_bake mesh.bake_pivot mesh.flip_mirror mesh.select_edges
+fabb0cfd94c1,KTools_v1.00,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel,已完整覆盖,batch 024 迁移布尔、切分、硬边/平坦边选择、归零、烘焙枢轴、翻转镜像；batch 027 补齐 BoolSet 选择集保存与转换、持续选择约束、软硬边显示、命名打组、实例转物体。HE_edit 窗口的 40° 软化角度滑条由 Maya 自带 Soften/Harden Edge 代替；选择集不再重命名物体。,layout.zero_axis mesh.boolean_split mesh.boolean mesh.boolean_bake mesh.bake_pivot mesh.flip_mirror mesh.select_edges mesh.bool_sets mesh.edge_constraint mesh.edge_display mesh.group_named mesh.instance_to_object
 737e02da53c2,KaiJun_Fan_UV检查工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KaiJun_Fan_UV检查工具.py,已完整覆盖,uv.select_problem_faces；补充检测完全重叠或包含的面（原算法只检测边相交），跨象限改用向下取整，修正负 UV 的判断。,uv.select_problem_faces
 ae30c810264b,MayaToRizomUV,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/MayaToRizomUV.py,已处理（不迁移或合并）,MayaToRizomUV 为连接外部程序 RizomUV 的桥接工具，依赖外部程序；请安装 RizomUV 官方桥接。,
 8e4e5efcc57d,MeshBlend,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/MeshBlend.mel,已处理（不迁移或合并）,AMT Mesh Blend 为第三方建模资产工具，依赖其素材库；不迁移。,
 c0a69133c98c,NitroPoly 2.0,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py,已处理（不迁移或合并）,NitroPoly 2.0 为大型第三方建模套件（2041 行，调用外部程序），不属于绑定与通用工具范围；不迁移。,
-16499c10ea6d,Place_tool,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Place_tool.py,部分覆盖,视图中点击和拖动放置（draggerContext + 软选择半径）没有迁移，改为整个地面按面积随机散布；偏移、随机旋转、缩放、法线对齐与相对旋转已迁移。,layout.scatter_surface
+16499c10ea6d,Place_tool,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Place_tool.py,已完整覆盖,layout.scatter_surface 为整面随机散布；layout.place_brush 实现原 draggerContext 点击/拖动放置、多地面、软选择半径内多点放置、偏移、随机旋转、缩放、法线对齐与相对旋转。,layout.scatter_surface layout.place_brush
 93f3422d37e3,SHAPES雕刻工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/SHAPES雕刻工具.mel,已处理（不迁移或合并）,SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。,
 fd944c4c2dcc,SHAPES雕刻工具(新),建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/SHAPES雕刻工具(新).mel,已处理（不迁移或合并）,同 SHAPES Brush，不迁移。,
 28ce3e29d430,TreadCreator,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/TreadCreator.mel,已处理（不迁移或合并）,TreadCreator 为第三方履带建模生成器（1893 行）；履带绑定由第 019 批的链条履带工具处理，建模部分不迁移。,
 631db94e269e,UV工具集,建模,MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel,已处理（不迁移或合并）,入口只是 Ari 工具启动器（工具架、explorer.exe、网页、source 脚本）。它调用的 AriTools/MST_DATA/scripts/Ari*.mel 约 25 个脚本、15000 行，属于建模与 UV 套件（AriUVRatio、AriUVGridding、AriUVFit 等），不在绑定与通用工具范围；UV 传递、检查与棋盘格由 uv.transfer、uv.select_problem_faces、uv.checker_material 覆盖。,
 0c2dfdb66860,ZiRail,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/ZiRail.py,已处理（不迁移或合并）,ziRail（vertexture.org）为商业拓扑插件，依赖 .mll，许可见作者网站；不迁移。,
 8da89c175487,ZiSpread,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/ZiSpread.py,已处理（不迁移或合并）,ziSpread 为商业 .mll 插件；不迁移。,
-8dd03fcf3020,arcEdgeLoop,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/arcEdgeLoop.py,部分覆盖,mesh.arc_edge_loop 实现三点圆弧排列与均匀/按比例间距；原 L105-127 的贝塞尔控制曲线 + wire 变形器交互调整（控制点数、DropOff 滑条、Done 删除历史）未迁移，可用 Maya 自带 Curve Warp 或软选择代替。,mesh.arc_edge_loop
+8dd03fcf3020,arcEdgeLoop,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/arcEdgeLoop.py,已完整覆盖,mesh.arc_edge_loop 为三点圆弧排列；mesh.arc_edge_wire 实现贝塞尔控制曲线 + wire 变形器（控制点数 2–5、DropOff 衰减），mesh.arc_edge_wire_finish 对应 Done 删除历史与控制曲线。,mesh.arc_edge_loop mesh.arc_edge_wire mesh.arc_edge_wire_finish
 e2eb9769f1f5,braid 编织插件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/braid 编织插件.py,已处理（不迁移或合并）,braid（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。,
 dd4bbd641e74,creasePlus,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel,已处理（不迁移或合并）,CreasePlus 为独立发行的硬表面建模插件，请安装作者当前版本；不属于绑定与通用工具范围。,
 1bbb67a540f7,creasePlus_2.8,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py,已处理（不迁移或合并）,CreasePlus 2.8 同上；依赖其自带节点插件，不迁移。,
@@ -143,7 +143,7 @@ a89a66ca656a,灯光创建工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/a
 98b7b56049b6,烘焙法线贴图工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/animate8/渲染/烘焙法线贴图工具.mel,已完整覆盖,烘焙改用 surfaceSampler 切线法线与 bump2d，替代 convertSolidTx 相机空间网络；仅支持多边形。,texture.bake_normal texture.connect_normal texture.remove_normal
 43191e37b601,xgen动力学辅助器(非交互式),特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/xgen动力学辅助器(非交互式).mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；XGen 动力学辅助行为细节无法确认，不属于绑定与通用工具范围。,
 41f35cb01768,一键提取模型交界曲线,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/一键提取模型交界曲线.mel,已完整覆盖,,curve.mesh_intersection
-78d41345607b,从模型上提取曲线,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/从模型上提取曲线.py,部分覆盖,支持开口管和极点封口管、线变形模式；三价点封口和圆环拓扑不支持；骨骼模式由 joint.from_curve 代替；删除垃圾按钮不需要。,curve.from_tubes
+78d41345607b,从模型上提取曲线,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/从模型上提取曲线.py,已完整覆盖,支持开口管、极点封口、三价点四边面封口和圆环拓扑，线变形模式保留；骨骼模式由 joint.from_curve 代替；删除垃圾按钮只清理原工具的临时物体，本实现不产生临时物体。,curve.from_tubes
 6497cc872d22,克隆摄像机,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/克隆摄像机.mel,已完整覆盖,镜头属性也烘焙为关键帧，不保留与原摄像机的连接。,camera.clone_bake
 a37c5e2ce502,双击提取所选毛发面片的线,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/双击提取所选毛发面片的线.mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；毛发面片取线行为细节无法确认，第 024 批的曲线提取工具覆盖多边形取线。,
 82fc0404d1fc,提取多边形的线大法,特效,MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/提取多边形的线大法.mel,已完整覆盖,,curve.from_edge_loops

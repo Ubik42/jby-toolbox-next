@@ -468,3 +468,190 @@ def md_cloth_retopo(shaped='', flat='', cell_size=1.0, straight_angle=160.0, kee
         cmds.select(result.changed)
     result.message = f'已生成重新拓扑布料：{_short(result.changed[0])}，共 {result.details[0][1]} 个面。'
     return result
+
+
+# ---------------------------------------------------------------- KTools completion (batch 027)
+BOOL_SET_PREFIX = 'BoolSet_'
+
+
+def _bool_sets():
+    cmds = commands()
+    return [s for s in cmds.ls(BOOL_SET_PREFIX + '*', type='objectSet', long=True) or []
+            if cmds.attributeQuery('ubikBoolSet', node=s, exists=True)]
+
+
+def bool_sets(action='save', nodes=None):
+    """Face sets saved before a boolean and converted to edges or faces afterwards.
+
+    KTools saveSL (lines 771-798) puts the faces of every selected object into a set
+    BoolSet<object>; the boolean carries set membership to the result faces. ToEdges,
+    ToInnerHE, ToPerimeter and ToFaces (lines 800-835) select the set members and convert them
+    to contained edges, hard edges inside them (polySelectConstraint -sm 1), the edge perimeter,
+    or faces fully inside; DELSets (lines 837-842) deletes the sets. The original renames the
+    selected objects to polyObjSel#/polyObj_Main; that is not repeated here.
+    """
+    cmds = commands()
+    actions = ('save', 'edges', 'inner_hard', 'perimeter', 'faces', 'delete')
+    if action not in actions:
+        raise ValueError('请选择选择集操作。')
+    result = ModelingResult()
+    if action == 'save':
+        items = _mesh_nodes(nodes, 1, '请选择要记录面的模型。')
+        with atomic_undo_group('保存布尔选择集'):
+            for node in items:
+                name = BOOL_SET_PREFIX + _short(node)
+                for old in [s for s in _bool_sets() if _short(s) == name]:
+                    cmds.delete(old)
+                faces = cmds.polyListComponentConversion(node, toFace=True)
+                created = cmds.sets(faces, name=name)
+                cmds.addAttr(created, longName='ubikBoolSet', attributeType='bool', defaultValue=True)
+                result.changed.append(cmds.ls(created, long=True)[0])
+        result.message = f'已为 {len(result.changed)} 个模型保存面选择集。'
+        return result
+    sets = _bool_sets()
+    if not sets:
+        raise ValueError('场景中没有布尔选择集；请先保存选择集。')
+    if action == 'delete':
+        with atomic_undo_group('删除布尔选择集'):
+            cmds.delete(sets)
+        result.changed = sets
+        result.message = f'已删除 {len(sets)} 个布尔选择集。'
+        return result
+    members = cmds.ls(cmds.sets(sets, query=True) or [], long=True, flatten=True)
+    faces = cmds.filterExpand(members, selectionMask=34, expand=True, fullPath=True) or []
+    if not faces:
+        raise ValueError('布尔选择集中没有面。')
+    if action == 'perimeter':
+        # Border of each set on its own: after the boolean the sets together cover the whole
+        # closed mesh, so the border of their union is empty.
+        chosen = []
+        for item in sets:
+            own = cmds.filterExpand(cmds.ls(cmds.sets(item, query=True) or [], long=True, flatten=True),
+                                    selectionMask=34, expand=True, fullPath=True) or []
+            if own:
+                chosen += cmds.polyListComponentConversion(own, fromFace=True, toEdge=True, border=True) or []
+    else:
+        chosen = cmds.polyListComponentConversion(faces, fromFace=True, toEdge=True, internal=True)
+        if action == 'faces':
+            chosen = cmds.polyListComponentConversion(chosen, fromEdge=True, toFace=True, internal=True)
+    chosen = cmds.ls(chosen or [], long=True, flatten=True)
+    if action == 'inner_hard':
+        chosen = select_edges('hard', nodes=chosen).changed if chosen else []
+    with atomic_undo_group('转换布尔选择集', restore_selection=False):
+        cmds.select(chosen, replace=True) if chosen else cmds.select(clear=True)
+    result.changed = chosen
+    result.message = f'已从 {len(sets)} 个选择集选出 {len(chosen)} 个组件。'
+    return result
+
+
+def edge_constraint(mode='hard', max_angle=0.0, nodes=None):
+    """Persistent edge selection constraint, like KTools HEmarquee/DEmarquee/resetHE (lines 306-354).
+
+    polySelectConstraint -m 2 keeps filtering every later selection: 'hard' keeps hard edges
+    (-sm 1), 'flat' keeps edges whose faces differ by 0..max_angle degrees (-a on -ab 0 N),
+    'off' resets the constraint. This is a Maya tool option, not a scene edit, so it has no undo.
+    """
+    cmds = commands()
+    if mode not in ('hard', 'flat', 'off'):
+        raise ValueError('请选择约束模式。')
+    if not 0 <= max_angle <= 180:
+        raise ValueError('角度应在 0 到 180 之间。')
+    cmds.polySelectConstraint(disable=True)
+    if mode == 'hard':
+        cmds.polySelectConstraint(mode=2, type=0x8000, smoothness=1)
+        message = '持续选择约束已开启：之后框选只保留硬边。'
+    elif mode == 'flat':
+        cmds.polySelectConstraint(mode=2, type=0x8000, angle=1, anglebound=(0, max_angle))
+        message = f'持续选择约束已开启：之后框选只保留夹角 0–{max_angle:g}° 的边。'
+    else:
+        message = '持续选择约束已关闭。'
+    return ModelingResult(details=[('mode', cmds.polySelectConstraint(query=True, mode=True)[0])], message=message)
+
+
+def edge_display(mode='soft_hard', scope='selected', nodes=None):
+    """Edge display of meshes: hard edges solid and soft edges dotted, or all edges standard.
+
+    KTools HardSoftD and StandardEdgesD (lines 1031-1045): polyOptions -np -se / -np -ae and
+    TogglePolyDisplay* on the selection. scope 'selected' sets the selected meshes, 'all' sets
+    every mesh in the scene. The mesh attribute displayEdges (0 standard, 1 soft/hard) is set so
+    the change can be undone; the default for new meshes (polyOptions -np) is also changed and
+    is a preference outside undo.
+    """
+    cmds = commands()
+    if mode not in ('soft_hard', 'standard') or scope not in ('selected', 'all'):
+        raise ValueError('请选择显示方式和范围。')
+    if scope == 'all':
+        meshes = [m for m in cmds.ls(type='mesh', long=True, noIntermediate=True)
+                  if not cmds.referenceQuery(m, isNodeReferenced=True)]
+    else:
+        meshes = [shapes(n, 'mesh')[0] for n in _mesh_nodes(nodes, 1, '请选择模型。')]
+    flag = {'softEdge': True} if mode == 'soft_hard' else {'allEdges': True}
+    result = ModelingResult()
+    with atomic_undo_group('切换软硬边显示'):
+        cmds.polyOptions(newPolymesh=True, **flag)
+        for mesh in meshes:
+            cmds.setAttr(mesh + '.displayEdges', 1 if mode == 'soft_hard' else 0)
+        result.changed = meshes
+    result.message = ('硬边实线、软边虚线显示' if mode == 'soft_hard' else '标准边显示') + f'：{len(meshes)} 个模型。'
+    return result
+
+
+def group_named(name='group1', center_pivot=True, nodes=None):
+    """Group the selection under a new named group (KTools MakeGroup, lines 738-754).
+
+    The original groups the selection, renames the group from a text field and centres the
+    pivot; its scene-wide deleteEmptyGroups call is not repeated.
+    """
+    import re
+    cmds = commands()
+    name = (name or '').strip()
+    if not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*', name):
+        raise ValueError('组名只能包含字母、数字和下划线，且不能以数字开头。')
+    items = transforms(nodes, message='请选择要打组的物体。')
+    require_editable(items)
+    parents = {tuple(cmds.listRelatives(n, parent=True, fullPath=True) or []) for n in items}
+    result = ModelingResult()
+    with atomic_undo_group('命名打组', restore_selection=False):
+        kwargs = {'parent': parents.pop()[0]} if len(parents) == 1 and () not in parents else {'world': True}
+        group = cmds.group(items, name=name, **kwargs)
+        group = cmds.ls(group, long=True)[0]
+        if center_pivot:
+            cmds.xform(group, centerPivots=True)
+        cmds.select(group)
+        result.changed.append(group)
+    result.message = f'已创建组 {_short(group)}，包含 {len(items)} 个物体。'
+    return result
+
+
+def instance_to_object(freeze=False, nodes=None):
+    """Give each selected instance its own shape (KTools InstanceToObj2, lines 756-764).
+
+    The original runs ConvertInstanceToObject on its poly_instanceTEMP* mirror instances, then
+    ungroups them and freezes rotate and scale. Here every selected transform whose mesh shape
+    has more than one parent gets a copy of the shape; freeze=True also freezes rotate/scale.
+    """
+    cmds = commands()
+    items = _mesh_nodes(nodes, 1, '请选择实例模型。')
+    result = ModelingResult()
+    with atomic_undo_group('实例转为物体'):
+        for node in items:
+            shape = shapes(node, 'mesh')[0]
+            if len(cmds.listRelatives(shape, allParents=True, fullPath=True) or []) < 2:
+                result.skipped[node] = '不是实例。'
+                continue
+            node_id = uuid_of(node)
+            name = _short(shape)
+            copy = cmds.duplicate(node, returnRootsOnly=True)[0]
+            copy_id = uuid_of(copy)
+            new_shape = shapes(by_uuid(copy_id), 'mesh')[0]
+            cmds.parent(new_shape, by_uuid(node_id), shape=True, relative=True)
+            cmds.parent(by_uuid(node_id) + '|' + name, removeObject=True, shape=True)
+            cmds.delete(by_uuid(copy_id))
+            new_shape = shapes(by_uuid(node_id), 'mesh')[0]
+            cmds.rename(new_shape, name)
+            if freeze:
+                cmds.makeIdentity(by_uuid(node_id), apply=True, translate=False, rotate=True, scale=True,
+                                  preserveNormals=True)
+            result.changed.append(by_uuid(node_id))
+    result.message = f'已转换 {len(result.changed)} 个实例，跳过 {len(result.skipped)} 个。'
+    return result

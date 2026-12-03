@@ -440,6 +440,16 @@ TOOLS = (
     ('animation.pfx_tubes', '笔触生长曲线', '动画', 'features.motion_effects:pfx_tubes', ('2160309b3589',)),
     ('animation.pfx_timing', '笔触生长时间', '动画', 'features.motion_effects:pfx_timing', ('2160309b3589',)),
     ('camera.crane_rig', '摇臂摄像机', '动画', 'features.camera_rig:crane_camera', ('c23695f5be36',)),
+    # features.surface_chain_rigs / scene_diagnosis / proxy_textures（批次 029 补齐曲面拉伸绑定与场景诊断）
+    # features.mesh_modeling / place_brush / mesh_tools / curve_extract (batch 027 modeling gaps)
+    ('mesh.bool_sets', '布尔选择集', '建模', 'features.mesh_modeling:bool_sets', ('fabb0cfd94c1',)),
+    ('mesh.edge_constraint', '持续边选择约束', '建模', 'features.mesh_modeling:edge_constraint', ('fabb0cfd94c1',)),
+    ('mesh.edge_display', '软硬边显示切换', '建模', 'features.mesh_modeling:edge_display', ('fabb0cfd94c1',)),
+    ('mesh.group_named', '命名打组', '建模', 'features.mesh_modeling:group_named', ('fabb0cfd94c1',)),
+    ('mesh.instance_to_object', '实例转为物体', '建模', 'features.mesh_modeling:instance_to_object', ('fabb0cfd94c1',)),
+    ('layout.place_brush', '视图点击放置物体', '建模', 'features.place_brush:place_brush', ('16499c10ea6d',)),
+    ('mesh.arc_edge_wire', '边圆弧控制曲线', '建模', 'features.mesh_tools:arc_edge_wire', ('8dd03fcf3020',)),
+    ('mesh.arc_edge_wire_finish', '完成圆弧控制曲线', '建模', 'features.mesh_tools:arc_edge_wire_finish', ('8dd03fcf3020',)),
 )
 
 

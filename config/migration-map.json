@@ -9666,5 +9666,165 @@
     "source_license_notes": [
       "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
     ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.bool_sets",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:bool_sets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.edge_constraint",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:edge_constraint",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.edge_display",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:edge_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.group_named",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:group_named",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.instance_to_object",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:instance_to_object",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "16499c10ea6d",
+    "source_name": "Place_tool",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Place_tool.py",
+    "source_sha256": "6449a8f07a34fc54fc9f0109382c838e5e654b1885672e5908095c667d8aca62",
+    "new_tool_id": "layout.place_brush",
+    "entrypoint": "ubik_maya_tools.features.place_brush:place_brush",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "8dd03fcf3020",
+    "source_name": "arcEdgeLoop",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/arcEdgeLoop.py",
+    "source_sha256": "3e95904b5c7c4217315ab9d9b35f5677bda076e9c1dd3bed869d9f0612211a0d",
+    "new_tool_id": "mesh.arc_edge_wire",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:arc_edge_wire",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "8dd03fcf3020",
+    "source_name": "arcEdgeLoop",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/arcEdgeLoop.py",
+    "source_sha256": "3e95904b5c7c4217315ab9d9b35f5677bda076e9c1dd3bed869d9f0612211a0d",
+    "new_tool_id": "mesh.arc_edge_wire_finish",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:arc_edge_wire_finish",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "027-modeling-gaps",
+    "validation_report": "reports/validation/batch027-modeling-gaps.json",
+    "logic_record": "docs/batches/027-modeling-gaps.md",
+    "source_license_notes": [
+      "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
+    ]
   }
 ]

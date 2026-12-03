@@ -10,7 +10,7 @@ Sources (read only):
   EL_NthEdge.py (Erik Lehmann, 2019) L85-95 (polySelectEdgesEveryN loop/ring/border).
 - 反向smooth模型.py L8-27: delete every other edge loop to undo one smooth level.
 - arcEdgeLoop.py (Joe Wu, im3djoe.com, 2020) L47-127: three-point circular arc for an open edge
-  loop, even or proportional spacing.
+  loop, even or proportional spacing; L105-127 Bezier control curve + wire deformer, L39-45 Done.
 - 线生成poly大法.mel L2-49: circle profile extruded along curves/edges and tessellated, with
   radius and angle attributes driving the profile.
 - 贴图自动刷新开关.mel L1-13: renderThumbnailUpdate toggle.
@@ -256,8 +256,8 @@ def _arc_points(p1, p2, p3, fractions):
     return [[centre[i] + radius * (math.cos(total * t) * u[i] + math.sin(total * t) * w[i]) for i in range(3)] for t in fractions]
 
 
-def arc_edge_loop(even=True, nodes=None):
-    """Move an open edge chain onto the arc through its two ends and middle vertex."""
+def _arc_chain():
+    """The single open edge chain of the selection: (transform, edge indices, ordered vertices)."""
     cmds = commands()
     grouped = _selected_edges()
     if len(grouped) != 1:
@@ -270,6 +270,11 @@ def arc_edge_loop(even=True, nodes=None):
     chain = _ordered_chain(transform, edges)
     if len(chain) < 3:
         raise ValueError('至少需要两条边。')
+    return transform, edges, chain
+
+
+def _arc_move(transform, chain, even):
+    cmds = commands()
     points = [cmds.pointPosition(f'{transform}.vtx[{v}]', world=True) for v in chain]
     lengths = [math.dist(points[i], points[i + 1]) for i in range(len(points) - 1)]
     total = sum(lengths)
@@ -281,11 +286,115 @@ def arc_edge_loop(even=True, nodes=None):
             run += length
             fractions.append(run / total)
     targets = _arc_points(points[0], points[len(points) // 2], points[-1], fractions)
+    for vertex, target in zip(chain[1:-1], targets[1:-1]):
+        cmds.move(*target, f'{transform}.vtx[{vertex}]', absolute=True, worldSpace=True)
+
+
+def arc_edge_loop(even=True, nodes=None):
+    """Move an open edge chain onto the arc through its two ends and middle vertex."""
+    transform, _, chain = _arc_chain()
     with atomic_undo_group('排列为圆弧'):
-        for vertex, target in zip(chain[1:-1], targets[1:-1]):
-            cmds.move(*target, f'{transform}.vtx[{vertex}]', absolute=True, worldSpace=True)
+        _arc_move(transform, chain, even)
     return MeshResult(changed=[transform], details=[{'mesh': transform, 'vertices': len(chain)}],
                       message=f'已将 {len(chain)} 个顶点排列到圆弧上。')
+
+
+ARC_WIRE_ATTR = 'ubikArcWire'
+
+
+def arc_edge_wire(control_points=3, dropoff=1.0, arc=True, even=True, nodes=None):
+    """Bezier control curve on an open edge chain driving the mesh through a wire deformer.
+
+    arcEdgeLoop.py L105-127: after the arc step, polyToCurve on the edges, rebuildCurve with
+    (control points - 1) spans, nurbsCurveToBezier, wire deformer on the mesh (crossing effect 0,
+    local influence 0, dropoff distance from the DropOff slider), then the inner Bezier anchors
+    are selected for moving. arc=False skips the arc step (L56-104). The dropoff can be changed
+    later on the wire node's dropoffDistance[0]. Finish with arc_edge_wire_finish.
+    """
+    cmds = commands()
+    if type(control_points) is not int or not 2 <= control_points <= 5:
+        raise ValueError('控制点数应为 2–5。')
+    if not dropoff > 0:
+        raise ValueError('衰减距离应大于 0。')
+    transform, edges, chain = _arc_chain()
+    if cmds.ls(cmds.listHistory(transform, pruneDagObjects=True) or [], type='wire'):
+        for wire in cmds.ls(cmds.listHistory(transform, pruneDagObjects=True), type='wire'):
+            if cmds.attributeQuery(ARC_WIRE_ATTR, node=wire, exists=True):
+                raise ValueError('该模型已有圆弧控制曲线；请先执行“完成圆弧控制曲线”。')
+    name = transform.rsplit('|', 1)[-1]
+    with atomic_undo_group('圆弧控制曲线', restore_selection=False):
+        if arc:
+            _arc_move(transform, chain, even)
+        cmds.select([f'{transform}.e[{i}]' for i in edges], replace=True)
+        curve = cmds.polyToCurve(form=0, degree=3, conformToSmoothMeshPreview=False)[0]
+        curve = cmds.ls(curve, long=True)[0]
+        cmds.delete(curve, constructionHistory=True)
+        # polyToCurve 的方向与顶点链无关；统一成从链起点出发。
+        start = cmds.pointPosition(curve + '.cv[0]', world=True)
+        if math.dist(start, cmds.pointPosition(f'{transform}.vtx[{chain[-1]}]', world=True)) < \
+                math.dist(start, cmds.pointPosition(f'{transform}.vtx[{chain[0]}]', world=True)):
+            cmds.reverseCurve(curve, constructionHistory=False, replaceOriginal=True)
+        cmds.rebuildCurve(curve, constructionHistory=False, replaceOriginal=True, rebuildType=0, endKnots=1,
+                          keepRange=0, keepControlPoints=False, keepEndPoints=True, keepTangents=False,
+                          spans=control_points - 1, degree=3, tolerance=0.01)
+        uuid = cmds.ls(curve, uuid=True)[0]
+        cmds.select(curve, replace=True)
+        cmds.nurbsCurveToBezier()
+        curve = cmds.ls(uuid, long=True)[0]
+        cmds.delete(curve, constructionHistory=True)
+        curve = cmds.rename(curve, name + '_arcCurve')
+        curve = cmds.ls(uuid, long=True)[0]
+        wire = cmds.wire(transform, groupWithBase=False, envelope=1, crossingEffect=0, localInfluence=0,
+                         dropoffDistance=(0, dropoff), wire=curve, name=name + '_arcWire')[0]
+        cmds.addAttr(wire, longName=ARC_WIRE_ATTR, attributeType='bool', defaultValue=True)
+        cmds.addAttr(curve, longName=ARC_WIRE_ATTR, attributeType='bool', defaultValue=True)
+        shape = cmds.listRelatives(curve, shapes=True, fullPath=True)[0]
+        count = cmds.getAttr(shape + '.spans') + cmds.getAttr(shape + '.degree')
+        anchors = [f'{curve}.cv[{i}]' for i in range(3, count - 1, 3)] or [f'{curve}.cv[1]', f'{curve}.cv[2]']
+        cmds.select(anchors, replace=True)
+    return MeshResult(changed=[transform, curve], details=[{'mesh': transform, 'curve': curve, 'wire': wire}],
+                      message=f'已创建圆弧控制曲线 {curve.rsplit("|", 1)[-1]}；移动所选控制点调整边，完成后执行“完成圆弧控制曲线”。')
+
+
+def arc_edge_wire_finish(nodes=None):
+    """Bake the wire result and delete the control curve (arcEdgeLoop.py arcDone, L39-45).
+
+    The original deletes the construction history of the deformed mesh and the arcCurve*
+    nodes. Select the control curve or the mesh; with nothing selected every arc wire in the
+    scene is finished. Like the original, all history of the mesh is deleted.
+    """
+    cmds = commands()
+    wires = [w for w in cmds.ls(type='wire', long=True) if cmds.attributeQuery(ARC_WIRE_ATTR, node=w, exists=True)]
+    picked = cmds.ls(selection=True, long=True, objectsOnly=True) if nodes is None else cmds.ls(nodes, long=True, objectsOnly=True)
+    if picked:
+        related = set()
+        for node in picked:
+            if cmds.nodeType(node) in ('mesh', 'nurbsCurve', 'bezierCurve'):
+                node = cmds.listRelatives(node, parent=True, fullPath=True)[0]
+            related |= set(cmds.listHistory(node, pruneDagObjects=True) or [])
+            for shape in cmds.listRelatives(node, shapes=True, fullPath=True) or []:
+                related |= set(cmds.listConnections(shape, source=False, destination=True, type='wire') or [])
+        wires = [w for w in wires if w in related]
+    if not wires:
+        raise ValueError('没有找到圆弧控制曲线；请选择控制曲线或被控制的模型。')
+    result = MeshResult()
+    with atomic_undo_group('完成圆弧控制曲线', restore_selection=False):
+        meshes, curves = [], []
+        for wire in wires:
+            geometry = cmds.deformer(wire, query=True, geometry=True) or []
+            meshes += [cmds.listRelatives(g, parent=True, fullPath=True)[0] for g in cmds.ls(geometry, long=True)]
+            curves += cmds.listConnections(wire + '.deformedWire', source=True, destination=False) or []
+            curves += cmds.listConnections(wire + '.baseWire', source=True, destination=False) or []
+        curve_ids = [cmds.ls(c, uuid=True)[0] for c in dict.fromkeys(cmds.ls(curves, long=True))]
+        meshes = list(dict.fromkeys(meshes))
+        cmds.delete(meshes, constructionHistory=True)
+        leftovers = [p for p in (cmds.ls(i, long=True) for i in curve_ids) if p]
+        if leftovers:
+            cmds.delete([p[0] for p in leftovers])
+        cmds.select(meshes, replace=True)
+        result.changed = meshes
+    result.message = f'已完成 {len(wires)} 条圆弧控制曲线，删除了 {len(meshes)} 个模型的历史。'
+    return result
 
 
 def curve_to_tube(nodes=None, radius=0.1, sections=8):

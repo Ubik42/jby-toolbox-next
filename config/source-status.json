@@ -120,8 +120,8 @@
   "decision": "HardMesh 为商业 .mll 插件，原包只有二进制；请购买作者当前版本。"
  },
  "fabb0cfd94c1": {
-  "status": "partial",
-  "note": "已迁移：差集布尔、实时布尔与烘焙、差集加交集切分、硬边与平坦边选择、XYZ 归零、烘焙枢轴、世界与局部翻转、镜像复制与实例。未迁移：BoolSet 选择集及其转换、持续的选择约束模式、软硬边显示切换、命名打组、实例转物体（Maya 自带 Group 与 Convert Instance to Object 可代替）。"
+  "status": "full",
+  "note": "batch 024 迁移布尔、切分、硬边/平坦边选择、归零、烘焙枢轴、翻转镜像；batch 027 补齐 BoolSet 选择集保存与转换、持续选择约束、软硬边显示、命名打组、实例转物体。HE_edit 窗口的 40° 软化角度滑条由 Maya 自带 Soften/Harden Edge 代替；选择集不再重命名物体。"
  },
  "737e02da53c2": {
   "status": "full",
@@ -140,8 +140,8 @@
   "decision": "NitroPoly 2.0 为大型第三方建模套件（2041 行，调用外部程序），不属于绑定与通用工具范围；不迁移。"
  },
  "16499c10ea6d": {
-  "status": "partial",
-  "note": "视图中点击和拖动放置（draggerContext + 软选择半径）没有迁移，改为整个地面按面积随机散布；偏移、随机旋转、缩放、法线对齐与相对旋转已迁移。"
+  "status": "full",
+  "note": "layout.scatter_surface 为整面随机散布；layout.place_brush 实现原 draggerContext 点击/拖动放置、多地面、软选择半径内多点放置、偏移、随机旋转、缩放、法线对齐与相对旋转。"
  },
  "fd944c4c2dcc": {
   "status": "decided",
@@ -164,8 +164,8 @@
   "decision": "ziSpread 为商业 .mll 插件；不迁移。"
  },
  "8dd03fcf3020": {
-  "status": "partial",
-  "note": "mesh.arc_edge_loop 实现三点圆弧排列与均匀/按比例间距；原 L105-127 的贝塞尔控制曲线 + wire 变形器交互调整（控制点数、DropOff 滑条、Done 删除历史）未迁移，可用 Maya 自带 Curve Warp 或软选择代替。"
+  "status": "full",
+  "note": "mesh.arc_edge_loop 为三点圆弧排列；mesh.arc_edge_wire 实现贝塞尔控制曲线 + wire 变形器（控制点数 2–5、DropOff 衰减），mesh.arc_edge_wire_finish 对应 Done 删除历史与控制曲线。"
  },
  "e2eb9769f1f5": {
   "status": "decided",
@@ -439,8 +439,8 @@
   "status": "full"
  },
  "78d41345607b": {
-  "status": "partial",
-  "note": "支持开口管和极点封口管、线变形模式；三价点封口和圆环拓扑不支持；骨骼模式由 joint.from_curve 代替；删除垃圾按钮不需要。"
+  "status": "full",
+  "note": "支持开口管、极点封口、三价点四边面封口和圆环拓扑，线变形模式保留；骨骼模式由 joint.from_curve 代替；删除垃圾按钮只清理原工具的临时物体，本实现不产生临时物体。"
  },
  "6497cc872d22": {
   "status": "full",
