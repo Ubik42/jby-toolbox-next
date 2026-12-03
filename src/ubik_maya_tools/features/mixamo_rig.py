@@ -115,11 +115,26 @@ def _rotate_points(points, axis):
     return [tuple(om.MVector(*p).rotateBy(q)) for p in points]
 
 
+def _place(node, matrix):
+    """Put node at a world matrix through its local matrix.
+
+    xform -worldSpace under a parent replays wrongly on redo, because the parent may not yet be
+    at its final place when the redo runs; the local matrix computed now does not depend on it.
+    """
+    cmds = commands()
+    om = _om()
+    local = om.MMatrix(matrix)
+    parent = cmds.listRelatives(node, parent=True, fullPath=True)
+    if parent:
+        local = local * om.MMatrix(cmds.getAttr(parent[0] + '.worldInverseMatrix[0]'))
+    cmds.xform(node, objectSpace=True, matrix=list(local))
+
+
 def _control(name, style, size, parent, matrix, color, axis=None):
     """Offset group at matrix, control under it with preset curve shapes (normal +Y, or along axis)."""
     cmds = commands()
     offset = _long(cmds.createNode('transform', name=':' + name + '_OFS', parent=parent))
-    cmds.xform(offset, worldSpace=True, matrix=matrix)
+    _place(offset, matrix)
     control = _long(cmds.createNode('transform', name=':' + name, parent=offset))
     for path in preset(style):
         points = [tuple(v * size for v in p) for p in path]
@@ -309,13 +324,13 @@ def create_mixamo_rig(name='Mixamo', size=1.0, fingers=True, arm_mode='fk', leg_
                                                   _frame(side, up, forward, ankle), color)
                     attrs = {a: _add(ik_ctrl, a) for a in FOOT_ATTRS}
                     heel = _long(cmds.createNode('transform', name=f':{name}_{s}Heel_PIV', parent=ik_ctrl))
-                    cmds.xform(heel, worldSpace=True, matrix=_frame(side, up, forward, flat(ankle)))
+                    _place(heel, _frame(side, up, forward, flat(ankle)))
                     toe = _long(cmds.createNode('transform', name=f':{name}_{s}ToeTip_PIV', parent=heel))
-                    cmds.xform(toe, worldSpace=True, matrix=_frame(side, up, forward, flat(tip)))
+                    _place(toe, _frame(side, up, forward, flat(tip)))
                     ball_piv = _long(cmds.createNode('transform', name=f':{name}_{s}Ball_PIV', parent=toe))
-                    cmds.xform(ball_piv, worldSpace=True, matrix=_frame(side, up, forward, ball))
+                    _place(ball_piv, _frame(side, up, forward, ball))
                     tap = _long(cmds.createNode('transform', name=f':{name}_{s}ToeTap_PIV', parent=toe))
-                    cmds.xform(tap, worldSpace=True, matrix=_frame(side, up, forward, ball))
+                    _place(tap, _frame(side, up, forward, ball))
                     # FootRoll: positive lifts the heel around the ball, negative lifts the toes around the heel.
                     clamp = cmds.createNode('clamp', name=f':{name}_{s}FootRoll_CLP')
                     cmds.setAttr(clamp + '.maxR', 180); cmds.setAttr(clamp + '.minG', -180)
