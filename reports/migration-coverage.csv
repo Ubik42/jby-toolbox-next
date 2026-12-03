@@ -37,7 +37,7 @@ b42b68baedef,选择当前所有子控制器,动画,MST5_2022_07_29_11_03_06/reso
 50b3b24e43d2,镜像角色动画曲线工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel,已完整覆盖,配对、选择、姿态/曲线拷贝与形状镜像已迁移；原版驱动关键帧分支（520–1023 行）没有界面入口（82 行只有两个选项），不迁移。,animation.mirror_pair animation.mirror_select animation.mirror_copy animation.mirror_shape
 7e2e85a16821,随机表达式动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/随机表达式动画工具.mel,已完整覆盖,,animation.noise_expression
 28ce93d905a6,飘带动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/飘带动画工具.mel,已完整覆盖,,animation.overlap animation.overlap_cleanup
-b1b88a1c7ca7,3DCG各种机械零件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/3DCG各种机械零件.mel,已处理（不迁移或合并）,3DCG 机械零件为建模零件库脚本（2103 行），不属于绑定与通用工具范围；不迁移。,
+b1b88a1c7ca7,3DCG各种机械零件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/3DCG各种机械零件.mel,部分覆盖,贴面放置迁移到 model.place_on_components 与 model.hardware_part；84 个 FBX 资产（声明禁止商用）未复制，改为 8 类参数化零件；原“按所选面数缩放”的行为改为尺寸参数。,model.place_on_components model.hardware_part
 656c041bcbb7,Arrange_tool,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Arrange_tool.py,已完整覆盖,回到原位按钮由撤销代替。,layout.arrange_grid
 df713ef8d2cf,DS_Marvelous_Designer_Retopo_Toolkit_Maya2022,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py,已处理（不迁移或合并）,DS Marvelous Designer Retopo Toolkit 为针对 MD 布料的第三方重拓扑套件，依赖旧 Qt 与 API 1.0；不属于绑定与通用工具范围，不迁移。,
 f21fb877078c,EL_CheckerPattern,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_CheckerPattern.py,已完整覆盖,uv.checker_material；默认使用 Maya 程序棋盘格，可填写贴图路径代替原包 allUVs 中的 PNG；关于窗口与网页链接不迁移。,uv.checker_material
@@ -54,27 +54,27 @@ c0a69133c98c,NitroPoly 2.0,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTool
 16499c10ea6d,Place_tool,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Place_tool.py,已完整覆盖,layout.scatter_surface 为整面随机散布；layout.place_brush 实现原 draggerContext 点击/拖动放置、多地面、软选择半径内多点放置、偏移、随机旋转、缩放、法线对齐与相对旋转。,layout.scatter_surface layout.place_brush
 93f3422d37e3,SHAPES雕刻工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/SHAPES雕刻工具.mel,已处理（不迁移或合并）,SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。,
 fd944c4c2dcc,SHAPES雕刻工具(新),建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/SHAPES雕刻工具(新).mel,已处理（不迁移或合并）,同 SHAPES Brush，不迁移。,
-28ce3e29d430,TreadCreator,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/TreadCreator.mel,已处理（不迁移或合并）,TreadCreator 为第三方履带建模生成器（1893 行）；履带绑定由第 019 批的链条履带工具处理，建模部分不迁移。,
+28ce3e29d430,TreadCreator,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/TreadCreator.mel,部分覆盖,已迁移多模型排列、自动数量、旋转/扭转/缩放及逐个递增、随机位置/扭转/缩放、实例、组上扭转与缩放控制；未迁移 Bank、FollowGround、逐轴随机旋转与平移、显示类型/LOD 属性；DistanceDriven 行驶动画由 vehicle.track 处理。,model.curve_array
 631db94e269e,UV工具集,建模,MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel,已处理（不迁移或合并）,入口只是 Ari 工具启动器（工具架、explorer.exe、网页、source 脚本）。它调用的 AriTools/MST_DATA/scripts/Ari*.mel 约 25 个脚本、15000 行，属于建模与 UV 套件（AriUVRatio、AriUVGridding、AriUVFit 等），不在绑定与通用工具范围；UV 传递、检查与棋盘格由 uv.transfer、uv.select_problem_faces、uv.checker_material 覆盖。,
 0c2dfdb66860,ZiRail,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/ZiRail.py,已处理（不迁移或合并）,ziRail（vertexture.org）为商业拓扑插件，依赖 .mll，许可见作者网站；不迁移。,
 8da89c175487,ZiSpread,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/ZiSpread.py,已处理（不迁移或合并）,ziSpread 为商业 .mll 插件；不迁移。,
 8dd03fcf3020,arcEdgeLoop,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/arcEdgeLoop.py,已完整覆盖,mesh.arc_edge_loop 为三点圆弧排列；mesh.arc_edge_wire 实现贝塞尔控制曲线 + wire 变形器（控制点数 2–5、DropOff 衰减），mesh.arc_edge_wire_finish 对应 Done 删除历史与控制曲线。,mesh.arc_edge_loop mesh.arc_edge_wire mesh.arc_edge_wire_finish
-e2eb9769f1f5,braid 编织插件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/braid 编织插件.py,已处理（不迁移或合并）,braid（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。,
+e2eb9769f1f5,braid 编织插件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/braid 编织插件.py,已完整覆盖,三股 8 字截面编织线与管道模型已迁移；反转改为只反转取样方向，不修改原曲线；截面标架改为平行移动。,model.braid
 dd4bbd641e74,creasePlus,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel,已处理（不迁移或合并）,CreasePlus 为独立发行的硬表面建模插件，请安装作者当前版本；不属于绑定与通用工具范围。,
 1bbb67a540f7,creasePlus_2.8,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py,已处理（不迁移或合并）,CreasePlus 2.8 同上；依赖其自带节点插件，不迁移。,
 c5587105e495,gs_curvetools,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/gs_curvetools.py,已处理（不迁移或合并）,GS CurveTools 为 George Sladkovsky 的商业插件，需购买作者当前版本；不迁移。,
 72b3b628f1f9,gs_toolbox,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/gs_toolbox.mel,已处理（不迁移或合并）,GS Toolbox 为 George Sladkovsky 的独立发行建模工具集，请安装作者当前版本；不迁移。,
 f476f35539da,mayaWarpImg_03,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/mayaWarpImg_03.py,已完整覆盖,polyWarpImage 是 Maya 2025 自带命令（已在 mayapy 中验证），不依赖外部图像库；不限制材质类型。,mesh.warp_textures mesh.uv_sets
 53f8382b85e9,maya多边形切割工具,建模,MST5_2022_07_29_11_03_06/resource/tools/animate8/建模/maya多边形切割工具.mel,已完整覆盖,创建切割平面为 mesh.cut_plane；切割合并到 mesh.boolean_split（平面先加厚为实体）。重命名平面按钮不再需要。,mesh.cut_plane mesh.boolean_split
-81b037125ae2,rapidScrews1.3汉化版,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/rapidScrews1.3汉化版.py,已处理（不迁移或合并）,rapidScrews 为第三方螺丝建模生成器，不属于绑定与通用工具范围；不迁移。,
+81b037125ae2,rapidScrews1.3汉化版,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/rapidScrews1.3汉化版.py,部分覆盖,法线对齐放置、旋转/随机旋转、缩放/随机缩放、深度、中间数量、复制/实例已迁移（选择组件代替拖动，视图点击见 layout.place_brush）；GPU 缓存放置与原包 .abc 螺丝库未迁移，改用 model.hardware_part 参数化零件。,model.place_on_components model.hardware_part
 ffa47293a5a0,spPaint3d 增强版,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/spPaint3d 增强版.mel,已处理（不迁移或合并）,spPaint3d（Sebastien Paviot，2011）为旧版绘制放置插件，Maya 原生 MASH 与 Paint Effects 可替代；不属于绑定与通用工具范围。,
 ba98c37ce2d0,speedCut+1.0.2-CN,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py,已处理（不迁移或合并）,speedCut+ 汉化版同上；不迁移。,
 d5d5cee45824,speedCut-1.62,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py,已处理（不迁移或合并）,speedCut 1.62 为大型第三方硬表面建模套件（5054 行，PyMEL），不属于绑定与通用工具范围；请使用作者当前版本。,
-af1b07502182,spiral 螺旋插件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/spiral 螺旋插件.py,已处理（不迁移或合并）,spiral（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。,
+af1b07502182,spiral 螺旋插件,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/spiral 螺旋插件.py,已完整覆盖,螺旋线已迁移，另加可选管道模型。,model.spiral
 a34a164ce39d,一键处理MD布料,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/一键处理MD布料.mel,已完整覆盖,网格同时覆盖版片宽高；结果使用成型模型的变换。,mesh.md_cloth_retopo
 855ad1db67d3,不同拓扑传递UV工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/不同拓扑传递UV工具.mel,已完整覆盖,合并到 uv.transfer 的世界空间方式与“同时传递材质”。,uv.transfer
 0389fbfa84e6,减面重拓扑神器,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/减面重拓扑神器.py,已处理（不迁移或合并）,QuadRemesher（Exoside）为商业重拓扑插件，带 EULA 与外部引擎；请安装作者当前版本。,
-6d0d41fd27cb,加载 Wire 线缆工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/加载 Wire 线缆工具.py,已处理（不迁移或合并）,wire 线缆生成为第三方节点插件（wireMeshCreatorNode，旧 API），不属于绑定与通用工具范围；Maya 原生 Sweep Mesh 可替代。,
+6d0d41fd27cb,加载 Wire 线缆工具,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/加载 Wire 线缆工具.py,已完整覆盖,用 Maya 2025 原生 sweepMeshCreator（与原 wireMeshCreator 结构相同）实现正多边形/星形/扁平/多股截面、扭转、收细、分段，并增加两物体间下垂线缆；自定义截面由原生节点属性编辑器提供。,model.cable
 caa5273d12d7,去除重复的物体名,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/去除重复的物体名.mel,已处理（不迁移或合并）,与 022 批已注册的 name.fix_duplicates（features.scene_names:fix_duplicate_names，来源 4893cc7c8ba2）逻辑相同：去除重复的物体名.mel L95-255 对短名称不唯一的 DAG 节点按层级由深到浅改名，形状节点命名为 父级名+Shape+编号（L137-140），其他节点去掉末尾数字后加编号（L144-146），引用或锁定节点改名失败时列出（L194-199）。已有工具覆盖这些行为，合并到 name.fix_duplicates，不重复实现。,
 58a0e72ec07b,反向smooth模型,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/反向smooth模型.py,已完整覆盖,mesh.unsmooth；原工具从越界顶点编号起扩展循环边，改为按细分拓扑分类后删除面中心点循环边，并校验结果顶点数。,mesh.unsmooth
 620bbc8e012c,多边形uv传递工具,建模,MST5_2022_07_29_11_03_06/resource/tools/animate8/建模/多边形uv传递工具.mel,已完整覆盖,合并到 uv.transfer：载入框改为 UV 来源参数，保留顶点数对应、最近位置对应、一对多和蒙皮模型原始形状处理。,uv.transfer
@@ -82,7 +82,7 @@ cf9b0ad9819e,批量传递UV,建模,MST5_2022_07_29_11_03_06/resource/tools/MSToo
 6c1df67d30b0,批量导入导出OBJ,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/批量导入导出OBJ.mel,已完整覆盖,导出与导入已迁移；文件列表、删除文件、打开资源管理器为界面辅助，未迁移。,file.obj_export file.obj_import
 9fda350e9d32,找三角面大法,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/找三角面大法.mel,已完整覆盖,合并到 mesh.select_components 的“三角面”。,mesh.select_components
 9609b05704e9,找边缘线大法,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/找边缘线大法.mel,已完整覆盖,合并到 mesh.select_components 的“边界边”。,mesh.select_components
-4461c8a22d2f,曲线生成毛发面片,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/曲线生成毛发面片.py,已处理（不迁移或合并）,hairStripsGen（Abhishek Karmakar）实现只有 .pyc，属毛发建模；Maya 原生 Sweep Mesh 可替代，不迁移。,
+4461c8a22d2f,曲线生成毛发面片,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/曲线生成毛发面片.py,已完整覆盖,原实现仅 .pyc，未反编译；按命令名、插件外壳与字节码字符串常量推断行为后独立实现（宽度、尖端缩放、宽/长分段、弯曲、扭转、0–1 UV、头皮法线朝向）。,model.hair_cards
 92cab6c6757c,根据环线切割模型,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/根据环线切割模型.mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；属建模切割工具，行为细节无法确认，Maya 原生多切割工具可替代。,
 2ce6ef7df84d,法线编辑助手,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/法线编辑助手.py,已完整覆盖,显示顶点法线、平滑笔刷、Maya 法线编辑工具、删除历史、创建定位器为打开 Maya 自带工具的按钮，未单独迁移。,mesh.normal_state mesh.normal_direction mesh.normal_copy mesh.normal_paste mesh.transfer_attributes
 50810041d9d0,线生成poly大法,建模,MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/线生成poly大法.mel,已完整覆盖,mesh.curve_to_tube；半径和截面角度属性放在生成的模型上（原工具放在 nurbsTessellate 节点上），细分改为每个曲面段一条等参线。,mesh.curve_to_tube

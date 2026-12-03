@@ -9826,5 +9826,185 @@
     "source_license_notes": [
       "KTools: author forbids sharing/modifying, independent reimplementation; Place_tool, arcEdgeLoop, Curves from tubes: no license, independent reimplementation."
     ]
+  },
+  {
+    "source_id": "e2eb9769f1f5",
+    "source_name": "braid 编织插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/braid 编织插件.py",
+    "source_sha256": "066ed8674a35b90a44f0e3382f3ea87556e6b8819c5e262303e3dd3040bf1a39",
+    "new_tool_id": "model.braid",
+    "entrypoint": "ubik_maya_tools.features.model_generators:create_braid",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "af1b07502182",
+    "source_name": "spiral 螺旋插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/spiral 螺旋插件.py",
+    "source_sha256": "fc4ea54b695c5170b7da8b4e485c7aa799fd36be54100eb456336e7045302328",
+    "new_tool_id": "model.spiral",
+    "entrypoint": "ubik_maya_tools.features.model_generators:create_spiral",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "6d0d41fd27cb",
+    "source_name": "加载 Wire 线缆工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/加载 Wire 线缆工具.py",
+    "source_sha256": "d0007eef5fa4a90e777dc6bcff41cc35bcc2a16138c2dc161b26a1e4b77e922e",
+    "new_tool_id": "model.cable",
+    "entrypoint": "ubik_maya_tools.features.model_generators:create_cable",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "4461c8a22d2f",
+    "source_name": "曲线生成毛发面片",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/曲线生成毛发面片.py",
+    "source_sha256": "77377c26005d24abeddde01ac5342156c204501a0d01c1f2bea8315915b87eff",
+    "new_tool_id": "model.hair_cards",
+    "entrypoint": "ubik_maya_tools.features.model_generators:create_hair_cards",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "28ce3e29d430",
+    "source_name": "TreadCreator",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/TreadCreator.mel",
+    "source_sha256": "bed9be341e4f277f37d5903fad32b3b5ccee76729f1c7c840423eac1271fe8a9",
+    "new_tool_id": "model.curve_array",
+    "entrypoint": "ubik_maya_tools.features.model_generators:array_on_curve",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "81b037125ae2",
+    "source_name": "rapidScrews1.3汉化版",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/rapidScrews1.3汉化版.py",
+    "source_sha256": "902fabf29ef359f572872e4ad2d60680517eb741bc4b4354d9e86dfe8d2e36fa",
+    "new_tool_id": "model.place_on_components",
+    "entrypoint": "ubik_maya_tools.features.model_parts:place_on_components",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "b1b88a1c7ca7",
+    "source_name": "3DCG各种机械零件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/3DCG各种机械零件.mel",
+    "source_sha256": "520217fa02907a63d24e0f13109333111ea2fd3589bdcf7ac1c0e60ebdf28ecb",
+    "new_tool_id": "model.place_on_components",
+    "entrypoint": "ubik_maya_tools.features.model_parts:place_on_components",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "b1b88a1c7ca7",
+    "source_name": "3DCG各种机械零件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/3DCG各种机械零件.mel",
+    "source_sha256": "520217fa02907a63d24e0f13109333111ea2fd3589bdcf7ac1c0e60ebdf28ecb",
+    "new_tool_id": "model.hardware_part",
+    "entrypoint": "ubik_maya_tools.features.model_parts:create_part",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
+  },
+  {
+    "source_id": "81b037125ae2",
+    "source_name": "rapidScrews1.3汉化版",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/rapidScrews1.3汉化版.py",
+    "source_sha256": "902fabf29ef359f572872e4ad2d60680517eb741bc4b4354d9e86dfe8d2e36fa",
+    "new_tool_id": "model.hardware_part",
+    "entrypoint": "ubik_maya_tools.features.model_parts:create_part",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "031-model-generators",
+    "validation_report": "reports/validation/batch031-model-generators.json",
+    "logic_record": "docs/batches/031-model-generators.md",
+    "source_license_notes": [
+      "No open licence in any source (Alexandre Jum braid/spiral, Piotr Makal Wire Tools, Abhishek Karmakar hairStripsGen bytecode-only, Håvard Dalen TreadCreator, Joe Wu Rapid Screws, Jayant Bhatt 3DG NUT non-commercial assets); behaviour independently reimplemented, asset libraries not copied."
+    ]
   }
 ]

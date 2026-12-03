@@ -450,6 +450,14 @@ TOOLS = (
     ('layout.place_brush', '视图点击放置物体', '建模', 'features.place_brush:place_brush', ('16499c10ea6d',)),
     ('mesh.arc_edge_wire', '边圆弧控制曲线', '建模', 'features.mesh_tools:arc_edge_wire', ('8dd03fcf3020',)),
     ('mesh.arc_edge_wire_finish', '完成圆弧控制曲线', '建模', 'features.mesh_tools:arc_edge_wire_finish', ('8dd03fcf3020',)),
+    # features.model_generators / model_parts（批次 031 建模生成器：编织、螺旋、线缆、毛发面片、沿曲线阵列、法线放置、机械零件）
+    ('model.braid', '沿曲线生成编织线', '建模', 'features.model_generators:create_braid', ('e2eb9769f1f5',)),
+    ('model.spiral', '沿曲线生成螺旋线', '建模', 'features.model_generators:create_spiral', ('af1b07502182',)),
+    ('model.cable', '生成线缆', '建模', 'features.model_generators:create_cable', ('6d0d41fd27cb',)),
+    ('model.hair_cards', '曲线生成毛发面片', '建模', 'features.model_generators:create_hair_cards', ('4461c8a22d2f',)),
+    ('model.curve_array', '沿曲线阵列模型', '建模', 'features.model_generators:array_on_curve', ('28ce3e29d430',)),
+    ('model.place_on_components', '沿法线放置模型', '建模', 'features.model_parts:place_on_components', ('81b037125ae2', 'b1b88a1c7ca7')),
+    ('model.hardware_part', '生成机械零件', '建模', 'features.model_parts:create_part', ('b1b88a1c7ca7', '81b037125ae2')),
 )
 
 

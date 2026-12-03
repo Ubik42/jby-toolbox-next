@@ -84,8 +84,8 @@
   "status": "full"
  },
  "b1b88a1c7ca7": {
-  "status": "decided",
-  "decision": "3DCG 机械零件为建模零件库脚本（2103 行），不属于绑定与通用工具范围；不迁移。"
+  "status": "partial",
+  "note": "贴面放置迁移到 model.place_on_components 与 model.hardware_part；84 个 FBX 资产（声明禁止商用）未复制，改为 8 类参数化零件；原“按所选面数缩放”的行为改为尺寸参数。"
  },
  "656c041bcbb7": {
   "status": "full",
@@ -152,8 +152,8 @@
   "decision": "SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。"
  },
  "28ce3e29d430": {
-  "status": "decided",
-  "decision": "TreadCreator 为第三方履带建模生成器（1893 行）；履带绑定由第 019 批的链条履带工具处理，建模部分不迁移。"
+  "status": "partial",
+  "note": "已迁移多模型排列、自动数量、旋转/扭转/缩放及逐个递增、随机位置/扭转/缩放、实例、组上扭转与缩放控制；未迁移 Bank、FollowGround、逐轴随机旋转与平移、显示类型/LOD 属性；DistanceDriven 行驶动画由 vehicle.track 处理。"
  },
  "0c2dfdb66860": {
   "status": "decided",
@@ -168,8 +168,8 @@
   "note": "mesh.arc_edge_loop 为三点圆弧排列；mesh.arc_edge_wire 实现贝塞尔控制曲线 + wire 变形器（控制点数 2–5、DropOff 衰减），mesh.arc_edge_wire_finish 对应 Done 删除历史与控制曲线。"
  },
  "e2eb9769f1f5": {
-  "status": "decided",
-  "decision": "braid（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
+  "status": "full",
+  "note": "三股 8 字截面编织线与管道模型已迁移；反转改为只反转取样方向，不修改原曲线；截面标架改为平行移动。"
  },
  "dd4bbd641e74": {
   "status": "decided",
@@ -192,8 +192,8 @@
   "note": "polyWarpImage 是 Maya 2025 自带命令（已在 mayapy 中验证），不依赖外部图像库；不限制材质类型。"
  },
  "81b037125ae2": {
-  "status": "decided",
-  "decision": "rapidScrews 为第三方螺丝建模生成器，不属于绑定与通用工具范围；不迁移。"
+  "status": "partial",
+  "note": "法线对齐放置、旋转/随机旋转、缩放/随机缩放、深度、中间数量、复制/实例已迁移（选择组件代替拖动，视图点击见 layout.place_brush）；GPU 缓存放置与原包 .abc 螺丝库未迁移，改用 model.hardware_part 参数化零件。"
  },
  "ffa47293a5a0": {
   "status": "decided",
@@ -208,8 +208,8 @@
   "decision": "speedCut 1.62 为大型第三方硬表面建模套件（5054 行，PyMEL），不属于绑定与通用工具范围；请使用作者当前版本。"
  },
  "af1b07502182": {
-  "status": "decided",
-  "decision": "spiral（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
+  "status": "full",
+  "note": "螺旋线已迁移，另加可选管道模型。"
  },
  "a34a164ce39d": {
   "status": "full",
@@ -224,8 +224,8 @@
   "decision": "QuadRemesher（Exoside）为商业重拓扑插件，带 EULA 与外部引擎；请安装作者当前版本。"
  },
  "6d0d41fd27cb": {
-  "status": "decided",
-  "decision": "wire 线缆生成为第三方节点插件（wireMeshCreatorNode，旧 API），不属于绑定与通用工具范围；Maya 原生 Sweep Mesh 可替代。"
+  "status": "full",
+  "note": "用 Maya 2025 原生 sweepMeshCreator（与原 wireMeshCreator 结构相同）实现正多边形/星形/扁平/多股截面、扭转、收细、分段，并增加两物体间下垂线缆；自定义截面由原生节点属性编辑器提供。"
  },
  "caa5273d12d7": {
   "status": "decided",
@@ -252,8 +252,8 @@
   "note": "合并到 mesh.select_components 的“边界边”。"
  },
  "4461c8a22d2f": {
-  "status": "decided",
-  "decision": "hairStripsGen（Abhishek Karmakar）实现只有 .pyc，属毛发建模；Maya 原生 Sweep Mesh 可替代，不迁移。"
+  "status": "full",
+  "note": "原实现仅 .pyc，未反编译；按命令名、插件外壳与字节码字符串常量推断行为后独立实现（宽度、尖端缩放、宽/长分段、弯曲、扭转、0–1 UV、头皮法线朝向）。"
  },
  "92cab6c6757c": {
   "status": "decided",
