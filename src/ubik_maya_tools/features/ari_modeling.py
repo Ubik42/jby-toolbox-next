@@ -153,7 +153,10 @@ def select_special_edges(nodes=None, kind='crease', max_angle=1.0):
     for transform in meshes:
         fn = _fn(_shape(transform))
         if kind == 'crease':
-            ids, values = fn.getCreaseEdges()
+            try:
+                ids, values = fn.getCreaseEdges()
+            except RuntimeError:  # raised when the mesh has no crease data at all
+                ids, values = [], []
             found = sorted(int(e) for e, v in zip(ids, values) if v > 0)
         else:
             found = []

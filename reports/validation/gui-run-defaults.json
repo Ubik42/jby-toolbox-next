@@ -1,7 +1,9 @@
 {
- "ok": 159,
- "rejected": 585,
+ "ok": 198,
+ "rejected": 710,
  "bugs": {},
- "runtime_errors": {},
+ "runtime_errors": {
+  "mesh.select_special_edges (selected)": ""
+ },
  "last": null
 }
