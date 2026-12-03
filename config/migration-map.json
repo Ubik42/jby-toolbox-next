@@ -8686,5 +8686,645 @@
     "source_license_notes": [
       "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
     ]
+  },
+  {
+    "source_id": "d158ed7ad4bc",
+    "source_name": "落地插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/落地插件.py",
+    "source_sha256": "5e3f9400be1172bbe8a4a36a3f1334d622f5f86906c8507f1d9d46cf6b1fd5c3",
+    "new_tool_id": "layout.snap_to_ground",
+    "entrypoint": "ubik_maya_tools.features.layout:snap_to_ground",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "656c041bcbb7",
+    "source_name": "Arrange_tool",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Arrange_tool.py",
+    "source_sha256": "2326c2d0b1965c3d384aaa4bacd322e729199e733f56f087a0034709eddc0415",
+    "new_tool_id": "layout.arrange_grid",
+    "entrypoint": "ubik_maya_tools.features.layout:arrange_grid",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "db0fcef256ac",
+    "source_name": "EL_Distribute",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_Distribute.py",
+    "source_sha256": "9523ee82b4498d4e8108aa27fe6e977284cb801adb485ef63d95c8b3676b5997",
+    "new_tool_id": "layout.distribute",
+    "entrypoint": "ubik_maya_tools.features.layout:distribute_along_axis",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "16499c10ea6d",
+    "source_name": "Place_tool",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/Place_tool.py",
+    "source_sha256": "6449a8f07a34fc54fc9f0109382c838e5e654b1885672e5908095c667d8aca62",
+    "new_tool_id": "layout.scatter_surface",
+    "entrypoint": "ubik_maya_tools.features.layout:scatter_on_surface",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "layout.zero_axis",
+    "entrypoint": "ubik_maya_tools.features.layout:zero_axis",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "6c1df67d30b0",
+    "source_name": "批量导入导出OBJ",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/批量导入导出OBJ.mel",
+    "source_sha256": "d6823d137e3f7cf027bb0b22506aa80f072e67d2fe3dacf82b33bfaf8ee3f8c0",
+    "new_tool_id": "file.obj_export",
+    "entrypoint": "ubik_maya_tools.features.file_obj:export_obj",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "6c1df67d30b0",
+    "source_name": "批量导入导出OBJ",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/批量导入导出OBJ.mel",
+    "source_sha256": "d6823d137e3f7cf027bb0b22506aa80f072e67d2fe3dacf82b33bfaf8ee3f8c0",
+    "new_tool_id": "file.obj_import",
+    "entrypoint": "ubik_maya_tools.features.file_obj:import_obj",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "a34a164ce39d",
+    "source_name": "一键处理MD布料",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/一键处理MD布料.mel",
+    "source_sha256": "177d11861462c8cd491ada5afe33a282613f3cd71b803ba13f1d8a3cde925fbb",
+    "new_tool_id": "mesh.md_cloth_retopo",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:md_cloth_retopo",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "8a0b44240b72",
+    "source_name": "自动绑绳子工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/自动绑绳子工具.py",
+    "source_sha256": "8afbdb0e3f65b312a7e3b3f2eb49051204cb3738f6df594dff0b7ea1a654510e",
+    "new_tool_id": "curve.dynamic_rope",
+    "entrypoint": "ubik_maya_tools.features.dynamic_rope:create_rope",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "8a0b44240b72",
+    "source_name": "自动绑绳子工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/自动绑绳子工具.py",
+    "source_sha256": "8afbdb0e3f65b312a7e3b3f2eb49051204cb3738f6df594dff0b7ea1a654510e",
+    "new_tool_id": "curve.dynamic_rope_reset",
+    "entrypoint": "ubik_maya_tools.features.dynamic_rope:reset_rope",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "8a0b44240b72",
+    "source_name": "自动绑绳子工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/自动绑绳子工具.py",
+    "source_sha256": "8afbdb0e3f65b312a7e3b3f2eb49051204cb3738f6df594dff0b7ea1a654510e",
+    "new_tool_id": "curve.dynamic_rope_finish",
+    "entrypoint": "ubik_maya_tools.features.dynamic_rope:finish_rope",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "8a0b44240b72",
+    "source_name": "自动绑绳子工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/自动绑绳子工具.py",
+    "source_sha256": "8afbdb0e3f65b312a7e3b3f2eb49051204cb3738f6df594dff0b7ea1a654510e",
+    "new_tool_id": "curve.dynamic_rope_remove",
+    "entrypoint": "ubik_maya_tools.features.dynamic_rope:remove_rope",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "53f8382b85e9",
+    "source_name": "maya多边形切割工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/建模/maya多边形切割工具.mel",
+    "source_sha256": "4a6bea937a03ea000e17f63aeacb450ec4b21f79c8dd0dee14317f0ff992d813",
+    "new_tool_id": "mesh.cut_plane",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:create_cut_plane",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "53f8382b85e9",
+    "source_name": "maya多边形切割工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/建模/maya多边形切割工具.mel",
+    "source_sha256": "4a6bea937a03ea000e17f63aeacb450ec4b21f79c8dd0dee14317f0ff992d813",
+    "new_tool_id": "mesh.boolean_split",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:split_boolean",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.boolean_split",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:split_boolean",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.boolean",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:boolean",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.boolean_bake",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:bake_boolean",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.bake_pivot",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:bake_pivot",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.flip_mirror",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:flip_mirror",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "fabb0cfd94c1",
+    "source_name": "KTools_v1.00",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KTools_v1.00.mel",
+    "source_sha256": "2b524a6886b7ed4ff05af7d84e49905d3d986a2511174d8eb86e32679e39508b",
+    "new_tool_id": "mesh.select_edges",
+    "entrypoint": "ubik_maya_tools.features.mesh_modeling:select_edges",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "2ce6ef7df84d",
+    "source_name": "法线编辑助手",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/法线编辑助手.py",
+    "source_sha256": "3c9cca6d2fc4a9b588cfb9ecd1d0b00fd96e89c269ff227b894cca7bfbb7a376",
+    "new_tool_id": "mesh.normal_state",
+    "entrypoint": "ubik_maya_tools.features.mesh_normals:normal_state",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "2ce6ef7df84d",
+    "source_name": "法线编辑助手",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/法线编辑助手.py",
+    "source_sha256": "3c9cca6d2fc4a9b588cfb9ecd1d0b00fd96e89c269ff227b894cca7bfbb7a376",
+    "new_tool_id": "mesh.normal_direction",
+    "entrypoint": "ubik_maya_tools.features.mesh_normals:normal_direction",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "2ce6ef7df84d",
+    "source_name": "法线编辑助手",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/法线编辑助手.py",
+    "source_sha256": "3c9cca6d2fc4a9b588cfb9ecd1d0b00fd96e89c269ff227b894cca7bfbb7a376",
+    "new_tool_id": "mesh.normal_copy",
+    "entrypoint": "ubik_maya_tools.features.mesh_normals:copy_normal",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "2ce6ef7df84d",
+    "source_name": "法线编辑助手",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/法线编辑助手.py",
+    "source_sha256": "3c9cca6d2fc4a9b588cfb9ecd1d0b00fd96e89c269ff227b894cca7bfbb7a376",
+    "new_tool_id": "mesh.normal_paste",
+    "entrypoint": "ubik_maya_tools.features.mesh_normals:paste_normal",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "2ce6ef7df84d",
+    "source_name": "法线编辑助手",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/法线编辑助手.py",
+    "source_sha256": "3c9cca6d2fc4a9b588cfb9ecd1d0b00fd96e89c269ff227b894cca7bfbb7a376",
+    "new_tool_id": "mesh.transfer_attributes",
+    "entrypoint": "ubik_maya_tools.features.mesh_normals:transfer_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "78d41345607b",
+    "source_name": "从模型上提取曲线",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/从模型上提取曲线.py",
+    "source_sha256": "2ffdcb4f60fd8bbd89b4ec9cb68889ca63229533aaa12d77011843df21a32c43",
+    "new_tool_id": "curve.from_tubes",
+    "entrypoint": "ubik_maya_tools.features.curve_extract:curves_from_tubes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "7053a57c6d20",
+    "source_name": "曲线的枢轴点归于起点",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/曲线的枢轴点归于起点.mel",
+    "source_sha256": "fda97d34f9810c57333b4917497f40970ada8e908128b704d72faab8d939521b",
+    "new_tool_id": "curve.pivot_to_start",
+    "entrypoint": "ubik_maya_tools.features.curve_extract:pivot_to_start",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "82fc0404d1fc",
+    "source_name": "提取多边形的线大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/提取多边形的线大法.mel",
+    "source_sha256": "3e8ec45d40008b775a9bc9294bcb2ae7a7f51ade3ba4f898206f775ba3c4d0a6",
+    "new_tool_id": "curve.from_edge_loops",
+    "entrypoint": "ubik_maya_tools.features.curve_extract:curves_from_edge_loops",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "41f35cb01768",
+    "source_name": "一键提取模型交界曲线",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/一键提取模型交界曲线.mel",
+    "source_sha256": "b2a4ae56b709193b467ed7a6ce490a0f34e562ae1de2892070652ce74eddc3e4",
+    "new_tool_id": "curve.mesh_intersection",
+    "entrypoint": "ubik_maya_tools.features.curve_extract:mesh_intersection_curves",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "6497cc872d22",
+    "source_name": "克隆摄像机",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/特效/克隆摄像机.mel",
+    "source_sha256": "210b37e6130aa14161d4371457c3d80352f63220d507066ba935479898a1abf6",
+    "new_tool_id": "camera.clone_bake",
+    "entrypoint": "ubik_maya_tools.features.camera_clone:clone_camera",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "f476f35539da",
+    "source_name": "mayaWarpImg_03",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/mayaWarpImg_03.py",
+    "source_sha256": "d4556cd41d5e7186c3e967968b7bc5c37292c89898fa5e087c395d9f2b71c9d3",
+    "new_tool_id": "mesh.warp_textures",
+    "entrypoint": "ubik_maya_tools.features.texture_warp:warp_textures",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
+  },
+  {
+    "source_id": "f476f35539da",
+    "source_name": "mayaWarpImg_03",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/mayaWarpImg_03.py",
+    "source_sha256": "d4556cd41d5e7186c3e967968b7bc5c37292c89898fa5e087c395d9f2b71c9d3",
+    "new_tool_id": "mesh.uv_sets",
+    "entrypoint": "ubik_maya_tools.features.texture_warp:uv_sets",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "024-modeling-layout",
+    "validation_report": "reports/validation/batch024-modeling-layout.json",
+    "logic_record": "docs/batches/024-modeling-layout.md",
+    "source_license_notes": [
+      "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
+    ]
   }
 ]

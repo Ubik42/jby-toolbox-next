@@ -110,15 +110,13 @@
   ],
   "summary": {
     "source_total": 225,
-    "tools_registered": 320,
-    "sources_full": 136,
-    "sources_partial": 3,
+    "tools_registered": 351,
+    "sources_full": 149,
+    "sources_partial": 6,
     "sources_decided": 56,
-    "sources_pending": 30,
+    "sources_pending": 14,
     "pending_by_category": {
-      "动画": 14,
-      "建模": 11,
-      "特效": 5
+      "动画": 14
     }
   }
 }
