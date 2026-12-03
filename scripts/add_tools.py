@@ -15,6 +15,10 @@ ROOT = Path.cwd()
 spec = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'))
 b = ROOT/'src/ubik_maya_tools/core/builtins.py'
 text = b.read_text(encoding='utf-8')
+for t in spec['tools']:
+    line = next((l for l in text.split('\n') if l.startswith('    (%r,' % t['id'])), None)
+    if line and repr(t['entry']) not in line:
+        sys.exit('工具 id 已被其他入口占用：%s -> %s' % (t['id'], line.strip()))
 rows = ''.join('    (%r, %r, %r, %r, %r),\n' % (t['id'], t['label'], t['category'], t['entry'], tuple(t['sources']))
                for t in spec['tools'] if repr(t['id']) not in text)
 if spec.get('header') and rows:
