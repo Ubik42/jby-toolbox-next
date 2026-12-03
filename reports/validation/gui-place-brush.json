@@ -1,0 +1,26 @@
+{
+ "passed": [
+  "context-current",
+  "context-screen-space",
+  "ray-points-down",
+  "placed-one",
+  "placed-at-centre",
+  "stroke-undo"
+ ],
+ "failed": {},
+ "info": {
+  "space": "screen",
+  "ray": [
+   [
+    -1.7498663296555096e-05,
+    29.900000152308678,
+    0.009825467163410179
+   ],
+   [
+    -0.0001749866302864814,
+    -0.9999984616031505,
+    -0.0017453283391768797
+   ]
+  ]
+ }
+}
