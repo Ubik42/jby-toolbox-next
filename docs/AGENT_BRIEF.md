@@ -10,7 +10,7 @@
    - `{"status":"full"}` 已迁移；
    - `{"status":"partial","note":"缺什么"}`；
    - `{"status":"decided","decision":"中文说明：为何不迁移、证据、替代方案"}`（例如依赖已停产渲染器、只有加密载荷、与已有工具合并时写明合并到哪个工具 id）。
-   form 是 Python 字面量字符串，字段格式参照 `src/ubik_maya_tools/ui/forms.py`（`(name,label,'float'|'int'|'bool'|'text'|'choice'|'source'|'optional_number'|'optional_words', default, ...)`）。form 的 name 必须是入口函数的关键字参数。入口函数还应接受 `nodes=None`（为空时用当前选择），返回带 `changed`、`details`、`message` 的结果对象。
+   form 是 Python 字面量字符串，字段格式参照 `src/ubik_maya_tools/ui/forms.py`（`(name,label,'float'|'int'|'bool'|'text'|'choice'|'source'|'components'|'optional_number'|'optional_words', default, ...)`；'components' 的载入按钮读取当前所选组件）。form 的 name 必须是入口函数的关键字参数。入口函数还应接受 `nodes=None`（为空时用当前选择），返回带 `changed`、`details`、`message` 的结果对象。
 4. `docs/batches/NNN-<name>.md`：简短中文记录。每个来源一段：原文件路径、行数、关键行号、行为概述、迁移处理与差异。不写验证过程的流水账。
 
 不要修改 `builtins.py`、`forms.py`、`config/*`、`README.md`，不要 git 提交。合并由主开发者完成。

@@ -328,11 +328,14 @@ class ToolWindow(QtWidgets.QMainWindow):
                     row=QtWidgets.QHBoxLayout();row.addWidget(widget,1);load=QtWidgets.QPushButton('选择文件')
                     load.clicked.connect(lambda _checked=False,w=widget,save=(kind=='file_save'):self.choose_weight_file(w,save))
                     row.addWidget(load);self.source_loaders[name]=load;form.addRow(label,row)
-                elif kind in {'source','nodes'}:
+                elif kind in {'source','nodes','components'}:
                     row = QtWidgets.QHBoxLayout()
                     row.addWidget(widget,1)
                     load = QtWidgets.QPushButton('载入选择')
-                    load.clicked.connect(lambda _checked=False, w=widget, attr=(spec.id=='attribute.connect'), multiple=(kind=='nodes'): self.load_source(w,attr,multiple))
+                    if kind=='components':
+                        load.clicked.connect(lambda _checked=False, w=widget: self.load_components(w))
+                    else:
+                        load.clicked.connect(lambda _checked=False, w=widget, attr=(spec.id=='attribute.connect'), multiple=(kind=='nodes'): self.load_source(w,attr,multiple))
                     row.addWidget(load)
                     self.source_loaders[name]=load
                     form.addRow(label,row)
@@ -523,6 +526,15 @@ class ToolWindow(QtWidgets.QMainWindow):
             value+='.'+(channels[0] if channels else 'translateX')
         widget.setText(value)
 
+    def load_components(self,widget):
+        """Fill a components field with the current selection, components kept as ranges."""
+        from maya import cmds
+        selection=cmds.ls(selection=True) or []
+        if not selection:
+            self.show_error('请先选择组件或对象。')
+            return
+        widget.setText(' '.join(selection))
+
     def parameters(self):
         values={}
         for name,(kind,widget) in self.widgets.items():
@@ -531,7 +543,7 @@ class ToolWindow(QtWidgets.QMainWindow):
             elif kind in {'float','int'}: value=widget.value()
             elif kind in {'bezier','retention'}: value=widget.value()
             elif kind=='optional_number': value=float(widget.text()) if widget.text().strip() else None
-            elif kind in {'words','optional_words','nodes'}: value=widget.text().split() or (None if kind=='optional_words' else [])
+            elif kind in {'words','optional_words','nodes','components'}: value=widget.text().split() or (None if kind in {'optional_words','components'} else [])
             else: value=widget.text().strip()
             values[name]=value
         if self.current_tool_id=='attribute.reset' and values.get('attributes') is None:
