@@ -22,6 +22,14 @@ AriTools/MST_DATA/scripts/
 - AriUVAdsorption.mel (105 lines) L10-104 and AriUVAdsorptionMove.mel (161 lines) L14-160: move the
   partner UVs (or the whole partner shell, with rotation and scale) onto the selected seam UVs, then
   polyMergeUV -d 0.001.
+Batch 035 additions:
+- AriUVGridding.mel L446-578, L774-785: "selected UVs only" mode, completing the free corner of quads whose
+  other three corners already form a right angle.
+- AriUVScaleChecker.mel L144-312 verMode 2-4: scale the mesh piece, the whole mesh or the transform by
+  1 / UV factor; L351-369 Invalid Border; L576-588 live SelectionChanged refresh is a one-shot run here.
+- AriUVFit.mel L580-601 move shells by a value or fraction; L673-708 SavePlane reference plane export.
+- AriSymmetryChecker.mel (1042 lines) UV mode: L490-800 check, centre snap and distance move,
+  L330-479 topology walk, L236-328 UV from vertex symmetry.
 """
 import math
 import random
@@ -415,10 +423,73 @@ def _grid_shell(m, uvs, spacing, fit):
             for uv, p in moved.items()}, None
 
 
-def uv_gridding(nodes=None, spacing='world', fit='density'):
+def _complete_selected(m, selected, near=1e-5):
+    """Move only the selected UVs: each one that is the last free corner of a quad whose other three
+    corners form a right angle goes to the fourth rectangle corner, repeated until nothing changes
+    (AriUVGridding L446-530 FaceAlignment, L531-578 loop, L774-785 driver)."""
+    free, moved = set(selected), {}
+    faces = sorted({f for u in selected for f in m.uv_faces[u] if m.face_uvs[f] and len(m.face_uvs[f]) == 4})
+    changed = True
+    while changed:
+        changed = False
+        for face in faces:
+            fu = m.face_uvs[face]
+            unknown = [u for u in fu if u in free]
+            if len(unknown) != 1:
+                continue
+            k = fu.index(unknown[0])
+            prev, this, nxt = (m.pos[fu[(k + i) % 4]] for i in (1, 2, 3))
+            target = None
+            # 原 L500-511：前一角与本角 U 相同且本角与后一角 V 相同（或反之）时，补全对角。
+            if abs(prev[0] - this[0]) <= near and abs(this[1] - nxt[1]) <= near:
+                target = (nxt[0], prev[1])
+            if abs(prev[1] - this[1]) <= near and abs(this[0] - nxt[0]) <= near:
+                target = (prev[0], nxt[1])
+            if target is None:
+                continue
+            moved[unknown[0]] = target
+            m.pos[unknown[0]] = target  # 后续面以补全后的位置为准；写入前恢复。
+            free.discard(unknown[0])
+            changed = True
+    return moved, free
+
+
+def _uv_gridding_selected(nodes):
+    cmds = commands()
+    meshes = _meshes(_uv_components(nodes, masks=[35]))
+    plans, left = [], []
+    for m, uvs in meshes:
+        uvs = {u for u in uvs if u in m.uv_vtx}
+        original = {u: m.pos[u] for u in uvs}
+        moved, free = _complete_selected(m, uvs)
+        for u, p in original.items():
+            m.pos[u] = p
+        if moved:
+            plans.append((m, moved))
+        left += [f'{m.shape}.map[{a}:{b}]' for a, b in _ranges(free)]
+    if not plans:
+        raise ValueError('所选 UV 所在的四边面中，没有其余三个角已经对齐成直角的面。')
+    result = UvResult()
+    with atomic_undo_group('Ari UV 网格化（只移动所选 UV）', restore_selection=False):
+        for m, positions in plans:
+            m.write(positions)
+            result.changed.append(m.transform)
+            result.details.append({'mesh': m.transform, 'uvs': len(positions)})
+        # 原 L787：最后选中没有移动的 UV。
+        cmds.select(left, replace=True) if left else cmds.select(clear=True)
+    result.skipped = {'unmoved_uvs': len(cmds.ls(left, flatten=True))} if left else {}
+    moved = sum(d['uvs'] for d in result.details)
+    result.message = f'已补全 {moved} 个 UV' + (f'，{result.skipped["unmoved_uvs"]} 个无法补全的 UV 已选中。' if left else '。')
+    return result
+
+
+def uv_gridding(nodes=None, spacing='world', fit='density', scope='shell'):
     """Lay out each selected quad UV shell as an axis aligned grid (AriUVGridding)."""
-    if spacing not in ('world', 'keep', 'uniform') or fit not in ('density', 'bounds'):
-        raise ValueError('请选择有效的间距和尺寸方式。')
+    if spacing not in ('world', 'keep', 'uniform') or fit not in ('density', 'bounds') or \
+            scope not in ('shell', 'selected'):
+        raise ValueError('请选择有效的间距、尺寸和范围。')
+    if scope == 'selected':
+        return _uv_gridding_selected(nodes)
     meshes = _meshes(_uv_components(nodes))
     plans, skipped = [], {}
     for m, uvs in meshes:
@@ -555,6 +626,99 @@ def uv_shell_transform(nodes=None, operation='rotate_ccw', keep_bounds=True, see
     return result
 
 
+def _amount(text):
+    """'0.25' or a fraction '1/3' (AriUVFit_Move L586-587: value or fractions1 / fractions2)."""
+    try:
+        if '/' in str(text):
+            a, b = str(text).split('/')
+            value = float(a) / float(b)
+        else:
+            value = float(text)
+    except (ValueError, ZeroDivisionError):
+        value = float('nan')
+    if not math.isfinite(value) or abs(value) < EPS:
+        raise ValueError('移动距离应为不为 0 的数字或分数，例如 0.25 或 1/3。')
+    return value
+
+
+def uv_shell_move(nodes=None, direction='up', amount='1'):
+    """Move every UV shell that holds the selection by a fixed distance (AriUVFit_Move L580-601)."""
+    steps = {'up': (0, 1), 'down': (0, -1), 'left': (-1, 0), 'right': (1, 0)}
+    if direction not in steps:
+        raise ValueError('请选择有效的移动方向。')
+    value = _amount(amount)
+    du, dv = steps[direction][0] * value, steps[direction][1] * value
+    meshes = _meshes(_uv_components(nodes))
+    result = UvResult()
+    with atomic_undo_group('Ari UV 壳定距移动'):
+        for m, uvs in meshes:
+            shells = m.shells(uvs)
+            m.write({u: (m.pos[u][0] + du, m.pos[u][1] + dv) for shell in shells.values() for u in shell})
+            result.changed.append(m.transform)
+            result.details.append({'mesh': m.transform, 'shells': len(shells)})
+    result.message = f'已把 {sum(d["shells"] for d in result.details)} 个 UV 壳移动 {value:g}（U {du:g}，V {dv:g}）。'
+    return result
+
+
+def _boxes_from_text(text):
+    values = (text or '').replace(',', ' ').replace(';', ' ').split()
+    try:
+        values = [float(x) for x in values]
+    except ValueError:
+        values = [0.0]
+    if len(values) % 4:
+        raise ValueError('参考范围应为 4 的倍数个数：每组 U最小 V最小 U最大 V最大。')
+    boxes = [tuple(values[i:i + 4]) for i in range(0, len(values), 4)]
+    if any(b[2] <= b[0] or b[3] <= b[1] for b in boxes):
+        raise ValueError('参考范围的最大值应大于最小值。')
+    return boxes
+
+
+def uv_export_reference_plane(nodes=None, rect='', name='AriUVFitSavePlane'):
+    """Save reference boxes as a mesh: one quad per box, laid out at (u, 0, -v) with the box as its UVs
+    (AriUVFit_SavePlane L673-708; box list from AriUVFit_Get L409-474 with its 0.00001 duplicate test)."""
+    cmds = commands()
+    boxes = []
+    for transform, uvs in _uv_components(nodes).items():
+        m = _UvMesh(transform)
+        for shell in m.shells(uvs).values():
+            box = _bbox([m.pos[u] for u in shell])
+            if not any(all(abs(a - b) < 1e-5 for a, b in zip(box, old)) for old in boxes):
+                boxes.append(box)
+    boxes += _boxes_from_text(rect)
+    if not boxes:
+        raise ValueError('请选择参考 UV（或面），或填写参考范围。')
+    if any(b[2] - b[0] < EPS or b[3] - b[1] < EPS for b in boxes):
+        raise ValueError('有宽度或高度为零的参考范围，无法生成平面。')
+    if not (name or '').strip():
+        raise ValueError('请填写平面名称。')
+    result = UvResult()
+    with atomic_undo_group('Ari UV 导出参考平面', restore_selection=False):
+        planes = []
+        for u0, v0, u1, v1 in boxes:
+            plane = cmds.polyPlane(width=1, height=1, subdivisionsX=1, subdivisionsY=1, axis=(0, 1, 0),
+                                   createUVs=2, constructionHistory=False, name='ariUVFitSavePlaneWork')[0]
+            for vertex in range(4):
+                x, _, z = cmds.pointPosition(f'{plane}.vtx[{vertex}]', local=True)
+                u, v = (u0 if x < 0 else u1), (v0 if z > 0 else v1)
+                uv = cmds.polyListComponentConversion(f'{plane}.vtx[{vertex}]', toUV=True)
+                cmds.polyEditUV(uv, u=u, v=v, relative=False)
+                cmds.xform(f'{plane}.vtx[{vertex}]', objectSpace=True, translation=(u, 0, -v))
+            planes.append(plane)
+        if len(planes) > 1:
+            merged = cmds.polyUnite(planes, constructionHistory=False, mergeUVSets=1)[0]
+        else:
+            merged = planes[0]
+        merged = cmds.rename(merged, name.strip())
+        cmds.delete(merged, constructionHistory=True)
+        merged = cmds.ls(merged, long=True)[0]
+        cmds.select(merged, replace=True)
+    result.changed.append(merged)
+    result.details = [{'box': list(b)} for b in boxes]
+    result.message = f'已生成参考平面 {merged}，包含 {len(boxes)} 个范围。选择它的面即可作为“UV 壳适配到参考范围”的参考。'
+    return result
+
+
 # ---------------------------------------------------------------- pixel scale (AriUVPixelScale)
 
 def uv_pixel_scale(nodes=None, pixels=1.0, direction='grow', axis='both', pivot_u='center', pivot_v='center',
@@ -670,12 +834,86 @@ def _edge_samples(m, edges):
     return samples
 
 
-def uv_edge_texel_density(nodes=None, action='measure', texture_size=1024, target_pixels=512.0,
-                          per_length=100.0, axis='both', pivot='selection', space='world'):
-    """Measure the texel density of selected edges, or scale the touched shells to a target density."""
+MESH_ACTIONS = ('scale_mesh_shell', 'scale_mesh', 'scale_transform')
+
+
+def _vertex_shells(m):
+    """Connected vertex piece id per vertex (polyConvertToShell in AriUVScaleChecker L185)."""
+    parent = list(range(m.fn.numVertices))
+
+    def find(a):
+        while parent[a] != a:
+            parent[a] = parent[parent[a]]
+            a = parent[a]
+        return a
+    for verts in m.face_vtx:
+        for v in verts[1:]:
+            ra, rb = find(verts[0]), find(v)
+            if ra != rb:
+                parent[rb] = ra
+    return [find(v) for v in range(len(parent))]
+
+
+def _check_scale_plugs(transform):
     cmds = commands()
-    if action not in ('measure', 'scale') or axis not in ('both', 'u', 'v', 'edge') or \
-            pivot not in ('selection', 'shell', 'shell_min', 'origin') or space not in ('world', 'local'):
+    for attr in ('scaleX', 'scaleY', 'scaleZ'):
+        plug = f'{transform}.{attr}'
+        if cmds.getAttr(plug, lock=True) or cmds.listConnections(plug, source=True, destination=False):
+            raise ValueError(f'{transform}：缩放属性已锁定或有输入连接。')
+
+
+def _scale_geometry(transform, samples, action, factor_of, mesh_pivot):
+    """Plans that scale the geometry so the selected edges reach the target density
+    (AriUVScaleChecker shellScaleGo verMode 2-4, L184-L312: scale by 1 / UV factor)."""
+    from maya.api import OpenMaya as om
+    m = samples['mesh']
+    if action == 'scale_transform':
+        _check_writable(transform)
+        _check_scale_plugs(transform)
+    else:
+        _check_writable(transform)
+        _check_writable(m.shape)
+    world = m.fn.getPoints(om.MSpace.kWorld)
+    shell_of = _vertex_shells(m) if action == 'scale_mesh_shell' else None
+    groups = defaultdict(lambda: [0.0, 0.0, set()])  # length3d, uv length, selected vertices
+    for edge, length3d, pairs in samples['edges']:
+        va, vb = m.fn.getEdgeVertices(edge)
+        data = groups[shell_of[va] if shell_of else 0]
+        data[0] += length3d
+        data[1] += sum(math.dist(m.pos[a], m.pos[b]) for a, b in pairs) / len(pairs)
+        data[2] |= {va, vb}
+    plans = []
+    for key, (length3d, length_uv, chosen) in groups.items():
+        if length3d < EPS or length_uv < EPS:
+            continue
+        factor, density = factor_of(length_uv, length3d)
+        scale = 1.0 / factor
+        if action == 'scale_transform':
+            plans.append({'mesh': transform, 'target': transform, 'scale': scale, 'density': density})
+            continue
+        verts = [v for v in range(len(world)) if shell_of[v] == key] if shell_of else list(range(len(world)))
+        box_verts = chosen if mesh_pivot == 'selection' else verts
+        if mesh_pivot == 'object':
+            pivot = tuple(commands().xform(transform, query=True, worldSpace=True, scalePivot=True))
+        else:
+            # 原 L248-265：选择范围或壳的世界包围框中心。
+            lo = [min(world[v][i] for v in box_verts) for i in range(3)]
+            hi = [max(world[v][i] for v in box_verts) for i in range(3)]
+            pivot = tuple((a + b) / 2 for a, b in zip(lo, hi))
+        plans.append({'mesh': transform, 'target': [f'{m.shape}.vtx[{a}:{b}]' for a, b in _ranges(verts)],
+                      'scale': scale, 'pivot': pivot, 'density': density, 'vertices': len(verts)})
+    return plans
+
+
+def uv_edge_texel_density(nodes=None, action='measure', texture_size=1024, target_pixels=512.0,
+                          per_length=100.0, axis='both', pivot='selection', space='world', mesh_pivot='shell',
+                          ignore_seams=False):
+    """Measure the texel density of selected edges, scale the touched UV shells to a target density, or
+    scale the geometry (mesh piece, whole mesh or transform) so the existing UVs reach it."""
+    cmds = commands()
+    if action not in ('measure', 'scale') + MESH_ACTIONS or axis not in ('both', 'u', 'v', 'edge') or \
+            pivot not in ('selection', 'shell', 'shell_min', 'origin') or space not in ('world', 'local') or \
+            mesh_pivot not in ('selection', 'shell', 'object'):
         raise ValueError('请选择有效的操作、轴向、轴心和空间。')
     if texture_size < 1 or target_pixels <= 0 or per_length <= 0:
         raise ValueError('贴图尺寸、目标像素和长度必须大于 0。')
@@ -692,15 +930,28 @@ def uv_edge_texel_density(nodes=None, action='measure', texture_size=1024, targe
     result, plans = UvResult(), []
     total3d = total_uv = 0.0
     target = target_pixels / per_length
+    mesh_plans = []
+
+    def factor_of(length_uv, length3d):
+        density = texture_size * length_uv / length3d
+        return target / density, density * per_length
     for transform, ids in grouped.items():
         if action == 'scale':
             _check_writable(transform)
             _check_writable(_shape(transform))
         m = _UvMesh(transform, space)
-        shells = defaultdict(lambda: [0.0, 0.0, [], []])  # length3d, uv length, uvs, vectors
-        for edge, length3d, pairs in _edge_samples(m, ids):
+        samples = _edge_samples(m, ids)
+        if ignore_seams:
+            # 原 L351-369 Invalid Border：只统计两侧 UV 相连（只有一对 UV）的边。
+            samples = [s for s in samples if len(s[2]) == 1]
+        for edge, length3d, pairs in samples:
             total3d += length3d
             total_uv += sum(math.dist(m.pos[a], m.pos[b]) for a, b in pairs) / len(pairs)
+        if action in MESH_ACTIONS:
+            mesh_plans += _scale_geometry(transform, {'mesh': m, 'edges': samples}, action, factor_of, mesh_pivot)
+            continue
+        shells = defaultdict(lambda: [0.0, 0.0, [], []])  # length3d, uv length, uvs, vectors
+        for edge, length3d, pairs in samples:
             for a, b in pairs:
                 data = shells[m.shell[a]]
                 data[0] += length3d
@@ -740,7 +991,25 @@ def uv_edge_texel_density(nodes=None, action='measure', texture_size=1024, targe
     if total3d < EPS:
         raise ValueError('所选边没有 UV 或长度为零。')
     overall = texture_size * total_uv / total3d * per_length
-    if action == 'scale':
+    if action in MESH_ACTIONS:
+        if not mesh_plans:
+            raise ValueError('所选边没有可用的 UV 长度。')
+        with atomic_undo_group('Ari 按纹素密度缩放模型'):
+            for plan in mesh_plans:
+                s = plan['scale']
+                if action == 'scale_transform':
+                    # 原 L302-307：相对缩放变换节点。
+                    cmds.scale(s, s, s, plan['target'], relative=True)
+                else:
+                    # 原 L309-310：以轴心相对缩放顶点。
+                    cmds.scale(s, s, s, plan['target'], relative=True, pivot=plan['pivot'])
+                if plan['mesh'] not in result.changed:
+                    result.changed.append(plan['mesh'])
+        result.details = [{k: v for k, v in p.items() if k != 'target'} for p in mesh_plans]
+        unit = {'scale_mesh_shell': '个模型块', 'scale_mesh': '个模型', 'scale_transform': '个变换节点'}[action]
+        result.message = (f'原密度 {overall:.2f} 像素/{per_length:g} 单位；已缩放 {len(mesh_plans)} {unit}，'
+                          f'使所选边达到 {target_pixels:g} 像素/{per_length:g} 单位。')
+    elif action == 'scale':
         with atomic_undo_group('Ari UV 边纹素密度'):
             for m, positions in plans:
                 m.write(positions)
@@ -841,3 +1110,194 @@ def uv_snap_sew(nodes=None, mode='uvs', keep='selected', offset_u=0.0, offset_v=
             result.details.append({'mesh': m.transform, 'moved_uvs': len(positions)})
     result.message = f'已移动 {sum(d["moved_uvs"] for d in result.details)} 个 UV' + ('并合并接缝。' if merge else '。')
     return result
+
+
+# ---------------------------------------------------------------- UV symmetry (AriSymmetryChecker UV mode)
+
+def _box_matches(points, others, tolerance):
+    """{i: [j, ...]} where every coordinate of others[j] is within tolerance of points[i]
+    (AriSymmetryChecker_valMuch L147-155), using a grid of cells instead of the original full scan."""
+    size = max(tolerance, 1e-9)
+    cells = defaultdict(list)
+    for j, q in enumerate(others):
+        cells[tuple(math.floor(c / size) for c in q)].append(j)
+    result = {}
+    for i, p in enumerate(points):
+        base = [math.floor(c / size) for c in p]
+        found = []
+        for offset in _offsets(len(p)):
+            for j in cells.get(tuple(b + o for b, o in zip(base, offset)), ()):
+                if all(abs(a - b) <= tolerance for a, b in zip(p, others[j])):
+                    found.append(j)
+        result[i] = sorted(found)
+    return result
+
+
+def _offsets(n):
+    if n == 0:
+        return [()]
+    return [(o,) + rest for o in (-1, 0, 1) for rest in _offsets(n - 1)]
+
+
+def _uv_sides(m, uvs, axis, centre, tolerance):
+    """Split UVs into centre / plus / minus by their distance to the centre line (L582-622)."""
+    zero, plus, minus = [], [], []
+    for u in sorted(uvs):
+        d = m.pos[u][axis] - centre
+        (zero if abs(d) <= tolerance else plus if d > 0 else minus).append(u)
+    return zero, plus, minus
+
+
+def _mirror(point, axis, centre):
+    p = list(point)
+    p[axis] = 2 * centre - p[axis]
+    return tuple(p)
+
+
+def _uv_check(m, uvs, axis, centre, tolerance, side_tolerance=None):
+    """Match plus UVs with mirrored minus UVs; returns plus, minus, matches and counts (L642-768)."""
+    _, plus, minus = _uv_sides(m, uvs, axis, centre, tolerance if side_tolerance is None else side_tolerance)
+    matches = _box_matches([m.pos[u] for u in plus], [_mirror(m.pos[u], axis, centre) for u in minus], tolerance)
+    minus_count = defaultdict(int)
+    for found in matches.values():
+        for j in found:
+            minus_count[j] += 1
+    asym_plus = [u for i, u in enumerate(plus) if len(matches[i]) != 1]
+    asym_minus = [u for j, u in enumerate(minus) if minus_count[j] != 1]
+    return plus, minus, matches, minus_count, asym_plus, asym_minus
+
+
+def _neighbours(m, uvs, mode):
+    """UVs around a set (AriSymmetryChecker_CircumferenceUV L183-195): by UV edge (0) or by face (1)."""
+    found = set()
+    for u in uvs:
+        if mode == 0:
+            found |= m.nbrs[u]
+        else:
+            for f in m.uv_faces[u]:
+                found |= set(m.face_uvs[f])
+    return found - set(uvs)
+
+
+def _uv_topology(m, asym_plus, asym_minus, axis, centre, tolerance, keep_plus, steps):
+    """Fix asymmetric UVs by walking out from already symmetric neighbours (GoSymmetryTP L330-479)."""
+    plus, minus = set(asym_plus), set(asym_minus)
+    moved, totals = {}, [None, None]
+    for ii in range(steps * 2):
+        mode = ii % 2
+        if not plus or totals[0] == totals[1] == len(plus):
+            break
+        totals[mode] = len(plus)
+        ext_plus, ext_minus = sorted(_neighbours(m, plus, mode)), sorted(_neighbours(m, minus, mode))
+        found = _box_matches([_mirror(m.pos[u], axis, centre) for u in ext_plus], [m.pos[u] for u in ext_minus],
+                             tolerance)
+        pairs = [(ext_plus[i], ext_minus[js[0]]) for i, js in found.items() if js]
+        main_set, sub_set = (plus, minus) if keep_plus else (minus, plus)
+        done_main, done_sub = set(), set()
+        for p, q in pairs:
+            main, sub = (p, q) if keep_plus else (q, p)
+            candidates = _neighbours(m, [sub], mode) & sub_set
+            if len(candidates) != 1:
+                continue
+            sources = sorted(_neighbours(m, [main], mode) & main_set)
+            if not sources:
+                continue
+            target = next(iter(candidates))
+            m.pos[target] = _mirror(m.pos[sources[0]], axis, centre)
+            moved[target] = m.pos[target]
+            done_main.add(sources[0])
+            done_sub.add(target)
+        main_set -= done_main
+        sub_set -= done_sub
+    return moved
+
+
+def uv_symmetry(nodes=None, action='check', uv_axis='u', centre=None, keep='plus', tolerance=0.0001,
+                move_tolerance=0.001, centre_tolerance=0.001, steps=10, axis='X', vertex_tolerance=0.001):
+    """Check and fix the left/right symmetry of UVs about a U or V line (AriSymmetryChecker, UV mode)."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    if action not in ('check', 'centre', 'distance', 'topology', 'from_vertices') or uv_axis not in ('u', 'v') \
+            or keep not in ('plus', 'minus') or axis not in ('X', 'Y', 'Z'):
+        raise ValueError('请选择有效的操作、UV 轴、固定侧和对称轴。')
+    if min(tolerance, move_tolerance, centre_tolerance, vertex_tolerance) < 0 or type(steps) is not int or steps < 1:
+        raise ValueError('容差不能为负数，步数应为不小于 1 的整数。')
+    selection = _uv_components(nodes)
+    meshes = _meshes(selection) if action != 'check' else [(_UvMesh(t), u) for t, u in selection.items()]
+    if not meshes:
+        raise ValueError('请选择模型、面或 UV。')
+    k = 0 if uv_axis == 'u' else 1
+    keep_plus = keep == 'plus'
+    if centre is None:
+        # 原 L210-234 Get：所选 UV 在该方向上的包围框中点。
+        values = [m.pos[u][k] for m, uvs in meshes for u in uvs if u in m.uv_vtx]
+        centre = (min(values) + max(values)) / 2
+    result, plans, left = UvResult(), [], []
+    for m, uvs in meshes:
+        uvs = {u for u in uvs if u in m.uv_vtx}
+        original = list(m.pos)
+        moved = {}
+        if action in ('centre', 'distance', 'topology'):
+            # 原 L594-608：中心范围内的 UV 吸附到中心线。
+            for u in _uv_sides(m, uvs, k, centre, centre_tolerance)[0]:
+                p = list(m.pos[u])
+                p[k] = centre
+                m.pos[u] = moved[u] = tuple(p)
+        if action == 'distance':
+            # 原 L642-689 与 L690-704：移动范围内只有一个对应点的 UV 移到对侧的精确镜像位置。
+            plus, minus, matches, minus_count, _, _ = _uv_check(m, uvs, k, centre, move_tolerance, centre_tolerance)
+            if keep_plus:
+                for i, js in matches.items():
+                    for j in js:
+                        if minus_count[j] == 1:
+                            m.pos[minus[j]] = moved[minus[j]] = _mirror(m.pos[plus[i]], k, centre)
+            else:
+                for i, js in matches.items():
+                    if len(js) == 1:
+                        m.pos[plus[i]] = moved[plus[i]] = _mirror(m.pos[minus[js[0]]], k, centre)
+        elif action == 'topology':
+            _, _, _, _, asym_plus, asym_minus = _uv_check(m, uvs, k, centre, tolerance, centre_tolerance)
+            moved.update(_uv_topology(m, asym_plus, asym_minus, k, centre, tolerance, keep_plus, steps))
+        elif action == 'from_vertices':
+            # 原 L236-328：非对称 UV 按模型顶点的左右对应关系镜像到对侧（对侧顶点只有一个 UV 时）。
+            _, _, _, _, asym_plus, asym_minus = _uv_check(m, uvs, k, centre, tolerance)
+            source, target = (asym_plus, asym_minus) if keep_plus else (asym_minus, asym_plus)
+            index = AXES_INDEX[axis]
+            pivot = cmds.getAttr(m.transform + '.scalePivot')[0][index]
+            local = m.fn.getPoints(om.MSpace.kObject)
+            target_vertices = sorted({m.uv_vtx[u] for u in target})
+            found = _box_matches([tuple(local[m.uv_vtx[u]])[:3] for u in source],
+                                 [_mirror(tuple(local[v])[:3], index, pivot) for v in target_vertices],
+                                 vertex_tolerance)
+            for i, js in found.items():
+                if not js:
+                    continue
+                partner = m.vtx_uvs[target_vertices[js[0]]]
+                if len(partner) == 1:
+                    u = next(iter(partner))
+                    m.pos[u] = moved[u] = _mirror(m.pos[source[i]], k, centre)
+        _, _, _, _, asym_plus, asym_minus = _uv_check(m, uvs, k, centre, tolerance)
+        asym = asym_plus + asym_minus
+        left += [f'{m.shape}.map[{a}:{b}]' for a, b in _ranges(asym)]
+        if moved:
+            m.pos = original
+            plans.append((m, moved))
+        result.details.append({'mesh': m.transform, 'moved_uvs': len(moved), 'asymmetric_plus': len(asym_plus),
+                               'asymmetric_minus': len(asym_minus)})
+    with atomic_undo_group('Ari UV 对称', restore_selection=False):
+        for m, moved in plans:
+            m.write(moved)
+            result.changed.append(m.transform)
+        # 原 L785-786：最后选中仍然不对称的 UV。
+        cmds.select(left, replace=True) if left else cmds.select(clear=True)
+    asym = sum(d['asymmetric_plus'] + d['asymmetric_minus'] for d in result.details)
+    moved = sum(d['moved_uvs'] for d in result.details)
+    line = f'{"U" if k == 0 else "V"} = {centre:g}'
+    if action == 'check':
+        result.message = f'以 {line} 为中心：{asym} 个 UV 不对称（已选中）。' if asym else f'以 {line} 为中心，所选 UV 对称。'
+    else:
+        result.message = f'以 {line} 为中心：移动了 {moved} 个 UV，剩余 {asym} 个不对称 UV（已选中）。'
+    return result
+
+
+AXES_INDEX = {'X': 0, 'Y': 1, 'Z': 2}

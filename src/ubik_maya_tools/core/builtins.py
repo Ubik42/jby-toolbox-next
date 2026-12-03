@@ -510,6 +510,11 @@ TOOLS = (
     ('mesh.quick_pivot', '快速枢轴', '建模', 'features.hard_surface_loops:quick_pivot', ('c0a69133c98c',)),
     ('mesh.slit_edges', '沿点切缝', '建模', 'features.hard_surface_slit:slit_edges', ('638455e24648',)),
     ('mesh.slit_draw_tool', '切缝绘制工具', '建模', 'features.hard_surface_slit:slit_draw_tool', ('638455e24648',)),
+    # features.ari_uv / ari_modeling (batch 035 Ari UV gaps)
+    ('uv.shell_move', 'UV 壳定距移动', '建模', 'features.ari_uv:uv_shell_move', ('631db94e269e',)),
+    ('uv.export_reference_plane', '导出 UV 参考平面', '建模', 'features.ari_uv:uv_export_reference_plane', ('631db94e269e',)),
+    ('uv.symmetry', 'UV 左右对称检查与修正', '建模', 'features.ari_uv:uv_symmetry', ('631db94e269e',)),
+    ('mesh.select_irregular_quads', '选择异形四边面', '建模', 'features.ari_modeling:select_irregular_quads', ('631db94e269e',)),
 )
 
 

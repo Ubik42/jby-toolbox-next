@@ -11466,5 +11466,85 @@
     "source_license_notes": [
       "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
     ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.shell_move",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_shell_move",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "035-ari-uv-gaps",
+    "validation_report": "reports/validation/batch035-ari-uv-gaps.json",
+    "logic_record": "docs/batches/035-ari-uv-gaps.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.export_reference_plane",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_export_reference_plane",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "035-ari-uv-gaps",
+    "validation_report": "reports/validation/batch035-ari-uv-gaps.json",
+    "logic_record": "docs/batches/035-ari-uv-gaps.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "uv.symmetry",
+    "entrypoint": "ubik_maya_tools.features.ari_uv:uv_symmetry",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "035-ari-uv-gaps",
+    "validation_report": "reports/validation/batch035-ari-uv-gaps.json",
+    "logic_record": "docs/batches/035-ari-uv-gaps.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
+  },
+  {
+    "source_id": "631db94e269e",
+    "source_name": "UV工具集",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/AriTools/建模/UV工具集.mel",
+    "source_sha256": "b3ffbd4b549cbb7533115aef538dcc5cd5a6bfb1b3dc3c6ad23e03c96cf55801",
+    "new_tool_id": "mesh.select_irregular_quads",
+    "entrypoint": "ubik_maya_tools.features.ari_modeling:select_irregular_quads",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "035-ari-uv-gaps",
+    "validation_report": "reports/validation/batch035-ari-uv-gaps.json",
+    "logic_record": "docs/batches/035-ari-uv-gaps.md",
+    "source_license_notes": [
+      "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
+    ]
   }
 ]

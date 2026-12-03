@@ -13,6 +13,8 @@ AriTools/MST_DATA/scripts/
 - AriMirror.mel (1163 lines) L576-598 and L722-849: faces whose vertices lie on both sides of the
   object's symmetry plane (scale pivot), and the fix that moves the single vertex on the minority side
   onto the plane, repeated until nothing changes (at most 50 passes).
+- AriPolygonCounter.mel L100-109 and L408-488 (batch 035): irregular quads, a corner wider than a
+  threshold, a fold across a diagonal (non-planar) or a concave corner.
 """
 import math
 from collections import defaultdict
@@ -238,4 +240,60 @@ def center_crossing_faces(nodes=None, mode='select', axis='X', tolerance=0.001):
         result.message = f'已把 {moved} 个顶点移到对称平面，剩余 {faces} 个跨越中心的面。'
     else:
         result.message = f'找到 {faces} 个跨越 {axis} 中心的面。' if faces else f'没有跨越 {axis} 中心的面。'
+    return result
+
+
+def _foot(a1, a2, b):
+    """Foot of the perpendicular from b onto line a1-a2 (tyokusenTen, AriPolygonCounter L100-109)."""
+    d = a2 - a1
+    t = ((b - a1) * d) / (d * d)
+    return a1 + d * t
+
+
+def _quad_flags(p, wide_angle, planar_angle):
+    """(wide corner, non-planar, concave) for one quad (AriPolygonCounter GetFace L418-488)."""
+    wide = any(math.degrees((p[i - 1] - p[i]).angle(p[(i + 1) % 4] - p[i])) > wide_angle for i in range(4))
+    nonplanar = concave = False
+    for a, b, c, d in ((1, 3, 0, 2), (0, 2, 1, 3)):
+        x, y = p[c] - _foot(p[a], p[b], p[c]), p[d] - _foot(p[a], p[b], p[d])
+        if x.length() < 1e-12 or y.length() < 1e-12:
+            continue
+        fold = math.degrees(x.angle(y))
+        # 原 L455-473：沿对角线的两侧夹角在 (阈值, 180-阈值) 之间为不平面；小于 90 度为凹面。
+        nonplanar |= planar_angle < fold < 180 - planar_angle
+        concave |= fold < 90
+    return wide or concave, nonplanar, concave
+
+
+def select_irregular_quads(nodes=None, kind='wide', wide_angle=160.0, planar_angle=50.0):
+    """Select quads with a wide corner, a strong fold (non-planar) or a concave corner (AriPolygonCounter)."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    if kind not in ('wide', 'nonplanar', 'concave'):
+        raise ValueError('请选择有效的检查内容。')
+    if not 0 < wide_angle < 180 or not 0 <= planar_angle < 90:
+        raise ValueError('广角阈值应在 0–180 度之间，不平面阈值应在 0–90 度之间。')
+    items = cmds.ls(selection=True, long=True) if nodes is None else cmds.ls(nodes, long=True)
+    grouped = _grouped(cmds.polyListComponentConversion(items, toFace=True) or [], 34, '.f[')
+    if not grouped:
+        raise ValueError('请选择多边形模型或面。')
+    pick = {'wide': 0, 'nonplanar': 1, 'concave': 2}[kind]
+    result, components = UvResult(), []
+    for transform, faces in grouped.items():
+        fn = _fn(_shape(transform))
+        points = fn.getPoints(om.MSpace.kObject)  # 原 L424-427 使用 pointPosition -l。
+        found = []
+        for face in sorted(faces):
+            verts = fn.getPolygonVertices(face)
+            if len(verts) == 4 and _quad_flags([om.MVector(points[v]) for v in verts], wide_angle, planar_angle)[pick]:
+                found.append(face)
+        components += [f'{transform}.f[{a}:{b}]' for a, b in _ranges(found)]
+        if found:
+            result.changed.append(transform)
+        result.details.append({'mesh': transform, 'faces': len(found)})
+    with atomic_undo_group('选择异形四边面', restore_selection=False):
+        cmds.select(components, replace=True) if components else cmds.select(clear=True)
+    total = sum(d['faces'] for d in result.details)
+    name = {'wide': '有广角或凹角的四边面', 'nonplanar': '不平面的四边面', 'concave': '凹四边面'}[kind]
+    result.message = f'找到 {total} 个{name}。' if total else f'没有{name}。'
     return result
