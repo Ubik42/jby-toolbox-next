@@ -10,9 +10,9 @@ nose, bulge, eye, cheek and brow builders. The generic parts are re-implemented 
 - selection.py 25-77 + lip.py/brow.py: an edge loop becomes a guide curve (closed loops split into
   upper and lower halves at the outer corners) with controls and joints riding on it;
 - eye.py 409-489: eye joints aimed at per-eye targets under one shared aim control.
-The lip blendshape library (lip.py 311-606, 24 targets with fixed driven-key values), the preset weight
-tables in face/weights/*.json, cheek bulge/puffer volume, eyelid surfaces and the picture UI are not
-migrated (see docs/batches/033-mixamo-retopo.md).
+Lips with the 24 mouth shapes, eyelids, cheeks, tongue and teeth are in face_parts.py (batch 037). The preset
+weight tables in face/weights/*.json fit only the original's generated planes and are not migrated
+(see docs/batches/033-mixamo-retopo.md and 037-face-rig-gaps.md).
 """
 from dataclasses import dataclass, field
 import math
@@ -130,15 +130,16 @@ def _guide_curves(nodes, cmds):
         low = min(range(count), key=lambda i: cvs[i].x); high = max(range(count), key=lambda i: cvs[i].x)
         if low == high:
             raise ValueError('环形边的左右端点重合，无法分为上下两段。')
-        cmds.rebuildCurve(curve, constructionHistory=False, replaceOriginal=True, rebuildType=0, keepRange=2,
-                          keepControlPoints=True, degree=1)
-        pieces = cmds.detachCurve(curve + f'.u[{low}]', curve + f'.u[{high}]', constructionHistory=False,
-                                  replaceOriginal=False)
-        pieces = [_long(p) for p in pieces if cmds.listRelatives(p, shapes=True, type='nurbsCurve')]
+        # selection.py 46-68: walk the loop from the leftmost to the rightmost point and back. Building the halves
+        # from the point list also works when the loop's seam is not at either end (detachCurve gave three pieces).
+        loop = cvs[low:] + cvs[:low]
+        split = (high - low) % count
+        halves = [loop[:split + 1], loop[split:] + loop[:1]]
         cmds.delete(curve)
-        mid = lambda p: sum(cmds.pointPosition(c, world=True)[1] for c in cmds.ls(p + '.cv[*]', flatten=True))
+        pieces = [_long(cmds.curve(degree=1, point=[tuple(p) for p in half])) for half in halves]
+        mid = lambda p: sum(cmds.pointPosition(c, world=True)[1] for c in cmds.ls(p + '.cv[*]', flatten=True)) / len(cmds.ls(p + '.cv[*]', flatten=True))
         pieces.sort(key=mid, reverse=True)
-        result += list(zip(pieces[:2], ('Up', 'Dn')))
+        result += list(zip(pieces, ('Up', 'Dn')))
     for curve, _ in result:
         shape = cmds.listRelatives(curve, shapes=True, fullPath=True)[0]
         first = cmds.pointPosition(shape + '.cv[0]', world=True)[0]

@@ -555,8 +555,8 @@
   "note": "以 mesh.geo_group、mesh.rebuild_clean、scene.rig_cleanup、name.unique、name.shapes、name.strip_namespace 实现；OBJ 导出再导入改为场景内复制网格数据，objExport 插件和临时文件不再需要。"
  },
  "5085df9c7437": {
-  "status": "partial",
-  "note": "已独立实现通用部件：下颌控制（rig.face_jaw）、边线/环形边转上下曲线并生成控制器与关节（rig.face_curve_joints）、眼球瞄准（rig.eye_aim）。未迁移：lip.py 311-606 的 24 个嘴型 blendShape 与固定驱动关键帧数值、face/weights/*.json 预设权重表（只适用于工具自己生成的固定拓扑面片）、颊部鼓起/鼓腮体积（bulge.py、check.py）、眼睑曲面与上下眼睑碰撞（eye.py 44-320）、舌头与牙齿、图片按钮界面。这些部分依赖约 30 个固定内部名称（actions.find_node_by_name 与 |FaceGroup| 绝对路径）；替代方案：次级控制用 rig.secondary_controls，嘴型修正用 corrective/blendShape 相关工具，表情面板用 controller.face_frame。"
+  "status": "full",
+  "note": "通用部件已全部独立实现，不依赖原插件约 30 个固定节点名：下颌（rig.face_jaw）、边线曲线关节（rig.face_curve_joints，同时覆盖 brow.py、nose.py 与 eye.py 320-406 的眼眶外圈控制）、眼球瞄准（rig.eye_aim）、嘴唇关节与 24 个嘴型及原驱动值、嘴角衰减、zip 闭唇、下颌跟随（rig.face_lips，驱动范围为 driveRange 属性）、眼睑与 blink/碰撞/眼球跟随（rig.face_eyelids）、鼓腮与脸颊控制及嘴角跟随体积（rig.face_cheeks）、舌头（rig.face_tongue）、上下牙（rig.face_teeth）。排除：face/weights/*.json 预设权重表（14 个文件，按原插件生成的固定拓扑面片与固定影响顺序展开的扁平权重列表，例如 LipPolygon 为 56 点 × 8 影响；本工程的部件不生成这些面片，蒙皮权重改用已有 weight.* / skin.* 工具绘制或传递）；targes.py 拆分左右 U/E 嘴型（本实现的 U/E 嘴型本来按左右分开）；perseus.py 与图片按钮界面、更新次级显示等界面辅助。"
  },
  "df7cc0569966": {
   "status": "full"

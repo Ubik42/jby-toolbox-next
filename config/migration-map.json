@@ -11546,5 +11546,105 @@
     "source_license_notes": [
       "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
     ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_lips",
+    "entrypoint": "ubik_maya_tools.features.face_parts:create_lip_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "037-face-rig-gaps",
+    "validation_report": "reports/validation/batch037-face-rig-gaps.json",
+    "logic_record": "docs/batches/037-face-rig-gaps.md",
+    "source_license_notes": [
+      "The face plug-in has no author or licence text. Behaviour re-implemented independently; the driver values and mouth-shape offsets of lip.py are recorded as data; no code or preset weight files copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_eyelids",
+    "entrypoint": "ubik_maya_tools.features.face_parts:create_eyelid_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "037-face-rig-gaps",
+    "validation_report": "reports/validation/batch037-face-rig-gaps.json",
+    "logic_record": "docs/batches/037-face-rig-gaps.md",
+    "source_license_notes": [
+      "The face plug-in has no author or licence text. Behaviour re-implemented independently; the driver values and mouth-shape offsets of lip.py are recorded as data; no code or preset weight files copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_cheeks",
+    "entrypoint": "ubik_maya_tools.features.face_parts:create_cheek_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "037-face-rig-gaps",
+    "validation_report": "reports/validation/batch037-face-rig-gaps.json",
+    "logic_record": "docs/batches/037-face-rig-gaps.md",
+    "source_license_notes": [
+      "The face plug-in has no author or licence text. Behaviour re-implemented independently; the driver values and mouth-shape offsets of lip.py are recorded as data; no code or preset weight files copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_tongue",
+    "entrypoint": "ubik_maya_tools.features.face_parts:create_tongue_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "037-face-rig-gaps",
+    "validation_report": "reports/validation/batch037-face-rig-gaps.json",
+    "logic_record": "docs/batches/037-face-rig-gaps.md",
+    "source_license_notes": [
+      "The face plug-in has no author or licence text. Behaviour re-implemented independently; the driver values and mouth-shape offsets of lip.py are recorded as data; no code or preset weight files copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_teeth",
+    "entrypoint": "ubik_maya_tools.features.face_parts:create_teeth_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "037-face-rig-gaps",
+    "validation_report": "reports/validation/batch037-face-rig-gaps.json",
+    "logic_record": "docs/batches/037-face-rig-gaps.md",
+    "source_license_notes": [
+      "The face plug-in has no author or licence text. Behaviour re-implemented independently; the driver values and mouth-shape offsets of lip.py are recorded as data; no code or preset weight files copied."
+    ]
   }
 ]

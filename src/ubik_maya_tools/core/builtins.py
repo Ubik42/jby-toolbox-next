@@ -515,6 +515,12 @@ TOOLS = (
     ('uv.export_reference_plane', '导出 UV 参考平面', '建模', 'features.ari_uv:uv_export_reference_plane', ('631db94e269e',)),
     ('uv.symmetry', 'UV 左右对称检查与修正', '建模', 'features.ari_uv:uv_symmetry', ('631db94e269e',)),
     ('mesh.select_irregular_quads', '选择异形四边面', '建模', 'features.ari_modeling:select_irregular_quads', ('631db94e269e',)),
+    # features.face_parts（批次 037 表情插件剩余部件：嘴唇嘴型、眼睑、脸颊鼓腮、舌头、牙齿）
+    ('rig.face_lips', '面部嘴唇与嘴型绑定', '绑定', 'features.face_parts:create_lip_rig', ('5085df9c7437',)),
+    ('rig.face_eyelids', '面部眼睑与眨眼绑定', '绑定', 'features.face_parts:create_eyelid_rig', ('5085df9c7437',)),
+    ('rig.face_cheeks', '面部鼓腮与脸颊控制', '绑定', 'features.face_parts:create_cheek_rig', ('5085df9c7437',)),
+    ('rig.face_tongue', '面部舌头关节链', '绑定', 'features.face_parts:create_tongue_rig', ('5085df9c7437',)),
+    ('rig.face_teeth', '面部上下牙控制', '绑定', 'features.face_parts:create_teeth_rig', ('5085df9c7437',)),
 )
 
 
