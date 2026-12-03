@@ -561,7 +561,9 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.result.clear()
             for root,data in getattr(result,'mappings',{}).items():
                 self.add_result(root.rsplit('|',1)[-1],f"接收：{data['receiver']} · {data['descendants']} 个子级影响骨骼",root)
-            for node in result.changed:
+            changed=list(getattr(result,'changed',[]) or [])
+            skipped=dict(getattr(result,'skipped',{}) or {})
+            for node in changed:
                 if self.current_tool_id in {'spring.controller_bind','spring.controller_inspect'}:
                     data=result.details[node];root=QtWidgets.QTreeWidgetItem(self.result,[node.rsplit('|',1)[-1],f"{len(data['controllers'])} 个控制器 · 参考范围 {data['reference_range'][0]:g}–{data['reference_range'][1]:g}"]);root.setToolTip(0,node)
                     for ctrl,proxy in zip(data['controllers'],data['proxies']):
@@ -590,10 +592,16 @@ class ToolWindow(QtWidgets.QMainWindow):
                 from maya import cmds
                 self.space_timeline_ids=[cmds.ls(item['control'],uuid=True)[0] for item in result.details]
                 self.space_timeline.set_current_time(cmds.currentTime(query=True))
-            for node,reason in result.skipped.items():
+            details=getattr(result,'details',None)
+            if not changed and isinstance(details,list):
+                for data in details[:500]:
+                    if isinstance(data,dict) and data:
+                        values=list(data.values())
+                        self.add_result(str(values[0]).rsplit('|',1)[-1],' · '.join(f'{k}={v}' for k,v in list(data.items())[1:]))
+            for node,reason in skipped.items():
                 self.add_result(node.rsplit('|',1)[-1],'已跳过 · '+reason,node)
             self.display_weight_rows(getattr(result,'weights',{}))
-            self.status.setText(f'执行完成 · {len(result.changed)} 项已处理，{len(result.skipped)} 项已跳过。')
+            self.status.setText(f'执行完成 · {len(changed)} 项已处理，{len(skipped)} 项已跳过。')
             if getattr(result,'message',''):self.status.setText(result.message)
             try:
                 self._save_log(result)
@@ -738,7 +746,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         folder=root/'reports/runtime-logs'
         folder.mkdir(parents=True,exist_ok=True)
         row={'time':datetime.now(timezone.utc).isoformat(),'tool':self.current_tool_id,
-             'changed':result.changed,'skipped':result.skipped}
+             'changed':list(getattr(result,'changed',[]) or []),'skipped':dict(getattr(result,'skipped',{}) or {})}
         with (folder/'operations.jsonl').open('a',encoding='utf-8') as stream:
             stream.write(json.dumps(row,ensure_ascii=False)+'\n')
 
