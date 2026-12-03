@@ -10246,5 +10246,265 @@
     "source_license_notes": [
       "AriTools by Ari (cgjishu.net): MEL headers carry author only, no license; independent reimplementation."
     ]
+  },
+  {
+    "source_id": "9b3c4f03c0ba",
+    "source_name": "Mixamo_Auto_Control_Rig_v_1_6_0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/Mixamo_Auto_Control_Rig_v_1_6_0.py",
+    "source_sha256": "9fe86aaae84a6257db15283f3a0d560a52cb043931cbfbf6868fabee9ab120c9",
+    "new_tool_id": "rig.mixamo",
+    "entrypoint": "ubik_maya_tools.features.mixamo_rig:create_mixamo_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "9b3c4f03c0ba",
+    "source_name": "Mixamo_Auto_Control_Rig_v_1_6_0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/Mixamo_Auto_Control_Rig_v_1_6_0.py",
+    "source_sha256": "9fe86aaae84a6257db15283f3a0d560a52cb043931cbfbf6868fabee9ab120c9",
+    "new_tool_id": "rig.mixamo_match",
+    "entrypoint": "ubik_maya_tools.features.mixamo_rig:match_ikfk",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.md_border_curves",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:border_curves",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.md_edit_curves",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:edit_curves",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.md_patch_surfaces",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:patch_surfaces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.md_edit_surfaces",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:edit_surfaces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.md_surfaces_to_mesh",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:surfaces_to_mesh",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.md_wrap_retopo",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:wrap_retopo",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.zipper_edges",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:zipper_edges",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "df713ef8d2cf",
+    "source_name": "DS_Marvelous_Designer_Retopo_Toolkit_Maya2022",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/DS_Marvelous_Designer_Retopo_Toolkit_Maya2022.py",
+    "source_sha256": "4ac756b70c1379a598c96e60dda847d42dc77bea79a69f4393ac15e1d3cb0661",
+    "new_tool_id": "mesh.relax_interior",
+    "entrypoint": "ubik_maya_tools.features.md_retopo:relax_interior",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_jaw",
+    "entrypoint": "ubik_maya_tools.features.face_rig:create_jaw_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.face_curve_joints",
+    "entrypoint": "ubik_maya_tools.features.face_rig:create_curve_joints",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
+  },
+  {
+    "source_id": "5085df9c7437",
+    "source_name": "萌芽神级表情插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py",
+    "source_sha256": "5c9790f9f54009d8f925faee05132b578c5079120b19d16bca4d360753a9ddcc",
+    "new_tool_id": "rig.eye_aim",
+    "entrypoint": "ubik_maya_tools.features.face_rig:create_eye_aim",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "033-mixamo-retopo",
+    "validation_report": "reports/validation/batch033-mixamo-retopo.json",
+    "logic_record": "docs/batches/033-mixamo-retopo.md",
+    "source_license_notes": [
+      "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
+    ]
   }
 ]

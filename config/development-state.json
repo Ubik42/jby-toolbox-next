@@ -110,10 +110,10 @@
   ],
   "summary": {
     "source_total": 225,
-    "tools_registered": 393,
-    "sources_full": 173,
-    "sources_partial": 4,
-    "sources_decided": 48,
+    "tools_registered": 406,
+    "sources_full": 175,
+    "sources_partial": 5,
+    "sources_decided": 45,
     "sources_pending": 0,
     "pending_by_category": {}
   }

@@ -471,6 +471,20 @@ TOOLS = (
     ('material.select_linked', '材质与物体互选', '建模', 'features.ari_modeling:select_material_linked', ('631db94e269e',)),
     ('mesh.select_special_edges', '选择折痕边或平面硬边', '建模', 'features.ari_modeling:select_special_edges', ('631db94e269e',)),
     ('mesh.center_crossing', '跨越中心的面', '建模', 'features.ari_modeling:center_crossing_faces', ('631db94e269e',)),
+    # features.mixamo_rig / md_retopo / face_rig（批次 033 重新评估 Mixamo 绑定、MD 重新拓扑工具包与表情插件）
+    ('rig.mixamo', 'Mixamo 骨架一键控制绑定', '绑定', 'features.mixamo_rig:create_mixamo_rig', ('9b3c4f03c0ba',)),
+    ('rig.mixamo_match', 'Mixamo 绑定 IK/FK 匹配切换', '绑定', 'features.mixamo_rig:match_ikfk', ('9b3c4f03c0ba',)),
+    ('mesh.md_border_curves', 'MD 版片边界曲线', '建模', 'features.md_retopo:border_curves', ('df713ef8d2cf',)),
+    ('mesh.md_edit_curves', 'MD 重新拓扑曲线编辑', '建模', 'features.md_retopo:edit_curves', ('df713ef8d2cf',)),
+    ('mesh.md_patch_surfaces', 'MD 曲线生成面片', '建模', 'features.md_retopo:patch_surfaces', ('df713ef8d2cf',)),
+    ('mesh.md_edit_surfaces', 'MD 面片反转或拆分', '建模', 'features.md_retopo:edit_surfaces', ('df713ef8d2cf',)),
+    ('mesh.md_surfaces_to_mesh', 'MD 面片转多边形并合并', '建模', 'features.md_retopo:surfaces_to_mesh', ('df713ef8d2cf',)),
+    ('mesh.md_wrap_retopo', 'MD 平面拓扑包裹到 3D 布料', '建模', 'features.md_retopo:wrap_retopo', ('df713ef8d2cf',)),
+    ('mesh.zipper_edges', '拉链式缝合边', '建模', 'features.md_retopo:zipper_edges', ('df713ef8d2cf',)),
+    ('mesh.relax_interior', '松弛内部顶点', '建模', 'features.md_retopo:relax_interior', ('df713ef8d2cf',)),
+    ('rig.face_jaw', '面部下颌控制绑定', '绑定', 'features.face_rig:create_jaw_rig', ('5085df9c7437',)),
+    ('rig.face_curve_joints', '面部边线曲线关节', '绑定', 'features.face_rig:create_curve_joints', ('5085df9c7437',)),
+    ('rig.eye_aim', '眼球瞄准绑定', '绑定', 'features.face_rig:create_eye_aim', ('5085df9c7437',)),
 )
 
 

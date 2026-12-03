@@ -92,8 +92,8 @@
   "note": "回到原位按钮由撤销代替。"
  },
  "df713ef8d2cf": {
-  "status": "decided",
-  "decision": "DS Marvelous Designer Retopo Toolkit 为针对 MD 布料的第三方重拓扑套件，依赖旧 Qt 与 API 1.0；不属于绑定与通用工具范围，不迁移。"
+  "status": "full",
+  "note": "边界曲线、曲线重建/均分/合并/拆分（含段数标注）、三边双轨与四边边界面片、面片反转与 U/V 拆分、面片转多边形与合并焊接、3D/2D/重新拓扑三模型包裹、拉链缝合、内部顶点松弛已迁移到 features.md_retopo；Transfer UVs 合并到已有 uv.transfer；自动网格路线已由 mesh.md_cloth_retopo 覆盖；Get Total Selected CVs 为界面计数，不迁移。"
  },
  "f21fb877078c": {
   "status": "full",
@@ -473,8 +473,8 @@
   "status": "full"
  },
  "9b3c4f03c0ba": {
-  "status": "decided",
-  "decision": "不迁移。证据：MayaAutoControlRig/UI/Version_Info.py 写明 Copyright Mixamo 2012-2015，作者 Dan Babcock，含 Paolo Dominici 的 ZV Dynamics，无开放许可；Python 2 代码（cPickle、隐式相对导入）约 8800 行，Character.py 4803 行，只支持 Mixamo 自动绑定命名（MIXAMO_CHARACTER_infoNode），导入时强制加载 fbxmaya 并关闭 cycleCheck。Mixamo 没有发布支持 Python 3 / Maya 2025 的上游版本，Adobe 社区多次报告新版 Maya 无法载入。替代方案：Maya 自带 HumanIK 对 Mixamo 骨架做控制绑定与重定向；通用部分使用本工程 rig.ikfk、rig.ikfk_switch、rig.fk、rig.spline_ik；动力学关节使用 spring/overlap 工具。"
+  "status": "full",
+  "note": "按 Mixamo 命名查找骨架（mixamorig 命名空间或前缀），独立构建 Global/Hips/脊柱/颈/头/肩 FK、手臂与腿 FK/IK 混合（ikfk 属性）、极向量、脚掌滚动与脚趾属性、手指 FK；另加 rig.mixamo_match 做 IK/FK 对齐切换。原工具的动画数据层（AnimDataMult、无烘焙跟随原动画）、FBX 导入导出与批处理、烘焙到控制器、ZV 动力学链、FacePlus 面部不迁移：动画重定向可用 Maya HumanIK，动力学链使用本工程 spring/overlap 工具。"
  },
  "107a2b105a61": {
   "status": "decided",
@@ -555,8 +555,8 @@
   "note": "以 mesh.geo_group、mesh.rebuild_clean、scene.rig_cleanup、name.unique、name.shapes、name.strip_namespace 实现；OBJ 导出再导入改为场景内复制网格数据，objExport 插件和临时文件不再需要。"
  },
  "5085df9c7437": {
-  "status": "decided",
-  "decision": "不迁移。证据：入口只有 import face；实现目录 MST_DATA/scripts/face 共 17 个 Python 2 文件约 3645 行（print 语句、reload），无作者与许可声明；build.py 依赖固定命名的 FaceSelectionGroup 和一组 Selection* 引导曲线/骨骼，lip.py 等以大量硬编码 SDK 数值构建嘴唇、眼睑、眉毛系统，ui.py 用 playblast 生成背景按钮图。这是一个完整的专有表情模板系统，规模大、命名耦合深、无许可。替代方案：曲面附着与簇控制用 deformer_rigs（bound clusters、wire rig）、曲面带用 jt.ribbon / rig.ribbonize、修型用 corrective 相关工具；完整表情系统建议使用 Advanced Skeleton 面部模块或 mGear 等有许可且支持 Maya 2025 的方案。"
+  "status": "partial",
+  "note": "已独立实现通用部件：下颌控制（rig.face_jaw）、边线/环形边转上下曲线并生成控制器与关节（rig.face_curve_joints）、眼球瞄准（rig.eye_aim）。未迁移：lip.py 311-606 的 24 个嘴型 blendShape 与固定驱动关键帧数值、face/weights/*.json 预设权重表（只适用于工具自己生成的固定拓扑面片）、颊部鼓起/鼓腮体积（bulge.py、check.py）、眼睑曲面与上下眼睑碰撞（eye.py 44-320）、舌头与牙齿、图片按钮界面。这些部分依赖约 30 个固定内部名称（actions.find_node_by_name 与 |FaceGroup| 绝对路径）；替代方案：次级控制用 rig.secondary_controls，嘴型修正用 corrective/blendShape 相关工具，表情面板用 controller.face_frame。"
  },
  "df7cc0569966": {
   "status": "full"
