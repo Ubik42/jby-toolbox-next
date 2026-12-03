@@ -10506,5 +10506,965 @@
     "source_license_notes": [
       "Mixamo Auto Control Rig is Copyright Mixamo with no open licence; DS MD Retopo Toolkit has an author header only; the face plug-in has no author or licence text. All behaviour re-implemented independently; no code or weight data copied."
     ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.hard_bevel",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_bevel",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.hard_bevel",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_bevel",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.hard_bevel",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_bevel",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.hard_bevel",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_bevel",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.hard_bevel_copy",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:copy_bevel_settings",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.hard_bevel_copy",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:copy_bevel_settings",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.crease_edges",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:crease_edges",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.crease_edges",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:crease_edges",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.subd_smooth",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:subd_smooth",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.subd_smooth",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:subd_smooth",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.subd_smooth",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:subd_smooth",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.subd_smooth",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:subd_smooth",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.live_mirror",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:live_mirror",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.live_mirror",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:live_mirror",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.live_mirror",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:live_mirror",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.live_mirror",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:live_mirror",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.boolean_operation",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:boolean_operation",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.boolean_operation",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:boolean_operation",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.hard_edge_uv",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_edge_uv",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.hard_edge_uv",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:hard_edge_uv",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "curve.hard_surface_edit",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:curve_edit",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "curve.hard_surface_edit",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:curve_edit",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "curve.corner_bevel",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:curve_bevel",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "curve.corner_bevel",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:curve_bevel",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.curve_slice",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:curve_slice",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.curve_slice",
+    "entrypoint": "ubik_maya_tools.features.hard_surface:curve_slice",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_stack",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:setup_cutter_stack",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_stack",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:setup_cutter_stack",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_add",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:add_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_add",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:add_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_display",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:cutter_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_display",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:cutter_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "dd4bbd641e74",
+    "source_name": "creasePlus",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus.mel",
+    "source_sha256": "4980b56664d712f185fc982e22c1319b2a4252a61c59681801ab570ec95ebffc",
+    "new_tool_id": "mesh.cutter_display",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:cutter_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "1bbb67a540f7",
+    "source_name": "creasePlus_2.8",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/creasePlus_2.8.py",
+    "source_sha256": "7fb0268cbe96c668132721aaa0883cbed244bedd97109eb7df93b1b10063dace",
+    "new_tool_id": "mesh.cutter_display",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:cutter_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_array",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:cutter_array",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_array",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:cutter_array",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_mirror",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:mirror_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_mirror",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:mirror_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "d5d5cee45824",
+    "source_name": "speedCut-1.62",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut-1.62.py",
+    "source_sha256": "304894ca8d26691a2ea20ca6ff55d133a92377666d0e162c4965fcaff24773f4",
+    "new_tool_id": "mesh.cutter_bake",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:bake_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "ba98c37ce2d0",
+    "source_name": "speedCut+1.0.2-CN",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/speedCut+1.0.2-CN.py",
+    "source_sha256": "b08bb63b9745f98c49eca5136839543c4b19652d82be9e89fd9542f3491c9727",
+    "new_tool_id": "mesh.cutter_bake",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_cutters:bake_cutters",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.edge_loop_shape",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_loops:shape_edge_loops",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.bevel_profile",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_loops:adjust_bevel_profile",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.smart_connect",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_loops:smart_connect",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.smart_remove",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_loops:smart_remove",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.combine_detach",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_loops:combine_detach",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "c0a69133c98c",
+    "source_name": "NitroPoly 2.0",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/NitroPoly 2.0.py",
+    "source_sha256": "128ba54ea1aa1ec54a16af215dea42aaacf9e1c6eea92995760afa4adebba0dd",
+    "new_tool_id": "mesh.quick_pivot",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_loops:quick_pivot",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "638455e24648",
+    "source_name": "边隙绘制插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/边隙绘制插件.py",
+    "source_sha256": "c265881e5217bfedbce6212239aeac56522548a16ee943b22e089626f9beb3a1",
+    "new_tool_id": "mesh.slit_edges",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_slit:slit_edges",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
+  },
+  {
+    "source_id": "638455e24648",
+    "source_name": "边隙绘制插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/边隙绘制插件.py",
+    "source_sha256": "c265881e5217bfedbce6212239aeac56522548a16ee943b22e089626f9beb3a1",
+    "new_tool_id": "mesh.slit_draw_tool",
+    "entrypoint": "ubik_maya_tools.features.hard_surface_slit:slit_draw_tool",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "032-hard-surface",
+    "validation_report": "reports/validation/batch032-hard-surface.json",
+    "logic_record": "docs/batches/032-hard-surface.md",
+    "source_license_notes": [
+      "CreasePlus: EULA, author forbids modifying/distributing; speedCut, NitroPoly, DMC_DrawSlitEdgeCtx: no license. All independently reimplemented with maya.cmds / maya.api.OpenMaya, no code copied, no PyMEL."
+    ]
   }
 ]
