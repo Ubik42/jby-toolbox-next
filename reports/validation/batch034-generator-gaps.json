@@ -1,0 +1,25 @@
+{
+ "maya": "2025",
+ "passed": [
+  "array-bank-driven",
+  "array-display-type",
+  "array-display-control",
+  "array-random-rotate-y",
+  "array-random-translate-z",
+  "array-gap-undo",
+  "array-bad-display-type-rejected",
+  "array-negative-random-rejected",
+  "array-follow-ground-height",
+  "array-follow-ground-on-path",
+  "array-follow-ground-live",
+  "array-follow-ground-undo",
+  "array-follow-normal",
+  "array-curve-as-ground-rejected",
+  "gpu-cache-nodes",
+  "gpu-cache-file-written",
+  "gpu-cache-object-space",
+  "gpu-cache-undo",
+  "gpu-cache-from-abc",
+  "gpu-cache-missing-abc-rejected"
+ ]
+}

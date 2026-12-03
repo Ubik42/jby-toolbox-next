@@ -111,8 +111,8 @@
   "summary": {
     "source_total": 225,
     "tools_registered": 406,
-    "sources_full": 175,
-    "sources_partial": 5,
+    "sources_full": 178,
+    "sources_partial": 2,
     "sources_decided": 45,
     "sources_pending": 0,
     "pending_by_category": {}

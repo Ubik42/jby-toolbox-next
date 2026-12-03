@@ -20,7 +20,9 @@ Sources (read only, independently reimplemented, no open licence in any of them)
   (971-1660) duplicates or instances up to ten meshes in a pattern (1181-1202), groups each copy,
   attaches the group to the curve with a motionPath (1323-1407), adds rotate/twist/scale offsets,
   per-copy increments and random values, and keeps twist/scale controls on the curve
-  (1246-1290, 1410-1420).
+  (1246-1290, 1410-1420). Batch 034 adds bank (1271-1276, 1323-1325, 1525-1529), FollowGround with
+  FollowNormal (1565-1610), translate offsets and per-axis random rotation / translation
+  (1457-1500, 1612-1657) and the DisplayType / LevelOfDetail controls (1284-1290, 1686-1691).
 """
 import math
 import random
@@ -381,10 +383,55 @@ def _pick(index, count, change_after, rng, order):
     return 0 if j < change_after else j - change_after + 1
 
 
+DISPLAY_TYPES = {'normal': 0, 'template': 1, 'reference': 2}
+LEVELS_OF_DETAIL = {'full': 0, 'bounding_box': 1}
+
+
+def _enum_control(node, name, labels, value, target):
+    """Enum attribute on `node` driving drawing override `target` (TreadCreator.mel 1284-1285, 1687-1691)."""
+    cmds = commands()
+    cmds.addAttr(node, longName=name, attributeType='enum', enumName=':'.join(labels), keyable=True)
+    cmds.setAttr(node + '.' + name, value)
+    cmds.connectAttr(node + '.' + name, node + '.' + target)
+
+
+def _follow_ground(item, ground_shape, up_axis, front_axis, follow_normal, name):
+    """Child of `item` that slides along the up axis onto the ground (TreadCreator.mel 1565-1610).
+
+    The original puts a locator under the path group, geometry-constrains it to the ground, limits
+    its two other local axes to 0 (transformLimits 1585-1586) and recalibrates by scrubbing 60 frames
+    (1711-1719). Here closestPointOnMesh gives the same closest-point result without the iteration:
+    the hit point is brought into the item's space and only its up-axis component is used.
+    FollowNormal (1589-1600) is a normalConstraint that keeps the front axis along the path.
+    """
+    cmds = commands()
+    follow = _make('transform', name + '_ground', item)
+    position = _make('decomposeMatrix', name + '_groundPos')
+    closest = _make('closestPointOnMesh', name + '_groundHit')
+    local = _make('pointMatrixMult', name + '_groundLocal')
+    cmds.connectAttr(item + '.worldMatrix[0]', position + '.inputMatrix')
+    cmds.connectAttr(ground_shape + '.worldMesh[0]', closest + '.inMesh')
+    cmds.connectAttr(ground_shape + '.worldMatrix[0]', closest + '.inputMatrix')
+    cmds.connectAttr(position + '.outputTranslate', closest + '.inPosition')
+    cmds.connectAttr(closest + '.position', local + '.inPoint')
+    cmds.connectAttr(item + '.worldInverseMatrix[0]', local + '.inMatrix')
+    axis = 'XYZ'[AXIS_INDEX[up_axis]]
+    cmds.connectAttr(local + '.output' + axis, follow + '.translate' + axis)
+    if follow_normal:
+        vectors = {'X': (1, 0, 0), 'Y': (0, 1, 0), 'Z': (0, 0, 1)}
+        cmds.normalConstraint(ground_shape, follow, aimVector=vectors[up_axis], upVector=vectors[front_axis],
+                              worldUpType='objectrotation', worldUpObject=item, worldUpVector=vectors[front_axis])
+    return follow
+
+
 def array_on_curve(curve='', count=0, spacing=0.0, front_axis='X', up_axis='Y', inverse_front=False,
                    inverse_up=False, order='sequence', change_after=1, rotate_x=0.0, rotate_y=0.0, rotate_z=0.0,
                    twist=0.0, twist_step=0.0, scale=1.0, scale_step=0.0, random_position=0.0, random_twist=0.0,
-                   random_scale=0.0, seed=0, instance=True, nodes=None):
+                   random_scale=0.0, seed=0, instance=True, nodes=None, translate_x=0.0, translate_y=0.0,
+                   translate_z=0.0, random_rotate_x=0.0, random_rotate_y=0.0, random_rotate_z=0.0,
+                   random_translate_x=0.0, random_translate_y=0.0, random_translate_z=0.0, bank=False,
+                   bank_scale=1.0, bank_limit=90.0, ground='', follow_normal=False, display_type='normal',
+                   level_of_detail='full'):
     """Copies of the selected meshes riding the curve on motion paths (TreadCreator MakeTreadsMain)."""
     cmds = commands()
     if front_axis not in AXIS_INDEX or up_axis not in AXIS_INDEX or front_axis == up_axis:
@@ -393,10 +440,18 @@ def array_on_curve(curve='', count=0, spacing=0.0, front_axis='X', up_axis='Y', 
         raise ValueError(f'未知排列方式：{order}')
     if change_after < 1 or count < 0 or scale <= 0 or not 0 <= random_position <= 100 or random_scale < 0:
         raise ValueError('数量不能为负，缩放必须大于 0，重复次数至少为 1，随机位置在 0–100 之间。')
+    if display_type not in DISPLAY_TYPES or level_of_detail not in LEVELS_OF_DETAIL:
+        raise ValueError(f'未知显示类型或细节级别：{display_type} / {level_of_detail}')
+    random_rotate = (random_rotate_x, random_rotate_y, random_rotate_z)
+    random_translate = (random_translate_x, random_translate_y, random_translate_z)
+    if min(random_rotate + random_translate) < 0 or bank_limit < 0:
+        raise ValueError('逐轴随机量和倾斜限制不能为负。')
+    ground_node = mesh_transform(ground, '地面模型') if ground else None
     items = resolve_nodes(nodes)
     path = _curve_transforms(items, curve, '请载入或选择路径曲线。')[-1]
-    pieces = [n for n in items if n != path and cmds.objectType(n, isAType='transform')
+    pieces = [n for n in items if n not in (path, ground_node) and cmds.objectType(n, isAType='transform')
               and not shapes(n, 'nurbsCurve')]
+    ground_shape = shapes(ground_node, 'mesh')[0] if ground_node else None
     if not pieces:
         raise ValueError('请选择要沿曲线阵列的模型（可多选，按选择顺序排列）。')
     fn = _curve_fn(path)
@@ -417,6 +472,14 @@ def array_on_curve(curve='', count=0, spacing=0.0, front_axis='X', up_axis='Y', 
         group = _make('transform', leaf + '_array_grp')
         cmds.addAttr(group, longName='twist', attributeType='double', keyable=True, defaultValue=twist)
         cmds.addAttr(group, longName='pieceScale', attributeType='double', keyable=True, defaultValue=1.0)
+        if bank:   # TreadCreator.mel 1271-1276: bank values live on the controller, motion paths follow
+            cmds.addAttr(group, longName='bankScale', attributeType='double', keyable=True, defaultValue=bank_scale)
+            cmds.addAttr(group, longName='bankLimit', attributeType='double', keyable=True, defaultValue=bank_limit)
+        cmds.setAttr(group + '.overrideEnabled', True)
+        _enum_control(group, 'displayType', ('Normal', 'Template', 'Reference'), DISPLAY_TYPES[display_type],
+                      'overrideDisplayType')
+        _enum_control(group, 'levelOfDetail', ('Full', 'BoundingBox'), LEVELS_OF_DETAIL[level_of_detail],
+                      'overrideLevelOfDetail')
         for i in range(count):
             u = i / count if closed else (i / (count - 1) if count > 1 else 0.0)
             if random_position:   # TreadCreator.mel 1402-1406
@@ -424,13 +487,19 @@ def array_on_curve(curve='', count=0, spacing=0.0, front_axis='X', up_axis='Y', 
             piece = pieces[_pick(i, len(pieces), change_after, rng, order)]
             item = _make('transform', f'{leaf}_{i + 1}', group)
             cmds.setAttr(item + '.inheritsTransform', False)
+            holder = _follow_ground(item, ground_shape, up_axis, front_axis, follow_normal,
+                                    f'{leaf}_{i + 1}') if ground_shape else item
             copy = (cmds.instance(piece) if instance else cmds.duplicate(piece, returnRootsOnly=True))[0]
-            copy = _reparent(_long(copy), item)
+            copy = _reparent(_long(copy), holder)
             copy = by_uuid(uuid_of(cmds.rename(copy, f'{leaf}_{i + 1}_GEO')))
-            cmds.setAttr(copy + '.translate', 0, 0, 0)
+            # Offsets and per-axis random rotation/translation on the copy (TreadCreator.mel 1457-1500, 1636-1657).
+            jitter_r = [rng.uniform(-a, a) if a else 0.0 for a in random_rotate]
+            jitter_t = [rng.uniform(-a, a) if a else 0.0 for a in random_translate]
+            cmds.setAttr(copy + '.translate', translate_x + jitter_t[0], translate_y + jitter_t[1],
+                         translate_z + jitter_t[2])
             base_rotate = cmds.getAttr(copy + '.rotate')[0]
-            cmds.setAttr(copy + '.rotate', base_rotate[0] + rotate_x, base_rotate[1] + rotate_y,
-                         base_rotate[2] + rotate_z)
+            cmds.setAttr(copy + '.rotate', base_rotate[0] + rotate_x + jitter_r[0],
+                         base_rotate[1] + rotate_y + jitter_r[1], base_rotate[2] + rotate_z + jitter_r[2])
             factor = scale * (1 + scale_step * i) * (1 + rng.uniform(-random_scale, random_scale))
             base_scale = [v * factor for v in cmds.getAttr(copy + '.scale')[0]]
             multiply = _make('multiplyDivide', f'{leaf}_{i + 1}_scale')
@@ -445,6 +514,10 @@ def array_on_curve(curve='', count=0, spacing=0.0, front_axis='X', up_axis='Y', 
                                 ('upAxis', AXIS_INDEX[up_axis]), ('worldUpType', 2), ('inverseFront', inverse_front),
                                 ('inverseUp', inverse_up), ('uValue', u)):
                 cmds.setAttr(motion + '.' + attr, value)
+            if bank:   # pathAnimation -bank -bs -bt (1323-1325), driven by the controller (1525-1529)
+                cmds.setAttr(motion + '.bank', True)
+                cmds.connectAttr(group + '.bankScale', motion + '.bankScale')
+                cmds.connectAttr(group + '.bankLimit', motion + '.bankLimit')
             add = _make('addDoubleLinear', f'{leaf}_{i + 1}_twist')
             cmds.connectAttr(group + '.twist', add + '.input1')
             cmds.setAttr(add + '.input2', twist_step * i + rng.uniform(-random_twist, random_twist))
@@ -454,5 +527,8 @@ def array_on_curve(curve='', count=0, spacing=0.0, front_axis='X', up_axis='Y', 
             cmds.connectAttr(motion + '.rotateOrder', item + '.rotateOrder')
             out.details.append(item)
         out.changed.append(group)
-    out.message = f'已沿 {leaf} 阵列 {count} 个模型；组上的 twist、pieceScale 属性控制整体扭转和缩放，编辑曲线后模型跟随。'
+    extra = ('、bankScale、bankLimit' if bank else '') + '、displayType、levelOfDetail'
+    out.message = (f'已沿 {leaf} 阵列 {count} 个模型；组上的 twist、pieceScale{extra} 属性控制整体扭转、缩放'
+                   f'{"、倾斜" if bank else ""}和显示方式，编辑曲线后模型跟随'
+                   f'{"，副本沿上方轴贴合地面" if ground_shape else ""}。')
     return out

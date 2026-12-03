@@ -84,8 +84,8 @@
   "status": "full"
  },
  "b1b88a1c7ca7": {
-  "status": "partial",
-  "note": "贴面放置迁移到 model.place_on_components 与 model.hardware_part；84 个 FBX 资产（声明禁止商用）未复制，改为 8 类参数化零件；原“按所选面数缩放”的行为改为尺寸参数。"
+  "status": "full",
+  "note": "非资产逻辑已全部实现：贴到所选面（pointOnPolyConstraint 后删除约束）由 model.place_on_components 与 model.hardware_part 实现，导入的 FBX 可用 Maya 自带导入后作为放置模型；pivot_Low 中移动枢轴的语句原本已注释，无实际效果。84 个 FBX 资产声明禁止商用，资产库不迁移，改为 8 类参数化零件；原“按所选项数量缩放”是 size(ls -sl) 的副作用，改为尺寸参数。"
  },
  "656c041bcbb7": {
   "status": "full",
@@ -152,8 +152,8 @@
   "decision": "SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。"
  },
  "28ce3e29d430": {
-  "status": "partial",
-  "note": "已迁移多模型排列、自动数量、旋转/扭转/缩放及逐个递增、随机位置/扭转/缩放、实例、组上扭转与缩放控制；未迁移 Bank、FollowGround、逐轴随机旋转与平移、显示类型/LOD 属性；DistanceDriven 行驶动画由 vehicle.track 处理。"
+  "status": "full",
+  "note": "多模型排列、自动数量、旋转/平移/扭转/缩放及逐个递增、随机位置/扭转/缩放、逐轴随机旋转与平移、Bank（组上 bankScale/bankLimit 控制）、FollowGround 与 FollowNormal（closestPointOnMesh 实现，不需原版 60 帧校准）、DisplayType/LevelOfDetail 属性、实例均已迁移；控制属性放在结果组而非复制的曲线上；逐轴随机取对称 ± 范围，不单独设最小/最大值；DistanceDriven 行驶动画由 vehicle.track 处理。"
  },
  "0c2dfdb66860": {
   "status": "decided",
@@ -192,8 +192,8 @@
   "note": "polyWarpImage 是 Maya 2025 自带命令（已在 mayapy 中验证），不依赖外部图像库；不限制材质类型。"
  },
  "81b037125ae2": {
-  "status": "partial",
-  "note": "法线对齐放置、旋转/随机旋转、缩放/随机缩放、深度、中间数量、复制/实例已迁移（选择组件代替拖动，视图点击见 layout.place_brush）；GPU 缓存放置与原包 .abc 螺丝库未迁移，改用 model.hardware_part 参数化零件。"
+  "status": "full",
+  "note": "法线对齐放置、旋转/随机旋转、缩放/随机缩放、深度、中间数量、复制/实例/GPU 缓存三种方式已迁移（选择组件代替拖动，视图点击见 layout.place_brush；GPU 缓存用 Maya 自带 gpuCache 插件导出所载模型为 .abc，或直接引用已有 .abc）。原包 .abc 螺丝库属作者资产，决定不迁移，由 model.hardware_part 参数化零件代替。"
  },
  "ffa47293a5a0": {
   "status": "decided",

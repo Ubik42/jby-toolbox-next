@@ -6,7 +6,8 @@ Sources (read only, independently reimplemented, no open licence):
   (getFaceAngle 820-836); the inner node keeps rotateY (rotation slider + random 0..N, 223-245),
   translateY (depth, 215-221) and uniform scale (scale +- random, 187-213). onDragPlace (440-720)
   fills `between` copies on the straight line between press and release and snaps them back to
-  the surface. Import modes: copy / instance / GPU cache (line 54).
+  the surface. Import modes: copy / instance / GPU cache (line 54); the GPU mode creates a gpuCache
+  node per placement reading the library .abc (runIt 766-780), added in batch 034.
 - 3DG NUT (MSTools/建模/3DCG各种机械零件.mel, 2103 lines), Jayant Bhatt, "Free for Educational and
   Personal Purpose Not for Commercial" (line 2). Each of the 84 Nut/Bolt/Pipe procs (189-2100)
   imports one FBX from icons/3DG_Nut/Mesh, snaps it to the first selected face with
@@ -99,34 +100,107 @@ def _inner(node, rotate, depth, scale):
     cmds.setAttr(node + '.scale', scale, scale, scale)
 
 
+def _cache_dir(cache_dir):
+    """Folder for exported caches: the given one, else the project's alembicCache rule (cache/alembic)."""
+    import os
+    cmds = commands()
+    if not cache_dir:
+        rule = cmds.workspace(fileRuleEntry='alembicCache') or 'cache/alembic'
+        cache_dir = cmds.workspace(expandName=rule)
+    if os.path.isfile(cache_dir):
+        raise ValueError(f'缓存目录是一个文件：{cache_dir}')
+    os.makedirs(cache_dir, exist_ok=True)
+    return cache_dir.replace('\\', '/')
+
+
+def _export_cache(source, cache_dir):
+    """Write `source` in its own object space (origin, +Y up) to a new .abc with the gpuCache command.
+
+    rapidScrews keeps its library as Alembic files placed at the origin (onPressPlace / runIt 766-780);
+    a temporary duplicate with an identity transform gives the same object-space file.
+    """
+    import os
+    cmds = commands()
+    leaf = source.split('|')[-1].replace(':', '_')
+    name, number = leaf, 1
+    while os.path.exists(f'{cache_dir}/{name}.abc'):
+        number += 1
+        name = f'{leaf}_{number}'
+    temp = cmds.duplicate(source, returnRootsOnly=True, name=leaf + '_cacheTemp')[0]
+    if cmds.listRelatives(temp, parent=True):
+        temp = cmds.parent(temp, world=True)[0]
+    temp = _long(temp)
+    for attr, value in (('translate', 0), ('rotate', 0), ('scale', 1), ('shear', 0)):
+        cmds.setAttr(temp + '.' + attr, *([value] * 3))
+    try:
+        cmds.gpuCache(temp, startTime=1, endTime=1, directory=cache_dir, fileName=name, writeMaterials=True,
+                      dataFormat='ogawa')
+    finally:
+        cmds.delete(temp)
+    path = f'{cache_dir}/{name}.abc'
+    if not os.path.isfile(path):
+        raise ValueError(f'GPU 缓存导出失败：{path}')
+    return path
+
+
+def _cache_node(path, name, parent):
+    """Transform with a gpuCache shape reading `path` (rapidScrews runIt 771-776)."""
+    cmds = commands()
+    node = _make('transform', name, parent)
+    shape = cmds.createNode('gpuCache', name=name + 'Cache', parent=node)
+    cmds.setAttr(shape + '.cacheFileName', path, type='string')
+    return node
+
+
 def place_on_components(source='', rotate=0.0, random_rotate=0.0, scale=1.0, random_scale=0.0, depth=0.0,
-                        between=0, mode='copy', seed=0, nodes=None):
-    """Copies of `source` on selected components, +Y along the surface normal (rapidScrews)."""
+                        between=0, mode='copy', seed=0, nodes=None, cache_dir=''):
+    """Copies of `source` on selected components, +Y along the surface normal (rapidScrews).
+
+    mode 'gpu_cache' (rapidScrews meshImportType 3, line 54 and 771-776): `source` is either a mesh,
+    exported once to an .abc in `cache_dir`, or an existing .abc file; every placement is a gpuCache
+    shape reading that file. The exported file stays on disk after undo.
+    """
+    import os
     cmds = commands()
     if not source:
         raise ValueError('请先载入要放置的模型。')
-    source = mesh_transform(source, '放置模型')
-    if mode not in ('copy', 'instance'):
+    if mode not in ('copy', 'instance', 'gpu_cache'):
         raise ValueError(f'未知放置方式：{mode}')
+    abc = mode == 'gpu_cache' and source.lower().endswith('.abc')
+    if abc:
+        if not os.path.isfile(source):
+            raise ValueError(f'缓存文件不存在：{source}')
+        source = source.replace('\\', '/')
+    else:
+        source = mesh_transform(source, '放置模型')
     if scale <= 0 or random_scale < 0 or random_rotate < 0 or between < 0:
         raise ValueError('缩放必须大于 0，随机量和中间数量不能为负。')
     spots = placements(_components(nodes), between)
     rng = random.Random(seed)
-    leaf = source.split('|')[-1]
+    leaf = os.path.splitext(os.path.basename(source))[0] if abc else source.split('|')[-1]
+    leaf = re.sub(r'\W', '_', leaf)
     out = ModelingResult()
+    if mode == 'gpu_cache' and not cmds.pluginInfo('gpuCache', query=True, loaded=True):
+        cmds.loadPlugin('gpuCache', quiet=True)   # Autodesk plug-in shipped with Maya
     with atomic_undo_group('沿法线放置模型'):
+        cache = source if abc else (_export_cache(source, _cache_dir(cache_dir)) if mode == 'gpu_cache' else None)
         group = _make('transform', leaf + '_placed_grp')
         for index, (position, normal) in enumerate(spots):
             wrapper = _make('transform', f'{leaf}_place{index + 1}', group)
             _align(wrapper, position, normal)
-            copy = (cmds.instance(source) if mode == 'instance' else cmds.duplicate(source, returnRootsOnly=True))[0]
-            copy = _reparent(_long(copy), wrapper)
+            if cache:
+                copy = _cache_node(cache, f'{leaf}_cache{index + 1}', wrapper)
+            else:
+                copy = (cmds.instance(source) if mode == 'instance' else cmds.duplicate(source, returnRootsOnly=True))[0]
+                copy = _reparent(_long(copy), wrapper)
             factor = scale + (rng.uniform(-random_scale, random_scale) if random_scale else 0.0)
             spin = rotate + (rng.uniform(0, random_rotate) if random_rotate else 0.0)
             _inner(copy, spin, depth, max(factor, 1e-4))
             out.details.append(wrapper)
         out.changed.append(group)
     out.message = f'已放置 {len(spots)} 个 {leaf}；每个副本的父物体对齐法线，副本本身的 rotateY、translateY、scale 对应旋转、深度和缩放。'
+    if cache:
+        out.message += f' GPU 缓存文件：{cache}（撤销不会删除该文件）。'
     return out
 
 
