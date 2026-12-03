@@ -496,7 +496,8 @@
     "status": "full"
   },
   "67d7b878bebe": {
-    "status": "pending"
+    "status": "full",
+    "note": "scene.delete_audio。"
   },
   "cf4b75d53fdc": {
     "status": "full"
@@ -511,10 +512,12 @@
     "status": "full"
   },
   "36a822b78b22": {
-    "status": "pending"
+    "status": "full",
+    "note": "前缀、后缀、替换、取新名编号合并到已有 name.rename；形状重命名由 name.shapes 实现。"
   },
   "467a522fbd77": {
-    "status": "pending"
+    "status": "full",
+    "note": "前缀、名称、后缀、替换、追加编号合并到已有 name.rename（去掉末尾数字后加后缀可用 name.rename 的查找替换正则完成）；makeObjsUnique 由 name.unique 实现；前后缀文件弹出菜单和选择列表是界面辅助，不迁移。"
   },
   "6eee08a4732e": {
     "status": "decided",
@@ -527,10 +530,12 @@
     "status": "full"
   },
   "84f46dfb8a10": {
-    "status": "pending"
+    "status": "full",
+    "note": "rig.secondary_controls；随机放射线控制器形状改为固定六向放射线，控制器到骨骼的约束改为同空间直接连接。"
   },
   "ce19683f7322": {
-    "status": "pending"
+    "status": "full",
+    "note": "以 mesh.geo_group、mesh.rebuild_clean、scene.rig_cleanup、name.unique、name.shapes、name.strip_namespace 实现；OBJ 导出再导入改为场景内复制网格数据，objExport 插件和临时文件不再需要。"
   },
   "5085df9c7437": {
     "status": "decided",
@@ -540,7 +545,8 @@
     "status": "full"
   },
   "21b94f3f396a": {
-    "status": "pending"
+    "status": "full",
+    "note": "joint.curve_shapes、rig.hair_chain / hair_collider / hair_air / hair_connect / hair_bake / hair_remove；原版未连接的 strength 属性现在接入 turbulenceStrength。"
   },
   "6eee680f3809": {
     "status": "full"
@@ -674,10 +680,12 @@
     "note": "迁移为 vehicle.track_curve / track / gear_roll / track_joints。齿轮不再创建关节并蒙皮，而是直接驱动旋转通道；链节朝向使用曲线平面法线作为上方向。"
   },
   "488cecdc7c5c": {
-    "status": "pending"
+    "note": "通用轴向编辑已迁移；原文件 97–117、206–296 行只服务 Advanced Skeleton 固定命名的 IK/FK 切换，按范围决定不迁移。",
+    "status": "full"
   },
   "297725cd9397": {
-    "status": "pending"
+    "status": "full",
+    "note": "controller.curve_proxy；逻辑只依赖通用模型或曲面控制器，不依赖 ADV 命名。"
   },
   "71ffda1573ce": {
     "status": "full"
@@ -743,7 +751,8 @@
     "status": "full"
   },
   "54a853b1e6d2": {
-    "status": "pending"
+    "status": "full",
+    "note": "对称检查合并到已有 target.check_symmetry（选择不对称顶点）；其余功能由 018 的 mesh.*、name.*、scene.rig_cleanup 实现。隐藏的按顺序载入顶点镜像（界面 vis 0）由 mesh.mirror_shape 的顶点选择模式覆盖。"
   },
   "d637f4463cae": {
     "status": "full"
@@ -777,7 +786,8 @@
     "status": "full"
   },
   "3af0c21efea0": {
-    "status": "pending"
+    "status": "full",
+    "note": "controller.face_frame / face_slider / face_frame_display；角色名载入按钮由名称参数代替，打开网页按钮不迁移。"
   },
   "c5a1cbb5e19a": {
     "status": "full"

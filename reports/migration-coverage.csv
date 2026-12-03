@@ -160,8 +160,8 @@ f7c7081b728c,MAYA簇权重绘制工具,绑定,MST5_2022_07_29_11_03_06/resource/
 05f9ec9cfd4e,MAYA链条履带绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA链条履带绑定工具.mel,已完整覆盖,迁移为 vehicle.track_curve / track / gear_roll / track_joints。齿轮不再创建关节并蒙皮，而是直接驱动旋转通道；链节朝向使用曲线平面法线作为上方向。,vehicle.track_curve vehicle.track vehicle.gear_roll vehicle.track_joints
 9b3c4f03c0ba,Mixamo_Auto_Control_Rig_v_1_6_0,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/Mixamo_Auto_Control_Rig_v_1_6_0.py,已处理（不迁移或合并）,不迁移。证据：MayaAutoControlRig/UI/Version_Info.py 写明 Copyright Mixamo 2012-2015，作者 Dan Babcock，含 Paolo Dominici 的 ZV Dynamics，无开放许可；Python 2 代码（cPickle、隐式相对导入）约 8800 行，Character.py 4803 行，只支持 Mixamo 自动绑定命名（MIXAMO_CHARACTER_infoNode），导入时强制加载 fbxmaya 并关闭 cycleCheck。Mixamo 没有发布支持 Python 3 / Maya 2025 的上游版本，Adobe 社区多次报告新版 Maya 无法载入。替代方案：Maya 自带 HumanIK 对 Mixamo 骨架做控制绑定与重定向；通用部分使用本工程 rig.ikfk、rig.ikfk_switch、rig.fk、rig.spline_ik；动力学关节使用 spring/overlap 工具。,
 107a2b105a61,NewController绑定师助手,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/NewController绑定师助手.rs7,已处理（不迁移或合并）,专有 .rs7 载荷，无法读取；控制器创建功能由 controller.*、kk.*、mz.*、jt.* 等工具覆盖。,
-488cecdc7c5c,adv手掌轴向编辑工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv手掌轴向编辑工具.mel,待处理,,
-297725cd9397,adv表情曲线控制器绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv表情曲线控制器绑定工具.mel,待处理,,
+488cecdc7c5c,adv手掌轴向编辑工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv手掌轴向编辑工具.mel,已完整覆盖,通用轴向编辑已迁移；原文件 97–117、206–296 行只服务 Advanced Skeleton 固定命名的 IK/FK 切换，按范围决定不迁移。,rig.ik_control_orient
+297725cd9397,adv表情曲线控制器绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv表情曲线控制器绑定工具.mel,已完整覆盖,controller.curve_proxy；逻辑只依赖通用模型或曲面控制器，不依赖 ADV 命名。,controller.curve_proxy
 53a239f9588f,bezier权重工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/bezier权重工具.py,已完整覆盖,,skin.bezier
 f2b3a349bc73,blendDivider_ver_1.0,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py,已完整覆盖,,target.division_guides target.divide
 71ffda1573ce,ikfk无缝切换绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/ikfk无缝切换绑定工具.mel,已完整覆盖,,rig.ikfk_match rig.ikfk_switch
@@ -176,7 +176,7 @@ ca29f265f828,一键拉伸绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/t
 0e364c97a9b3,关节绘制工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/关节绘制工具.mel,已完整覆盖,,joint.draw
 126de9243de7,分段IK骨骼拉伸工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/分段IK骨骼拉伸工具.mel,已完整覆盖,,rig.segment_ik
 b0cf50ccb9e2,创建Rivet,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/创建Rivet.mel,已完整覆盖,,attachment.rivet
-67d7b878bebe,删除场景中音频文件,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/删除场景中音频文件.mel,待处理,,
+67d7b878bebe,删除场景中音频文件,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/删除场景中音频文件.mel,已完整覆盖,scene.delete_audio。,scene.delete_audio
 166f0f92fb80,单段骨骼IK工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/单段骨骼IK工具.mel,已完整覆盖,,rig.single_ik
 cf4b75d53fdc,增加骨骼段数大法,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/增加骨骼段数大法.mel,已完整覆盖,,joint.insert
 fc248ab6bd43,尾巴飘带绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/尾巴飘带绑定工具.py,已完整覆盖,,rig.variable_fk rig.variable_ik
@@ -184,8 +184,8 @@ cc4edc9a8ce9,弹簧曲线生成器工具,绑定,MST5_2022_07_29_11_03_06/resourc
 974df7fe071b,批量复制蒙皮权重,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量复制蒙皮权重.mel,已完整覆盖,,skin.copy
 f3d4b673c2c3,批量属性编辑工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量属性编辑工具.mel,已完整覆盖,,attribute.batch_scalar attribute.batch_vector
 6ad59aa3b024,批量建立跟踪骨骼,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量建立跟踪骨骼.mel,已完整覆盖,,attachment.tracking_joints
-36a822b78b22,批量改名工具1,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具1.mel,待处理,,
-467a522fbd77,批量改名工具2,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具2.mel,待处理,,
+36a822b78b22,批量改名工具1,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具1.mel,已完整覆盖,前缀、后缀、替换、取新名编号合并到已有 name.rename；形状重命名由 name.shapes 实现。,name.shapes
+467a522fbd77,批量改名工具2,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具2.mel,已完整覆盖,前缀、名称、后缀、替换、追加编号合并到已有 name.rename（去掉末尾数字后加后缀可用 name.rename 的查找替换正则完成）；makeObjsUnique 由 name.unique 实现；前后缀文件弹出菜单和选择列表是界面辅助，不迁移。,name.unique
 4e74640d19a3,批量添加属性工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/批量添加属性工具.mel,已完整覆盖,,attribute.add_numeric
 6eee08a4732e,批量生成小挂件毛囊,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量生成小挂件毛囊.mst5,已处理（不迁移或合并）,加密 .mst5 载荷，按约定不解密；名称只说明批量生成挂件毛囊，行为细节无法确认。毛囊附着可用 attachment.follicle。,
 7729a8c0f17e,批量设置控制器颜色,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量设置控制器颜色.mel,已完整覆盖,,controller.color
@@ -202,10 +202,10 @@ c40979e6dfe2,曲线控制器颜色编辑工具,绑定,MST5_2022_07_29_11_03_06/r
 3df506b0afb6,替换曲线控制器形态绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换曲线控制器形态绑定工具.mel,已完整覆盖,,controller.replace_shape
 9e5d5e3516a9,替换添加属性连接工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/替换添加属性连接工具.mel,已完整覆盖,,attribute.clone_connect
 cef1ed70b33a,样条IK骨骼拉伸工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/样条IK骨骼拉伸工具.mel,已完整覆盖,,rig.spline_ik
-54a853b1e6d2,模型检查绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel,待处理,,
+54a853b1e6d2,模型检查绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel,已完整覆盖,对称检查合并到已有 target.check_symmetry（选择不对称顶点）；其余功能由 018 的 mesh.*、name.*、scene.rig_cleanup 实现。隐藏的按顺序载入顶点镜像（界面 vis 0）由 mesh.mirror_shape 的顶点选择模式覆盖。,scene.rig_cleanup name.unique name.shapes name.strip_namespace mesh.center_vertices mesh.delete_half mesh.mirror_combine mesh.mirror_shape
 d637f4463cae,模型蒙皮修型工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel,已完整覆盖,,corrective.sculpt corrective.restore_pose corrective.generate corrective.key corrective.weight
 9aab3e8eaa16,次级扭曲关节工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/次级扭曲关节工具.mel,已完整覆盖,,joint.twist
-84f46dfb8a10,次级绑定小工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/次级绑定小工具.mel,待处理,,
+84f46dfb8a10,次级绑定小工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/次级绑定小工具.mel,已完整覆盖,rig.secondary_controls；随机放射线控制器形状改为固定六向放射线，控制器到骨骼的约束改为同空间直接连接。,rig.secondary_controls
 7c6134ff2415,毛囊附着绑定工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/毛囊附着绑定工具.mel,已完整覆盖,,attachment.follicle
 b30eb019506c,汽车载具工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel,已完整覆盖,车轮滚动、路径动画、前轮转向、地面附着与车身跟随已迁移为 vehicle.wheel_roll / path_drive / front_steer / ground_contact / body_follow；原版一键生成固定命名模板骨架、控制器与地面平面（85-130、529-553 行）未迁移，用户使用自己的层级。；一键生成固定命名模板骨架属于模板资产，按范围决定不迁移，五个绑定操作作用于用户自己的层级。,vehicle.wheel_roll vehicle.path_drive vehicle.front_steer vehicle.ground_contact vehicle.body_follow
 3d9013aeefa7,混合变形目标模型镜像工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel,已完整覆盖,,target.symmetry_map target.check_symmetry target.mirror_selection target.select_moved target.mirror target.flip target.reset
@@ -213,14 +213,14 @@ b30eb019506c,汽车载具工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/a
 df55d5b8f4fa,簇变形工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/簇变形工具.mel,已完整覆盖,,cluster.create_bound cluster.refresh_bound cluster.reset_bound
 90a1fc724f91,线变形工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形工具.mel,已完整覆盖,,wire.paint curve.cv_controls wire.create_rig
 21ba5372b843,线变形权重绘制工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/线变形权重绘制工具.mel,已完整覆盖,,wire.paint
-ce19683f7322,绑定前模型清理工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel,待处理,,
+ce19683f7322,绑定前模型清理工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel,已完整覆盖,以 mesh.geo_group、mesh.rebuild_clean、scene.rig_cleanup、name.unique、name.shapes、name.strip_namespace 实现；OBJ 导出再导入改为场景内复制网格数据，objExport 插件和临时文件不再需要。,mesh.geo_group mesh.rebuild_clean scene.rig_cleanup name.unique name.shapes name.strip_namespace
 2f0d19ae39b4,编辑簇权重工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/编辑簇权重工具.mel,已完整覆盖,,cluster.falloff
 5085df9c7437,萌芽神级表情插件,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/萌芽神级表情插件.py,已处理（不迁移或合并）,不迁移。证据：入口只有 import face；实现目录 MST_DATA/scripts/face 共 17 个 Python 2 文件约 3645 行（print 语句、reload），无作者与许可声明；build.py 依赖固定命名的 FaceSelectionGroup 和一组 Selection* 引导曲线/骨骼，lip.py 等以大量硬编码 SDK 数值构建嘴唇、眼睑、眉毛系统，ui.py 用 playblast 生成背景按钮图。这是一个完整的专有表情模板系统，规模大、命名耦合深、无许可。替代方案：曲面附着与簇控制用 deformer_rigs（bound clusters、wire rig）、曲面带用 jt.ribbon / rig.ribbonize、修型用 corrective 相关工具；完整表情系统建议使用 Advanced Skeleton 面部模块或 mGear 等有许可且支持 Maya 2025 的方案。,
-3af0c21efea0,表情控制框工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/表情控制框工具.mel,待处理,,
+3af0c21efea0,表情控制框工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/表情控制框工具.mel,已完整覆盖,controller.face_frame / face_slider / face_frame_display；角色名载入按钮由名称参数代替，打开网页按钮不迁移。,controller.face_frame controller.face_slider controller.face_frame_display
 df7cc0569966,表情镜像工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel,已完整覆盖,,target.symmetry_map target.check_symmetry target.mirror_selection target.select_moved target.mirror target.flip target.reset target.copy target.add target.subtract target.revert target.revert_base target.select_side
 c5a1cbb5e19a,解锁工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/解锁工具.mel,已完整覆盖,,node.lock
 e388a9b8993e,软修改变形工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/软修改变形工具.mel,已完整覆盖,,softmod.surface
 2ba4eb41a84b,镜像簇权重工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/镜像簇权重工具.mel,已完整覆盖,,cluster.mirror
-21b94f3f396a,骨骼动力学工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel,待处理,,
+21b94f3f396a,骨骼动力学工具,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel,已完整覆盖,joint.curve_shapes、rig.hair_chain / hair_collider / hair_air / hair_connect / hair_bake / hair_remove；原版未连接的 strength 属性现在接入 turbulenceStrength。,joint.curve_shapes rig.hair_chain rig.hair_collider rig.hair_air rig.hair_connect rig.hair_bake rig.hair_remove
 6eee680f3809,骨骼平均添加段数,绑定,MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼平均添加段数.mel,已完整覆盖,,curve.rebuild_joints
 d13c852b472d,批量属性设置工具,资产,MST5_2022_07_29_11_03_06/resource/tools/TianCG/资产/批量属性设置工具.mel,已处理（不迁移或合并）,启动脚本只加载 TianCG 的二进制 dll（tjh_batch_attr_set）；批量属性设置由 attribute.batch_scalar 与 attribute.batch_vector 覆盖。,

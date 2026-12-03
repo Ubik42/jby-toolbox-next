@@ -8086,5 +8086,605 @@
     "source_license_notes": [
       "Sources carry no open license (animate8 learning-only notice, File Texture Manager All Rights Reserved, others without notice); behaviour re-implemented independently."
     ]
+  },
+  {
+    "source_id": "ce19683f7322",
+    "source_name": "绑定前模型清理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel",
+    "source_sha256": "8e6f4010856421c5dca555fcdcf89b5989b4a40c3a80c40eb9b981999b1747a4",
+    "new_tool_id": "mesh.geo_group",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:create_geo_group",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "ce19683f7322",
+    "source_name": "绑定前模型清理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel",
+    "source_sha256": "8e6f4010856421c5dca555fcdcf89b5989b4a40c3a80c40eb9b981999b1747a4",
+    "new_tool_id": "mesh.rebuild_clean",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:rebuild_meshes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "ce19683f7322",
+    "source_name": "绑定前模型清理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel",
+    "source_sha256": "8e6f4010856421c5dca555fcdcf89b5989b4a40c3a80c40eb9b981999b1747a4",
+    "new_tool_id": "scene.rig_cleanup",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:clean_scene_leftovers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "scene.rig_cleanup",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:clean_scene_leftovers",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "67d7b878bebe",
+    "source_name": "删除场景中音频文件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/删除场景中音频文件.mel",
+    "source_sha256": "cc9597927818a248fc3e7f3f680e0657a95224840d20f3fc5bde66ca72a039ad",
+    "new_tool_id": "scene.delete_audio",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:delete_audio",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "ce19683f7322",
+    "source_name": "绑定前模型清理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel",
+    "source_sha256": "8e6f4010856421c5dca555fcdcf89b5989b4a40c3a80c40eb9b981999b1747a4",
+    "new_tool_id": "name.unique",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:make_unique_names",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "name.unique",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:make_unique_names",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "467a522fbd77",
+    "source_name": "批量改名工具2",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具2.mel",
+    "source_sha256": "2b0e3ad6d26807897b4462bb3d371fb9b5b055f3b9e4ff3ff3418fe98e5ec876",
+    "new_tool_id": "name.unique",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:make_unique_names",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "ce19683f7322",
+    "source_name": "绑定前模型清理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel",
+    "source_sha256": "8e6f4010856421c5dca555fcdcf89b5989b4a40c3a80c40eb9b981999b1747a4",
+    "new_tool_id": "name.shapes",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:rename_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "name.shapes",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:rename_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "36a822b78b22",
+    "source_name": "批量改名工具1",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/批量改名工具1.mel",
+    "source_sha256": "43e1e5169aed87d50da96c762a1e4454205e1682b030a8970b61b3b43d299b69",
+    "new_tool_id": "name.shapes",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:rename_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "ce19683f7322",
+    "source_name": "绑定前模型清理工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/绑定前模型清理工具.mel",
+    "source_sha256": "8e6f4010856421c5dca555fcdcf89b5989b4a40c3a80c40eb9b981999b1747a4",
+    "new_tool_id": "name.strip_namespace",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:strip_namespaces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "name.strip_namespace",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:strip_namespaces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "mesh.center_vertices",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:edit_center_vertices",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "mesh.delete_half",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:delete_mesh_half",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "mesh.mirror_combine",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:mirror_combine_meshes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "54a853b1e6d2",
+    "source_name": "模型检查绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型检查绑定工具.mel",
+    "source_sha256": "419b4254fa6e1c48ac68439882485b846a295d0ab16495c5947f9db6c7885b54",
+    "new_tool_id": "mesh.mirror_shape",
+    "entrypoint": "ubik_maya_tools.features.rig_cleanup:mirror_mesh_shape",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "3af0c21efea0",
+    "source_name": "表情控制框工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/表情控制框工具.mel",
+    "source_sha256": "c2bea701d707eb68c107be4a136f73c0d9e11c4ab1d9249bab07b73ceeb1b9bc",
+    "new_tool_id": "controller.face_frame",
+    "entrypoint": "ubik_maya_tools.features.face_frame:create_face_frame",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "3af0c21efea0",
+    "source_name": "表情控制框工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/表情控制框工具.mel",
+    "source_sha256": "c2bea701d707eb68c107be4a136f73c0d9e11c4ab1d9249bab07b73ceeb1b9bc",
+    "new_tool_id": "controller.face_slider",
+    "entrypoint": "ubik_maya_tools.features.face_frame:add_face_slider",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "3af0c21efea0",
+    "source_name": "表情控制框工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/表情控制框工具.mel",
+    "source_sha256": "c2bea701d707eb68c107be4a136f73c0d9e11c4ab1d9249bab07b73ceeb1b9bc",
+    "new_tool_id": "controller.face_frame_display",
+    "entrypoint": "ubik_maya_tools.features.face_frame:set_face_frame_display",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "84f46dfb8a10",
+    "source_name": "次级绑定小工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/次级绑定小工具.mel",
+    "source_sha256": "0e0785170339f475cdc6245e1a0fe932e0baf6fb714e2cac60008263a2509616",
+    "new_tool_id": "rig.secondary_controls",
+    "entrypoint": "ubik_maya_tools.features.secondary_controls:create_secondary_controls",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "joint.curve_shapes",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:add_joint_curve_shapes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "rig.hair_chain",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:create_hair_chain",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "rig.hair_collider",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:create_hair_collider",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "rig.hair_air",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:create_air_field",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "rig.hair_connect",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:connect_hair_dynamics",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "rig.hair_bake",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:bake_hair_chains",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "21b94f3f396a",
+    "source_name": "骨骼动力学工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/骨骼动力学工具.mel",
+    "source_sha256": "426e1eab441d52c4c183afb752eccd200c3651072262b6434023adeeb606ddca",
+    "new_tool_id": "rig.hair_remove",
+    "entrypoint": "ubik_maya_tools.features.hair_dynamics:remove_hair_chains",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "297725cd9397",
+    "source_name": "adv表情曲线控制器绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv表情曲线控制器绑定工具.mel",
+    "source_sha256": "04dfca54007e0819dfd08f29d84a53390b5f465388bb5fe2d60c79afe3149771",
+    "new_tool_id": "controller.curve_proxy",
+    "entrypoint": "ubik_maya_tools.features.adv_controls:toggle_curve_proxy",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
+  },
+  {
+    "source_id": "488cecdc7c5c",
+    "source_name": "adv手掌轴向编辑工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/adv手掌轴向编辑工具.mel",
+    "source_sha256": "b0dcf2a286e4977730757cee29d96dbe11250159408c5506b5edb511933225da",
+    "new_tool_id": "rig.ik_control_orient",
+    "entrypoint": "ubik_maya_tools.features.adv_controls:orient_ik_control",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "018-rig-utilities",
+    "validation_report": "reports/validation/batch018-rig-utilities.json",
+    "logic_record": "docs/batches/018-rig-utilities.md",
+    "source_license_notes": [
+      "MEL sources without open licenses (AdvancedSkeleton modelCleaner, animate8.com 老船 tools, 劲爆羊 SECtrl, 大肥羊 tools, unattributed rename/audio scripts); behaviour independently re-implemented."
+    ]
   }
 ]
