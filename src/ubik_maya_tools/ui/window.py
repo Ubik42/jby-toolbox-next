@@ -111,13 +111,19 @@ class ToolWindow(QtWidgets.QMainWindow):
         side.addWidget(self.search)
         self.category = QtWidgets.QComboBox()
         self.category.addItem('全部分类', '')
-        for category in dict.fromkeys(spec.category for spec in self.registry.list_tools()):
-            self.category.addItem(category, category)
+        counts = {}
+        for spec in self.registry.list_tools():
+            counts[spec.category] = counts.get(spec.category, 0) + 1
+        self.category_order = list(counts)
+        for category, count in counts.items():
+            self.category.addItem(f'{category}（{count}）', category)
         self.category.currentIndexChanged.connect(self.filter_tools)
         side.addWidget(self.category)
         self.tools = QtWidgets.QListWidget()
         self.tools.setAccessibleName('工具列表')
+        self.tools.setVerticalScrollMode(QtWidgets.QAbstractItemView.ScrollMode.ScrollPerPixel)
         self.tools.currentItemChanged.connect(self._tool_changed)
+        self.tools.currentRowChanged.connect(self._show_category_header)
         side.addWidget(self.tools, 1)
         self.tool_count = QtWidgets.QLabel()
         self.tool_count.setObjectName('muted')
@@ -135,7 +141,13 @@ class ToolWindow(QtWidgets.QMainWindow):
         right.addWidget(self.help)
         self.scroll = QtWidgets.QScrollArea()
         self.scroll.setWidgetResizable(True)
-        right.addWidget(self.scroll, 1)
+        body = QtWidgets.QSplitter(QtCore.Qt.Orientation.Vertical)
+        body.setChildrenCollapsible(False)
+        body.addWidget(self.scroll)
+        lower = QtWidgets.QWidget()
+        right_lower = QtWidgets.QVBoxLayout(lower)
+        right_lower.setContentsMargins(0, 6, 0, 0)
+        right.addWidget(body, 1)
         actions = QtWidgets.QHBoxLayout()
         self.preview = QtWidgets.QPushButton('预览名称')
         self.preview.clicked.connect(self.preview_names)
@@ -151,20 +163,23 @@ class ToolWindow(QtWidgets.QMainWindow):
         undo = QtWidgets.QPushButton('撤销')
         undo.clicked.connect(self.undo)
         actions.addWidget(undo)
-        right.addLayout(actions)
+        right_lower.addLayout(actions)
         self.status = QtWidgets.QLabel('请选择工具与场景对象。')
         self.status.setWordWrap(True)
-        right.addWidget(self.status)
+        right_lower.addWidget(self.status)
         self.result = QtWidgets.QTreeWidget()
         self.result.setColumnCount(2)
         self.result.setHeaderLabels(['对象／原名称', '结果／新名称'])
         self.result.setAlternatingRowColors(True)
-        self.result.setMinimumHeight(100)
-        self.result.setMaximumHeight(210)
+        self.result.setMinimumHeight(80)
         self.result.header().setSectionResizeMode(QtWidgets.QHeaderView.ResizeMode.Interactive)
         self.result.header().setStretchLastSection(True)
         self.result.currentItemChanged.connect(self.influence_activated)
-        right.addWidget(self.result)
+        right_lower.addWidget(self.result, 1)
+        body.addWidget(lower)
+        body.setStretchFactor(0, 3)
+        body.setStretchFactor(1, 1)
+        body.setSizes([600, 220])
         self.source = QtWidgets.QLabel()
         self.source.setObjectName('muted')
         self.source.setWordWrap(True)
@@ -186,19 +201,32 @@ class ToolWindow(QtWidgets.QMainWindow):
         self.tools.clear()
         query = self.search.text().strip().casefold()
         category = self.category.currentData()
-        for spec in self.registry.list_tools():
-            if category and spec.category != category:
-                continue
-            if query and query not in (spec.label + spec.category).casefold():
-                continue
+        matches = [spec for spec in self.registry.list_tools()
+                   if (not category or spec.category == category)
+                   and (not query or query in (spec.label + spec.category + spec.id + HELP[spec.id]).casefold())]
+        matches.sort(key=lambda spec: self.category_order.index(spec.category))
+        header_font = self.tools.font()
+        header_font.setBold(True)
+        shown = None
+        for spec in matches:
+            if not category and spec.category != shown:
+                shown = spec.category
+                count = sum(1 for s in matches if s.category == shown)
+                header = QtWidgets.QListWidgetItem(f'{shown} · {count}')
+                header.setFlags(QtCore.Qt.ItemFlag.NoItemFlags)
+                header.setFont(header_font)
+                header.setForeground(QtGui.QColor('#ffcf58'))
+                self.tools.addItem(header)
             item = QtWidgets.QListWidgetItem(spec.label)
             item.setData(QtCore.Qt.ItemDataRole.UserRole, spec.id)
             item.setToolTip(spec.category + ' · ' + HELP[spec.id])
             self.tools.addItem(item)
         self.tools.blockSignals(False)
-        self.tool_count.setText(f'{self.tools.count()} 个工具可用')
-        row = next((i for i in range(self.tools.count()) if self.tools.item(i).data(QtCore.Qt.ItemDataRole.UserRole)==previous), 0)
-        if self.tools.count():
+        self.tool_count.setText(f'{len(matches)} 个工具可用')
+        rows = [i for i in range(self.tools.count()) if self.tools.item(i).data(QtCore.Qt.ItemDataRole.UserRole)]
+        row = next((i for i in rows if self.tools.item(i).data(QtCore.Qt.ItemDataRole.UserRole)==previous),
+                   rows[0] if rows else None)
+        if row is not None:
             self.tools.setCurrentRow(row)
         else:
             self.space_timer.stop()
@@ -217,6 +245,12 @@ class ToolWindow(QtWidgets.QMainWindow):
             self.widgets = {}
             self.source.clear()
 
+    def _show_category_header(self, row):
+        """Keep the category header above the current tool visible."""
+        if row > 0 and not self.tools.item(row-1).data(QtCore.Qt.ItemDataRole.UserRole):
+            self.tools.scrollToItem(self.tools.item(row-1))
+            self.tools.scrollToItem(self.tools.item(row))
+
     def choose_tool(self, tool_id):
         self.search.clear()
         self.category.setCurrentIndex(0)
@@ -227,7 +261,7 @@ class ToolWindow(QtWidgets.QMainWindow):
         raise ValueError('工具不存在。')
 
     def _tool_changed(self, current, previous):
-        if not current:
+        if not current or not current.data(QtCore.Qt.ItemDataRole.UserRole):
             return
         self.space_timer.stop()
         self.space_timeline_ids=[]
