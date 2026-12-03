@@ -6,6 +6,8 @@ Sources read (MEL, GBK, no license beyond "仅供学习研究和个人创作使�
   粒子替换烘焙工具.mel L68-449.
 All builders create Maya 2025 legacy ``particle`` nodes (the node type the originals use);
 readers and bakes accept both ``particle`` and ``nParticle`` shapes.
+Batch 028: the explosion calls Maya's own solidShatter.mel and fireEffect.mel (both still shipped in
+Maya 2025 scripts/others, undoable) and legacy ``rigidBody``; the texture relief gains live control modes.
 """
 import random
 from dataclasses import dataclass, field
@@ -164,16 +166,62 @@ CORE_OPACITY = [(0, (.5,) * 3), (.1, (1,) * 3), (.59, (.66,) * 3), (1, (0,) * 3)
 SMOKE_OPACITY = [(0, (0,) * 3), (.12, (.33,) * 3), (.65, (.66,) * 3), (1, (0,) * 3)]                   # L517-524
 
 
-def particle_explosion(name='explosion', scale=1., debris=True, collide=True, nodes=None):
+def _shatter(name, s, shards, seed):
+    """solidShatter of a 3x3x3 cube with 5 subdivisions (L604-616). Maya 2025 still ships solidShatter.mel
+    (scripts/others); its polyBoolOp cuts are undoable. Returns the shard group and its pieces."""
+    from maya import mel
+    cmds = commands()
+    cube = cmds.polyCube(width=3 * s, height=3 * s, depth=3 * s, subdivisionsX=5, subdivisionsY=5, subdivisionsZ=5,
+                         constructionHistory=False, name=':' + name + '_shatterSrc')[0]
+    cmds.select(cube)
+    group = mel.eval('solidShatter("%s_shards", %d, 1, 1, 0, 0.0, 1.0, %d, 3, "shapes", 0, 0)'
+                     % (name, int(shards), int(seed) + 1))
+    if not group:
+        raise ValueError('solidShatter 碎裂失败。')
+    group = cmds.ls(group[0], long=True)[0]
+    pieces = cmds.listRelatives(group, children=True, fullPath=True, type='transform') or []
+    if len(pieces) < 2:
+        raise ValueError('solidShatter 没有生成碎块。')
+    return group, pieces
+
+
+def _fire(name, target, settings):
+    """Maya legacy Fire effect (fireEffect.mel, still in Maya 2025) on a surface emitter, then the original
+    startFrame / fireLifespan / fireSpeed / fireSpread values (L745-790). Returns the new top-level DAG nodes."""
+    from maya import mel
+    cmds = commands()
+    before = set(cmds.ls(assemblies=True, long=True))
+    cmds.select(target)
+    shape = mel.eval('fireEffect("%s", "%s", "surface")' % (name, target))
+    if not shape:
+        raise ValueError('Fire 特效创建失败：' + target)
+    for attr, value in settings:
+        cmds.setAttr(shape + '.' + attr, value)
+    return [n for n in cmds.ls(assemblies=True, long=True) if n not in before]
+
+
+def particle_explosion(name='explosion', scale=1., debris=True, collide=True, shatter=False, shards=5, fire=False,
+                       rigid=False, debris_smoke=False, seed=1, nodes=None):
     """Spark, fire, fireball, smoke and optional debris particle layers keyed for a 0-60 frame blast.
 
-    Selected meshes or NURBS surfaces become collision objects (L36-46, L800-812)."""
+    Selected meshes or NURBS surfaces become collision objects (L36-46, L800-812).
+    shatter: solidShatter pieces (one piece becomes the debris instance); rigid: legacy active rigid bodies with
+    random impulses on the pieces; fire: legacy Fire effect on the pieces and the debris instance;
+    debris_smoke: smoke trail emitted from each debris particle with a per-particle rate (L620-725)."""
     cmds = commands()
     _check_name(name)
     if cmds.objExists(name + '_ctrl'):
         raise ValueError('名称已被使用：' + name)
     if not 0 < scale <= 1000:
         raise ValueError('缩放应大于 0。')
+    if shatter and not 2 <= shards <= 50:
+        raise ValueError('碎块数量应为 2 到 50。')
+    if rigid and not shatter:
+        raise ValueError('刚体需要开启碎裂。')
+    if fire and not (shatter or debris):
+        raise ValueError('Fire 特效需要开启碎裂或碎块粒子。')
+    if debris_smoke and not debris:
+        raise ValueError('碎块烟尾需要开启碎块粒子。')
     selected = [] if not collide else cmds.ls(selection=True, long=True) if nodes is None else resolve_nodes(nodes) if nodes else []
     colliders = []
     for node in selected or []:
@@ -283,8 +331,11 @@ def particle_explosion(name='explosion', scale=1., debris=True, collide=True, no
         _ramp_map(smoke_shape, 'opacityPP', SMOKE_OPACITY, name + '_smoke_opacity')
         _cloud_shader(smoke_shape, name + '_smoke', blob={'density': .072, 'roundness': .99, 'diffuseCoeff': .6,
                                                           'noise': .8, 'noiseFreq': .7, 'solidCoreSize': .4})
+        pieces, shard_group = [], None
+        if shatter:
+            shard_group, pieces = _shatter(name, s, shards, seed)
         if debris:
-            # Debris: spinning shard instances (L561-683); solidShatter, Fire effect and rigid bodies are omitted.
+            # Debris: spinning shard instances (L561-683).
             debris_em = [_emitter('%s_debris_em%d' % (name, i), type='dir', rate=0, speed=40 * s, speedRandom=30 * s,
                                   directionX=0, directionY=1, directionZ=0, spread=sp) for i, sp in enumerate((.8, .99, .9), 1)]
             for source, target in zip(base_em, debris_em):
@@ -300,23 +351,103 @@ def particle_explosion(name='explosion', scale=1., debris=True, collide=True, no
                                'shardRotation = rand(<<-180,-180,-180>>, <<180,180,180>>);\nmass = rand(0.8, 4);\n'
                                'shardSpin = rand(<<1,1,1>>, <<12,12,12>>);')
             cmds.dynExpression(debris_shape, runtimeAfterDynamics=True, string='shardRotation += shardSpin;')
-            shard = cmds.polyCube(width=3 * s, height=1.5 * s, depth=2 * s, constructionHistory=False,
-                                  name=':' + name + '_shard')[0]
-            cmds.setAttr(shard + '.visibility', False)
+            if pieces:     # L618-626: the second shard leaves the shatter group and becomes the instanced piece
+                shard = cmds.rename(cmds.parent(pieces.pop(1), world=True)[0], ':' + name + '_shard')
+                cmds.makeIdentity(shard, apply=True, translate=True, rotate=True, scale=True)
+            else:
+                shard = cmds.polyCube(width=3 * s, height=1.5 * s, depth=2 * s, constructionHistory=False,
+                                      name=':' + name + '_shard')[0]
+                cmds.setAttr(shard + '.visibility', False)
             instancer = cmds.particleInstancer(debris_shape, addObject=True, object=shard, rotation='shardRotation',
                                                scale='shardScale', name=':' + name + '_debris_instancer')
+            shard_uuid = cmds.ls(shard, uuid=True)[0]
             cmds.parent(shard, instancer, groups['debris'])
-        for item in colliders:     # L800-812; the `event -die 0` lines are skipped: the event command is not undoable
+            shard = cmds.ls(shard_uuid, long=True)[0]
+            if debris_smoke:
+                cmds.select(piece)
+                trail_em = cmds.emitter(type='omni', rate=60, speed=.2 * s, speedRandom=.1 * s,
+                                        name=':' + name + '_debrisTrail_em')[-1]
+                cmds.addPP(trail_em, attribute='rate')          # per-particle rate <emitter>RatePP (L632)
+                rate_pp = trail_em.split('|')[-1] + 'RatePP'
+                trail, trail_shape = _particle(name + '_debrisTrail')
+                cmds.connectDynamic(trail, emitters=trail_em)
+                cmds.setAttr(trail_shape + '.lifespanMode', 3)
+                _cloud_attrs(trail_shape)
+                cmds.setAttr(trail_shape + '.threshold', .5)
+                _pp(trail_shape, ('radiusPP', 'doubleArray'), ('opacityPP', 'doubleArray'), ('rgbPP', 'vectorArray'))
+                cmds.dynExpression(trail_shape, creation=True, string='radiusPP = rand(%g, %g);\nlifespanPP = rand(0.4, 1.2);'
+                                   % (.1 * s, .5 * s))
+                cmds.dynExpression(trail_shape, runtimeAfterDynamics=True,
+                                   string='radiusPP = %g * linstep(0, 0.72, age / lifespanPP) + %g;' % (1.2 * s, .1 * s))
+                _ramp_map(trail_shape, 'rgbPP', [(0, (1.5, 1, .9)), (.12, (.55, .35, 0)), (.28, (.3, .28, .25)),
+                                                 (1, (0, 0, 0))], name + '_debrisTrail_rgb')        # L680-690
+                _ramp_map(trail_shape, 'opacityPP', [(0, (.65,) * 3), (1, (1,) * 3)], name + '_debrisTrail_opacity')
+                _cloud_shader(trail_shape, name + '_debrisTrail', blob={'density': .01, 'diffuseCoeff': .6,
+                                                                        'blobMap': (.48, .48, .48),
+                                                                        'surfaceColor': (.5, .5, .5)})
+                trail_uuid = cmds.ls(trail_shape, uuid=True)[0]
+                cmds.parent(trail, groups['debris'])
+                rate_lines = ('%s = 80;' % rate_pp, '%s = max(0, %s - 0.8);' % (rate_pp, rate_pp))
+            else:
+                rate_lines = ('', '')
+            runtime = 'shardRotation += shardSpin;\n' + rate_lines[1]
+            if colliders:   # L854-879: `event -die 0 -count 0` only exposes the per-particle collision count; an
+                # `event` doubleArray attribute gets the same count without the non-undoable event command.
+                _pp(debris_shape, ('event', 'doubleArray'))
+                runtime = ('shardRotation += shardSpin;\nif (event > 0) {\n    shardSpin = <<0, 0, 0>>;\n'
+                           + ('    %s = max(0, %s - 5);\n' % (rate_pp, rate_pp) if debris_smoke else '') + '}\n'
+                           + ('else %s = 120;' % rate_pp if debris_smoke else ''))
+            if debris_smoke or colliders:
+                cmds.dynExpression(debris_shape, runtimeAfterDynamics=True, string=runtime)
+            if debris_smoke:
+                cmds.dynExpression(debris_shape, creation=True, string='shardScale = rand(0.02, 1.0);\n'
+                                   'shardRotation = rand(<<-180,-180,-180>>, <<180,180,180>>);\nmass = rand(0.8, 4);\n'
+                                   'shardSpin = rand(<<1,1,1>>, <<12,12,12>>);\n' + rate_lines[0])
+        rng = random.Random(seed)
+        if shatter:
+            cmds.setAttr(shard_group + '.scale', 3, 3, 3)      # L742-744
+            cmds.makeIdentity(shard_group, apply=True, translate=True, rotate=True, scale=True)
+            piece_uuids = [cmds.ls(p, uuid=True)[0] for p in cmds.listRelatives(shard_group, children=True,
+                                                                                    fullPath=True, type='transform')]
+            if rigid:      # L765-771: active rigid bodies with random impulse, collisions off
+                for index, uuid in enumerate(piece_uuids):
+                    piece = cmds.ls(uuid, long=True)[0]
+                    body = cmds.rigidBody(piece, active=True, mass=1, damping=1.5, staticFriction=.2,
+                                          dynamicFriction=.2, bounciness=.01, initialVelocity=(0, 0, 0),
+                                          impulse=(rng.uniform(-.41, .61) * s, 0, rng.uniform(-.21, .41) * s),
+                                          impulsePosition=(rng.uniform(-3.5, 1.2) * s, 0, rng.uniform(-2.5, 4.3) * s),
+                                          name=':%s_rigidBody%d' % (name, index))
+                    cmds.setAttr(body + '.collisions', False)
+            groups['shatter'] = shard_group
+        if fire:
+            flames = []
+            settings = (('startFrame', 20), ('fireLifespan', 2.4), ('fireSpeed', 98), ('fireSpread', .24))
+            if shatter:
+                for index, uuid in enumerate(piece_uuids):
+                    flames += _fire('%s_flame%d' % (name, index), cmds.ls(uuid, long=True)[0], settings)
+            if debris:     # L773-787: the instanced piece burns with a larger flame
+                flames += _fire(name + '_flameDebris', shard, settings + (
+                    ('fireSpread', 1), ('flameStartRadius', 3 * s), ('flameEndRadius', s), ('fireLifespan', 3),
+                    ('fireSpeed', 90)))
+            fire_grp = cmds.group(empty=True, name=':' + name + '_flame_grp')
+            if flames:
+                cmds.parent(flames, fire_grp)
+            groups['flame'] = fire_grp
+        for item in colliders:     # L800-812; `event -die 0` is replaced by the `event` per-particle attribute above
             cmds.collision(item, resilience=1, friction=.01)
             for shape in systems:
                 cmds.connectDynamic(cmds.listRelatives(shape, parent=True, fullPath=True)[0], collisions=item)
-        for shape in systems:
+        for shape in systems + ([cmds.ls(trail_uuid, long=True)[0]] if debris and debris_smoke else []):
             cmds.setAttr(shape + '.startFrame', 0)
         uuids = [cmds.ls(cmds.listRelatives(s, parent=True, fullPath=True)[0], uuid=True)[0] for s in systems]
         root = cmds.group(list(groups.values()), name=':' + name + '_grp')
         cmds.parent(root, ctrl)
         result.changed = [cmds.ls(ctrl, long=True)[0]] + [cmds.ls(u, long=True)[0] for u in uuids]
         result.details = ['粒子层：' + ' '.join(groups)] + (['碰撞物体：' + ' '.join(colliders)] if colliders else [])
+        if shatter:
+            result.details.append('碎块：%d 块%s' % (len(piece_uuids), '，旧版刚体' if rigid else ''))
+        if fire:
+            result.details.append('Fire 特效：%d 组（第 20 帧开始）' % ((len(piece_uuids) if shatter else 0) + int(debris)))
         result.message = '已创建粒子爆炸 %s（0 帧开始，建议播放范围 0-240）。' % ctrl
     return result
 
@@ -548,7 +679,7 @@ def _surface_grid(plane, rows, columns):
                     points = []
                 if not len(points):
                     continue
-                point = points[0]
+                point = om.MPoint(points[0])     # copy: the MPointArray element dies with the array
                 normal = fn.getClosestNormal(point, om.MSpace.kWorld)[0]
             else:
                 fn = om.MFnNurbsSurface(path)
@@ -562,13 +693,116 @@ def _surface_grid(plane, rows, columns):
     return grid
 
 
+RELIEF_MODES = ('bake', 'live', 'particles', 'both')
+
+
+def _relief_control(plane, short, grid, height, cut, objects, particles):
+    """Control circle with the original live attributes (L133-150): multiH, cut, showObj, showInstance,
+    showParticle. It follows the plane with constraints instead of re-parenting the user's plane."""
+    cmds = commands()
+    box = cmds.exactWorldBoundingBox(plane)
+    radius = max(box[3] - box[0], box[5] - box[2], .001) * .65
+    con = cmds.circle(normal=(0, 1, 0), radius=radius, constructionHistory=False, name=':' + short + '_reliefCon')[0]
+    shape = cmds.listRelatives(con, shapes=True, fullPath=True)[0]
+    cmds.setAttr(shape + '.overrideEnabled', True)
+    cmds.setAttr(shape + '.overrideColor', 22)
+    cmds.xform(con, worldSpace=True, translation=((box[0] + box[3]) / 2, (box[1] + box[4]) / 2, (box[2] + box[5]) / 2))
+    cmds.addAttr(con, longName='multiH', attributeType='double', defaultValue=height, keyable=True)
+    cmds.addAttr(con, longName='cut', attributeType='bool', defaultValue=cut, keyable=True)
+    if objects:
+        cmds.addAttr(con, longName='showObj', attributeType='bool', defaultValue=True, keyable=True)
+    if particles:
+        cmds.addAttr(con, longName='showInstance', attributeType='bool', defaultValue=not objects, keyable=True)
+        cmds.addAttr(con, longName='showParticle', attributeType='bool', defaultValue=False, keyable=True)
+    con = cmds.ls(con, long=True)[0]
+    cmds.parentConstraint(plane, con, maintainOffset=True)
+    cmds.scaleConstraint(plane, con, maintainOffset=True)
+    return con
+
+
+def _relief_live_objects(plane, short, instance, grid, texture, con):
+    """Instanced objects whose scaleY / visibility are driven live by one expression (L250-290).
+
+    The original wrote one expression per object; one expression samples all UVs with a single
+    colorAtPoint call and writes sy = brightness * multiH + 0.1 (0 where cut hides black), v = sy >= 0.01."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    group = cmds.group(empty=True, name=':' + short + '_reliefGrp')
+    objects = []
+    for index, (u, v, point, normal) in enumerate(grid):
+        copy = cmds.parent(cmds.instance(instance, name=':%s_relief%d' % (short, index))[0], group)[0]
+        rotation = om.MQuaternion(om.MVector(0, 1, 0), om.MVector(normal)).asEulerRotation()
+        cmds.xform(copy, worldSpace=True, translation=(point.x, point.y, point.z),
+                   rotation=[a * 57.29577951308232 for a in (rotation.x, rotation.y, rotation.z)])
+        cmds.addAttr(copy, longName='reliefU', attributeType='double', defaultValue=u)
+        cmds.addAttr(copy, longName='reliefV', attributeType='double', defaultValue=v)
+        objects.append(copy.split('|')[-1])
+    group = cmds.ls(group, long=True)[0]
+    con_name = con.split('|')[-1]
+    sample = ' '.join('-u %.6g -v %.6g' % (u, v) for u, v, _, _ in grid)
+    lines = ['float $f = frame;',
+             'float $c[] = `colorAtPoint -o RGB %s %s`;' % (sample, texture),
+             'float $h = %s.multiH;' % con_name, 'int $cut = %s.cut;' % con_name, 'float $y;']
+    for i, node in enumerate(objects):
+        lines.append('$y = $c[%d] * $h + 0.1; if ($cut && $c[%d] <= 0) $y = 0; %s.scaleY = $y; %s.visibility = $y >= 0.01;'
+                     % (i * 3, i * 3, node, node))
+    cmds.expression(string='\n'.join(lines), alwaysEvaluate=True, name=':' + short + '_reliefExp')
+    cmds.connectAttr(con + '.showObj', group + '.visibility')
+    cmds.parentConstraint(plane, group, maintainOffset=True)
+    cmds.scaleConstraint(plane, group, maintainOffset=True)
+    return group
+
+
+def _relief_particles(plane, short, instance, grid, texture, con):
+    """Particle per grid point held on the plane by goalU / goalV (goal weight 1), instanced with a per-particle
+    scale from colorAtPoint in creation and runtime expressions (L78-230). Instances keep their Y axis along the
+    surface normal (reliefRotation) and scale Y like the object mode."""
+    from maya.api import OpenMaya as om
+    cmds = commands()
+    cmds.select(clear=True)
+    transform, shape = cmds.particle(position=[(p.x, p.y, p.z) for _, _, p, _ in grid], name=':' + short + '_reliefParticle')
+    shape = cmds.ls(shape, long=True)[0]
+    cmds.goal(shape, goal=plane, weight=1, useTransformAsGoal=False)
+    rotations = []
+    for _, _, _, normal in grid:
+        r = om.MQuaternion(om.MVector(0, 1, 0), om.MVector(normal)).asEulerRotation()
+        rotations.append(tuple(a * 57.29577951308232 for a in (r.x, r.y, r.z)))
+    _pp(shape, ('goalU', 'doubleArray'), ('goalV', 'doubleArray'), ('reliefScale', 'vectorArray'),
+        ('reliefRotation', 'vectorArray'))
+    # Per-particle values are written to the current state and saved as the initial state; setting the
+    # ``...0`` arrays directly is discarded when the solver resets (the original played frames and saved, L227-230).
+    for index, (u, v, _, _) in enumerate(grid):
+        cmds.particle(shape, edit=True, attribute='goalU', order=index, floatValue=u)
+        cmds.particle(shape, edit=True, attribute='goalV', order=index, floatValue=v)
+        cmds.particle(shape, edit=True, attribute='reliefRotation', order=index, vectorValue=rotations[index])
+        cmds.particle(shape, edit=True, attribute='reliefScale', order=index, vectorValue=(1, .1, 1))
+    cmds.saveInitialState(shape)
+    con_name = con.split('|')[-1]
+    expression = ('float $u = goalU;\nfloat $v = goalV;\n'
+                  'float $c[] = `colorAtPoint -o RGB -u $u -v $v %(tex)s`;\n'
+                  'if (%(con)s.cut == 0 || $c[0] > 0) reliefScale = <<1, $c[0] * %(con)s.multiH + 0.1, 1>>;\n'
+                  'else reliefScale = <<0, 0, 0>>;') % {'tex': texture, 'con': con_name}       # L207-223
+    cmds.dynExpression(shape, creation=True, string=expression)
+    cmds.dynExpression(shape, runtimeAfterDynamics=True, string=expression)
+    instancer = cmds.particleInstancer(shape, addObject=True, object=instance, cycle='None', levelOfDetail='Geometry',
+                                       rotationUnits='Degrees', position='worldPosition', rotation='reliefRotation',
+                                       scale='reliefScale', name=':' + short + '_reliefInstancer')
+    cmds.connectAttr(con + '.showInstance', instancer + '.visibility')
+    cmds.connectAttr(con + '.showParticle', transform + '.visibility')
+    return [cmds.ls(transform, long=True)[0], cmds.ls(instancer, long=True)[0]]
+
+
 def particle_texture_relief(plane='', instance='', texture='', rows=30, columns=30, height=1., cut=False,
-                            sequence=False, start=None, end=None, nodes=None):
+                            sequence=False, start=None, end=None, mode='bake', nodes=None):
     """Grid of instanced objects on a plane whose Y scale follows texture brightness (L59-346).
 
-    texture: an existing texture node name or an image path. Values are baked to scaleY / visibility keys
-    over the frame range (one frame when start equals end)."""
+    texture: an existing texture node name or an image path.
+    mode: bake = scaleY / visibility keys over the frame range (one frame when start equals end);
+    live = objects driven by an expression and the control attributes multiH / cut / showObj;
+    particles = particle instancer mode with showInstance / showParticle; both = live objects and particles."""
     cmds = commands()
+    if mode not in RELIEF_MODES:
+        raise ValueError('浮雕模式无效：' + str(mode))
     plane, instance = (resolve_nodes([plane])[0] if plane else None), (resolve_nodes([instance])[0] if instance else None)
     if not plane or not instance:
         raise ValueError('请载入目标平面和替换物体。')
@@ -586,6 +820,8 @@ def particle_texture_relief(plane='', instance='', texture='', rows=30, columns=
     grid = _surface_grid(plane, int(rows), int(columns))
     result = ParticleResult()
     from maya.api import OpenMaya as om
+    if mode != 'bake' and cmds.objExists(plane.split('|')[-1] + '_reliefCon'):
+        raise ValueError('该平面已有浮雕控制器：' + plane.split('|')[-1] + '_reliefCon')
     with atomic_undo_group('Texture relief'):
         if is_file:     # L93-118: file node with place2dTexture, frame extension for sequences
             node = cmds.shadingNode('file', asTexture=True, name=':' + plane.split('|')[-1] + '_reliefTex')
@@ -599,6 +835,20 @@ def particle_texture_relief(plane='', instance='', texture='', rows=30, columns=
             texture = node
             result.details.append('纹理节点：' + node)
         short = plane.split('|')[-1]
+        if mode != 'bake':
+            objects, particles = mode in ('live', 'both'), mode in ('particles', 'both')
+            con = _relief_control(plane, short, grid, height, cut, objects, particles)
+            root = cmds.group(empty=True, name=':' + short + '_reliefRig')
+            members = [con]
+            if objects:
+                members.append(_relief_live_objects(plane, short, instance, grid, texture, con))
+            if particles:
+                members += _relief_particles(plane, short, instance, grid, texture, con)
+            cmds.parent(members, root)
+            cmds.setAttr(instance + '.visibility', False)
+            result.changed = [cmds.ls(root, long=True)[0]]
+            result.message = '已创建实时浮雕（%d 个网格点），在 %s 上调整 multiH / cut 等属性。' % (len(grid), con.split('|')[-1])
+            return result
         group = cmds.group(empty=True, name=':' + short + '_reliefGrp')
         objects = []
         for index, (u, v, point, normal) in enumerate(grid):

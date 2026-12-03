@@ -1,6 +1,7 @@
 """Growth and stylised animation effects (independent rewrites, original code not executed).
 
-- 路径生长动力学动画工具.mel (Animate8 / 老船) L125-291: path object + extrude that grows along each curve.
+- 路径生长动力学动画工具.mel (Animate8 / 老船) L125-420: path object + extrude that grows along each curve,
+  live re-randomised timing (grow_edit, L168-280) and the soft body flutter option (L293-420).
 - 像素方盒子动画工具.mel (Animate8 / 老船) L30-214: voxel cubes on a mesh, optional follicle attachment.
 - pfx成长插件.mel (PFX v1.2.2, Dariusz Lacheta "Destroyer", no license text) L405-880: Paint Effects
   stroke growth timing (startTime / flowSpeed) and a tube brush attached to curves.
@@ -41,9 +42,61 @@ def _curves(nodes):
 
 # ---------------------------------------------------------------- path growth
 
+def _flutter(name, root, index, curve, mover, ranges):
+    """Flutter (L293-420): the path curve becomes a legacy soft body held by a hidden goal copy; a
+    locator follows the growing object and releases each particle it passes (goalPP = part_goalPP),
+    after which a turbulence field with per-frame random magnitude / phase / frequency and springs
+    between neighbouring points (walk length 2) make the grown part drift."""
+    cmds = commands()
+    short = root.split('|')[-1]
+    goal = cmds.duplicate(curve, name=':%s_goal%d' % (name, index))[0]
+    goal = cmds.ls(cmds.parent(goal, '%s|%s_softBodyLocGrp' % (root, name))[0], long=True)[0]
+    cmds.soft(curve, convert=True)               # dynCreateSoft 1 0 1 1 0: original becomes soft, copy is the goal
+    particle = cmds.listRelatives(curve, children=True, fullPath=True, type='transform')
+    particle = [p for p in particle or [] if cmds.listRelatives(p, shapes=True, type='particle')][0]
+    cmds.rename(particle, '%s_soft%d' % (name, index))
+    shape = cmds.listRelatives(curve, allDescendents=True, fullPath=True, type='particle')[0]
+    cmds.goal(shape, goal=goal, weight=1)
+    cmds.dynExpression(shape, creation=True, string='goalPP = 1;')
+    loc = cmds.spaceLocator(name=':%s_tipLoc%d' % (name, index))[0]
+    loc = cmds.ls(cmds.parent(loc, '%s|%s_softBodyLocGrp' % (root, name))[0], long=True)[0]
+    cmds.pointConstraint(mover, loc)
+    loc_name = loc.split('|')[-1]
+    # getAttr (as in the original) instead of a connection: particle -> curve -> motionPath -> locator would
+    # otherwise close a DG cycle and freeze the solver.
+    cmds.dynExpression(shape, runtimeAfterDynamics=True, string=(
+        'float $t[] = `getAttr %(loc)s.worldMatrix[0]`;\n'
+        'if (mag(worldPosition - <<$t[12], $t[13], $t[14]>>) < %(root)s.part_releaseDistance)\n'
+        '    goalPP = %(root)s.part_goalPP;'
+    ) % {'loc': loc_name, 'root': short})                                                      # L343-353
+    cmds.select(clear=True)
+    field = cmds.turbulence(name=':%s_turbulence%d' % (name, index), magnitude=ranges[0], frequency=ranges[4],
+                            attenuation=0)[0]
+    cmds.connectDynamic(shape, fields=field)
+    field = cmds.ls(cmds.parent(field, '%s|%s_softBodyFieldGrp' % (root, name))[0], long=True)[0]
+    cmds.expression(string=(
+        '%(f)s.magnitude = rand(%(r)s.field_magnitudeMin, %(r)s.field_magnitudeMax);\n'
+        '%(f)s.phaseX = time * rand(%(r)s.field_phaseMin, %(r)s.field_phaseMax);\n'
+        '%(f)s.frequency = rand(%(r)s.field_frequenceMin, %(r)s.field_frequenceMax);\n'
+        '%(s)s.conserve = %(r)s.part_conserve;'
+    ) % {'f': field.split('|')[-1], 'r': short, 's': shape.split('|')[-1]}, name=':%s_flutterExp%d' % (name, index))  # L359-400
+    spring = cmds.spring(shape, noDuplicate=False, wireframe=True, walkLength=2, useRestLengthPS=True, stiffness=200,
+                         damping=.5, startForceWeight=1, endForceWeight=1, name=':%s_spring%d' % (name, index))[0]
+    cmds.parent(spring, '%s|%s_softBodySpringGrp' % (root, name))                            # L402
+    cmds.setAttr(goal + '.visibility', False)
+    return shape
+
+
 def path_growth(name='grow', path_object='', profile='', start=10, end=120, start_range=10, end_range=10,
-                scale_min=1., scale_max=1., tail=48., seed=1, nodes=None):
-    """Per curve: a duplicated object follows the path while an extruded profile grows behind it."""
+                scale_min=1., scale_max=1., tail=48., seed=1, live_timing=False, flutter=False,
+                magnitude_min=3., magnitude_max=5., phase_min=.5, phase_max=1., frequency_min=.5, frequency_max=1.5,
+                nodes=None):
+    """Per curve: a duplicated object follows the path while an extruded profile grows behind it.
+
+    live_timing: grow_startCenter / grow_startRange / grow_endCenter / grow_endRange / grow_seed on the group
+    drive each path's timing through an expression; changing grow_seed re-randomises all curves (the
+    original grow_edit expression edited keys on frame 1, L168-280).
+    flutter: legacy soft body + goal + turbulence + springs (the 飘动 option, L293-420)."""
     cmds = commands()
     if not name or not name.replace('_', '').isalnum():
         raise ValueError('名称只能包含字母、数字和下划线。')
@@ -58,6 +111,9 @@ def path_growth(name='grow', path_object='', profile='', start=10, end=120, star
         raise ValueError('路径曲线中不能包含动画物体或截面曲线。')
     if end <= start or scale_min > scale_max or scale_min <= 0 or tail < 1:
         raise ValueError('结束帧应大于开始帧；缩放最小值应大于 0 且不大于最大值；拖尾帧数应不小于 1。')
+    ranges = tuple(float(v) for v in (magnitude_min, magnitude_max, phase_min, phase_max, frequency_min, frequency_max))
+    if flutter and (any(v < 0 for v in ranges) or ranges[0] > ranges[1] or ranges[2] > ranges[3] or ranges[4] > ranges[5]):
+        raise ValueError('扰乱场强度、相位和频率的范围不能为负，且最小值不大于最大值（原工具默认 3-5、0.5-1、0.5-1.5）。')
     _editable(curves)
     rng = random.Random(seed)
     result = MotionResult()
@@ -66,6 +122,25 @@ def path_growth(name='grow', path_object='', profile='', start=10, end=120, star
         subs = {k: cmds.group(empty=True, parent=root, name=':%s_%sGrp' % (name, k))
                 for k in ('motionObj', 'motionCurve', 'extrude', 'profile')}
         cmds.addAttr(root, longName='tailLength', attributeType='double', minValue=1, defaultValue=tail, keyable=True)
+        root_name = root.split('|')[-1]
+        if live_timing:     # L168-173
+            for attr, value in (('grow_startCenter', start), ('grow_startRange', start_range), ('grow_endCenter', end),
+                                ('grow_endRange', end_range), ('grow_seed', seed)):
+                cmds.addAttr(root, longName=attr, attributeType='double', defaultValue=value, keyable=True)
+        if flutter:         # L294-323
+            for key in ('softBodyField', 'softBodySpring', 'softBodyLoc'):
+                cmds.group(empty=True, parent=root, name=':%s_%sGrp' % (name, key))
+            cmds.setAttr('%s|%s_softBodyLocGrp.visibility' % (root, name), False)
+            for attr, value, low, high in (('part_conserve', .98, 0, 1), ('part_goalPP', 0, 0, 1),
+                                           ('part_releaseDistance', 1, 0, None),
+                                           ('field_magnitudeMin', ranges[0], 0, None),
+                                           ('field_magnitudeMax', ranges[1], 0, None),
+                                           ('field_phaseMin', ranges[2], 0, None), ('field_phaseMax', ranges[3], 0, None),
+                                           ('field_frequenceMin', ranges[4], 0, None),
+                                           ('field_frequenceMax', ranges[5], 0, None)):
+                flags = {'maxValue': high} if high is not None else {}
+                cmds.addAttr(root, longName=attr, attributeType='double', minValue=low, defaultValue=value,
+                             keyable=True, **flags)
         for index, curve in enumerate(curves):
             spans = cmds.getAttr(curve + '.spans')
             cmds.rebuildCurve(curve, constructionHistory=False, replaceOriginal=True, rebuildType=0, endKnots=1,
@@ -89,8 +164,19 @@ def path_growth(name='grow', path_object='', profile='', start=10, end=120, star
             cmds.connectAttr(mover + '.rotateOrder', motion + '.rotateOrder')
             cmds.connectAttr(motion + '.allCoordinates', mover + '.translate')
             cmds.connectAttr(motion + '.rotate', mover + '.rotate')
-            cmds.setKeyframe(motion, attribute='uValue', time=s0, value=.0001)     # L249-250 nudges the first key
-            cmds.setKeyframe(motion, attribute='uValue', time=s1, value=1)
+            if live_timing:
+                # Per-curve random numbers come from seed(grow_seed + index); smoothstep stands in for the
+                # spline keys. Frames are rounded like the original int casts (L271-272).
+                cmds.expression(string=(
+                    'seed(%(r)s.grow_seed * 1000 + %(i)d);\n'
+                    'float $s = floor(%(r)s.grow_startCenter + rand(-1, 1) * %(r)s.grow_startRange);\n'
+                    'float $e = floor(%(r)s.grow_endCenter + rand(-1, 1) * %(r)s.grow_endRange);\n'
+                    'if ($e <= $s) $e = $s + 1;\n'
+                    '%(m)s.uValue = max(0.0001, smoothstep($s, $e, frame));'
+                ) % {'r': root_name, 'i': index, 'm': motion}, name=':%s_growTimeExp%d' % (name, index))
+            else:
+                cmds.setKeyframe(motion, attribute='uValue', time=s0, value=.0001)     # L249-250 nudges the first key
+                cmds.setKeyframe(motion, attribute='uValue', time=s1, value=1)
             section = cmds.duplicate(profile, name=':%s_profile%d' % (name, index))[0]
             section = cmds.parent(section, subs['profile'])[0]
             cmds.makeIdentity(section, apply=True, translate=True)
@@ -105,6 +191,8 @@ def path_growth(name='grow', path_object='', profile='', start=10, end=120, star
             cmds.expression(string='%s.minValue = `getAttr -t (frame - %s.tailLength) %s.uValue`;'
                             % (sub, root.split('|')[-1], motion), name=':%s_tailExp%d' % (name, index))   # L281-286
             result.changed.append(cmds.ls(surface, long=True)[0])
+            if flutter:
+                result.details.append('飘动粒子：' + _flutter(name, root, index, curve, cmds.ls(mover, long=True)[0], ranges))
         for item in cmds.ls(cmds.parent(path_object, profile, root), long=True):    # sources stay hidden in the rig
             if cmds.getAttr(item + '.visibility', settable=True):
                 cmds.setAttr(item + '.visibility', False)

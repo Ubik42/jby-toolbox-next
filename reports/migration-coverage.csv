@@ -22,17 +22,17 @@ f24768b1cc19,摄像机抖动工具,动画,MST5_2022_07_29_11_03_06/resource/tool
 7f35172f6d41,模型顶点烘焙关键帧工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/模型顶点烘焙关键帧工具.mel,已完整覆盖,,animation.vertex_bake
 5022e79cff65,物体动画烘培工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体动画烘培工具.mel,已完整覆盖,中间帧方式为 animation.inbetween_shape_bake；逐帧目标方式（gtBakeClothProc）由已有 animation.deformer_sequence 覆盖；“烘焙数量”多副本选项可重复执行代替。,animation.deformer_sequence animation.inbetween_shape_bake
 9d371485e060,物体发射粒子工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体发射粒子工具.mel,已完整覆盖,,particle.speed_emission
-c23695f5be36,神级真实摄像机,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/神级真实摄像机.py,部分覆盖,camRig.ma 在包内 resource/scripts/camRig.ma，未导入；按其控制链独立重建摇臂、推拉、瞄准、镜头属性和抖动；环形轨道（bend 变形 NURBS 环 + pointOnSurfaceInfo）与关节臂显示未重建。,camera.crane_rig
-55afc9240c6a,粒子替换浮雕工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换浮雕工具.mel,部分覆盖,网格实例与按纹理亮度缩放已迁移并烘焙；原 multiH / cut / showInstance 等实时控制属性和粒子实例模式未保留。,particle.texture_relief
+c23695f5be36,神级真实摄像机,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/神级真实摄像机.py,已完整覆盖,camRig.ma 未导入；控制链、镜头属性、抖动、弯曲轨道（bend 变形 NURBS 条 + pointOnSurfaceInfo + 法线瞄准）与关节臂显示（jointDisplay 显示类型）均已独立重建。,camera.crane_rig
+55afc9240c6a,粒子替换浮雕工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换浮雕工具.mel,已完整覆盖,烘焙模式保留；新增实时模式（控制器 multiH / cut / showObj / showInstance / showParticle，表达式实时取色）和粒子替换模式（goalU/goalV 粒子 + instancer）。原逐物体表达式合并为一个，控制器约束跟随平面。,particle.texture_relief
 5c54fd296da1,粒子替换烘焙工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换烘焙工具.mel,已完整覆盖,原 gtclearInitialState 清空粒子初始状态的副作用不迁移。,particle.bake_instances
 39ffa2a3c70e,粒子灯光工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子灯光工具.mel,已完整覆盖,灯光创建与烘焙合为一步；碰撞 event 保留灯光改为“粒子消失后保留灯光”选项。,particle.lights
-bf2f6c60ba72,粒子爆炸工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子爆炸工具.mel,部分覆盖,五层粒子、场、关键帧、ramp 与 particleCloud 材质已迁移；solidShatter 碎裂、Fire 特效、旧版刚体和 event（不可撤销）未迁移，碎块改用实例方块。,particle.explosion
+bf2f6c60ba72,粒子爆炸工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子爆炸工具.mel,已完整覆盖,五层粒子、场、ramp、材质已迁移；solidShatter 碎裂、Fire 特效、旧版刚体、碎块烟尾已补齐（调用 Maya 2025 自带 solidShatter.mel / fireEffect.mel 与 rigidBody）；event 命令改为 event 每粒子属性，碰撞后停转。,particle.explosion
 35958e2a86c9,粒子轨迹生成曲线动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子轨迹生成曲线动画工具.mel,已完整覆盖,,particle.trail_curves
 2a71424391f9,粒子龙卷风工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子龙卷风工具.mel,已完整覆盖,,particle.tornado
 4360df10e52e,约束管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,已完整覆盖,非恒定烘焙曲线按原 _cleanCurves 规则精简；_printParents 仅打印调试信息，不迁移。,animation.space_prepare animation.space_attach animation.space_detach animation.space_inspect animation.space_keys_select animation.space_key_jump animation.space_intervals animation.space_repair animation.space_destroy animation.space_adopt_legacy
 029a393016bf,缩放延迟表达式工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/缩放延迟表达式工具.mel,已完整覆盖,与位移延迟合并为 animation.delay_expression（channel=scale）。,animation.delay_expression
 fb49bea0a26f,脚步定位工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py,已完整覆盖,,animation.anchor_transform
-a848d41093f5,路径生长动力学动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/路径生长动力学动画工具.mel,部分覆盖,路径动画、挤出生长与拖尾已迁移；“飘动”选项（旧版软体、弹簧、扰乱场）与 grow_edit 重新随机表达式未迁移。,animation.path_growth
+a848d41093f5,路径生长动力学动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/路径生长动力学动画工具.mel,已完整覆盖,路径动画、挤出生长、拖尾已迁移；grow_edit 改为 grow_* 属性驱动的生长时间表达式（grow_seed 重新随机）；飘动选项用旧版软体 + 目标 + 扰乱场 + 弹簧重建，释放距离可调（part_releaseDistance，原为固定 1）。,animation.path_growth
 b42b68baedef,选择当前所有子控制器,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel,已完整覆盖,,controller.select_children
 50b3b24e43d2,镜像角色动画曲线工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel,已完整覆盖,配对、选择、姿态/曲线拷贝与形状镜像已迁移；原版驱动关键帧分支（520–1023 行）没有界面入口（82 行只有两个选项），不迁移。,animation.mirror_pair animation.mirror_select animation.mirror_copy animation.mirror_shape
 7e2e85a16821,随机表达式动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/随机表达式动画工具.mel,已完整覆盖,,animation.noise_expression

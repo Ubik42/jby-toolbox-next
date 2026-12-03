@@ -67,8 +67,8 @@
   "note": "原文件 All rights reserved，层级与通道按读取的行为独立实现，噪波公式不同于原版。"
  },
  "c23695f5be36": {
-  "status": "partial",
-  "note": "camRig.ma 在包内 resource/scripts/camRig.ma，未导入；按其控制链独立重建摇臂、推拉、瞄准、镜头属性和抖动；环形轨道（bend 变形 NURBS 环 + pointOnSurfaceInfo）与关节臂显示未重建。"
+  "status": "full",
+  "note": "camRig.ma 未导入；控制链、镜头属性、抖动、弯曲轨道（bend 变形 NURBS 条 + pointOnSurfaceInfo + 法线瞄准）与关节臂显示（jointDisplay 显示类型）均已独立重建。"
  },
  "4360df10e52e": {
   "status": "full",
@@ -610,8 +610,8 @@
   "status": "full"
  },
  "55afc9240c6a": {
-  "status": "partial",
-  "note": "网格实例与按纹理亮度缩放已迁移并烘焙；原 multiH / cut / showInstance 等实时控制属性和粒子实例模式未保留。"
+  "status": "full",
+  "note": "烘焙模式保留；新增实时模式（控制器 multiH / cut / showObj / showInstance / showParticle，表达式实时取色）和粒子替换模式（goalU/goalV 粒子 + instancer）。原逐物体表达式合并为一个，控制器约束跟随平面。"
  },
  "5c54fd296da1": {
   "status": "full",
@@ -622,8 +622,8 @@
   "note": "灯光创建与烘焙合为一步；碰撞 event 保留灯光改为“粒子消失后保留灯光”选项。"
  },
  "bf2f6c60ba72": {
-  "status": "partial",
-  "note": "五层粒子、场、关键帧、ramp 与 particleCloud 材质已迁移；solidShatter 碎裂、Fire 特效、旧版刚体和 event（不可撤销）未迁移，碎块改用实例方块。"
+  "status": "full",
+  "note": "五层粒子、场、ramp、材质已迁移；solidShatter 碎裂、Fire 特效、旧版刚体、碎块烟尾已补齐（调用 Maya 2025 自带 solidShatter.mel / fireEffect.mel 与 rigidBody）；event 命令改为 event 每粒子属性，碰撞后停转。"
  },
  "35958e2a86c9": {
   "status": "full"
@@ -636,8 +636,8 @@
   "note": "与位移延迟合并为 animation.delay_expression（channel=scale）。"
  },
  "a848d41093f5": {
-  "status": "partial",
-  "note": "路径动画、挤出生长与拖尾已迁移；“飘动”选项（旧版软体、弹簧、扰乱场）与 grow_edit 重新随机表达式未迁移。"
+  "status": "full",
+  "note": "路径动画、挤出生长、拖尾已迁移；grow_edit 改为 grow_* 属性驱动的生长时间表达式（grow_seed 重新随机）；飘动选项用旧版软体 + 目标 + 扰乱场 + 弹簧重建，释放距离可调（part_releaseDistance，原为固定 1）。"
  },
  "50b3b24e43d2": {
   "status": "full",
