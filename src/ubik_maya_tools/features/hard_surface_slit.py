@@ -361,11 +361,15 @@ def _on_release():
         options['snap'] = 'none'
     elif modifiers & 1:
         options['mode'] = 'loop'
+    # One chunk for the cut and the reselection, so one Ctrl+Z removes the whole stroke.
+    cmds.undoInfo(openChunk=True, chunkName='切缝')
     try:
         slit_edges(points=points, nodes=[_STATE['node']], **options)
+        cmds.select(_STATE['node'])
     except ValueError as error:
         cmds.warning(str(error))
-    cmds.select(_STATE['node'])
+    finally:
+        cmds.undoInfo(closeChunk=True)
 
 
 def slit_draw_tool(gap=0.0, snap='near', remove_smaller=False, clean_ngons=False, nodes=None):
