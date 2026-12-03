@@ -100,28 +100,28 @@ de700c04e392,ScreenToGif 2.3,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTo
 90f455d5f1bf,alembic路径修改器,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/alembic路径修改器.mst5,已完整覆盖,按名称行为重建；原加密载荷未读取。,scene.alembic_paths
 cfac93faf12b,clickcharts,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/clickcharts.exe,已处理（不迁移或合并）,Windows 外部程序（clickcharts 图表软件），不是 Maya 工具；不迁移。,
 3431243b03e8,close_Update_Win10,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/close_Update_Win10.exe,已处理（不迁移或合并）,修改 Windows 更新设置的外部程序，不是 Maya 工具，且涉及系统设置；不迁移。,
-ce24eaf48260,rename_shader_textures,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/rename_shader_textures.py,待处理,,
-8f263c00a2ac,一键去掉空间名字,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/一键去掉空间名字.mel,待处理,,
-10f686198a81,修复模型过远出错,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/修复模型过远出错.mel,待处理,,
-c69d929eaf8a,将物体锁定在曲线上,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/将物体锁定在曲线上.mel,待处理,,
-3e924dca6772,属性移动工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/属性移动工具.mel,待处理,,
-50d0fb308b88,快速打开工程目录,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/快速打开工程目录.mel,待处理,,
+ce24eaf48260,rename_shader_textures,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/rename_shader_textures.py,已完整覆盖,单元格内改节点名和贴图路径、JSON 预设、联网版本检查与博客链接未迁移；节点改名用 name.rename。,file.rename_textures
+8f263c00a2ac,一键去掉空间名字,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/一键去掉空间名字.mel,已完整覆盖,改为合并命名空间到根，引用命名空间保留。,name.remove_namespaces
+10f686198a81,修复模型过远出错,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/修复模型过远出错.mel,已完整覆盖,CreateWrap 运行时命令改为直接创建 wrap 节点和基础模型。,mesh.fix_far_smooth
+c69d929eaf8a,将物体锁定在曲线上,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/将物体锁定在曲线上.mel,已完整覆盖,,curve.lock_objects
+3e924dca6772,属性移动工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/属性移动工具.mel,已完整覆盖,属性顺序沿用 deleteAttr+undo 机制，撤销不恢复顺序。,attribute.move_user
+50d0fb308b88,快速打开工程目录,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/快速打开工程目录.mel,已完整覆盖,按钮列表改为子目录参数；images/tmp 通过子目录参数打开。,file.open_project_folder
 6425037a4237,打包王,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/打包王.mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；场景打包请用 Maya 原生“文件 > 存档场景”。,
 0c9ef92780c3,找回丢失的窗口,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/找回丢失的窗口.mst5,已完整覆盖,按名称行为重建；原加密载荷未读取。,workbench.recover_windows
-4893cc7c8ba2,搞定重名的物体和未知节点,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/搞定重名的物体和未知节点.mel,待处理,,
+4893cc7c8ba2,搞定重名的物体和未知节点,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/搞定重名的物体和未知节点.mel,已完整覆盖,重名改名迁移为 name.fix_duplicates；删除未知节点部分复用 scene.remove_unknown。,name.fix_duplicates
 dc8704662253,文件误删找回神器-7Data,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/文件误删找回神器-7Data.exe,已处理（不迁移或合并）,Windows 外部程序（文件恢复），不是 Maya 工具；不迁移。,
-ce04f31bc47c,显示物体工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/显示物体工具.mel,待处理,,
-21689bfbd872,普天同庆查杀工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具.py,待处理,,
+ce04f31bc47c,显示物体工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/显示物体工具.mel,已完整覆盖,,attribute.toggle_visibility
+21689bfbd872,普天同庆查杀工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具.py,已完整覆盖,保留 .ma 批量扫描与修复；新增场景 scriptNode 与用户脚本目录检查。断点续扫日志、引用文件递归加入列表和 Qt 界面未迁移。修复时只删除被感染的 script 段落。,security.scan_scene_scripts security.scan_user_scripts security.scan_ma_files
 348d1e61fd2b,普天同庆查杀工具火绒版,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具火绒版.exe,已处理（不迁移或合并）,外部杀毒程序（.exe）；Maya 场景病毒清理由第 022 批的查杀入口覆盖。,
-df0fd38479f5,查找模型相同的面,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/查找模型相同的面.py,待处理,,
-c7e6ae57d9c6,石头生成工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/石头生成工具.mel,待处理,,
+df0fd38479f5,查找模型相同的面,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/查找模型相同的面.py,已完整覆盖,,mesh.select_duplicate_faces
+c7e6ae57d9c6,石头生成工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/石头生成工具.mel,已完整覆盖,软体扰动改为顶点随机偏移；石笋 polyBoolOp 合并改为 polyUnite。,mesh.rock
 82dd112197d0,窗口置顶神器,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/窗口置顶神器.exe,已处理（不迁移或合并）,Windows 外部程序（.exe），不是 Maya 工具；不迁移。,
 bd738e86aab6,获取法线朝里的面,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/获取法线朝里的面.mst5,已完整覆盖,按名称行为重建；原加密载荷未读取。,mesh.select_inward_faces
-fb7f0f304360,输出模型序列工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/输出模型序列工具.mel,待处理,,
-314d7b7b7139,通道盒属性编辑工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/通道盒属性编辑工具.mel,待处理,,
+fb7f0f304360,输出模型序列工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/输出模型序列工具.mel,已完整覆盖,,file.export_sequence
+314d7b7b7139,通道盒属性编辑工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/通道盒属性编辑工具.mel,已完整覆盖,,attribute.channel_flags
 71a9ebdca073,键盘显示CastOW,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/键盘显示CastOW.exe,已处理（不迁移或合并）,Windows 外部程序（按键显示），不是 Maya 工具；不迁移。,
-968c98395a69,随机摆放物体工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/随机摆放物体工具.mel,待处理,,
-333d11363e84,随机选择,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/随机选择.py,待处理,,
+968c98395a69,随机摆放物体工具,杂项,MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/随机摆放物体工具.mel,已完整覆盖,三组面板合并为一个入口的通道参数。,transform.randomize
+333d11363e84,随机选择,杂项,MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/随机选择.py,已完整覆盖,自动模式（SelectionChanged scriptJob）未迁移：选择变化时会对新选择再次随机，属于实时界面行为。,select.random
 7b930dd84c56,面片切割模型工具,模型,MST5_2022_07_29_11_03_06/resource/tools/TianCG/模型/面片切割模型工具.mel,已处理（不迁移或合并）,启动脚本只加载 TianCG 的二进制 dll（tjh_cut_tool），没有可读实现；不加载旧二进制，不迁移。,
 89a5a1c51cc9,AOVsArnoldMasker,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOVsArnoldMasker.mel,待处理,,
 4b706c0a06ef,AOV管理工具,渲染,MST5_2022_07_29_11_03_06/resource/tools/MSTools/渲染/AOV管理工具.py,待处理,,

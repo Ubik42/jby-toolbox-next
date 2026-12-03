@@ -110,17 +110,16 @@
   ],
   "summary": {
     "source_total": 225,
-    "tools_registered": 217,
-    "sources_full": 68,
+    "tools_registered": 234,
+    "sources_full": 83,
     "sources_partial": 0,
     "sources_decided": 48,
-    "sources_pending": 109,
+    "sources_pending": 94,
     "pending_by_category": {
       "建模": 30,
       "动画": 27,
       "渲染": 16,
       "绑定": 16,
-      "杂项": 15,
       "特效": 5
     }
   }

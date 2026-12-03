@@ -6246,5 +6246,345 @@
     "source_license_notes": [
       "Encrypted .mst5 payload not decrypted; behaviour rebuilt from the tool name."
     ]
+  },
+  {
+    "source_id": "4893cc7c8ba2",
+    "source_name": "搞定重名的物体和未知节点",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/搞定重名的物体和未知节点.mel",
+    "source_sha256": "149e0e730c895d49a32f199dc085087da66f93fb8e6d0cf1d3d4f8336bdfc154",
+    "new_tool_id": "name.fix_duplicates",
+    "entrypoint": "ubik_maya_tools.features.scene_names:fix_duplicate_names",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "8f263c00a2ac",
+    "source_name": "一键去掉空间名字",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/一键去掉空间名字.mel",
+    "source_sha256": "0441588f0915a626b2c05ec7eb7cecf019b3bfdd2d29dba5f31345856b0de8ea",
+    "new_tool_id": "name.remove_namespaces",
+    "entrypoint": "ubik_maya_tools.features.scene_names:remove_namespaces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "c69d929eaf8a",
+    "source_name": "将物体锁定在曲线上",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/将物体锁定在曲线上.mel",
+    "source_sha256": "d46e5706c7bd3329b3f8c1fd4ad0f7a7a446747bfde0879dfdb751a2e24eaf67",
+    "new_tool_id": "curve.lock_objects",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:lock_to_curve",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "c7e6ae57d9c6",
+    "source_name": "石头生成工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/石头生成工具.mel",
+    "source_sha256": "c5c08b99c57bb538106516a295482e706f9dc844829fe12b59692e7c842a4c3c",
+    "new_tool_id": "mesh.rock",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:create_rocks",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "fb7f0f304360",
+    "source_name": "输出模型序列工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/输出模型序列工具.mel",
+    "source_sha256": "3daf3f5737b73fb691106e6498c6db4648b2cf4bfdac9f03b397c0414e7d95ad",
+    "new_tool_id": "file.export_sequence",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:export_sequence",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "3e924dca6772",
+    "source_name": "属性移动工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/属性移动工具.mel",
+    "source_sha256": "65c222fa4eb981f796d9bc33da10a5722bc42cb0d82d17469a4d2bde564aead5",
+    "new_tool_id": "attribute.move_user",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:move_user_attributes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "968c98395a69",
+    "source_name": "随机摆放物体工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/随机摆放物体工具.mel",
+    "source_sha256": "930f837b29c39db0e6dcd392f238c09e20cfa9872b863bb4f3e2cab1d0428ff0",
+    "new_tool_id": "transform.randomize",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:randomize_transforms",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "333d11363e84",
+    "source_name": "随机选择",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/随机选择.py",
+    "source_sha256": "bdb6e8554baec08df497a8a5495914be0f05680cf9cfaa8a347b51d14dd8ba76",
+    "new_tool_id": "select.random",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:random_select",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "314d7b7b7139",
+    "source_name": "通道盒属性编辑工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/通道盒属性编辑工具.mel",
+    "source_sha256": "a291b6310b33226f58cf8eea65ca2039e83e50f15d52954ea3396b0c173a7b44",
+    "new_tool_id": "attribute.channel_flags",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:set_channel_flags",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "ce04f31bc47c",
+    "source_name": "显示物体工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/杂项/显示物体工具.mel",
+    "source_sha256": "54238f42ffdf67ec914a284895d0bbc1f352fc49ddcc63131b46a9d7bd072b14",
+    "new_tool_id": "attribute.toggle_visibility",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:toggle_visibility",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "10f686198a81",
+    "source_name": "修复模型过远出错",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/修复模型过远出错.mel",
+    "source_sha256": "56ac204db329feccc5510e487ddfdccf7738c4922ad55de9ddca6af479069386",
+    "new_tool_id": "mesh.fix_far_smooth",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:fix_far_smooth",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "df0fd38479f5",
+    "source_name": "查找模型相同的面",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/查找模型相同的面.py",
+    "source_sha256": "9e0020cf4a906012cbaafe0e15d121718ab67ffd34f0a5385552df4e4350f85c",
+    "new_tool_id": "mesh.select_duplicate_faces",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:select_duplicate_faces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "50d0fb308b88",
+    "source_name": "快速打开工程目录",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/快速打开工程目录.mel",
+    "source_sha256": "b9a637d239da369442b54606b13d12e399ca887ebcc3be9b4c80647b2a4b16d2",
+    "new_tool_id": "file.open_project_folder",
+    "entrypoint": "ubik_maya_tools.features.misc_utilities:open_project_folder",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "21689bfbd872",
+    "source_name": "普天同庆查杀工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具.py",
+    "source_sha256": "8efb00fe2549b1b55ee9a76e54307df60fb2da2351bcc51f079ab0f158f58bd3",
+    "new_tool_id": "security.scan_scene_scripts",
+    "entrypoint": "ubik_maya_tools.features.scene_security:scan_scene_scripts",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "21689bfbd872",
+    "source_name": "普天同庆查杀工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具.py",
+    "source_sha256": "8efb00fe2549b1b55ee9a76e54307df60fb2da2351bcc51f079ab0f158f58bd3",
+    "new_tool_id": "security.scan_user_scripts",
+    "entrypoint": "ubik_maya_tools.features.scene_security:scan_user_scripts",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "21689bfbd872",
+    "source_name": "普天同庆查杀工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/普天同庆查杀工具.py",
+    "source_sha256": "8efb00fe2549b1b55ee9a76e54307df60fb2da2351bcc51f079ab0f158f58bd3",
+    "new_tool_id": "security.scan_ma_files",
+    "entrypoint": "ubik_maya_tools.features.scene_security:scan_ma_files",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "ce24eaf48260",
+    "source_name": "rename_shader_textures",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/杂项/rename_shader_textures.py",
+    "source_sha256": "fec143e62c58c884d657f84b095990528b2bc2c25bfa8fae129a96380d781eee",
+    "new_tool_id": "file.rename_textures",
+    "entrypoint": "ubik_maya_tools.features.texture_rename:rename_textures",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "022-misc-utilities",
+    "validation_report": "reports/validation/batch022-misc-utilities.json",
+    "logic_record": "docs/batches/022-misc-utilities.md",
+    "source_license_notes": [
+      "No open licence in the batch sources (Animate8 files restrict commercial use; Rock Generator is Alias|Wavefront licensee code; 普天同庆 tool claims HolyPipe copyright). All behaviour independently implemented."
+    ]
   }
 ]

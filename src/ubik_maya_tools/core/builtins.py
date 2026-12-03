@@ -283,6 +283,24 @@ TOOLS = (
     ('mesh.select_inward_faces', '选择法线朝里的面', '场景', 'features.scene_repairs:select_inward_faces', ('bd738e86aab6',)),
     ('workbench.recover_windows', '找回屏幕外的窗口', '场景', 'features.scene_repairs:recover_offscreen_windows', ('0c9ef92780c3',)),
     ('scene.alembic_paths', '查看或替换 Alembic 缓存路径', '场景', 'features.scene_repairs:edit_alembic_paths', ('90f455d5f1bf',)),
+    # features.scene_names / misc_utilities / scene_security / texture_rename（022 杂项工具）
+    ('name.fix_duplicates', '修复重名节点', '名称', 'features.scene_names:fix_duplicate_names', ('4893cc7c8ba2',)),
+    ('name.remove_namespaces', '移除场景命名空间', '名称', 'features.scene_names:remove_namespaces', ('8f263c00a2ac',)),
+    ('curve.lock_objects', '将物体锁定在曲线上', '曲线', 'features.misc_utilities:lock_to_curve', ('c69d929eaf8a',)),
+    ('mesh.rock', '生成石头模型', '模型', 'features.misc_utilities:create_rocks', ('c7e6ae57d9c6',)),
+    ('file.export_sequence', '逐帧输出模型序列', '文件', 'features.misc_utilities:export_sequence', ('fb7f0f304360',)),
+    ('attribute.move_user', '上移或下移自定义属性', '属性', 'features.misc_utilities:move_user_attributes', ('3e924dca6772',)),
+    ('transform.randomize', '随机摆放物体', '变换', 'features.misc_utilities:randomize_transforms', ('968c98395a69',)),
+    ('select.random', '随机选择', '选择', 'features.misc_utilities:random_select', ('333d11363e84',)),
+    ('attribute.channel_flags', '设置变换通道可见与锁定', '属性', 'features.misc_utilities:set_channel_flags', ('314d7b7b7139',)),
+    ('attribute.toggle_visibility', '切换显示并锁定', '属性', 'features.misc_utilities:toggle_visibility', ('ce04f31bc47c',)),
+    ('mesh.fix_far_smooth', '修复远离原点模型的平滑', '模型', 'features.misc_utilities:fix_far_smooth', ('10f686198a81',)),
+    ('mesh.select_duplicate_faces', '选择重合的面', '模型', 'features.misc_utilities:select_duplicate_faces', ('df0fd38479f5',)),
+    ('file.open_project_folder', '打开工程目录', '文件', 'features.misc_utilities:open_project_folder', ('50d0fb308b88',)),
+    ('security.scan_scene_scripts', '检查并清除场景恶意脚本节点', '安全', 'features.scene_security:scan_scene_scripts', ('21689bfbd872',)),
+    ('security.scan_user_scripts', '检查用户脚本目录感染文件', '安全', 'features.scene_security:scan_user_scripts', ('21689bfbd872',)),
+    ('security.scan_ma_files', '批量扫描并修复 .ma 文件', '安全', 'features.scene_security:scan_ma_files', ('21689bfbd872',)),
+    ('file.rename_textures', '按材质属性复制并重命名贴图', '文件', 'features.texture_rename:rename_textures', ('ce24eaf48260',)),
 )
 
 
