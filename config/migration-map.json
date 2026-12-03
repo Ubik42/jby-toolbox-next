@@ -9326,5 +9326,345 @@
     "source_license_notes": [
       "Sources carry no open license (KTools explicitly forbids sharing/modification); all behaviour independently reimplemented, authors credited in SOURCES."
     ]
+  },
+  {
+    "source_id": "73c74ae899c8",
+    "source_name": "劲爆羊旧版拍屏工具_v1.6",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/劲爆羊旧版拍屏工具_v1.6.mel",
+    "source_sha256": "99326046c578bf9e527b92f07aabc56853c7b9f4ad79f67ef2000399dd98860a",
+    "new_tool_id": "playblast.capture",
+    "entrypoint": "ubik_maya_tools.features.playblast:capture_playblast",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "f50136f30181",
+    "source_name": "拍屏HUD_ShotMask",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask.py",
+    "source_sha256": "97c35b8d0896ecf3ccf41ccc909959284712f86d720370edb6c7515b5ab7f14c",
+    "new_tool_id": "playblast.shot_mask",
+    "entrypoint": "ubik_maya_tools.features.playblast:create_shot_mask",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "9946684cf631",
+    "source_name": "拍屏HUD_ShotMask2",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask2.py",
+    "source_sha256": "a85cc9038b77f58b4a31574e8c0fc821a942f56eb6acafd198373a32cabd56c0",
+    "new_tool_id": "playblast.shot_mask",
+    "entrypoint": "ubik_maya_tools.features.playblast:create_shot_mask",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "f50136f30181",
+    "source_name": "拍屏HUD_ShotMask",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask.py",
+    "source_sha256": "97c35b8d0896ecf3ccf41ccc909959284712f86d720370edb6c7515b5ab7f14c",
+    "new_tool_id": "playblast.shot_mask_remove",
+    "entrypoint": "ubik_maya_tools.features.playblast:remove_shot_mask",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "9946684cf631",
+    "source_name": "拍屏HUD_ShotMask2",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask2.py",
+    "source_sha256": "a85cc9038b77f58b4a31574e8c0fc821a942f56eb6acafd198373a32cabd56c0",
+    "new_tool_id": "playblast.shot_mask_remove",
+    "entrypoint": "ubik_maya_tools.features.playblast:remove_shot_mask",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "bf2f6c60ba72",
+    "source_name": "粒子爆炸工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子爆炸工具.mel",
+    "source_sha256": "dbf135057e178f5cb9ddec1b7d6b82461e2e7baf901fdba3d4b7e9dc91478911",
+    "new_tool_id": "particle.explosion",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_explosion",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "39ffa2a3c70e",
+    "source_name": "粒子灯光工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子灯光工具.mel",
+    "source_sha256": "7683851ef0985373ef1d66d603884ecfc1635945fea4592e50ac699d1941e4bd",
+    "new_tool_id": "particle.lights",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_lights",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "35958e2a86c9",
+    "source_name": "粒子轨迹生成曲线动画工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子轨迹生成曲线动画工具.mel",
+    "source_sha256": "8b35bfdc128c9b39b1e67cbb9e86563b294dd5da7c27d2cbff2c4b33127e9943",
+    "new_tool_id": "particle.trail_curves",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_trail_curves",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "2a71424391f9",
+    "source_name": "粒子龙卷风工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子龙卷风工具.mel",
+    "source_sha256": "1799402b92159a1a65a09ebb7a43a3d5a6c4d0f478d24e0a491c5a1eb4c30deb",
+    "new_tool_id": "particle.tornado",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_tornado",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "9d371485e060",
+    "source_name": "物体发射粒子工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体发射粒子工具.mel",
+    "source_sha256": "b232fb7d51b1313ea320f3acc70b462025d594525809fb0b43ba44e98d68f1cd",
+    "new_tool_id": "particle.speed_emission",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_speed_emission",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "55afc9240c6a",
+    "source_name": "粒子替换浮雕工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换浮雕工具.mel",
+    "source_sha256": "5ce33bd9544eff4c330d7b423340cd501864d911736fef1598d11a804d92f1df",
+    "new_tool_id": "particle.texture_relief",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_texture_relief",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "5c54fd296da1",
+    "source_name": "粒子替换烘焙工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换烘焙工具.mel",
+    "source_sha256": "5d160ceab63934cbb9c39e54f30f289e2bd4fd6d3e165fd384e2eb960eb44d08",
+    "new_tool_id": "particle.bake_instances",
+    "entrypoint": "ubik_maya_tools.features.particle_effects:particle_bake_instances",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "a848d41093f5",
+    "source_name": "路径生长动力学动画工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/路径生长动力学动画工具.mel",
+    "source_sha256": "b74904948084922cb7ada3ef80ec8148c3cd34a8ff98da818991c2c6655146b4",
+    "new_tool_id": "animation.path_growth",
+    "entrypoint": "ubik_maya_tools.features.motion_effects:path_growth",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "8e0e2552d404",
+    "source_name": "像素方盒子动画工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/像素方盒子动画工具.mel",
+    "source_sha256": "1de470fa6e197e61e81ac37339c05aedfec0cd90fe39b751a3e666adc5511048",
+    "new_tool_id": "animation.pixel_boxes",
+    "entrypoint": "ubik_maya_tools.features.motion_effects:pixel_boxes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "2160309b3589",
+    "source_name": "pfx成长插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel",
+    "source_sha256": "db493920c3083ae8b0993d0315ce3efe6257649abbde332ea044053e918eea44",
+    "new_tool_id": "animation.pfx_tubes",
+    "entrypoint": "ubik_maya_tools.features.motion_effects:pfx_tubes",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "2160309b3589",
+    "source_name": "pfx成长插件",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel",
+    "source_sha256": "db493920c3083ae8b0993d0315ce3efe6257649abbde332ea044053e918eea44",
+    "new_tool_id": "animation.pfx_timing",
+    "entrypoint": "ubik_maya_tools.features.motion_effects:pfx_timing",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
+  },
+  {
+    "source_id": "c23695f5be36",
+    "source_name": "神级真实摄像机",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/神级真实摄像机.py",
+    "source_sha256": "d3e40ccafc637be80f21932fed6010fbb9a5253890e656c3ba87a9c0f66f3013",
+    "new_tool_id": "camera.crane_rig",
+    "entrypoint": "ubik_maya_tools.features.camera_rig:crane_camera",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "021-playblast-particles",
+    "validation_report": "reports/validation/batch021-playblast-particles.json",
+    "logic_record": "docs/batches/021-playblast-particles.md",
+    "source_license_notes": [
+      "ShotMask sources: Chris Zurbrigg, all rights reserved, independently reimplemented. Animate8 / CrazySheep / PFX MEL tools: no open license, independently reimplemented."
+    ]
   }
 ]

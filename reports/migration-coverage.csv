@@ -3,36 +3,36 @@
 f59bc558d337,CurveFilter,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py,已完整覆盖,按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。,animation.curve_filter
 89c652a1ec6b,HUD信息设置工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HUD信息设置工具.mel,已完整覆盖,,scene.hud_info
 fe83d3c0fda4,HyperScene场景管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/HyperScene场景管理工具.py,已完整覆盖,与 67ce51ce74c2 为同一工具的旧版本（V1.5.3 对 V1.5.6，diff 仅 91 行：缺少 GPUcache 显示开关按钮、帮助链接不同），功能映射到相同工具 id。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）,render.standin_edit render.proxy_flags scene.proxy_stats
-2160309b3589,pfx成长插件,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel,待处理,,
+2160309b3589,pfx成长插件,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pfx成长插件.mel,已完整覆盖,笔触生长与时间控制已迁移；转多边形、视口显示开关、选择全部笔刷和工具架按钮为 Maya 自带菜单功能，不迁移。,animation.pfx_tubes animation.pfx_timing
 5edc74ecc2ca,pose2Shelf,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/pose2Shelf.mel,已完整覆盖,,pose.to_shelf
 8bee2fc3bc40,reParentPro,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel,已完整覆盖,Bake on anim layer 选项在旧版流程中未被读取，不作为功能迁移。,animation.reparent_create animation.reparent_inspect animation.reparent_bake_delete animation.reparent_relative animation.reparent_manual_prepare animation.reparent_manual_complete animation.reparent_manual_cancel animation.reparent_freeze_main animation.reparent_ik
 429adebfd36c,springMagic,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py,已完整覆盖,,animation.bake pose.copy pose.paste workbench.shelf spring.wind spring.capsules spring.plane spring.environment spring.environment_remove spring.controller_bind spring.controller_inspect spring.controller_clear spring.bake spring.pose_reset spring.bind_pose workbench.script_editor
 23b604905062,studiolibrary,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/studiolibrary.py,已处理（不迁移或合并）,Studio Library（Kurt Rathjen，LGPL）为独立发行的姿态与动画库，作者当前版本支持 Maya 2025；请安装 studiolibrary.com 的当前版本。姿态复制与文件保存另由 pose.* 覆盖。,
 010038714180,tweenMachine,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/tweenMachine.py,已完整覆盖,核心 tween() 改为 animation.tween_key 的比例入口；交互滑块、按钮组、选择集数据窗口和联网更新检查属于界面，不迁移。文件无许可证文字，独立实现。,animation.tween_key
 cffc628a75ff,位移延迟表达式工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/位移延迟表达式工具.mel,已完整覆盖,与缩放延迟合并为 animation.delay_expression（channel=translate）。,animation.delay_expression
-8e0e2552d404,像素方盒子动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/像素方盒子动画工具.mel,待处理,,
+8e0e2552d404,像素方盒子动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/像素方盒子动画工具.mel,已完整覆盖,RenderMan 属性 rmanCmyColor 改名为 pixelNormalColor；附着改为方块直接挂在毛囊下。,animation.pixel_boxes
 14e584c4840a,动画帧偏移工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel,已完整覆盖,,animation.offset_keys animation.infinity animation.select_time_curves workbench.graph_editor
-73c74ae899c8,劲爆羊旧版拍屏工具_v1.6,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/劲爆羊旧版拍屏工具_v1.6.mel,待处理,,
+73c74ae899c8,劲爆羊旧版拍屏工具_v1.6,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/劲爆羊旧版拍屏工具_v1.6.mel,已完整覆盖,HUD、分辨率、帧范围、输出路径、图片/视频拍屏与视图清理已迁移；原窗口内嵌视图与低/中/高质量渲染器切换不迁移（Maya 2025 只有 VP2）。,playblast.capture
 b782c1919eb8,把所选择的物体属性回归默认,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/把所选择的物体属性回归默认.py,已完整覆盖,,attribute.reset
-f50136f30181,拍屏HUD_ShotMask,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask.py,待处理,,
-9946684cf631,拍屏HUD_ShotMask2,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask2.py,待处理,,
+f50136f30181,拍屏HUD_ShotMask,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask.py,已完整覆盖,与 9946684cf631 合并为 playblast.shot_mask / shot_mask_remove；多边形遮幅、六个文字位置、帧号独立实现。,playblast.shot_mask playblast.shot_mask_remove
+9946684cf631,拍屏HUD_ShotMask2,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏HUD_ShotMask2.py,已完整覆盖,zshotmask 插件版功能（六文字位、帧号、上下遮幅、颜色透明度、字体缩放）合并到 playblast.shot_mask，用几何体代替视口绘制插件；作者 Chris Zurbrigg，All rights reserved，未复制代码、未加载插件。,playblast.shot_mask playblast.shot_mask_remove
 0811f40495d7,拍屏王,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/拍屏王.mst5,已处理（不迁移或合并）,加密 .mst5 载荷，不解密；拍屏功能由第 021 批的拍屏入口覆盖。,
 f24768b1cc19,摄像机抖动工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/摄像机抖动工具.mel,已完整覆盖,原文件 All rights reserved，层级与通道按读取的行为独立实现，噪波公式不同于原版。,camera.shake
 4c7c22d79c60,时间包裹工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/时间包裹工具.mel,已完整覆盖,,animation.time_warp
 7f35172f6d41,模型顶点烘焙关键帧工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/模型顶点烘焙关键帧工具.mel,已完整覆盖,,animation.vertex_bake
 5022e79cff65,物体动画烘培工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体动画烘培工具.mel,已完整覆盖,中间帧方式为 animation.inbetween_shape_bake；逐帧目标方式（gtBakeClothProc）由已有 animation.deformer_sequence 覆盖；“烘焙数量”多副本选项可重复执行代替。,animation.deformer_sequence animation.inbetween_shape_bake
-9d371485e060,物体发射粒子工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体发射粒子工具.mel,待处理,,
-c23695f5be36,神级真实摄像机,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/神级真实摄像机.py,待处理,,
-55afc9240c6a,粒子替换浮雕工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换浮雕工具.mel,待处理,,
-5c54fd296da1,粒子替换烘焙工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换烘焙工具.mel,待处理,,
-39ffa2a3c70e,粒子灯光工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子灯光工具.mel,待处理,,
-bf2f6c60ba72,粒子爆炸工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子爆炸工具.mel,待处理,,
-35958e2a86c9,粒子轨迹生成曲线动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子轨迹生成曲线动画工具.mel,待处理,,
-2a71424391f9,粒子龙卷风工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子龙卷风工具.mel,待处理,,
+9d371485e060,物体发射粒子工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/物体发射粒子工具.mel,已完整覆盖,,particle.speed_emission
+c23695f5be36,神级真实摄像机,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/神级真实摄像机.py,部分覆盖,camRig.ma 在包内 resource/scripts/camRig.ma，未导入；按其控制链独立重建摇臂、推拉、瞄准、镜头属性和抖动；环形轨道（bend 变形 NURBS 环 + pointOnSurfaceInfo）与关节臂显示未重建。,camera.crane_rig
+55afc9240c6a,粒子替换浮雕工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换浮雕工具.mel,部分覆盖,网格实例与按纹理亮度缩放已迁移并烘焙；原 multiH / cut / showInstance 等实时控制属性和粒子实例模式未保留。,particle.texture_relief
+5c54fd296da1,粒子替换烘焙工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子替换烘焙工具.mel,已完整覆盖,原 gtclearInitialState 清空粒子初始状态的副作用不迁移。,particle.bake_instances
+39ffa2a3c70e,粒子灯光工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子灯光工具.mel,已完整覆盖,灯光创建与烘焙合为一步；碰撞 event 保留灯光改为“粒子消失后保留灯光”选项。,particle.lights
+bf2f6c60ba72,粒子爆炸工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子爆炸工具.mel,部分覆盖,五层粒子、场、关键帧、ramp 与 particleCloud 材质已迁移；solidShatter 碎裂、Fire 特效、旧版刚体和 event（不可撤销）未迁移，碎块改用实例方块。,particle.explosion
+35958e2a86c9,粒子轨迹生成曲线动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子轨迹生成曲线动画工具.mel,已完整覆盖,,particle.trail_curves
+2a71424391f9,粒子龙卷风工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/粒子龙卷风工具.mel,已完整覆盖,,particle.tornado
 4360df10e52e,约束管理工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/约束管理工具.py,已完整覆盖,非恒定烘焙曲线按原 _cleanCurves 规则精简；_printParents 仅打印调试信息，不迁移。,animation.space_prepare animation.space_attach animation.space_detach animation.space_inspect animation.space_keys_select animation.space_key_jump animation.space_intervals animation.space_repair animation.space_destroy animation.space_adopt_legacy
 029a393016bf,缩放延迟表达式工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/缩放延迟表达式工具.mel,已完整覆盖,与位移延迟合并为 animation.delay_expression（channel=scale）。,animation.delay_expression
 fb49bea0a26f,脚步定位工具,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/脚步定位工具.py,已完整覆盖,,animation.anchor_transform
-a848d41093f5,路径生长动力学动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/路径生长动力学动画工具.mel,待处理,,
+a848d41093f5,路径生长动力学动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/路径生长动力学动画工具.mel,部分覆盖,路径动画、挤出生长与拖尾已迁移；“飘动”选项（旧版软体、弹簧、扰乱场）与 grow_edit 重新随机表达式未迁移。,animation.path_growth
 b42b68baedef,选择当前所有子控制器,动画,MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/选择当前所有子控制器.mel,已完整覆盖,,controller.select_children
 50b3b24e43d2,镜像角色动画曲线工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/镜像角色动画曲线工具.mel,已完整覆盖,配对、选择、姿态/曲线拷贝与形状镜像已迁移；原版驱动关键帧分支（520–1023 行）没有界面入口（82 行只有两个选项），不迁移。,animation.mirror_pair animation.mirror_select animation.mirror_copy animation.mirror_shape
 7e2e85a16821,随机表达式动画工具,动画,MST5_2022_07_29_11_03_06/resource/tools/animate8/动画/随机表达式动画工具.mel,已完整覆盖,,animation.noise_expression

@@ -110,13 +110,11 @@
   ],
   "summary": {
     "source_total": 225,
-    "tools_registered": 351,
-    "sources_full": 149,
-    "sources_partial": 6,
+    "tools_registered": 366,
+    "sources_full": 159,
+    "sources_partial": 10,
     "sources_decided": 56,
-    "sources_pending": 14,
-    "pending_by_category": {
-      "动画": 14
-    }
+    "sources_pending": 0,
+    "pending_by_category": {}
   }
 }

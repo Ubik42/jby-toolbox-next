@@ -424,6 +424,22 @@ TOOLS = (
     ('camera.clone_bake', '克隆摄像机并烘焙', '动画', 'features.camera_clone:clone_camera', ('6497cc872d22',)),
     ('mesh.warp_textures', '贴图转换到另一套 UV', '渲染', 'features.texture_warp:warp_textures', ('f476f35539da',)),
     ('mesh.uv_sets', '设置或复制 UV 集', '建模', 'features.texture_warp:uv_sets', ('f476f35539da',)),
+    # features.playblast / particle_effects / motion_effects / camera_rig（批次 021 拍屏与粒子）
+    ('playblast.capture', '拍屏输出', '动画', 'features.playblast:capture_playblast', ('73c74ae899c8',)),
+    ('playblast.shot_mask', '拍屏遮幅', '动画', 'features.playblast:create_shot_mask', ('f50136f30181', '9946684cf631')),
+    ('playblast.shot_mask_remove', '删除拍屏遮幅', '动画', 'features.playblast:remove_shot_mask', ('f50136f30181', '9946684cf631')),
+    ('particle.explosion', '粒子爆炸', '特效', 'features.particle_effects:particle_explosion', ('bf2f6c60ba72',)),
+    ('particle.lights', '粒子灯光', '特效', 'features.particle_effects:particle_lights', ('39ffa2a3c70e',)),
+    ('particle.trail_curves', '粒子轨迹曲线', '特效', 'features.particle_effects:particle_trail_curves', ('35958e2a86c9',)),
+    ('particle.tornado', '粒子龙卷风', '特效', 'features.particle_effects:particle_tornado', ('2a71424391f9',)),
+    ('particle.speed_emission', '速度驱动粒子发射', '特效', 'features.particle_effects:particle_speed_emission', ('9d371485e060',)),
+    ('particle.texture_relief', '纹理浮雕', '特效', 'features.particle_effects:particle_texture_relief', ('55afc9240c6a',)),
+    ('particle.bake_instances', '烘焙粒子替换', '特效', 'features.particle_effects:particle_bake_instances', ('5c54fd296da1',)),
+    ('animation.path_growth', '路径生长动画', '动画', 'features.motion_effects:path_growth', ('a848d41093f5',)),
+    ('animation.pixel_boxes', '像素方块', '动画', 'features.motion_effects:pixel_boxes', ('8e0e2552d404',)),
+    ('animation.pfx_tubes', '笔触生长曲线', '动画', 'features.motion_effects:pfx_tubes', ('2160309b3589',)),
+    ('animation.pfx_timing', '笔触生长时间', '动画', 'features.motion_effects:pfx_timing', ('2160309b3589',)),
+    ('camera.crane_rig', '摇臂摄像机', '动画', 'features.camera_rig:crane_camera', ('c23695f5be36',)),
 )
 
 

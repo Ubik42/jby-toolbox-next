@@ -19,7 +19,8 @@
   "note": "与 67ce51ce74c2 为同一工具的旧版本（V1.5.3 对 V1.5.6，diff 仅 91 行：缺少 GPUcache 显示开关按钮、帮助链接不同），功能映射到相同工具 id。（未迁移部分依赖 Redshift、已停用的旧版渲染层、外部程序、停产渲染器或特定工作室管线，按范围决定不迁移。）"
  },
  "2160309b3589": {
-  "status": "pending"
+  "status": "full",
+  "note": "笔触生长与时间控制已迁移；转多边形、视口显示开关、选择全部笔刷和工具架按钮为 Maya 自带菜单功能，不迁移。"
  },
  "5edc74ecc2ca": {
   "status": "full"
@@ -43,16 +44,19 @@
   "status": "full"
  },
  "73c74ae899c8": {
-  "status": "pending"
+  "status": "full",
+  "note": "HUD、分辨率、帧范围、输出路径、图片/视频拍屏与视图清理已迁移；原窗口内嵌视图与低/中/高质量渲染器切换不迁移（Maya 2025 只有 VP2）。"
  },
  "b782c1919eb8": {
   "status": "full"
  },
  "f50136f30181": {
-  "status": "pending"
+  "status": "full",
+  "note": "与 9946684cf631 合并为 playblast.shot_mask / shot_mask_remove；多边形遮幅、六个文字位置、帧号独立实现。"
  },
  "9946684cf631": {
-  "status": "pending"
+  "status": "full",
+  "note": "zshotmask 插件版功能（六文字位、帧号、上下遮幅、颜色透明度、字体缩放）合并到 playblast.shot_mask，用几何体代替视口绘制插件；作者 Chris Zurbrigg，All rights reserved，未复制代码、未加载插件。"
  },
  "0811f40495d7": {
   "status": "decided",
@@ -63,7 +67,8 @@
   "note": "原文件 All rights reserved，层级与通道按读取的行为独立实现，噪波公式不同于原版。"
  },
  "c23695f5be36": {
-  "status": "pending"
+  "status": "partial",
+  "note": "camRig.ma 在包内 resource/scripts/camRig.ma，未导入；按其控制链独立重建摇臂、推拉、瞄准、镜头属性和抖动；环形轨道（bend 变形 NURBS 环 + pointOnSurfaceInfo）与关节臂显示未重建。"
  },
  "4360df10e52e": {
   "status": "full",
@@ -588,7 +593,8 @@
   "note": "与缩放延迟合并为 animation.delay_expression（channel=translate）。"
  },
  "8e0e2552d404": {
-  "status": "pending"
+  "status": "full",
+  "note": "RenderMan 属性 rmanCmyColor 改名为 pixelNormalColor；附着改为方块直接挂在毛囊下。"
  },
  "4c7c22d79c60": {
   "status": "full"
@@ -601,32 +607,37 @@
   "note": "中间帧方式为 animation.inbetween_shape_bake；逐帧目标方式（gtBakeClothProc）由已有 animation.deformer_sequence 覆盖；“烘焙数量”多副本选项可重复执行代替。"
  },
  "9d371485e060": {
-  "status": "pending"
+  "status": "full"
  },
  "55afc9240c6a": {
-  "status": "pending"
+  "status": "partial",
+  "note": "网格实例与按纹理亮度缩放已迁移并烘焙；原 multiH / cut / showInstance 等实时控制属性和粒子实例模式未保留。"
  },
  "5c54fd296da1": {
-  "status": "pending"
+  "status": "full",
+  "note": "原 gtclearInitialState 清空粒子初始状态的副作用不迁移。"
  },
  "39ffa2a3c70e": {
-  "status": "pending"
+  "status": "full",
+  "note": "灯光创建与烘焙合为一步；碰撞 event 保留灯光改为“粒子消失后保留灯光”选项。"
  },
  "bf2f6c60ba72": {
-  "status": "pending"
+  "status": "partial",
+  "note": "五层粒子、场、关键帧、ramp 与 particleCloud 材质已迁移；solidShatter 碎裂、Fire 特效、旧版刚体和 event（不可撤销）未迁移，碎块改用实例方块。"
  },
  "35958e2a86c9": {
-  "status": "pending"
+  "status": "full"
  },
  "2a71424391f9": {
-  "status": "pending"
+  "status": "full"
  },
  "029a393016bf": {
   "status": "full",
   "note": "与位移延迟合并为 animation.delay_expression（channel=scale）。"
  },
  "a848d41093f5": {
-  "status": "pending"
+  "status": "partial",
+  "note": "路径动画、挤出生长与拖尾已迁移；“飘动”选项（旧版软体、弹簧、扰乱场）与 grow_edit 重新随机表达式未迁移。"
  },
  "50b3b24e43d2": {
   "status": "full",
