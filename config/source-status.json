@@ -1,6 +1,7 @@
 {
   "631db94e269e": {
-    "status": "pending"
+    "status": "decided",
+    "decision": "入口只是 Ari 工具启动器（工具架、explorer.exe、网页、source 脚本）。它调用的 AriTools/MST_DATA/scripts/Ari*.mel 约 25 个脚本、15000 行，属于建模与 UV 套件（AriUVRatio、AriUVGridding、AriUVFit 等），不在绑定与通用工具范围；UV 传递、检查与棋盘格由 uv.transfer、uv.select_problem_faces、uv.checker_material 覆盖。"
   },
   "780d5481508e": {
     "status": "full",
@@ -88,16 +89,19 @@
     "decision": "DS Marvelous Designer Retopo Toolkit 为针对 MD 布料的第三方重拓扑套件，依赖旧 Qt 与 API 1.0；不属于绑定与通用工具范围，不迁移。"
   },
   "f21fb877078c": {
-    "status": "pending"
+    "status": "full",
+    "note": "uv.checker_material；默认使用 Maya 程序棋盘格，可填写贴图路径代替原包 allUVs 中的 PNG；关于窗口与网页链接不迁移。"
   },
   "dc98c4e4be85": {
-    "status": "pending"
+    "status": "full",
+    "note": "Name/All 模式合并到 name.compose（单个节点不加编号、按新顺序排到最前）；Prefix、Suffix 和 Search\\Replace 合并到已有 name.rename 的 prefix、suffix、replace 方式。"
   },
   "db0fcef256ac": {
     "status": "pending"
   },
   "0ee91be70fe9": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 mesh.select_every_nth_edge 的循环、环形和边界方式。"
   },
   "13ac9d904ceb": {
     "status": "pending"
@@ -110,7 +114,8 @@
     "status": "pending"
   },
   "737e02da53c2": {
-    "status": "pending"
+    "status": "full",
+    "note": "uv.select_problem_faces；补充检测完全重叠或包含的面（原算法只检测边相交），跨象限改用向下取整，修正负 UV 的判断。"
   },
   "ae30c810264b": {
     "status": "decided",
@@ -148,7 +153,8 @@
     "decision": "ziSpread 为商业 .mll 插件；不迁移。"
   },
   "8dd03fcf3020": {
-    "status": "pending"
+    "status": "partial",
+    "note": "mesh.arc_edge_loop 实现三点圆弧排列与均匀/按比例间距；原 L105-127 的贝塞尔控制曲线 + wire 变形器交互调整（控制点数、DropOff 滑条、Done 删除历史）未迁移，可用 Maya 自带 Curve Warp 或软选择代替。"
   },
   "e2eb9769f1f5": {
     "status": "decided",
@@ -197,7 +203,8 @@
     "status": "pending"
   },
   "855ad1db67d3": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 uv.transfer 的世界空间方式与“同时传递材质”。"
   },
   "0389fbfa84e6": {
     "status": "decided",
@@ -208,22 +215,27 @@
     "decision": "wire 线缆生成为第三方节点插件（wireMeshCreatorNode，旧 API），不属于绑定与通用工具范围；Maya 原生 Sweep Mesh 可替代。"
   },
   "caa5273d12d7": {
-    "status": "pending"
+    "status": "decided",
+    "decision": "与 022 批已注册的 name.fix_duplicates（features.scene_names:fix_duplicate_names，来源 4893cc7c8ba2）逻辑相同：去除重复的物体名.mel L95-255 对短名称不唯一的 DAG 节点按层级由深到浅改名，形状节点命名为 父级名+Shape+编号（L137-140），其他节点去掉末尾数字后加编号（L144-146），引用或锁定节点改名失败时列出（L194-199）。已有工具覆盖这些行为，合并到 name.fix_duplicates，不重复实现。"
   },
   "58a0e72ec07b": {
-    "status": "pending"
+    "status": "full",
+    "note": "mesh.unsmooth；原工具从越界顶点编号起扩展循环边，改为按细分拓扑分类后删除面中心点循环边，并校验结果顶点数。"
   },
   "cf9b0ad9819e": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 uv.transfer：最后选择为来源，polyTransfer 改为等价的拓扑采样 transferAttributes。"
   },
   "6c1df67d30b0": {
     "status": "pending"
   },
   "9fda350e9d32": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 mesh.select_components 的“三角面”。"
   },
   "9609b05704e9": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 mesh.select_components 的“边界边”。"
   },
   "4461c8a22d2f": {
     "status": "decided",
@@ -237,7 +249,8 @@
     "status": "pending"
   },
   "50810041d9d0": {
-    "status": "pending"
+    "status": "full",
+    "note": "mesh.curve_to_tube；半径和截面角度属性放在生成的模型上（原工具放在 nurbsTessellate 节点上），细分改为每个曲面段一条等参线。"
   },
   "8a0b44240b72": {
     "status": "pending"
@@ -250,23 +263,27 @@
     "note": "按名称行为重建；原加密载荷未读取。"
   },
   "785c6f803ecd": {
-    "status": "pending"
+    "status": "full",
+    "note": "mesh.texture_thumbnail_update，增加明确的开启和关闭选项。"
   },
   "638455e24648": {
     "status": "decided",
     "decision": "DMC_DrawSlitEdgeCtx 为第三方交互建模上下文工具，无开放许可，不属于绑定与通用工具范围；不迁移。"
   },
   "3cfb88fd3c94": {
-    "status": "pending"
+    "status": "full",
+    "note": "mesh.select_components 覆盖三角面、四边面、多边面、凹面、Lamina、带洞面和非流形。"
   },
   "70aa1130e5e9": {
     "status": "full"
   },
   "d9105e1fb3ed": {
-    "status": "pending"
+    "status": "full",
+    "note": "拆分为 name.compose（替换/前缀/后缀 + 字母或数字变量 + 自动补零）、name.from_reference（Swap）和 name.attribute_rename；查找替换合并到已有 name.rename；属性上移/下移合并到 022 批已有的 attribute.move_user（原 L155-167 用 renameAttr 逐个改名排序，在 Maya 2025 中实测不改变顺序）。"
   },
   "b6c6c38bef93": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 mesh.select_every_nth_edge 的“隔行选择整条循环边”方式。"
   },
   "0a784b9fd672": {
     "status": "decided",
@@ -591,7 +608,8 @@
     "status": "pending"
   },
   "620bbc8e012c": {
-    "status": "pending"
+    "status": "full",
+    "note": "合并到 uv.transfer：载入框改为 UV 来源参数，保留顶点数对应、最近位置对应、一对多和蒙皮模型原始形状处理。"
   },
   "3e924dca6772": {
     "status": "full",

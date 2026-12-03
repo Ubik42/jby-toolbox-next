@@ -331,6 +331,19 @@ TOOLS = (
     ('vehicle.track_joints', '链节绑定骨骼', '绑定', 'features.track_rigs:create_track_joints', ('05f9ec9cfd4e',)),
     ('rig.ribbonize', '一键曲面拉伸绑定', '绑定', 'features.surface_chain_rigs:ribbonize', ('ca29f265f828',)),
     ('rig.skirt', '曲面裙摆链绑定', '绑定', 'features.surface_chain_rigs:create_skirt_rig', ('4cedb4101547',)),
+    # features.uv_tools / mesh_tools / rename_tools（建模、组件选择、UV 与命名扩展）
+    ('uv.transfer', '传递 UV', '建模', 'features.uv_tools:transfer_uvs', ('855ad1db67d3', '620bbc8e012c', 'cf9b0ad9819e')),
+    ('uv.select_problem_faces', '选择 UV 问题面', '建模', 'features.uv_tools:select_uv_problem_faces', ('737e02da53c2',)),
+    ('uv.checker_material', '棋盘格材质', '建模', 'features.uv_tools:checker_material', ('f21fb877078c',)),
+    ('mesh.select_components', '选择模型问题组件', '建模', 'features.mesh_tools:select_mesh_components', ('9fda350e9d32', '9609b05704e9', '3cfb88fd3c94')),
+    ('mesh.select_every_nth_edge', '间隔选择边', '建模', 'features.mesh_tools:select_every_nth_edge', ('b6c6c38bef93', '0ee91be70fe9')),
+    ('mesh.unsmooth', '反向平滑模型', '建模', 'features.mesh_tools:unsmooth_mesh', ('58a0e72ec07b',)),
+    ('mesh.arc_edge_loop', '边排列为圆弧', '建模', 'features.mesh_tools:arc_edge_loop', ('8dd03fcf3020',)),
+    ('mesh.curve_to_tube', '曲线生成管道', '建模', 'features.mesh_tools:curve_to_tube', ('50810041d9d0',)),
+    ('mesh.texture_thumbnail_update', '贴图自动刷新开关', '建模', 'features.mesh_tools:texture_thumbnail_update', ('785c6f803ecd',)),
+    ('name.compose', '组合命名', '名称', 'features.rename_tools:compose_names', ('d9105e1fb3ed', 'dc98c4e4be85')),
+    ('name.from_reference', '参照第一个节点命名', '名称', 'features.rename_tools:rename_from_reference', ('d9105e1fb3ed',)),
+    ('name.attribute_rename', '重命名自定义属性', '名称', 'features.rename_tools:rename_attribute', ('d9105e1fb3ed',)),
 )
 
 

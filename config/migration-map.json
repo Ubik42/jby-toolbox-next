@@ -7166,5 +7166,365 @@
     "source_license_notes": [
       "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
     ]
+  },
+  {
+    "source_id": "855ad1db67d3",
+    "source_name": "不同拓扑传递UV工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/不同拓扑传递UV工具.mel",
+    "source_sha256": "4a5b132a5b71d3fc9096a458957e1b31f754b061b66954c2252ef8c813269006",
+    "new_tool_id": "uv.transfer",
+    "entrypoint": "ubik_maya_tools.features.uv_tools:transfer_uvs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "620bbc8e012c",
+    "source_name": "多边形uv传递工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/建模/多边形uv传递工具.mel",
+    "source_sha256": "57c29bf876d3ac7fa9de3a816bc12fc1972041c23d5d552913bdf1de175b3d32",
+    "new_tool_id": "uv.transfer",
+    "entrypoint": "ubik_maya_tools.features.uv_tools:transfer_uvs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "cf9b0ad9819e",
+    "source_name": "批量传递UV",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/批量传递UV.mel",
+    "source_sha256": "69fa9a01575c74a2f51e13da50d2bd05b04c94a50344884cca6c4162b7680f6a",
+    "new_tool_id": "uv.transfer",
+    "entrypoint": "ubik_maya_tools.features.uv_tools:transfer_uvs",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "737e02da53c2",
+    "source_name": "KaiJun_Fan_UV检查工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/KaiJun_Fan_UV检查工具.py",
+    "source_sha256": "29b63031b65e9332ef2851af22feb88aa91c9aee6356e5d65144da5c383571b5",
+    "new_tool_id": "uv.select_problem_faces",
+    "entrypoint": "ubik_maya_tools.features.uv_tools:select_uv_problem_faces",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "f21fb877078c",
+    "source_name": "EL_CheckerPattern",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_CheckerPattern.py",
+    "source_sha256": "add4cddf5efd9a4074806443a1ce059265192dcd307a9990aaab2a85fee4df2f",
+    "new_tool_id": "uv.checker_material",
+    "entrypoint": "ubik_maya_tools.features.uv_tools:checker_material",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "9fda350e9d32",
+    "source_name": "找三角面大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/找三角面大法.mel",
+    "source_sha256": "a21af5b1e948208a362d00c5f4fd02434b031b93d21f12cd80aaac88277cb8f0",
+    "new_tool_id": "mesh.select_components",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:select_mesh_components",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "9609b05704e9",
+    "source_name": "找边缘线大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/找边缘线大法.mel",
+    "source_sha256": "320a40d0719babc7f5feb3fd0a970b9ca02866574adb31efcd24f1be172f8311",
+    "new_tool_id": "mesh.select_components",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:select_mesh_components",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "3cfb88fd3c94",
+    "source_name": "选择坏的模型",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/选择坏的模型.py",
+    "source_sha256": "0269c207d4309c966f32bdca23352cc093c5bfcb814b77dde3ae05643fc19d53",
+    "new_tool_id": "mesh.select_components",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:select_mesh_components",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "b6c6c38bef93",
+    "source_name": "隔行选线大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/隔行选线大法.mel",
+    "source_sha256": "743f52ebf29444a5efaef7ddd5dd9a917ec393ed096aff9e709871590437def5",
+    "new_tool_id": "mesh.select_every_nth_edge",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:select_every_nth_edge",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "0ee91be70fe9",
+    "source_name": "EL_NthEdge",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_NthEdge.py",
+    "source_sha256": "422aaec048f5afcbaffcb5a07dd5770ccd34e7c093bcab99e594204b081d700d",
+    "new_tool_id": "mesh.select_every_nth_edge",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:select_every_nth_edge",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "58a0e72ec07b",
+    "source_name": "反向smooth模型",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/反向smooth模型.py",
+    "source_sha256": "edf977ed6b3be57dbcd776622b512bcd3bc7a617546550ac2405ca6fdc52aea4",
+    "new_tool_id": "mesh.unsmooth",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:unsmooth_mesh",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "8dd03fcf3020",
+    "source_name": "arcEdgeLoop",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/arcEdgeLoop.py",
+    "source_sha256": "3e95904b5c7c4217315ab9d9b35f5677bda076e9c1dd3bed869d9f0612211a0d",
+    "new_tool_id": "mesh.arc_edge_loop",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:arc_edge_loop",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "50810041d9d0",
+    "source_name": "线生成poly大法",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/线生成poly大法.mel",
+    "source_sha256": "1d02196145dd5ea660917e022334305afd57cd531e3a617b7439aa4ec577deb3",
+    "new_tool_id": "mesh.curve_to_tube",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:curve_to_tube",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "785c6f803ecd",
+    "source_name": "贴图自动刷新开关",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/贴图自动刷新开关.mel",
+    "source_sha256": "df7d7fb82cc77a8d1e09b4bec79aa956062d463654f1f77cde3cbee231bdc18a",
+    "new_tool_id": "mesh.texture_thumbnail_update",
+    "entrypoint": "ubik_maya_tools.features.mesh_tools:texture_thumbnail_update",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "d9105e1fb3ed",
+    "source_name": "重命名工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/重命名工具.mel",
+    "source_sha256": "1b22c88aaeee6ff8f933ed52b7016e919e2004b9b62af5f36ed6951cec24b463",
+    "new_tool_id": "name.compose",
+    "entrypoint": "ubik_maya_tools.features.rename_tools:compose_names",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "dc98c4e4be85",
+    "source_name": "EL_CompactRenamer",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/EL_CompactRenamer.py",
+    "source_sha256": "9086822eab0933573f8d2914bdbaa6a3dba792a6c1aa4754d6ab26d5d41d63bc",
+    "new_tool_id": "name.compose",
+    "entrypoint": "ubik_maya_tools.features.rename_tools:compose_names",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "d9105e1fb3ed",
+    "source_name": "重命名工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/重命名工具.mel",
+    "source_sha256": "1b22c88aaeee6ff8f933ed52b7016e919e2004b9b62af5f36ed6951cec24b463",
+    "new_tool_id": "name.from_reference",
+    "entrypoint": "ubik_maya_tools.features.rename_tools:rename_from_reference",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
+  },
+  {
+    "source_id": "d9105e1fb3ed",
+    "source_name": "重命名工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/建模/重命名工具.mel",
+    "source_sha256": "1b22c88aaeee6ff8f933ed52b7016e919e2004b9b62af5f36ed6951cec24b463",
+    "new_tool_id": "name.attribute_rename",
+    "entrypoint": "ubik_maya_tools.features.rename_tools:rename_attribute",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "023-modeling-selection-uv",
+    "validation_report": "reports/validation/batch023-modeling-selection-uv.json",
+    "logic_record": "docs/batches/023-modeling-selection-uv.md",
+    "source_license_notes": [
+      "SelectBadGeo is MIT (Erik Lehmann 2017); other EL tools, reNameIt, arcEdgeLoop and FY/Animate8/KaiJun Fan scripts carry no license text; behaviour independently implemented."
+    ]
   }
 ]
