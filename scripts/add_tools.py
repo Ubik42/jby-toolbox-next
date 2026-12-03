@@ -17,7 +17,7 @@ b = ROOT/'src/ubik_maya_tools/core/builtins.py'
 text = b.read_text(encoding='utf-8')
 rows = ''.join('    (%r, %r, %r, %r, %r),\n' % (t['id'], t['label'], t['category'], t['entry'], tuple(t['sources']))
                for t in spec['tools'] if repr(t['id']) not in text)
-if spec.get('header'):
+if spec.get('header') and rows:
     rows = '    # %s\n' % spec['header'] + rows
 if rows:
     anchor = spec.get('after')
