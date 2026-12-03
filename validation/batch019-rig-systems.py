@@ -208,7 +208,7 @@ check('ribbon-fk-drives-joints', not close(old, pos(d['joints'][-1]), .1))
 cmds.undo(); cmds.undo()
 check('ribbon-undo', set(cmds.ls(uuid=True)) == before)
 cylinder = cmds.cylinder(constructionHistory=False)[0]
-check('ribbon-periodic-rejected', rejects(surface.ribbonize, nodes=[cylinder]))
+check('ribbon-periodic-built', bool(surface.ribbonize(nodes=[cylinder]).changed))  # batch 029: periodic surfaces are supported
 
 # rig.skirt
 scene()

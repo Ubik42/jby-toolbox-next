@@ -5,7 +5,8 @@ spec = {
   "tools": [{"id","label","category","entry","sources":[...], "form": "python literal", "help": "...",
              "source_text": "..."}],
   "map": {"batch","logic_record","validation_report","license_note"},
-  "status": {"source_id": {"status": "...", "note"/"decision": "..."}}
+  "status": {"source_id": {"status": "...", "note"/"decision": "..."}},
+  "form_updates"/"help_updates"/"source_updates": {"existing tool id": "new form literal / text"}
 }
 """
 import json, sys
@@ -38,7 +39,16 @@ for t in spec['tools']:
     add.append('HELP[%r]=%r' % (t['id'], t['help']))
     add.append('SOURCES[%r]=%r' % (t['id'], t['source_text']))
 if add:
-    f.write_text(ftext.rstrip('\n') + '\n' + '\n'.join(add) + '\n', encoding='utf-8', newline='\n')
+    ftext = ftext.rstrip('\n') + '\n' + '\n'.join(add) + '\n'
+# Replace whole one-line entries of existing tools: form_updates / help_updates / source_updates.
+for key, table, literal in (('form_updates', 'FORMS', True), ('help_updates', 'HELP', False),
+                            ('source_updates', 'SOURCES', False)):
+    for tool_id, value in spec.get(key, {}).items():
+        lines = ftext.split('\n')
+        index = next(i for i, line in enumerate(lines) if line.startswith('%s[%r]=' % (table, tool_id)))
+        lines[index] = '%s[%r]=%s' % (table, tool_id, value if literal else repr(value))
+        ftext = '\n'.join(lines)
+f.write_text(ftext, encoding='utf-8', newline='\n')
 m = ROOT/'config/migration-map.json'
 mapping = json.loads(m.read_text(encoding='utf-8'))
 catalog = {c['id']: c for c in json.loads((ROOT/'reports/source-audit/tool-catalog.json').read_text(encoding='utf-8'))}

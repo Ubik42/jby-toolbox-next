@@ -428,8 +428,8 @@
   "decision": "加密 .mst5 载荷，不解密；名称无法确定具体渲染行为。"
  },
  "54fc14c3681b": {
-  "status": "partial",
-  "note": "诊断与命名空间清理已实现；读取 .ass（Arnold API）和 Redshift 代理内部贴图路径与星级评分未迁移；删除未知节点复用 scene.remove_unknown。"
+  "status": "full",
+  "note": "诊断、毒性指数与 0-6 星评价、命名空间清理已实现；.ass/.ass.gz 按文本读取（可选 Arnold API）；Redshift 代理按原工具的 NUL 分隔路径模式做字节扫描。decided：不解析 .rs 二进制结构（原代码 386-411 也只做正则扫描，且调用的 readFileCode2 在原文件中未定义；本机无 redshift4maya，RedshiftProxyMesh 节点路径未在 Maya 中验证，字节扫描用合成文件验证）。删除未知节点复用 scene.remove_unknown。"
  },
  "43191e37b601": {
   "status": "decided",
@@ -506,8 +506,8 @@
   "status": "full"
  },
  "ca29f265f828": {
-  "status": "partial",
-  "note": "复用 jt.ribbon，新增 rig.ribbonize 实现长方向判断与 FK 层；周期曲面（圆柱）与 wire 变形器模式未迁移。"
+  "status": "full",
+  "note": "开放曲面复用 jt.ribbon；周期曲面（圆柱）与 wire 变形器模式由 surface_chain_rigs 原生构建；U 方向闭合时按原工具跳过 FK。"
  },
  "b0cf50ccb9e2": {
   "status": "full"
