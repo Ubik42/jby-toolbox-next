@@ -6946,5 +6946,225 @@
     "source_license_notes": [
       "Animate8 MEL 无开放许可；tweenMachine（Justin S Barrett）、bhGhost（Brian Horgan）、pose2shelf（Erick Miller）文件内无许可证；Camera Shaker（Rob Skiena）All rights reserved。全部独立实现。"
     ]
+  },
+  {
+    "source_id": "b30eb019506c",
+    "source_name": "汽车载具工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel",
+    "source_sha256": "c4c661178990e0caa709bafc3c94059a5cec30c3db1441a57faafcf6c06eec57",
+    "new_tool_id": "vehicle.wheel_roll",
+    "entrypoint": "ubik_maya_tools.features.vehicle_rigs:create_wheel_roll",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "b30eb019506c",
+    "source_name": "汽车载具工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel",
+    "source_sha256": "c4c661178990e0caa709bafc3c94059a5cec30c3db1441a57faafcf6c06eec57",
+    "new_tool_id": "vehicle.path_drive",
+    "entrypoint": "ubik_maya_tools.features.vehicle_rigs:create_path_drive",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "b30eb019506c",
+    "source_name": "汽车载具工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel",
+    "source_sha256": "c4c661178990e0caa709bafc3c94059a5cec30c3db1441a57faafcf6c06eec57",
+    "new_tool_id": "vehicle.front_steer",
+    "entrypoint": "ubik_maya_tools.features.vehicle_rigs:create_front_steer",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "b30eb019506c",
+    "source_name": "汽车载具工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel",
+    "source_sha256": "c4c661178990e0caa709bafc3c94059a5cec30c3db1441a57faafcf6c06eec57",
+    "new_tool_id": "vehicle.ground_contact",
+    "entrypoint": "ubik_maya_tools.features.vehicle_rigs:create_ground_contact",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "b30eb019506c",
+    "source_name": "汽车载具工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/汽车载具工具.mel",
+    "source_sha256": "c4c661178990e0caa709bafc3c94059a5cec30c3db1441a57faafcf6c06eec57",
+    "new_tool_id": "vehicle.body_follow",
+    "entrypoint": "ubik_maya_tools.features.vehicle_rigs:create_body_follow",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "05f9ec9cfd4e",
+    "source_name": "MAYA链条履带绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA链条履带绑定工具.mel",
+    "source_sha256": "23ef5ac4cbc18988a2310ed16377564f3a88f251cde6684dcac89bd3033cf896",
+    "new_tool_id": "vehicle.track_curve",
+    "entrypoint": "ubik_maya_tools.features.track_rigs:create_track_curve",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "05f9ec9cfd4e",
+    "source_name": "MAYA链条履带绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA链条履带绑定工具.mel",
+    "source_sha256": "23ef5ac4cbc18988a2310ed16377564f3a88f251cde6684dcac89bd3033cf896",
+    "new_tool_id": "vehicle.track",
+    "entrypoint": "ubik_maya_tools.features.track_rigs:create_track",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "05f9ec9cfd4e",
+    "source_name": "MAYA链条履带绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA链条履带绑定工具.mel",
+    "source_sha256": "23ef5ac4cbc18988a2310ed16377564f3a88f251cde6684dcac89bd3033cf896",
+    "new_tool_id": "vehicle.gear_roll",
+    "entrypoint": "ubik_maya_tools.features.track_rigs:create_gear_roll",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "05f9ec9cfd4e",
+    "source_name": "MAYA链条履带绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/MAYA链条履带绑定工具.mel",
+    "source_sha256": "23ef5ac4cbc18988a2310ed16377564f3a88f251cde6684dcac89bd3033cf896",
+    "new_tool_id": "vehicle.track_joints",
+    "entrypoint": "ubik_maya_tools.features.track_rigs:create_track_joints",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "ca29f265f828",
+    "source_name": "一键拉伸绑定工具",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/一键拉伸绑定工具.py",
+    "source_sha256": "5b066012159f791fcaba9cacd540dd46d40afe0755895af8040e080854aa247b",
+    "new_tool_id": "rig.ribbonize",
+    "entrypoint": "ubik_maya_tools.features.surface_chain_rigs:ribbonize",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
+  },
+  {
+    "source_id": "4cedb4101547",
+    "source_name": "skirtRigTool",
+    "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skirtRigTool.py",
+    "source_sha256": "348cb37658014f340aa078b8aa218e3fc757760aabe9ef408725548b11055abb",
+    "new_tool_id": "rig.skirt",
+    "entrypoint": "ubik_maya_tools.features.surface_chain_rigs:create_skirt_rig",
+    "logic_read": true,
+    "logic_implemented": true,
+    "scene_validated_maya": [
+      "2025"
+    ],
+    "ui_integrated": true,
+    "batch": "019-rig-systems",
+    "validation_report": "reports/validation/batch019-rig-systems.json",
+    "logic_record": "docs/batches/019-rig-systems.md",
+    "source_license_notes": [
+      "Animate8 MEL tools (no open licence, non-commercial notice), ao_ribbonizer (Orkhan Ashrafov, copyright only) and skirtRig (ChenLiang.Miao, no licence): independently implemented."
+    ]
   }
 ]

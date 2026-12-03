@@ -319,6 +319,18 @@ TOOLS = (
     ('animation.ghost_tracker', '创建残影跟踪球', '动画', 'features.ghosting:add_ghost_tracker', ('780d5481508e',)),
     ('scene.hud_info', '设置视图 HUD 信息', '场景', 'features.viewport_info:hud_info', ('89c652a1ec6b',)),
     ('pose.to_shelf', '把姿态或选择保存为工具架按钮', '动画', 'features.viewport_info:pose_to_shelf', ('5edc74ecc2ca',)),
+    # features.vehicle_rigs / track_rigs / surface_chain_rigs
+    ('vehicle.wheel_roll', '车轮自动滚动', '绑定', 'features.vehicle_rigs:create_wheel_roll', ('b30eb019506c',)),
+    ('vehicle.path_drive', '载具路径动画', '绑定', 'features.vehicle_rigs:create_path_drive', ('b30eb019506c',)),
+    ('vehicle.front_steer', '前轮转向', '绑定', 'features.vehicle_rigs:create_front_steer', ('b30eb019506c',)),
+    ('vehicle.ground_contact', '车轮地面附着', '绑定', 'features.vehicle_rigs:create_ground_contact', ('b30eb019506c',)),
+    ('vehicle.body_follow', '车身跟随车轮', '绑定', 'features.vehicle_rigs:create_body_follow', ('b30eb019506c',)),
+    ('vehicle.track_curve', '链节生成闭合曲线', '绑定', 'features.track_rigs:create_track_curve', ('05f9ec9cfd4e',)),
+    ('vehicle.track', '链条履带绑定', '绑定', 'features.track_rigs:create_track', ('05f9ec9cfd4e',)),
+    ('vehicle.gear_roll', '齿轮滚动', '绑定', 'features.track_rigs:create_gear_roll', ('05f9ec9cfd4e',)),
+    ('vehicle.track_joints', '链节绑定骨骼', '绑定', 'features.track_rigs:create_track_joints', ('05f9ec9cfd4e',)),
+    ('rig.ribbonize', '一键曲面拉伸绑定', '绑定', 'features.surface_chain_rigs:ribbonize', ('ca29f265f828',)),
+    ('rig.skirt', '曲面裙摆链绑定', '绑定', 'features.surface_chain_rigs:create_skirt_rig', ('4cedb4101547',)),
 )
 
 

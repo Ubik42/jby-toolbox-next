@@ -920,3 +920,36 @@ SOURCES['scene.hud_info']='劲爆羊工具盒 · HUD信息设置工具.mel 118�
 FORMS['pose.to_shelf']=[('mode','按钮内容','choice','pose',[('所选物体的当前姿态','pose'),('当前选择','selection')]),('label','按钮标签','text','',''),('shelf','工具架（留空用当前工具架）','text','','')]
 HELP['pose.to_shelf']='姿态方式记录所选物体全部可写、未锁定、可设关键帧的属性值，按钮执行时逐个恢复，失败的属性跳过。选择方式记录完整路径，按钮执行时重新选择仍存在的物体。需要 Maya 图形界面；按钮随 Maya 工具架保存。'
 SOURCES['pose.to_shelf']='Pose 2 Shelf v1.1 · Erick Miller（Highend3d.com，2002），文件内没有许可证文字；本工程按 87–182 行的行为独立实现。'
+FORMS['vehicle.wheel_roll']=[('diameter','车轮直径（0 = 按包围盒）','float',0.,0.,100000.),('axis','转动轴','choice','X',[('X','X'),('Y','Y'),('Z','Z')]),('forward','前进方向（父空间）','choice','Z',[('X','X'),('Y','Y'),('Z','Z')]),('start_frame','复位帧','int',1,-100000,100000),('reverse','反向','bool',False)]
+HELP['vehicle.wheel_roll']='选择车轮或其滚动组后执行。工具在每帧按车轮沿前进方向的位移累加转角：转角 = 位移 /（π × 直径）× 360。复位帧及之前转角回到初始值。车轮上会添加 rollDiameter、autoRoll、rollStartFrame 属性。动画需要从复位帧开始顺序播放。'
+SOURCES['vehicle.wheel_roll']='老船@动画吧 Animate8 · 汽车载具轮胎自动转动绑定工具（2016，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.path_drive']=[('name','名称','text','vehicle',''),('length','路径长度','float',36.,.001,1000000.)]
+HELP['vehicle.path_drive']='选择一个载具根节点后执行。工具创建路径主控制器、沿 +Z 的十段路径曲线和按播放范围设置关键帧的运动路径，并把根节点放到运动节点下。主控制器的 travelDistance 显示已行驶距离。编辑曲线 CV 可修改路线。'
+SOURCES['vehicle.path_drive']='老船@动画吧 Animate8 · 汽车载具轮胎自动转动绑定工具（2016，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.front_steer']=[('path','路径曲线','source','','')]
+HELP['vehicle.front_steer']='载入路径曲线，再选择两个或更多前轮。工具转动每个前轮的父组，所以前轮应有各自的父组。转向控制器的 autoSteer 为 10 时沿路径切线自动转向，为 0 时由控制器的 Y 旋转手动转向，中间值混合两者。'
+SOURCES['vehicle.front_steer']='老船@动画吧 Animate8 · 汽车载具轮胎自动转动绑定工具（2016，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.ground_contact']=[('ground','地面模型或曲面','source','','')]
+HELP['vehicle.ground_contact']='载入地面模型或 NURBS 曲面，再选择车轮。工具在车轮上方插入一个初始为单位矩阵的偏移组，按最近地面点相对初始位置的高度差移动车轮，不修改车轮自身通道。groundStick（0–10）控制附着强度。'
+SOURCES['vehicle.ground_contact']='老船@动画吧 Animate8 · 汽车载具轮胎自动转动绑定工具（2016，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.body_follow']=[('body','车身节点','source','','')]
+HELP['vehicle.body_follow']='载入车身，再选择至少三个车轮。车轮应分布在车身局部前后和左右两侧，且不在车身层级内。工具在车身上方插入跟随组：随车轮平均高度移动，按前轮和左侧车轮的高度差俯仰和侧倾。'
+SOURCES['vehicle.body_follow']='老船@动画吧 Animate8 · 汽车载具轮胎自动转动绑定工具（2016，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.track_curve']=[]
+HELP['vehicle.track_curve']='按顺序选择至少三个链节。工具通过链节轴心创建周期曲线，并重建为每个链节一段。'
+SOURCES['vehicle.track_curve']='老船@动画吧 Animate8 · MAYA链条履带自动滚动绑定工具（2017，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.track']=[('curve','链条曲线','source','',''),('count','链节数量（0 = 自动）','int',0,0,2000),('spacing','链节间距','float',0.,-100000.,100000.),('forward','控制器前进方向','choice','Z',[('X','X'),('Y','Y'),('Z','Z')]),('start_frame','复位帧','int',1,-100000,100000)]
+HELP['vehicle.track']='载入闭合曲线后选择链节。只选一个链节时按曲线长度 /（链节 Z 向长度 + 间距）复制链节；选多个链节时把它们按最近曲线位置附着到曲线上。工具创建放大 1.2 倍的控制器：控制器沿前进方向移动时链节自动沿曲线滚动，roll 属性按百分比手动偏移，reverse 反向，autoRoll 关闭自动。'
+SOURCES['vehicle.track']='老船@动画吧 Animate8 · MAYA链条履带自动滚动绑定工具（2017，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.gear_roll']=[('source','驱动来源','source','','链条控制器或主动齿轮'),('mode','驱动方式','choice','track',[('链条控制器的行驶距离','track'),('主动齿轮的旋转','gear')]),('axis','转动轴','choice','X',[('X','X'),('Y','Y'),('Z','Z')]),('reverse','反向','bool',False)]
+HELP['vehicle.gear_roll']='载入驱动来源后选择齿轮。链条方式按 trackTravel /（π × 齿轮直径）× 360 转动；齿轮方式按两个齿轮包围盒直径之比反向转动。齿轮上的 gearRatio 属性可调整速度和方向。原工具为每个齿轮创建关节并蒙皮，本工具直接驱动齿轮的旋转通道。'
+SOURCES['vehicle.gear_roll']='老船@动画吧 Animate8 · MAYA链条履带自动滚动绑定工具（2017，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['vehicle.track_joints']=[]
+HELP['vehicle.track_joints']='选择链节后执行。工具在链节中心创建根关节，为每个链节创建一个通过矩阵跟随链节的子关节，可用于把整条履带合并为一个蒙皮模型。'
+SOURCES['vehicle.track_joints']='老船@动画吧 Animate8 · MAYA链条履带自动滚动绑定工具（2017，声明“仅供学习研究和个人创作使用，未经授权请勿商用”，无开放许可）。本工程按 MEL 行为独立实现。'
+FORMS['rig.ribbonize']=[('prefix','前缀','text','ribbon',''),('control_count','控制器数量','int',5,2,200),('joint_count','绑定骨骼数量','int',29,2,1000),('add_fk','添加 FK 控制器','bool',False)]
+HELP['rig.ribbonize']='选择一个开放的 NURBS 曲面。工具先把较长方向转为 U，然后调用 jt.ribbon 的已有曲面模式创建驱动骨骼、原生蒙皮、毛囊和绑定骨骼。添加 FK 时，在 IK 控制器上方创建一条 FK 控制链。周期曲面需要先断开。'
+SOURCES['rig.ribbonize']='Orkhan Ashrafov · ao_ribbonizer.py 2.0（2018，文件只有版权声明，没有许可文本；作者后续在 Gumroad 免费发布 oa_ribbonizer 2.0.1）。本工程复用 jt.ribbon，独立实现方向判断和 FK 层。'
+FORMS['rig.skirt']=[('chains','链条数量','int',8,1,500),('joints','每条骨骼数','int',5,2,500),('along','骨骼方向','choice','V',[('沿 V 方向（链条沿 U 分布）','V'),('沿 U 方向（链条沿 V 分布）','U')]),('end_control','末端也创建控制器','bool',False),('prefix','前缀','text','skirt','')]
+HELP['rig.skirt']='选择一个 NURBS 曲面（通常已蒙皮到身体）。工具在曲面上按网格采样，创建多条 FK 控制链：控制器偏移组随曲面变形移动并对准下一个采样点，曲面法线作为上方向；蒙皮骨骼链跟随控制器。分布方向为闭合或周期时，链条不在接缝处重复。'
+SOURCES['rig.skirt']='ChenLiang.Miao · skirtRig v1.5 / createCtrl.py（2019，无许可声明）。本工程按原节点结构独立实现。'

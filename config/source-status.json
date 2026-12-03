@@ -1,751 +1,756 @@
 {
- "631db94e269e": {
-  "status": "pending"
- },
- "780d5481508e": {
-  "status": "full",
-  "note": "创建/删除/显示/跟踪球/全部蒙皮模型已迁移；bhGhostShelf 由 pose.to_shelf 选择方式代替，bh_multiples 只服务于另一个 bhMultiples 工具，不迁移。"
- },
- "f59bc558d337": {
-  "status": "full",
-  "note": "按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。"
- },
- "89c652a1ec6b": {
-  "status": "full"
- },
- "fe83d3c0fda4": {
-  "status": "pending"
- },
- "2160309b3589": {
-  "status": "pending"
- },
- "5edc74ecc2ca": {
-  "status": "full"
- },
- "8bee2fc3bc40": {
-  "status": "full",
-  "note": "Bake on anim layer 选项在旧版流程中未被读取，不作为功能迁移。"
- },
- "429adebfd36c": {
-  "status": "full"
- },
- "23b604905062": {
-  "status": "decided",
-  "decision": "Studio Library（Kurt Rathjen，LGPL）为独立发行的姿态与动画库，作者当前版本支持 Maya 2025；请安装 studiolibrary.com 的当前版本。姿态复制与文件保存另由 pose.* 覆盖。"
- },
- "010038714180": {
-  "status": "full",
-  "note": "核心 tween() 改为 animation.tween_key 的比例入口；交互滑块、按钮组、选择集数据窗口和联网更新检查属于界面，不迁移。文件无许可证文字，独立实现。"
- },
- "14e584c4840a": {
-  "status": "full"
- },
- "73c74ae899c8": {
-  "status": "pending"
- },
- "b782c1919eb8": {
-  "status": "full"
- },
- "f50136f30181": {
-  "status": "pending"
- },
- "9946684cf631": {
-  "status": "pending"
- },
- "0811f40495d7": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；拍屏功能由第 021 批的拍屏入口覆盖。"
- },
- "f24768b1cc19": {
-  "status": "full",
-  "note": "原文件 All rights reserved，层级与通道按读取的行为独立实现，噪波公式不同于原版。"
- },
- "c23695f5be36": {
-  "status": "pending"
- },
- "4360df10e52e": {
-  "status": "full",
-  "note": "非恒定烘焙曲线按原 _cleanCurves 规则精简；_printParents 仅打印调试信息，不迁移。"
- },
- "fb49bea0a26f": {
-  "status": "full"
- },
- "b42b68baedef": {
-  "status": "full"
- },
- "28ce93d905a6": {
-  "status": "full"
- },
- "b1b88a1c7ca7": {
-  "status": "decided",
-  "decision": "3DCG 机械零件为建模零件库脚本（2103 行），不属于绑定与通用工具范围；不迁移。"
- },
- "656c041bcbb7": {
-  "status": "pending"
- },
- "df713ef8d2cf": {
-  "status": "decided",
-  "decision": "DS Marvelous Designer Retopo Toolkit 为针对 MD 布料的第三方重拓扑套件，依赖旧 Qt 与 API 1.0；不属于绑定与通用工具范围，不迁移。"
- },
- "f21fb877078c": {
-  "status": "pending"
- },
- "dc98c4e4be85": {
-  "status": "pending"
- },
- "db0fcef256ac": {
-  "status": "pending"
- },
- "0ee91be70fe9": {
-  "status": "pending"
- },
- "13ac9d904ceb": {
-  "status": "pending"
- },
- "a7e1256790c3": {
-  "status": "decided",
-  "decision": "HardMesh 为商业 .mll 插件，原包只有二进制；请购买作者当前版本。"
- },
- "fabb0cfd94c1": {
-  "status": "pending"
- },
- "737e02da53c2": {
-  "status": "pending"
- },
- "ae30c810264b": {
-  "status": "decided",
-  "decision": "MayaToRizomUV 为连接外部程序 RizomUV 的桥接工具，依赖外部程序；请安装 RizomUV 官方桥接。"
- },
- "8e4e5efcc57d": {
-  "status": "decided",
-  "decision": "AMT Mesh Blend 为第三方建模资产工具，依赖其素材库；不迁移。"
- },
- "c0a69133c98c": {
-  "status": "decided",
-  "decision": "NitroPoly 2.0 为大型第三方建模套件（2041 行，调用外部程序），不属于绑定与通用工具范围；不迁移。"
- },
- "16499c10ea6d": {
-  "status": "pending"
- },
- "fd944c4c2dcc": {
-  "status": "decided",
-  "decision": "同 SHAPES Brush，不迁移。"
- },
- "93f3422d37e3": {
-  "status": "decided",
-  "decision": "SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。"
- },
- "28ce3e29d430": {
-  "status": "decided",
-  "decision": "TreadCreator 为第三方履带建模生成器（1893 行）；履带绑定由第 019 批的链条履带工具处理，建模部分不迁移。"
- },
- "0c2dfdb66860": {
-  "status": "decided",
-  "decision": "ziRail（vertexture.org）为商业拓扑插件，依赖 .mll，许可见作者网站；不迁移。"
- },
- "8da89c175487": {
-  "status": "decided",
-  "decision": "ziSpread 为商业 .mll 插件；不迁移。"
- },
- "8dd03fcf3020": {
-  "status": "pending"
- },
- "e2eb9769f1f5": {
-  "status": "decided",
-  "decision": "braid（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
- },
- "dd4bbd641e74": {
-  "status": "decided",
-  "decision": "CreasePlus 为独立发行的硬表面建模插件，请安装作者当前版本；不属于绑定与通用工具范围。"
- },
- "1bbb67a540f7": {
-  "status": "decided",
-  "decision": "CreasePlus 2.8 同上；依赖其自带节点插件，不迁移。"
- },
- "c5587105e495": {
-  "status": "decided",
-  "decision": "GS CurveTools 为 George Sladkovsky 的商业插件，需购买作者当前版本；不迁移。"
- },
- "72b3b628f1f9": {
-  "status": "decided",
-  "decision": "GS Toolbox 为 George Sladkovsky 的独立发行建模工具集，请安装作者当前版本；不迁移。"
- },
- "f476f35539da": {
-  "status": "pending"
- },
- "81b037125ae2": {
-  "status": "decided",
-  "decision": "rapidScrews 为第三方螺丝建模生成器，不属于绑定与通用工具范围；不迁移。"
- },
- "ffa47293a5a0": {
-  "status": "decided",
-  "decision": "spPaint3d（Sebastien Paviot，2011）为旧版绘制放置插件，Maya 原生 MASH 与 Paint Effects 可替代；不属于绑定与通用工具范围。"
- },
- "ba98c37ce2d0": {
-  "status": "decided",
-  "decision": "speedCut+ 汉化版同上；不迁移。"
- },
- "d5d5cee45824": {
-  "status": "decided",
-  "decision": "speedCut 1.62 为大型第三方硬表面建模套件（5054 行，PyMEL），不属于绑定与通用工具范围；请使用作者当前版本。"
- },
- "af1b07502182": {
-  "status": "decided",
-  "decision": "spiral（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
- },
- "a34a164ce39d": {
-  "status": "pending"
- },
- "855ad1db67d3": {
-  "status": "pending"
- },
- "0389fbfa84e6": {
-  "status": "decided",
-  "decision": "QuadRemesher（Exoside）为商业重拓扑插件，带 EULA 与外部引擎；请安装作者当前版本。"
- },
- "6d0d41fd27cb": {
-  "status": "decided",
-  "decision": "wire 线缆生成为第三方节点插件（wireMeshCreatorNode，旧 API），不属于绑定与通用工具范围；Maya 原生 Sweep Mesh 可替代。"
- },
- "caa5273d12d7": {
-  "status": "pending"
- },
- "58a0e72ec07b": {
-  "status": "pending"
- },
- "cf9b0ad9819e": {
-  "status": "pending"
- },
- "6c1df67d30b0": {
-  "status": "pending"
- },
- "9fda350e9d32": {
-  "status": "pending"
- },
- "9609b05704e9": {
-  "status": "pending"
- },
- "4461c8a22d2f": {
-  "status": "decided",
-  "decision": "hairStripsGen（Abhishek Karmakar）实现只有 .pyc，属毛发建模；Maya 原生 Sweep Mesh 可替代，不迁移。"
- },
- "92cab6c6757c": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；属建模切割工具，行为细节无法确认，Maya 原生多切割工具可替代。"
- },
- "2ce6ef7df84d": {
-  "status": "pending"
- },
- "50810041d9d0": {
-  "status": "pending"
- },
- "8a0b44240b72": {
-  "status": "pending"
- },
- "d158ed7ad4bc": {
-  "status": "pending"
- },
- "159a7a60a8f9": {
-  "status": "full",
-  "note": "按名称行为重建；原加密载荷未读取。"
- },
- "785c6f803ecd": {
-  "status": "pending"
- },
- "638455e24648": {
-  "status": "decided",
-  "decision": "DMC_DrawSlitEdgeCtx 为第三方交互建模上下文工具，无开放许可，不属于绑定与通用工具范围；不迁移。"
- },
- "3cfb88fd3c94": {
-  "status": "pending"
- },
- "70aa1130e5e9": {
-  "status": "full"
- },
- "d9105e1fb3ed": {
-  "status": "pending"
- },
- "b6c6c38bef93": {
-  "status": "pending"
- },
- "0a784b9fd672": {
-  "status": "decided",
-  "decision": "Everything 文件搜索外部程序，不是 Maya 工具；请从 voidtools 官网安装当前版本。"
- },
- "de700c04e392": {
-  "status": "decided",
-  "decision": "ScreenToGif 外部录屏程序，不是 Maya 工具；请从作者官网安装当前版本。"
- },
- "90f455d5f1bf": {
-  "status": "full",
-  "note": "按名称行为重建；原加密载荷未读取。"
- },
- "cfac93faf12b": {
-  "status": "decided",
-  "decision": "Windows 外部程序（clickcharts 图表软件），不是 Maya 工具；不迁移。"
- },
- "3431243b03e8": {
-  "status": "decided",
-  "decision": "修改 Windows 更新设置的外部程序，不是 Maya 工具，且涉及系统设置；不迁移。"
- },
- "ce24eaf48260": {
-  "status": "full",
-  "note": "单元格内改节点名和贴图路径、JSON 预设、联网版本检查与博客链接未迁移；节点改名用 name.rename。"
- },
- "8f263c00a2ac": {
-  "status": "full",
-  "note": "改为合并命名空间到根，引用命名空间保留。"
- },
- "10f686198a81": {
-  "status": "full",
-  "note": "CreateWrap 运行时命令改为直接创建 wrap 节点和基础模型。"
- },
- "c69d929eaf8a": {
-  "status": "full"
- },
- "50d0fb308b88": {
-  "status": "full",
-  "note": "按钮列表改为子目录参数；images/tmp 通过子目录参数打开。"
- },
- "6425037a4237": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；场景打包请用 Maya 原生“文件 > 存档场景”。"
- },
- "0c9ef92780c3": {
-  "status": "full",
-  "note": "按名称行为重建；原加密载荷未读取。"
- },
- "4893cc7c8ba2": {
-  "status": "full",
-  "note": "重名改名迁移为 name.fix_duplicates；删除未知节点部分复用 scene.remove_unknown。"
- },
- "dc8704662253": {
-  "status": "decided",
-  "decision": "Windows 外部程序（文件恢复），不是 Maya 工具；不迁移。"
- },
- "21689bfbd872": {
-  "status": "full",
-  "note": "保留 .ma 批量扫描与修复；新增场景 scriptNode 与用户脚本目录检查。断点续扫日志、引用文件递归加入列表和 Qt 界面未迁移。修复时只删除被感染的 script 段落。"
- },
- "348d1e61fd2b": {
-  "status": "decided",
-  "decision": "外部杀毒程序（.exe）；Maya 场景病毒清理由第 022 批的查杀入口覆盖。"
- },
- "df0fd38479f5": {
-  "status": "full"
- },
- "c7e6ae57d9c6": {
-  "status": "full",
-  "note": "软体扰动改为顶点随机偏移；石笋 polyBoolOp 合并改为 polyUnite。"
- },
- "82dd112197d0": {
-  "status": "decided",
-  "decision": "Windows 外部程序（.exe），不是 Maya 工具；不迁移。"
- },
- "bd738e86aab6": {
-  "status": "full",
-  "note": "按名称行为重建；原加密载荷未读取。"
- },
- "71a9ebdca073": {
-  "status": "decided",
-  "decision": "Windows 外部程序（按键显示），不是 Maya 工具；不迁移。"
- },
- "333d11363e84": {
-  "status": "full",
-  "note": "自动模式（SelectionChanged scriptJob）未迁移：选择变化时会对新选择再次随机，属于实时界面行为。"
- },
- "89a5a1c51cc9": {
-  "status": "pending"
- },
- "4b706c0a06ef": {
-  "status": "pending"
- },
- "fa8f582b6764": {
-  "status": "pending"
- },
- "d912cca9f828": {
-  "status": "pending"
- },
- "6e2c7ce56a51": {
-  "status": "pending"
- },
- "44d318dd4742": {
-  "status": "pending"
- },
- "67ce51ce74c2": {
-  "status": "pending"
- },
- "fb7408d0f4ab": {
-  "status": "pending"
- },
- "b9fbfff3e5cd": {
-  "status": "pending"
- },
- "377dc38a83b3": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；名称无法确定具体渲染行为。"
- },
- "54fc14c3681b": {
-  "status": "pending"
- },
- "43191e37b601": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；XGen 动力学辅助行为细节无法确认，不属于绑定与通用工具范围。"
- },
- "41f35cb01768": {
-  "status": "pending"
- },
- "78d41345607b": {
-  "status": "pending"
- },
- "6497cc872d22": {
-  "status": "pending"
- },
- "a37c5e2ce502": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；毛发面片取线行为细节无法确认，第 024 批的曲线提取工具覆盖多边形取线。"
- },
- "82fc0404d1fc": {
-  "status": "pending"
- },
- "7053a57c6d20": {
-  "status": "pending"
- },
- "8bfbc148a84e": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，不解密；属毛发生成，行为细节无法确认，可用 XGen 或第 024 批的曲线提取工具。"
- },
- "36640bee7f95": {
-  "status": "full"
- },
- "359c0896d133": {
-  "status": "full"
- },
- "9ccd0726928f": {
-  "status": "full"
- },
- "b305c24b58c2": {
-  "status": "full"
- },
- "9b3c4f03c0ba": {
-  "status": "pending"
- },
- "107a2b105a61": {
-  "status": "decided",
-  "decision": "专有 .rs7 载荷，无法读取；控制器创建功能由 controller.*、kk.*、mz.*、jt.* 等工具覆盖。"
- },
- "53a239f9588f": {
-  "status": "full"
- },
- "f2b3a349bc73": {
-  "status": "full"
- },
- "64e2a8805552": {
-  "status": "full"
- },
- "48e879ff1fdb": {
-  "status": "decided",
-  "decision": "ngSkinTools 为商业/独立发行的分层蒙皮插件，原包只含旧版 .mll；请安装 ngskintools.com 的 ngSkinTools2（支持 Maya 2025）。常用权重编辑由 weight.* 覆盖。"
- },
- "47347b6fa191": {
-  "status": "full",
-  "note": "全部 214 个声明已映射或有范围决定。渲染器专属材质节点按通用分类路径识别；本机没有 Maya 2025 版 Arnold/Redshift，未做这类节点的实测。"
- },
- "23a4beee929d": {
-  "status": "decided",
-  "decision": "SkinningTools（Perry Leijten，GPL）作者新版 v5 支持 PySide6 与 Maya 2025，已固定参考 D:/3D/_tools/_reference/_maya/SkinningTools-upstream；请直接安装作者新版。本工程的 weight.*、skin.* 覆盖其常用操作。"
- },
- "4cedb4101547": {
-  "status": "pending"
- },
- "ca29f265f828": {
-  "status": "pending",
-  "note": "仅入口已读"
- },
- "b0cf50ccb9e2": {
-  "status": "full"
- },
- "67d7b878bebe": {
-  "status": "pending"
- },
- "cf4b75d53fdc": {
-  "status": "full"
- },
- "fc248ab6bd43": {
-  "status": "full"
- },
- "974df7fe071b": {
-  "status": "full"
- },
- "6ad59aa3b024": {
-  "status": "full"
- },
- "36a822b78b22": {
-  "status": "pending"
- },
- "467a522fbd77": {
-  "status": "pending"
- },
- "6eee08a4732e": {
-  "status": "decided",
-  "decision": "加密 .mst5 载荷，按约定不解密；名称只说明批量生成挂件毛囊，行为细节无法确认。毛囊附着可用 attachment.follicle。"
- },
- "7729a8c0f17e": {
-  "status": "full"
- },
- "917316625e67": {
-  "status": "full"
- },
- "84f46dfb8a10": {
-  "status": "pending"
- },
- "ce19683f7322": {
-  "status": "pending"
- },
- "5085df9c7437": {
-  "status": "pending"
- },
- "df7cc0569966": {
-  "status": "full"
- },
- "21b94f3f396a": {
-  "status": "pending"
- },
- "6eee680f3809": {
-  "status": "full"
- },
- "7b930dd84c56": {
-  "status": "decided",
-  "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_cut_tool），没有可读实现；不加载旧二进制，不迁移。"
- },
- "19c20bb23123": {
-  "status": "pending"
- },
- "e26f9b4a41e7": {
-  "status": "pending"
- },
- "205eeb40eb77": {
-  "status": "decided",
-  "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_lost_textures_finder）；丢失贴图查找由第 025 批的贴图路径管理工具覆盖。"
- },
- "d13c852b472d": {
-  "status": "decided",
-  "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_batch_attr_set）；批量属性设置由 attribute.batch_scalar 与 attribute.batch_vector 覆盖。"
- },
- "cffc628a75ff": {
-  "status": "full",
-  "note": "与缩放延迟合并为 animation.delay_expression（channel=translate）。"
- },
- "8e0e2552d404": {
-  "status": "pending"
- },
- "4c7c22d79c60": {
-  "status": "full"
- },
- "7f35172f6d41": {
-  "status": "full"
- },
- "5022e79cff65": {
-  "status": "full",
-  "note": "中间帧方式为 animation.inbetween_shape_bake；逐帧目标方式（gtBakeClothProc）由已有 animation.deformer_sequence 覆盖；“烘焙数量”多副本选项可重复执行代替。"
- },
- "9d371485e060": {
-  "status": "pending"
- },
- "55afc9240c6a": {
-  "status": "pending"
- },
- "5c54fd296da1": {
-  "status": "pending"
- },
- "39ffa2a3c70e": {
-  "status": "pending"
- },
- "bf2f6c60ba72": {
-  "status": "pending"
- },
- "35958e2a86c9": {
-  "status": "pending"
- },
- "2a71424391f9": {
-  "status": "pending"
- },
- "029a393016bf": {
-  "status": "full",
-  "note": "与位移延迟合并为 animation.delay_expression（channel=scale）。"
- },
- "a848d41093f5": {
-  "status": "pending"
- },
- "50b3b24e43d2": {
-  "status": "full",
-  "note": "配对、选择、姿态/曲线拷贝与形状镜像已迁移；原版驱动关键帧分支（520–1023 行）没有界面入口（82 行只有两个选项），不迁移。"
- },
- "7e2e85a16821": {
-  "status": "full"
- },
- "53f8382b85e9": {
-  "status": "pending"
- },
- "620bbc8e012c": {
-  "status": "pending"
- },
- "3e924dca6772": {
-  "status": "full",
-  "note": "属性顺序沿用 deleteAttr+undo 机制，撤销不恢复顺序。"
- },
- "ce04f31bc47c": {
-  "status": "full"
- },
- "fb7f0f304360": {
-  "status": "full"
- },
- "314d7b7b7139": {
-  "status": "full"
- },
- "968c98395a69": {
-  "status": "full",
-  "note": "三组面板合并为一个入口的通道参数。"
- },
- "087f4de744af": {
-  "status": "pending"
- },
- "a6d6c41bd7c1": {
-  "status": "pending"
- },
- "a89a66ca656a": {
-  "status": "pending"
- },
- "98b7b56049b6": {
-  "status": "pending"
- },
- "ff5c04928bf5": {
-  "status": "full"
- },
- "19444dde1c35": {
-  "status": "full"
- },
- "489ec9201e93": {
-  "status": "full"
- },
- "f7c7081b728c": {
-  "status": "full"
- },
- "05f9ec9cfd4e": {
-  "status": "pending"
- },
- "488cecdc7c5c": {
-  "status": "pending"
- },
- "297725cd9397": {
-  "status": "pending"
- },
- "71ffda1573ce": {
-  "status": "full"
- },
- "9d26ef39282c": {
-  "status": "full"
- },
- "8f6eb45d35aa": {
-  "status": "full"
- },
- "0e364c97a9b3": {
-  "status": "full"
- },
- "126de9243de7": {
-  "status": "full"
- },
- "166f0f92fb80": {
-  "status": "full"
- },
- "cc4edc9a8ce9": {
-  "status": "full"
- },
- "f3d4b673c2c3": {
-  "status": "full"
- },
- "4e74640d19a3": {
-  "status": "full"
- },
- "09dc98e59918": {
-  "status": "full"
- },
- "9b0d2c638b43": {
-  "status": "full"
- },
- "aad16d661ee9": {
-  "status": "full"
- },
- "0a1a7d0bac1e": {
-  "status": "full"
- },
- "0770a86c8486": {
-  "status": "full"
- },
- "81bd7cc4cb43": {
-  "status": "full"
- },
- "426b7d6e22ea": {
-  "status": "full"
- },
- "bf9827947146": {
-  "status": "full"
- },
- "c40979e6dfe2": {
-  "status": "full"
- },
- "3df506b0afb6": {
-  "status": "full"
- },
- "9e5d5e3516a9": {
-  "status": "full"
- },
- "cef1ed70b33a": {
-  "status": "full"
- },
- "54a853b1e6d2": {
-  "status": "pending"
- },
- "d637f4463cae": {
-  "status": "full"
- },
- "9aab3e8eaa16": {
-  "status": "full"
- },
- "7c6134ff2415": {
-  "status": "full"
- },
- "b30eb019506c": {
-  "status": "pending"
- },
- "3d9013aeefa7": {
-  "status": "full"
- },
- "61009c187292": {
-  "status": "full"
- },
- "df55d5b8f4fa": {
-  "status": "full"
- },
- "90a1fc724f91": {
-  "status": "full"
- },
- "21ba5372b843": {
-  "status": "full"
- },
- "2f0d19ae39b4": {
-  "status": "full"
- },
- "3af0c21efea0": {
-  "status": "pending"
- },
- "c5a1cbb5e19a": {
-  "status": "full"
- },
- "e388a9b8993e": {
-  "status": "full"
- },
- "2ba4eb41a84b": {
-  "status": "full"
- }
+  "631db94e269e": {
+    "status": "pending"
+  },
+  "780d5481508e": {
+    "status": "full",
+    "note": "创建/删除/显示/跟踪球/全部蒙皮模型已迁移；bhGhostShelf 由 pose.to_shelf 选择方式代替，bh_multiples 只服务于另一个 bhMultiples 工具，不迁移。"
+  },
+  "f59bc558d337": {
+    "status": "full",
+    "note": "按界面与字节码名称独立重建五种过滤；不声称算法逐项等价。"
+  },
+  "89c652a1ec6b": {
+    "status": "full"
+  },
+  "fe83d3c0fda4": {
+    "status": "pending"
+  },
+  "2160309b3589": {
+    "status": "pending"
+  },
+  "5edc74ecc2ca": {
+    "status": "full"
+  },
+  "8bee2fc3bc40": {
+    "status": "full",
+    "note": "Bake on anim layer 选项在旧版流程中未被读取，不作为功能迁移。"
+  },
+  "429adebfd36c": {
+    "status": "full"
+  },
+  "23b604905062": {
+    "status": "decided",
+    "decision": "Studio Library（Kurt Rathjen，LGPL）为独立发行的姿态与动画库，作者当前版本支持 Maya 2025；请安装 studiolibrary.com 的当前版本。姿态复制与文件保存另由 pose.* 覆盖。"
+  },
+  "010038714180": {
+    "status": "full",
+    "note": "核心 tween() 改为 animation.tween_key 的比例入口；交互滑块、按钮组、选择集数据窗口和联网更新检查属于界面，不迁移。文件无许可证文字，独立实现。"
+  },
+  "14e584c4840a": {
+    "status": "full"
+  },
+  "73c74ae899c8": {
+    "status": "pending"
+  },
+  "b782c1919eb8": {
+    "status": "full"
+  },
+  "f50136f30181": {
+    "status": "pending"
+  },
+  "9946684cf631": {
+    "status": "pending"
+  },
+  "0811f40495d7": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；拍屏功能由第 021 批的拍屏入口覆盖。"
+  },
+  "f24768b1cc19": {
+    "status": "full",
+    "note": "原文件 All rights reserved，层级与通道按读取的行为独立实现，噪波公式不同于原版。"
+  },
+  "c23695f5be36": {
+    "status": "pending"
+  },
+  "4360df10e52e": {
+    "status": "full",
+    "note": "非恒定烘焙曲线按原 _cleanCurves 规则精简；_printParents 仅打印调试信息，不迁移。"
+  },
+  "fb49bea0a26f": {
+    "status": "full"
+  },
+  "b42b68baedef": {
+    "status": "full"
+  },
+  "28ce93d905a6": {
+    "status": "full"
+  },
+  "b1b88a1c7ca7": {
+    "status": "decided",
+    "decision": "3DCG 机械零件为建模零件库脚本（2103 行），不属于绑定与通用工具范围；不迁移。"
+  },
+  "656c041bcbb7": {
+    "status": "pending"
+  },
+  "df713ef8d2cf": {
+    "status": "decided",
+    "decision": "DS Marvelous Designer Retopo Toolkit 为针对 MD 布料的第三方重拓扑套件，依赖旧 Qt 与 API 1.0；不属于绑定与通用工具范围，不迁移。"
+  },
+  "f21fb877078c": {
+    "status": "pending"
+  },
+  "dc98c4e4be85": {
+    "status": "pending"
+  },
+  "db0fcef256ac": {
+    "status": "pending"
+  },
+  "0ee91be70fe9": {
+    "status": "pending"
+  },
+  "13ac9d904ceb": {
+    "status": "pending"
+  },
+  "a7e1256790c3": {
+    "status": "decided",
+    "decision": "HardMesh 为商业 .mll 插件，原包只有二进制；请购买作者当前版本。"
+  },
+  "fabb0cfd94c1": {
+    "status": "pending"
+  },
+  "737e02da53c2": {
+    "status": "pending"
+  },
+  "ae30c810264b": {
+    "status": "decided",
+    "decision": "MayaToRizomUV 为连接外部程序 RizomUV 的桥接工具，依赖外部程序；请安装 RizomUV 官方桥接。"
+  },
+  "8e4e5efcc57d": {
+    "status": "decided",
+    "decision": "AMT Mesh Blend 为第三方建模资产工具，依赖其素材库；不迁移。"
+  },
+  "c0a69133c98c": {
+    "status": "decided",
+    "decision": "NitroPoly 2.0 为大型第三方建模套件（2041 行，调用外部程序），不属于绑定与通用工具范围；不迁移。"
+  },
+  "16499c10ea6d": {
+    "status": "pending"
+  },
+  "fd944c4c2dcc": {
+    "status": "decided",
+    "decision": "同 SHAPES Brush，不迁移。"
+  },
+  "93f3422d37e3": {
+    "status": "decided",
+    "decision": "SHAPES Brush（Ingo Clemens）为商业雕刻插件，原包只有 .mll；请安装 braverabbit 当前版本。"
+  },
+  "28ce3e29d430": {
+    "status": "decided",
+    "decision": "TreadCreator 为第三方履带建模生成器（1893 行）；履带绑定由第 019 批的链条履带工具处理，建模部分不迁移。"
+  },
+  "0c2dfdb66860": {
+    "status": "decided",
+    "decision": "ziRail（vertexture.org）为商业拓扑插件，依赖 .mll，许可见作者网站；不迁移。"
+  },
+  "8da89c175487": {
+    "status": "decided",
+    "decision": "ziSpread 为商业 .mll 插件；不迁移。"
+  },
+  "8dd03fcf3020": {
+    "status": "pending"
+  },
+  "e2eb9769f1f5": {
+    "status": "decided",
+    "decision": "braid（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
+  },
+  "dd4bbd641e74": {
+    "status": "decided",
+    "decision": "CreasePlus 为独立发行的硬表面建模插件，请安装作者当前版本；不属于绑定与通用工具范围。"
+  },
+  "1bbb67a540f7": {
+    "status": "decided",
+    "decision": "CreasePlus 2.8 同上；依赖其自带节点插件，不迁移。"
+  },
+  "c5587105e495": {
+    "status": "decided",
+    "decision": "GS CurveTools 为 George Sladkovsky 的商业插件，需购买作者当前版本；不迁移。"
+  },
+  "72b3b628f1f9": {
+    "status": "decided",
+    "decision": "GS Toolbox 为 George Sladkovsky 的独立发行建模工具集，请安装作者当前版本；不迁移。"
+  },
+  "f476f35539da": {
+    "status": "pending"
+  },
+  "81b037125ae2": {
+    "status": "decided",
+    "decision": "rapidScrews 为第三方螺丝建模生成器，不属于绑定与通用工具范围；不迁移。"
+  },
+  "ffa47293a5a0": {
+    "status": "decided",
+    "decision": "spPaint3d（Sebastien Paviot，2011）为旧版绘制放置插件，Maya 原生 MASH 与 Paint Effects 可替代；不属于绑定与通用工具范围。"
+  },
+  "ba98c37ce2d0": {
+    "status": "decided",
+    "decision": "speedCut+ 汉化版同上；不迁移。"
+  },
+  "d5d5cee45824": {
+    "status": "decided",
+    "decision": "speedCut 1.62 为大型第三方硬表面建模套件（5054 行，PyMEL），不属于绑定与通用工具范围；请使用作者当前版本。"
+  },
+  "af1b07502182": {
+    "status": "decided",
+    "decision": "spiral（Alexandre Jum，无开放许可）为建模生成器，不属于绑定与通用工具范围；不迁移。"
+  },
+  "a34a164ce39d": {
+    "status": "pending"
+  },
+  "855ad1db67d3": {
+    "status": "pending"
+  },
+  "0389fbfa84e6": {
+    "status": "decided",
+    "decision": "QuadRemesher（Exoside）为商业重拓扑插件，带 EULA 与外部引擎；请安装作者当前版本。"
+  },
+  "6d0d41fd27cb": {
+    "status": "decided",
+    "decision": "wire 线缆生成为第三方节点插件（wireMeshCreatorNode，旧 API），不属于绑定与通用工具范围；Maya 原生 Sweep Mesh 可替代。"
+  },
+  "caa5273d12d7": {
+    "status": "pending"
+  },
+  "58a0e72ec07b": {
+    "status": "pending"
+  },
+  "cf9b0ad9819e": {
+    "status": "pending"
+  },
+  "6c1df67d30b0": {
+    "status": "pending"
+  },
+  "9fda350e9d32": {
+    "status": "pending"
+  },
+  "9609b05704e9": {
+    "status": "pending"
+  },
+  "4461c8a22d2f": {
+    "status": "decided",
+    "decision": "hairStripsGen（Abhishek Karmakar）实现只有 .pyc，属毛发建模；Maya 原生 Sweep Mesh 可替代，不迁移。"
+  },
+  "92cab6c6757c": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；属建模切割工具，行为细节无法确认，Maya 原生多切割工具可替代。"
+  },
+  "2ce6ef7df84d": {
+    "status": "pending"
+  },
+  "50810041d9d0": {
+    "status": "pending"
+  },
+  "8a0b44240b72": {
+    "status": "pending"
+  },
+  "d158ed7ad4bc": {
+    "status": "pending"
+  },
+  "159a7a60a8f9": {
+    "status": "full",
+    "note": "按名称行为重建；原加密载荷未读取。"
+  },
+  "785c6f803ecd": {
+    "status": "pending"
+  },
+  "638455e24648": {
+    "status": "decided",
+    "decision": "DMC_DrawSlitEdgeCtx 为第三方交互建模上下文工具，无开放许可，不属于绑定与通用工具范围；不迁移。"
+  },
+  "3cfb88fd3c94": {
+    "status": "pending"
+  },
+  "70aa1130e5e9": {
+    "status": "full"
+  },
+  "d9105e1fb3ed": {
+    "status": "pending"
+  },
+  "b6c6c38bef93": {
+    "status": "pending"
+  },
+  "0a784b9fd672": {
+    "status": "decided",
+    "decision": "Everything 文件搜索外部程序，不是 Maya 工具；请从 voidtools 官网安装当前版本。"
+  },
+  "de700c04e392": {
+    "status": "decided",
+    "decision": "ScreenToGif 外部录屏程序，不是 Maya 工具；请从作者官网安装当前版本。"
+  },
+  "90f455d5f1bf": {
+    "status": "full",
+    "note": "按名称行为重建；原加密载荷未读取。"
+  },
+  "cfac93faf12b": {
+    "status": "decided",
+    "decision": "Windows 外部程序（clickcharts 图表软件），不是 Maya 工具；不迁移。"
+  },
+  "3431243b03e8": {
+    "status": "decided",
+    "decision": "修改 Windows 更新设置的外部程序，不是 Maya 工具，且涉及系统设置；不迁移。"
+  },
+  "ce24eaf48260": {
+    "status": "full",
+    "note": "单元格内改节点名和贴图路径、JSON 预设、联网版本检查与博客链接未迁移；节点改名用 name.rename。"
+  },
+  "8f263c00a2ac": {
+    "status": "full",
+    "note": "改为合并命名空间到根，引用命名空间保留。"
+  },
+  "10f686198a81": {
+    "status": "full",
+    "note": "CreateWrap 运行时命令改为直接创建 wrap 节点和基础模型。"
+  },
+  "c69d929eaf8a": {
+    "status": "full"
+  },
+  "50d0fb308b88": {
+    "status": "full",
+    "note": "按钮列表改为子目录参数；images/tmp 通过子目录参数打开。"
+  },
+  "6425037a4237": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；场景打包请用 Maya 原生“文件 > 存档场景”。"
+  },
+  "0c9ef92780c3": {
+    "status": "full",
+    "note": "按名称行为重建；原加密载荷未读取。"
+  },
+  "4893cc7c8ba2": {
+    "status": "full",
+    "note": "重名改名迁移为 name.fix_duplicates；删除未知节点部分复用 scene.remove_unknown。"
+  },
+  "dc8704662253": {
+    "status": "decided",
+    "decision": "Windows 外部程序（文件恢复），不是 Maya 工具；不迁移。"
+  },
+  "21689bfbd872": {
+    "status": "full",
+    "note": "保留 .ma 批量扫描与修复；新增场景 scriptNode 与用户脚本目录检查。断点续扫日志、引用文件递归加入列表和 Qt 界面未迁移。修复时只删除被感染的 script 段落。"
+  },
+  "348d1e61fd2b": {
+    "status": "decided",
+    "decision": "外部杀毒程序（.exe）；Maya 场景病毒清理由第 022 批的查杀入口覆盖。"
+  },
+  "df0fd38479f5": {
+    "status": "full"
+  },
+  "c7e6ae57d9c6": {
+    "status": "full",
+    "note": "软体扰动改为顶点随机偏移；石笋 polyBoolOp 合并改为 polyUnite。"
+  },
+  "82dd112197d0": {
+    "status": "decided",
+    "decision": "Windows 外部程序（.exe），不是 Maya 工具；不迁移。"
+  },
+  "bd738e86aab6": {
+    "status": "full",
+    "note": "按名称行为重建；原加密载荷未读取。"
+  },
+  "71a9ebdca073": {
+    "status": "decided",
+    "decision": "Windows 外部程序（按键显示），不是 Maya 工具；不迁移。"
+  },
+  "333d11363e84": {
+    "status": "full",
+    "note": "自动模式（SelectionChanged scriptJob）未迁移：选择变化时会对新选择再次随机，属于实时界面行为。"
+  },
+  "89a5a1c51cc9": {
+    "status": "pending"
+  },
+  "4b706c0a06ef": {
+    "status": "pending"
+  },
+  "fa8f582b6764": {
+    "status": "pending"
+  },
+  "d912cca9f828": {
+    "status": "pending"
+  },
+  "6e2c7ce56a51": {
+    "status": "pending"
+  },
+  "44d318dd4742": {
+    "status": "pending"
+  },
+  "67ce51ce74c2": {
+    "status": "pending"
+  },
+  "fb7408d0f4ab": {
+    "status": "pending"
+  },
+  "b9fbfff3e5cd": {
+    "status": "pending"
+  },
+  "377dc38a83b3": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；名称无法确定具体渲染行为。"
+  },
+  "54fc14c3681b": {
+    "status": "pending"
+  },
+  "43191e37b601": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；XGen 动力学辅助行为细节无法确认，不属于绑定与通用工具范围。"
+  },
+  "41f35cb01768": {
+    "status": "pending"
+  },
+  "78d41345607b": {
+    "status": "pending"
+  },
+  "6497cc872d22": {
+    "status": "pending"
+  },
+  "a37c5e2ce502": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；毛发面片取线行为细节无法确认，第 024 批的曲线提取工具覆盖多边形取线。"
+  },
+  "82fc0404d1fc": {
+    "status": "pending"
+  },
+  "7053a57c6d20": {
+    "status": "pending"
+  },
+  "8bfbc148a84e": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，不解密；属毛发生成，行为细节无法确认，可用 XGen 或第 024 批的曲线提取工具。"
+  },
+  "36640bee7f95": {
+    "status": "full"
+  },
+  "359c0896d133": {
+    "status": "full"
+  },
+  "9ccd0726928f": {
+    "status": "full"
+  },
+  "b305c24b58c2": {
+    "status": "full"
+  },
+  "9b3c4f03c0ba": {
+    "status": "decided",
+    "decision": "不迁移。证据：MayaAutoControlRig/UI/Version_Info.py 写明 Copyright Mixamo 2012-2015，作者 Dan Babcock，含 Paolo Dominici 的 ZV Dynamics，无开放许可；Python 2 代码（cPickle、隐式相对导入）约 8800 行，Character.py 4803 行，只支持 Mixamo 自动绑定命名（MIXAMO_CHARACTER_infoNode），导入时强制加载 fbxmaya 并关闭 cycleCheck。Mixamo 没有发布支持 Python 3 / Maya 2025 的上游版本，Adobe 社区多次报告新版 Maya 无法载入。替代方案：Maya 自带 HumanIK 对 Mixamo 骨架做控制绑定与重定向；通用部分使用本工程 rig.ikfk、rig.ikfk_switch、rig.fk、rig.spline_ik；动力学关节使用 spring/overlap 工具。"
+  },
+  "107a2b105a61": {
+    "status": "decided",
+    "decision": "专有 .rs7 载荷，无法读取；控制器创建功能由 controller.*、kk.*、mz.*、jt.* 等工具覆盖。"
+  },
+  "53a239f9588f": {
+    "status": "full"
+  },
+  "f2b3a349bc73": {
+    "status": "full"
+  },
+  "64e2a8805552": {
+    "status": "full"
+  },
+  "48e879ff1fdb": {
+    "status": "decided",
+    "decision": "ngSkinTools 为商业/独立发行的分层蒙皮插件，原包只含旧版 .mll；请安装 ngskintools.com 的 ngSkinTools2（支持 Maya 2025）。常用权重编辑由 weight.* 覆盖。"
+  },
+  "47347b6fa191": {
+    "status": "full",
+    "note": "全部 214 个声明已映射或有范围决定。渲染器专属材质节点按通用分类路径识别；本机没有 Maya 2025 版 Arnold/Redshift，未做这类节点的实测。"
+  },
+  "23a4beee929d": {
+    "status": "decided",
+    "decision": "SkinningTools（Perry Leijten，GPL）作者新版 v5 支持 PySide6 与 Maya 2025，已固定参考 D:/3D/_tools/_reference/_maya/SkinningTools-upstream；请直接安装作者新版。本工程的 weight.*、skin.* 覆盖其常用操作。"
+  },
+  "4cedb4101547": {
+    "note": "NURBS 曲面模式已迁移；原版 Mesh 模式代码本身不完整，无法确定行为，不迁移。",
+    "status": "full"
+  },
+  "ca29f265f828": {
+    "status": "partial",
+    "note": "复用 jt.ribbon，新增 rig.ribbonize 实现长方向判断与 FK 层；周期曲面（圆柱）与 wire 变形器模式未迁移。"
+  },
+  "b0cf50ccb9e2": {
+    "status": "full"
+  },
+  "67d7b878bebe": {
+    "status": "pending"
+  },
+  "cf4b75d53fdc": {
+    "status": "full"
+  },
+  "fc248ab6bd43": {
+    "status": "full"
+  },
+  "974df7fe071b": {
+    "status": "full"
+  },
+  "6ad59aa3b024": {
+    "status": "full"
+  },
+  "36a822b78b22": {
+    "status": "pending"
+  },
+  "467a522fbd77": {
+    "status": "pending"
+  },
+  "6eee08a4732e": {
+    "status": "decided",
+    "decision": "加密 .mst5 载荷，按约定不解密；名称只说明批量生成挂件毛囊，行为细节无法确认。毛囊附着可用 attachment.follicle。"
+  },
+  "7729a8c0f17e": {
+    "status": "full"
+  },
+  "917316625e67": {
+    "status": "full"
+  },
+  "84f46dfb8a10": {
+    "status": "pending"
+  },
+  "ce19683f7322": {
+    "status": "pending"
+  },
+  "5085df9c7437": {
+    "status": "decided",
+    "decision": "不迁移。证据：入口只有 import face；实现目录 MST_DATA/scripts/face 共 17 个 Python 2 文件约 3645 行（print 语句、reload），无作者与许可声明；build.py 依赖固定命名的 FaceSelectionGroup 和一组 Selection* 引导曲线/骨骼，lip.py 等以大量硬编码 SDK 数值构建嘴唇、眼睑、眉毛系统，ui.py 用 playblast 生成背景按钮图。这是一个完整的专有表情模板系统，规模大、命名耦合深、无许可。替代方案：曲面附着与簇控制用 deformer_rigs（bound clusters、wire rig）、曲面带用 jt.ribbon / rig.ribbonize、修型用 corrective 相关工具；完整表情系统建议使用 Advanced Skeleton 面部模块或 mGear 等有许可且支持 Maya 2025 的方案。"
+  },
+  "df7cc0569966": {
+    "status": "full"
+  },
+  "21b94f3f396a": {
+    "status": "pending"
+  },
+  "6eee680f3809": {
+    "status": "full"
+  },
+  "7b930dd84c56": {
+    "status": "decided",
+    "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_cut_tool），没有可读实现；不加载旧二进制，不迁移。"
+  },
+  "19c20bb23123": {
+    "status": "pending"
+  },
+  "e26f9b4a41e7": {
+    "status": "pending"
+  },
+  "205eeb40eb77": {
+    "status": "decided",
+    "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_lost_textures_finder）；丢失贴图查找由第 025 批的贴图路径管理工具覆盖。"
+  },
+  "d13c852b472d": {
+    "status": "decided",
+    "decision": "启动脚本只加载 TianCG 的二进制 dll（tjh_batch_attr_set）；批量属性设置由 attribute.batch_scalar 与 attribute.batch_vector 覆盖。"
+  },
+  "cffc628a75ff": {
+    "status": "full",
+    "note": "与缩放延迟合并为 animation.delay_expression（channel=translate）。"
+  },
+  "8e0e2552d404": {
+    "status": "pending"
+  },
+  "4c7c22d79c60": {
+    "status": "full"
+  },
+  "7f35172f6d41": {
+    "status": "full"
+  },
+  "5022e79cff65": {
+    "status": "full",
+    "note": "中间帧方式为 animation.inbetween_shape_bake；逐帧目标方式（gtBakeClothProc）由已有 animation.deformer_sequence 覆盖；“烘焙数量”多副本选项可重复执行代替。"
+  },
+  "9d371485e060": {
+    "status": "pending"
+  },
+  "55afc9240c6a": {
+    "status": "pending"
+  },
+  "5c54fd296da1": {
+    "status": "pending"
+  },
+  "39ffa2a3c70e": {
+    "status": "pending"
+  },
+  "bf2f6c60ba72": {
+    "status": "pending"
+  },
+  "35958e2a86c9": {
+    "status": "pending"
+  },
+  "2a71424391f9": {
+    "status": "pending"
+  },
+  "029a393016bf": {
+    "status": "full",
+    "note": "与位移延迟合并为 animation.delay_expression（channel=scale）。"
+  },
+  "a848d41093f5": {
+    "status": "pending"
+  },
+  "50b3b24e43d2": {
+    "status": "full",
+    "note": "配对、选择、姿态/曲线拷贝与形状镜像已迁移；原版驱动关键帧分支（520–1023 行）没有界面入口（82 行只有两个选项），不迁移。"
+  },
+  "7e2e85a16821": {
+    "status": "full"
+  },
+  "53f8382b85e9": {
+    "status": "pending"
+  },
+  "620bbc8e012c": {
+    "status": "pending"
+  },
+  "3e924dca6772": {
+    "status": "full",
+    "note": "属性顺序沿用 deleteAttr+undo 机制，撤销不恢复顺序。"
+  },
+  "ce04f31bc47c": {
+    "status": "full"
+  },
+  "fb7f0f304360": {
+    "status": "full"
+  },
+  "314d7b7b7139": {
+    "status": "full"
+  },
+  "968c98395a69": {
+    "status": "full",
+    "note": "三组面板合并为一个入口的通道参数。"
+  },
+  "087f4de744af": {
+    "status": "pending"
+  },
+  "a6d6c41bd7c1": {
+    "status": "pending"
+  },
+  "a89a66ca656a": {
+    "status": "pending"
+  },
+  "98b7b56049b6": {
+    "status": "pending"
+  },
+  "ff5c04928bf5": {
+    "status": "full"
+  },
+  "19444dde1c35": {
+    "status": "full"
+  },
+  "489ec9201e93": {
+    "status": "full"
+  },
+  "f7c7081b728c": {
+    "status": "full"
+  },
+  "05f9ec9cfd4e": {
+    "status": "full",
+    "note": "迁移为 vehicle.track_curve / track / gear_roll / track_joints。齿轮不再创建关节并蒙皮，而是直接驱动旋转通道；链节朝向使用曲线平面法线作为上方向。"
+  },
+  "488cecdc7c5c": {
+    "status": "pending"
+  },
+  "297725cd9397": {
+    "status": "pending"
+  },
+  "71ffda1573ce": {
+    "status": "full"
+  },
+  "9d26ef39282c": {
+    "status": "full"
+  },
+  "8f6eb45d35aa": {
+    "status": "full"
+  },
+  "0e364c97a9b3": {
+    "status": "full"
+  },
+  "126de9243de7": {
+    "status": "full"
+  },
+  "166f0f92fb80": {
+    "status": "full"
+  },
+  "cc4edc9a8ce9": {
+    "status": "full"
+  },
+  "f3d4b673c2c3": {
+    "status": "full"
+  },
+  "4e74640d19a3": {
+    "status": "full"
+  },
+  "09dc98e59918": {
+    "status": "full"
+  },
+  "9b0d2c638b43": {
+    "status": "full"
+  },
+  "aad16d661ee9": {
+    "status": "full"
+  },
+  "0a1a7d0bac1e": {
+    "status": "full"
+  },
+  "0770a86c8486": {
+    "status": "full"
+  },
+  "81bd7cc4cb43": {
+    "status": "full"
+  },
+  "426b7d6e22ea": {
+    "status": "full"
+  },
+  "bf9827947146": {
+    "status": "full"
+  },
+  "c40979e6dfe2": {
+    "status": "full"
+  },
+  "3df506b0afb6": {
+    "status": "full"
+  },
+  "9e5d5e3516a9": {
+    "status": "full"
+  },
+  "cef1ed70b33a": {
+    "status": "full"
+  },
+  "54a853b1e6d2": {
+    "status": "pending"
+  },
+  "d637f4463cae": {
+    "status": "full"
+  },
+  "9aab3e8eaa16": {
+    "status": "full"
+  },
+  "7c6134ff2415": {
+    "status": "full"
+  },
+  "b30eb019506c": {
+    "note": "车轮滚动、路径动画、前轮转向、地面附着与车身跟随已迁移为 vehicle.wheel_roll / path_drive / front_steer / ground_contact / body_follow；原版一键生成固定命名模板骨架、控制器与地面平面（85-130、529-553 行）未迁移，用户使用自己的层级。；一键生成固定命名模板骨架属于模板资产，按范围决定不迁移，五个绑定操作作用于用户自己的层级。",
+    "status": "full"
+  },
+  "3d9013aeefa7": {
+    "status": "full"
+  },
+  "61009c187292": {
+    "status": "full"
+  },
+  "df55d5b8f4fa": {
+    "status": "full"
+  },
+  "90a1fc724f91": {
+    "status": "full"
+  },
+  "21ba5372b843": {
+    "status": "full"
+  },
+  "2f0d19ae39b4": {
+    "status": "full"
+  },
+  "3af0c21efea0": {
+    "status": "pending"
+  },
+  "c5a1cbb5e19a": {
+    "status": "full"
+  },
+  "e388a9b8993e": {
+    "status": "full"
+  },
+  "2ba4eb41a84b": {
+    "status": "full"
+  }
 }
