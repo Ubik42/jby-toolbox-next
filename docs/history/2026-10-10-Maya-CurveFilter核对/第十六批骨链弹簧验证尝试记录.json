@@ -1,0 +1,80 @@
+{
+  "status": "passed-final-attempt",
+  "initial_attempts": [
+    {
+      "status": "failed",
+      "passed": [],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-solver.py\", line 27, in <module>\n    j=fixture();before=ids();old=[sample(n) for n in j];r=bake_spring_chain(playback=False,start=1,end=10,collisions=False,wind=False);assert r.changed==j[1:3] and r.samples==10 and cmds.currentTime(q=True)==3 and cmds.ls(sl=True,long=True)==[j[0]];assert all(abs(v)>1e-3 for v in sample(j[1])[1:5]);assert not any('springCalculation' in n or 'ubikSpringCalculation' in n for n in cmds.ls());newids=ids();cmds.undo();assert ids()==before;assert [sample(n) for n in j]==old;cmds.redo();assert ids()==newids\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 126, in bake_spring_chain\n    _write(proxies[n],data)\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 28, in _write\n    for a in CHANNELS:cmds.setAttr(n+'.'+a,*data[a])\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: setAttr: 未提供足够的数据。将跳过最后 0 个项目。\n\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "real-two-segment-lag-rotation-native-keyframes-original-time-selection-and-complete-uuid-undo-redo"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-solver.py\", line 34, in <module>\n    for t,m in zip(range(1,11),matrices):cmds.currentTime(t);close(cmds.xform(j[1],q=True,ws=True,m=True),m)\n                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-solver.py\", line 19, in close\n    def close(a,b,tol=1e-5):assert len(a)==len(b) and all(abs(x-y)<tol for x,y in zip(a,b)),(a,b)\n                                   ^^^^^^^^^^^^^^\nAssertionError: ([0.9262927960029549, 0.1682743284196595, -0.3371430059602911, 0.0, 0.034068813364292364, 0.8536760584649101, 0.5196888522565829, 0.0, 0.3752612050678531, -0.49287010215545435, 0.7850210763873126, 0.0, 3.0, 1.9999999999999998, 0.0, 1.0], [0.9262927960029549, 0.1682743284196594, -0.33714300596029106, 0.0, -0.06421680006009065, 0.9521519213553697, 0.2988024786532402, 0.0, 0.3712921473221196, -0.2551283383989132, 0.8927775043552224, 0.0, 3.0, 1.9999999999999998, 0.0, 1.0])\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "real-two-segment-lag-rotation-native-keyframes-original-time-selection-and-complete-uuid-undo-redo",
+        "zero-lag-reference-world-matrix-parity-with-joint-orient-rotate-axis-and-nondefault-rotation-order",
+        "four-substeps-retained-or-whole-frame-output-with-preserved-start-end",
+        "inertia-changes-real-bone-response-from-original-animation-input",
+        "constant-directed-wind-changes-real-spring-output-and-retains-animated-environment",
+        "stretch-writes-real-tip-translations-and-restores-originals-on-undo",
+        "original-animation-values-outside-bake-range-preserved-with-boundary-guards",
+        "locked-bone-channel-and-invalid-parameter-preflight-no-scene-time-selection-or-undo-mutation",
+        "finite-plane-contact-integrated-with-real-bone-chain",
+        "finite-capsule-sweep-contact-integrated-with-real-bone-chain",
+        "analytic-cylinder-hemisphere-and-no-contact-finite-sweep-reference-cases",
+        "independent-twist-response-with-real-axial-rotation-animation",
+        "animated-pose-match-versus-initial-pose-reference-both-use-unchanged-original-input",
+        "loop-second-pass-carries-real-final-state-into-first-frame-without-extra-output-keys",
+        "non-x-child-axis-and-scaled-parent-with-segment-scale-compensation-reference-parity"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-solver.py\", line 86, in <module>\n    try:bake_spring_chain(playback=False,start=1,end=10,collisions=False,wind=False)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 101, in bake_spring_chain\n    children,outputs,skipped=_joints(nodes,hierarchy,stretch);bones=list(children);all_nodes=sorted(set(bones+list(children.values())),key=lambda n:(n.count('|'),n))\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\spring_solver.py\", line 33, in _joints\n    if any(cmds.nodeType(n)!='joint' for n in selected):raise ValueError('用户需要选择骨骼。')\n                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: 用户需要选择骨骼。\n"
+    },
+    {
+      "status": "failed",
+      "passed": [
+        "real-two-segment-lag-rotation-native-keyframes-original-time-selection-and-complete-uuid-undo-redo",
+        "zero-lag-reference-world-matrix-parity-with-joint-orient-rotate-axis-and-nondefault-rotation-order",
+        "four-substeps-retained-or-whole-frame-output-with-preserved-start-end",
+        "inertia-changes-real-bone-response-from-original-animation-input",
+        "constant-directed-wind-changes-real-spring-output-and-retains-animated-environment",
+        "stretch-writes-real-tip-translations-and-restores-originals-on-undo",
+        "original-animation-values-outside-bake-range-preserved-with-boundary-guards",
+        "locked-bone-channel-and-invalid-parameter-preflight-no-scene-time-selection-or-undo-mutation",
+        "finite-plane-contact-integrated-with-real-bone-chain",
+        "finite-capsule-sweep-contact-integrated-with-real-bone-chain",
+        "analytic-cylinder-hemisphere-and-no-contact-finite-sweep-reference-cases",
+        "independent-twist-response-with-real-axial-rotation-animation",
+        "animated-pose-match-versus-initial-pose-reference-both-use-unchanged-original-input",
+        "loop-second-pass-carries-real-final-state-into-first-frame-without-extra-output-keys",
+        "non-x-child-axis-and-scaled-parent-with-segment-scale-compensation-reference-parity",
+        "mid-output-failure-restores-original-keyframes-uuids-time-and-unrelated-similarly-named-node"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-solver.py\", line 95, in <module>\n    for t,m in zip(range(1,11),old):cmds.currentTime(t);close(cmds.xform(j[1],q=True,ws=True,m=True),m)\n                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch016-solver.py\", line 19, in close\n    def close(a,b,tol=1e-5):assert len(a)==len(b) and all(abs(x-y)<tol for x,y in zip(a,b)),(a,b)\n                                   ^^^^^^^^^^^^^^\nAssertionError: ([0.9491591833598677, 0.31479651307412715, 0.0, 0.0, -0.31479651307412715, 0.9491591833598677, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 3.0, 1.9999999999999998, 0.0, 1.0], [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 3.0, 1.9999999999999998, 0.0, 1.0])\n"
+    }
+  ],
+  "fixes": [
+    "Canonical full DAG paths for newly created calculation joints.",
+    "Account for rotateAxis when defining native aimConstraint vectors.",
+    "Restore test input selection after unrelated fixture creation.",
+    "Use internal centimeters for world matrices and convert at UI-unit command boundaries."
+  ],
+  "final_report": "reports/validation/batch016-solver.json",
+  "gui_pids": [
+    6936,
+    34692
+  ],
+  "gui_processes_exited": true
+}

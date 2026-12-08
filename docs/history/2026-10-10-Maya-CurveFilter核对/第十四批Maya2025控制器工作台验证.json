@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-88-forms-default-parsing-and-registered-controls",
+    "create-selected-aligned-six-layer-rig-button-and-complete-undo-redo",
+    "all-sixteen-preset-replacement-buttons-local-shape-transform-and-reused-color-button",
+    "pivot-add-and-visibility-buttons-real-pivot-connection-and-undo",
+    "independent-joint-driver-group-real-follow-and-all-layer-rotate-order-buttons-undo",
+    "offset-group-and-local-shape-combine-buttons-world-transform-source-deletion-and-full-undo",
+    "basic-hierarchy-reference-locator-buttons-and-single-joint-skin-button-real-model-deformation",
+    "empty-selection-and-invalid-layer-error-feedback-narrow-layout-and-workbench-render"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

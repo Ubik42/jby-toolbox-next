@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "passed": [
+    "balanced-nearest-search-bruteforce300-points100-queries-stable-ties",
+    "utf8-json-partial-vertex-export-full-precision-file-inspection-no-overwrite-no-temp-leak",
+    "vertex-index-import-partial-file-missing-row-skip-untouched-vertices-undo-redo",
+    "different-mesh-influence-order-and-renamed-uuid-file-import",
+    "multi-mesh-file-record-index-selection-and-out-of-range-preflight",
+    "cross-scene-full-path-and-unique-leaf-name-matching-normalize-option",
+    "duplicate-row-invalid-number-negative-column-version-and-pickle-rejected-before-write",
+    "file-import-locked-influence-preflight-preserves-all-weights",
+    "held-source-create-clear-native-undo-redo",
+    "nearest-copy-frozen-source-object-position-live-source-weight-partial-target-and-undo",
+    "nearest-distance-limit-source-rename-uuid-and-source-deletion-preflight",
+    "held-source-scene-save-and-reopen-live-copy",
+    "native-grow-shrink-selection-and-undo-redo",
+    "wave-outward-rings-no-revisit-scene-history-reset-and-undo-redo",
+    "complete-connected-element-and-native-contained-contiguous-edge-vertex-selection",
+    "registered-and-selected-positive-influence-selection-native-undo",
+    "world-space-transformed-source-target-and-clear-after-copy-single-undo-redo",
+    "file-two-mesh-second-write-failure-atomic-rollback",
+    "nearest-locked-target-reject-preserves-source-record-and-weights"
+  ],
+  "legacy_executed": false
+}

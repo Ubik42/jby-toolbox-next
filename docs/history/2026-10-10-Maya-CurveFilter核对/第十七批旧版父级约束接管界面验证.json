@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "all203-registered-forms-help-sources-callables",
+    "native-adopt-button-adds-identity-and-message",
+    "chinese-pyside6-legacy-adoption-result-render",
+    "native-adoption-undo-redo-preserves-old-constraint",
+    "native-button-adopts-referenced-prepared-hierarchy"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}

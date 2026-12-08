@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-revert-button-preserves-reference-groups",
+    "reference-revert-result-render",
+    "native-reference-revert-undo-redo"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}

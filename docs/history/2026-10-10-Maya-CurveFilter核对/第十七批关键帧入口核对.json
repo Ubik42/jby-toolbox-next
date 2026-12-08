@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "tools": 192,
+  "mapping_rows": 223,
+  "sources_fully_read": 60,
+  "sources_fully_covered": 59,
+  "partial_sources": 1,
+  "entry_only_sources": 2,
+  "scene_groups": 19,
+  "ui_groups": 9,
+  "legacy_executed": false,
+  "owned_gui_pids": [
+    19648,
+    39184,
+    45864,
+    16848,
+    23472,
+    35940,
+    19564,
+    42864,
+    16580,
+    29776,
+    45448,
+    7928,
+    37732,
+    1228
+  ],
+  "owned_maya_processes_remaining": 0,
+  "final_gui_pid": 23472,
+  "process_check": "PID and process name checked together; reused non-Maya PIDs excluded"
+}

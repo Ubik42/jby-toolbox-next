@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-98-forms-default-parameter-parsing",
+    "circle-and-nurbs-sphere-create-buttons-pose-native-geometry-and-full-undo-redo",
+    "surface-color-and-independent-joint-buttons-real-channel-output-full-undo",
+    "direct-channel-and-negative-clamp-factor-buttons-real-output-and-undo",
+    "curve-loader-live-motion-path-joint-button-and-full-undo",
+    "surface-loader-local-joint-real-skin-follow-compensation-button-and-undo-redo-without-cycle",
+    "native-gui-component-mode-cv-selection-start-next-previous-finish-object-mode-and-record-removal",
+    "empty-selection-error-and-narrow-layout-render"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

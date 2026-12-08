@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "passed": [
+    "six-native-mirror-plane-direction-weight-and-dual-quaternion-blend-parities-undo-redo-no-owned-nodes",
+    "partial-sparse-vertices-full-precision-native-parity-untouched-weight-and-blend-rows-selection-undo-redo",
+    "linear-dual-quaternion-and-weight-blended-skinning-native-parity",
+    "raw-nonnormalized-source-native-mirror-parity-and-undo",
+    "translated-rotated-nonuniform-mesh-bind-matrix-native-parity",
+    "animated-parent-and-posed-scaled-joints-bind-space-partial-parity-current-time-pose-preserved-real-deformation-undo-redo",
+    "optional-blend-weight-preservation-and-selected-locked-blend-plug-preflight",
+    "selected-weight-plug-and-changed-locked-influence-reject-no-owned-workspace-left",
+    "sparse-logical-influence-indices-native-order-and-bind-pre-matrix-parity",
+    "current-namespace-restoration-and-owned-namespace-cleanup-after-undo",
+    "native-compute-failure-restores-scene-and-cleans-all-owned-nodes",
+    "after-original-weight-and-blend-write-failure-atomic-full-rollback",
+    "instance-locked-cluster-invalid-plane-preflight-no-mutation",
+    "currently-moved-rotated-mesh-parent-original-bind-space-parity-transform-retained",
+    "active-upstream-blendshape-input-geometry-native-bind-parity-posed-joints-no-morph-change",
+    "nonjoint-transform-influence-custom-type-equal-input-and-position-joint-counterpart-parity",
+    "unselected-locked-weight-and-blend-rows-allowed-partial-write",
+    "referenced-skin-mesh-preflight-no-original-or-owned-node-change"
+  ],
+  "legacy_executed": false
+}

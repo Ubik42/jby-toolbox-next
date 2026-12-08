@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "FK-rest-full-creation-undo-redo-and-original-selection",
+    "FK-triangular-live-position-falloff-rotation-actual-chain-bending-length-and-undo",
+    "curved-FK-single-parametric-control-and-master-translation",
+    "IK-rest-per-CV-controls-actual-curve-chain-deformation-local-twist-and-undo",
+    "IK-live-stretch-blend-zero-and-full-extension",
+    "saved-native-IK-scene-reopen-live-curve-control-and-no-cycle"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "source_fully_read": "4360df10e52e",
+  "source_lines": 1060,
+  "functions_accounted": 38,
+  "full_sources": 62,
+  "entry_only_sources": 2,
+  "ready_and_validated_tools": 193,
+  "fully_covered_sources": 60,
+  "zv_implementation_and_gui_pending": true,
+  "curve_source_unavailable": true,
+  "mirror_hashes_verified": 9,
+  "legacy_executed": false
+}

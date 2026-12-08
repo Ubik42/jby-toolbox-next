@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "mouth-topology-excludes-nearby-disconnected-shell-and-mode-refresh",
+    "UV-seam-vertex-uses-valid-surface-anchor-and-follows-deformation",
+    "upstream-native-deformer-moves-pivot-and-surface-control-without-cycle",
+    "multi-vertex-creation-model-wide-reset-and-controller-paint-resolution",
+    "vertical-and-duplicate-CVs-transformed-parent-namespace-and-root-translation",
+    "multi-path-wire-auto-distance-visible-path-option-and-all-control-paint-resolution",
+    "NURBS-surface-wire-actual-center-deformation-creation-undo-redo-and-no-cycle",
+    "invalid-components-target-lock-distance-visibility-and-partial-batch-rollback",
+    "locked-geometry-input-and-real-referenced-mesh-curve-rejections-without-edits"
+  ]
+}

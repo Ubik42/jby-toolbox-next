@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "separate-rig-custom-role-configuration",
+    "IK-to-FK-retains-pose-and-unrelated-length-attributes",
+    "external-keyed-match-undo-redo",
+    "FK-to-IK-retains-offset-control-pose"
+  ],
+  "matrix_error": 7.043819683083541e-08
+}

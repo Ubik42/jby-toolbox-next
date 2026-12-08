@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "passed": [
+    "referenced-attachment-creates-local-constraint",
+    "reference-revert-preserves-prepared-groups",
+    "reference-revert-undo-restores-constraint",
+    "reference-revert-redo-removes-constraint",
+    "reference-revert-restores-source-animation",
+    "reference-revert-survives-save-reopen",
+    "reference-bake-rejected-before-writes",
+    "prepared-legacy-reference-records-rest",
+    "prepared-legacy-reference-reverts",
+    "referenced-hierarchy-without-rest-rejected",
+    "rejected-reference-scene-untouched"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

@@ -1,0 +1,18 @@
+{
+  "batch": "008-ik-and-rigging-helpers",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "ik-control-constraint-world-aligned-offset-preserved-rest-pose-movement-selection-and-one-undo",
+    "ik-parent-mode-duplicate-leaf-names-transformed-parent-world-matrices-and-undo",
+    "single-rp-ik-two-controls-endpoint-pose-stretch-ratio-upper-lower-limits-and-one-build-undo",
+    "single-ik-initial-global-scale-normalization-two-scale-inputs-scaled-hierarchy-and-no-cycles",
+    "rotate-ordered-smoothstep-bias-editable-mix-axis-mask-pivots-rest-and-undo",
+    "scale-ordered-smoothstep-bias-editable-mix-axis-mask-pivots-rest-and-undo",
+    "twist-world-midpoint-spacing-rotated-bone-negative-x-distribution-owned-rebuild-and-both-undos",
+    "batch-scalars-multiple-assignments-missing-attributes-double2-double3-undo-and-atomic-locked-target-guards",
+    "clone-numeric-enum-compound-limits-force-replacement-value-propagation-create-only-old-input-restored-and-undo",
+    "additional-color-source-merged-native-index-31-all-curve-shapes-and-undo",
+    "locked-joints-branching-segments-invalid-radius-and-distribution-cycle-preflight"
+  ]
+}

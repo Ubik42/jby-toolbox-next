@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "nonzero-pivots-static-offset-parent-matrix-full-world-cvs-and-undo",
+    "freeze-root-group-nonuniform-scale-child-world-geometry-undo",
+    "second-freeze-write-failure-rolls-back-first-geometry-transform-locks-selection",
+    "second-mirror-write-failure-removes-first-duplicate-source-and-selection-preserved",
+    "referenced-control-read-supported-four-mutations-rejected-without-writes",
+    "locked-node-read-multi-object-color-preflight-and-ambiguous-leaf-name"
+  ]
+}

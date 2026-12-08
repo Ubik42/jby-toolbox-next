@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "passed": [
+    "self-lod-delete-whole-branch-record-and-complete-uuid-weight-dq-undo-redo",
+    "separate-lod-source-branch-unused-material-delete-assigned-preserve-single-undo-redo",
+    "source-kept-other-skin-consumer-and-self-source-deletion-preflight",
+    "locked-hierarchy-source-and-source-child-preflight",
+    "two-gore-targets-delete-source-material-record-and-full-uuid-undo-redo",
+    "gore-default-source-retention-material-only-cleanup-undo",
+    "lod-and-gore-failure-after-deletion-restores-all-nodes-weights-and-source-record",
+    "locked-tool-record-and-instanced-source-deletion-preflight",
+    "explicit-removed-joint-hierarchy-instance-preflight",
+    "posed-lod-and-gore-actual-world-deformation-equals-retained-source-reference-and-redo"
+  ],
+  "legacy_executed": false
+}

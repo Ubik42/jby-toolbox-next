@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-45-forms-and-defaults",
+    "vertical-create-button-current-frame-shape-and-undo-redo",
+    "path-source-loader-live-shape-freeze-button-and-undo",
+    "unowned-curve-and-invalid-frame-feedback-without-scene-edits",
+    "narrow-window-scroll-and-execute-button"
+  ]
+}

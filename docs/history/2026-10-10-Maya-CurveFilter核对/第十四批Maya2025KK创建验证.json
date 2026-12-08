@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-28-shapes-both-group-modes-native-degree-one-curves-no-history-origin-full-undo-redo",
+    "native-multi-target-average-rotation-position-both-group-modes-root-color-locks-zeroed-child-selection-restored",
+    "namespace-joint-orient-locked-attribute-and-node-read-only-target-pose-source-preserved",
+    "size-cv-scale-large-hemisphere-upper-only-four-arrow-dome-negative-depth",
+    "referenced-transform-read-only-target-creation-and-full-undo",
+    "mid-shape-write-failure-full-rollback-no-temp-transform-or-curve",
+    "duplicate-names-unique-roots-invalid-shape-size-color-channel-name-target-no-write"
+  ],
+  "source_contour_parity": "exact-data-validated-in-batch014-kk-source-data",
+  "procedural_contour_parity": "optional-independent-variant-differs"
+}

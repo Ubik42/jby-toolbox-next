@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "resolved_tools": 164,
+  "forms": 164,
+  "new_actions": 8,
+  "batch_actions": 48,
+  "mapping_rows": 177,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 16,
+  "gui_scene_groups": 2,
+  "gui_groups": 5,
+  "batch_scene_groups": 162,
+  "batch_gui_groups": 52,
+  "gui_attempt_process_ids": [
+    13924,
+    10552
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Continue skinMagic misc scene/joint/mesh cleanup and verify rename/skin-copy coverage; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD and Gore optional scene cleanup"
+}

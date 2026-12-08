@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-100-forms-default-parameters-mirror-registration-source-help",
+    "root-loader-three-plane-buttons-world-reflection-full-undo-redo",
+    "multiple-root-loader-reverse-direction-custom-name-replacement-button",
+    "skin-and-explicit-bind-loaders-influence-addition-actual-weight-mirror-real-deformation-source-side-preserved-full-undo",
+    "ribbon-create-then-whole-rig-mirror-buttons-real-skinned-mesh-all-vertex-reflection-and-full-undo",
+    "empty-selection-error-no-scene-write-narrow-layout-native-widget-success-render"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

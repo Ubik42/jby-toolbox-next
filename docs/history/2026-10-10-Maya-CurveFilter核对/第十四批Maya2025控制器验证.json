@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "passed": [
+    "sixteen-independent-presets-valid-curves-native-cubic-circle-shape-rotation-scale-and-zero-control-transforms",
+    "six-layer-aligned-controller-optional-attributes-pivots-joint-driver-metadata-and-complete-uuid-undo-redo",
+    "movable-pivot-drives-both-pivots-visibility-and-idempotent-pivot-add",
+    "aligned-parent-and-scale-constraint-real-target-motion-with-original-parent-preserved",
+    "single-joint-bind-with-independent-constrained-joint-real-mesh-deformation-and-complete-create-undo",
+    "batch-numbering-width-expansion-custom-two-layer-chain-and-namespaced-current-namespace-independence",
+    "all-shape-cvs-local-rotation-scale-original-world-transform-undo-preset-replacement-and-existing-color-preservation",
+    "post-create-joint-driver-groups-real-follow-and-scale-no-cycle-duplicate-add-rollback",
+    "all-recorded-layer-rotate-order-preserves-pose-undo-and-control-rename-links",
+    "ancestor-and-descendant-offset-group-uuid-resolution-original-parent-world-matrix-and-undo",
+    "combine-into-first-control-local-geometry-source-removal-and-complete-undo",
+    "basic-loc-mov-main-geometry-hierarchy-locked-channels-repeat-create-name-collisions-and-reference-locator-undo",
+    "invalid-parameters-locked-and-connected-channels-and-destructive-combine-child-protection",
+    "curve-geometry-history-input-and-existing-skin-protection-without-scene-writes",
+    "injected-half-created-rig-complete-rollback-and-scene-reopen-renamed-metadata-workflow"
+  ]
+}

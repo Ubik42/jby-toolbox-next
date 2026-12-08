@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "existing-rig-constraint-and-driver-animation-preserved-automatic-override-layer-real-motion",
+    "existing-animation-layer-settings-outside-range-original-motion-and-full-undo",
+    "hierarchy-expansion-namespace-and-individual-locked-axis-preservation",
+    "branched-control-hierarchy-shared-root-and-all-leaf-chains",
+    "invalid-options-and-mid-bake-failure-restores-node-UUIDs-time-selection",
+    "non-default-frame-range-cyclic-wind-layer-endpoints-and-repeatable-seed-values",
+    "base-animation-outside-frame-and-subframe-curve-values-preserved"
+  ]
+}

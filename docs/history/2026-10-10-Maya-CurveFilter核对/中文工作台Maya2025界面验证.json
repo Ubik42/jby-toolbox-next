@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "mode": "Maya 2025 GUI",
+  "maya_version": "2025",
+  "passed": [
+    "all-11-tool-forms-and-default-parameters",
+    "color-button-scene-write-result-and-undo",
+    "rename-preview-invalidation-apply-selection-and-undo",
+    "invalid-input-and-empty-search-recovery",
+    "load-current-selection-as-source"
+  ]
+}

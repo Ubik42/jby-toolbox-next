@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "passed": [
+    "moving-driver-detach-restores-active-solver",
+    "bake-removes-rigid-and-space-hierarchy",
+    "bake-preserves-other-rigid-body-and-solver",
+    "bake-creates-direct-animation-curves",
+    "bake-preserves-current-frame",
+    "bake-undo-restores-rigid-hierarchy-and-choice",
+    "bake-redo-restores-direct-curve-result",
+    "bake-preserves-world-samples",
+    "baked-rigid-survives-save-reopen",
+    "locked-rigid-bake-rejected-before-writes",
+    "locked-rigid-bake-keeps-source-network",
+    "rigid-bake-write-failure-propagates",
+    "rigid-bake-failure-restores-entire-network",
+    "bake-removes-unshared-empty-rigid-solver"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

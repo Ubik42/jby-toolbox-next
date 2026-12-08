@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "object-edge-face-multiple-vertex-center-selection-and-center-rotation-scale-cancellation",
+    "surface-world-space-transformed-model-live-body-transform-pivot-and-reference-scale",
+    "one-native-softMod-controls-multiple-geometry-and-all-target-deformation-undo",
+    "NURBS-surface-reference-normal-projection-softMod-deformation-and-undo",
+    "multiple-seeds-namespace-reference-reuse-and-controller-rename",
+    "invalid-input-lock-and-partial-multi-seed-failure-restores-nodes-selection-and-model",
+    "curved-NURBS-off-surface-CV-reference-projection-rest-deformation-and-undo",
+    "zero-radius-finite-native-results-undo-and-read-only-reference-input-rejection"
+  ]
+}

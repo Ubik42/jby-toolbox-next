@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "syntax_checked_files": 57,
+  "resolved_tools": 116,
+  "forms": 116,
+  "coverage_rows": 225,
+  "fully_read_sources": 57,
+  "covered_sources": 57,
+  "partially_covered_sources": 0,
+  "reading_index_rows": 57,
+  "mapping_rows": 129,
+  "mapped_source_ids": 57,
+  "batch_new_actions": 40,
+  "batch_mapped_actions": 41,
+  "batch_scene_groups": 121,
+  "batch_ui_groups": 49,
+  "gui_process_ids": [
+    20064
+  ],
+  "gui_process_exited": true,
+  "mz_source_execution": false,
+  "mz_shape_count": 45,
+  "mz_curve_count": 57,
+  "mz_data_dependency": {
+    "kind": "local-numeric-geometry-data",
+    "source_file": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\绑定\\mz控制器工具.py",
+    "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+    "configurations": [
+      "source_file parameter",
+      "UBIK_MAYA_MZ_SOURCE",
+      "config/project.json reference_root"
+    ],
+    "bundled": false,
+    "legacy_code_executed": false,
+    "license_status": "header-has-no-explicit-open-source-license"
+  },
+  "mz_remaining_workflows": [],
+  "batch_status": "scene-and-gui-validated",
+  "next_batch": "015-skinning-workflows"
+}

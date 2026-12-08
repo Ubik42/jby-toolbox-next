@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "resolved_tools": 156,
+  "forms": 156,
+  "new_actions": 8,
+  "batch_actions": 40,
+  "mapping_rows": 169,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 13,
+  "gui_scene_groups": 2,
+  "gui_groups": 5,
+  "additional_lod_paint_regression_groups": 2,
+  "batch_scene_groups": 144,
+  "batch_gui_groups": 47,
+  "gui_attempt_process_ids": [
+    17468,
+    16420,
+    36612,
+    25452,
+    37852
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Continue skinMagic deformer-to-animated-blendshape, animation baking and pose clipboard; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD and Gore optional scene cleanup"
+}

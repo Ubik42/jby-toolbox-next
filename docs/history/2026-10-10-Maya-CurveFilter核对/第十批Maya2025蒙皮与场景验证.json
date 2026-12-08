@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "passed": [
+    "curved-spline-both-layouts-real-skin-deformation-and-pose-undo",
+    "negative-local-X-chain-solves-and-bends",
+    "namespace-rotated-scaled-parent-other-character-untouched-and-keyed-scene-reopen",
+    "spline-metadata-rejected-by-unrelated-seamless-match-before-edits",
+    "selective-stretch-optional-FK-integrates-existing-seamless-match",
+    "locked-and-branched-chains-rejected-before-scene-edits"
+  ],
+  "cases": [
+    {
+      "simple": true,
+      "skin_error": 5.5029857559674156e-08,
+      "creation_position_change": 0.001366669828789302
+    },
+    {
+      "simple": false,
+      "skin_error": 5.0990512701076796e-08,
+      "creation_position_change": 0.0013666698293508528
+    }
+  ]
+}

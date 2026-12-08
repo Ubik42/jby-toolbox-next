@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "passed": [
+    "source-hash-template-numeric-start-step-namespace-preview-apply-and-uuid-undo-redo",
+    "descending-padded-numbering-explicit-upper-lower-letter-start-and-z-overflow",
+    "source-insert-after-character-and-search-before-prefix-suffix-regex-replacement",
+    "case-insensitive-literal-and-explicit-regex-source-replacement-parity",
+    "source-parent-first-hierarchy-order-and-stable-child-path-undo-redo",
+    "invalid-template-duplicate-name-regex-letter-and-stale-preview-preflight",
+    "failure-after-temporary-and-final-renames-restores-all-original-names-and-uuid",
+    "all-five-influence-associations-native-weight-dq-parity-original-dq-undo-redo",
+    "all-three-surface-associations-native-parity-and-original-dq-undo",
+    "target-hierarchy-existing-and-different-topology-new-skin-single-uuid-undo-redo",
+    "copied-weight-and-dq-current-pose-actual-world-deformation-parity",
+    "locked-dq-and-paint-cache-preflight-retains-original-weights",
+    "second-real-native-copy-failure-restores-first-target-weight-dq-and-all-nodes",
+    "caller-namespace-and-invalid-association-retention",
+    "source-native-skinPercent-vertex-clipboard-selected-only-parity-and-original-dq-retention-uuid-undo-redo",
+    "source-brute-force-cached-object-space-nearest-live-weights-selected-only-and-uuid-undo-redo",
+    "explicit-full-path-instanced-shape-and-locked-transform-preflight"
+  ],
+  "legacy_executed": false
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "passed": [
+    "legacy-constrained-hierarchy-adopted",
+    "legacy-constraint-message-connected",
+    "legacy-adoption-undo-removes-only-markers",
+    "legacy-adoption-redo-restores-markers",
+    "legacy-poses-and-curves-preserved",
+    "adopted-legacy-constraint-can-switch-target",
+    "adopted-legacy-constraint-can-detach",
+    "adopted-legacy-hierarchy-can-revert",
+    "prepared-only-legacy-hierarchy-adopted",
+    "prepared-only-legacy-hierarchy-can-attach",
+    "optional-control-suffix-is-recognized",
+    "namespaced-legacy-hierarchy-and-constraint-adopted",
+    "flattened-namespace-legacy-constraint-adopted",
+    "extra-child-rejected-before-identity-write",
+    "lookalike-name-rejected",
+    "lookalike-constraint-rejected",
+    "referenced-prepared-groups-adopted-through-reference-edits",
+    "referenced-adoption-undo-removes-reference-edit-markers",
+    "referenced-adoption-survives-scene-save-reopen",
+    "referenced-adopted-hierarchy-can-switch-target",
+    "referenced-adopted-hierarchy-can-detach"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

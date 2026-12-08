@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "passed": [
+    "distance-over-total-length-upper-lower-clamps-and-both-bone-scales",
+    "elbow-pin-up-and-down-distances-over-independent-rest-lengths",
+    "pole-fixed-mode-and-aim-follow-space-real-world-motion-no-cycle"
+  ]
+}

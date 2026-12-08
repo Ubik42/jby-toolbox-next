@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-relative-button-uses-last-selected-target",
+    "native-manual-prepare-selects-pivot-locator",
+    "native-manual-complete-accepts-selected-locator",
+    "manual-pivot-result-render",
+    "native-manual-complete-undo-redo",
+    "native-manual-cancel-preserves-source-animation"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null
+}

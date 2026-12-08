@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "resolved_tools": 181,
+  "new_actions": 5,
+  "mapping_rows": 196,
+  "source_total": 225,
+  "fully_read_sources": 59,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 2,
+  "remaining_not_fully_covered_sources": 168,
+  "skin_declarations_audited": 214,
+  "spring_source_lines": 1632,
+  "spring_xml_callbacks": 27,
+  "scene_groups": 19,
+  "ui_groups": 8,
+  "gui_pid": 42744,
+  "gui_process_exited": true,
+  "legacy_execution": false,
+  "next_step": "Implement springMagic bone-chain solver with sampled reference animation, twist, inertia, stretch, wind and capsule/plane collisions; continue controller binding, loop/pose-match and native Script Editor workflows"
+}

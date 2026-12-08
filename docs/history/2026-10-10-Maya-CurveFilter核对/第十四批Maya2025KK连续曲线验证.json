@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-28-native-single-curves-endpoint-state-uniform-and-distance-knots-every-procedural-edge-covered-full-length-sampling-undo-redo",
+    "explicit-multiple-shape-option-preserves-independent-parts",
+    "native-motionpath-first-shape-covers-bottom-top-and-connectors",
+    "single-trace-curve-write-failure-restores-all-created-root-nodes"
+  ],
+  "legacy_cv_order": "pending"
+}

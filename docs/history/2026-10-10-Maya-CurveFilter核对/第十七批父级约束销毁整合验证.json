@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "tools": 202,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 233,
+  "scene_groups_added": 13,
+  "ui_groups_added": 4,
+  "batch_scene_groups": 81,
+  "batch_ui_groups": 33,
+  "source_workflows_remaining": [
+    "rigid-body active/passive state and bake behavior",
+    "destroy referenced prebuilt _PH/_SN hierarchy safely",
+    "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion",
+    "refresh colored parent timeline when scene keys or time change"
+  ],
+  "mirror_hashes_verified": {
+    "docs/batches/017-zv-parent-master-reading.md": "d2eae86cdff8642fc4fc60a619e4f193dac5cf8ac214441d3fe8473d2a874f5b",
+    "reports/validation/batch017-space-destroy.json": "30fdd77c5d43268d66bcbadf9f1290457d182571fa251488ae01bdb26682b5e7",
+    "reports/validation/ui017-space-destroy.json": "398ee77bfd978fa132b02940c4e7b311fc656744432bbe78ddcaff08043b49fe",
+    "reports/images/workbench-space-destroy.png": "890d4c85600ed12abe27f192b57a81f9ba5caab06e4c61d101b32415b044d209",
+    "reports/source-audit/zv-parent-master-reading.json": "7e61220a59eda9937fdaf5ac1df54d324a81e5e182f7119e6c8ef14ef0f35e04",
+    "reports/migration-coverage.csv": "07c3b9264e1b175191beacdda5a5788d363231dd10d853b82cef94379191005b",
+    "config/development-state.json": "e0a32b0bbde8d8bacd2fa81e1924866ad57d44b4cb5a42f09c10678bdc945a33"
+  },
+  "legacy_executed": false
+}

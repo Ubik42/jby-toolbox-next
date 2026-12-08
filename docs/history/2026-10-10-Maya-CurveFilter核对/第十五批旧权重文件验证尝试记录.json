@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "all_processes_exited": true,
+  "attempts": [
+    {
+      "pid": 25472,
+      "status": "passed",
+      "ui_groups": 5,
+      "cleanup": "cmds.quit(force=True); process exit verified"
+    }
+  ]
+}

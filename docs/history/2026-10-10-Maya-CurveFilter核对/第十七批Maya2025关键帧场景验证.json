@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "passed": [
+    "fractional-negative-time-all-channels-undo-redo-selection-time",
+    "five-object-orders-and-first-stagger-increment-with-multiple-channels",
+    "value-offset-and-explicit-channel-filter",
+    "graph-selected-key-precedence-with-empty-object-selection",
+    "disjoint-selected-keys-cross-unselected-key-with-values-preserved",
+    "selected-key-collision-preflight-no-writes",
+    "seeded-negative-random-time-and-value-repeatability",
+    "locked-target-and-curve-reject-whole-operation",
+    "shared-curves-deduplicated-and-conflicting-stagger-rejected",
+    "weighted-tangents-and-breakdown-metadata-preserved",
+    "all-five-infinity-modes-side-isolation-undo-and-real-outside-range-value",
+    "select-only-time-curves-selection-undo-and-driven-key-value-edit",
+    "radian-scene-value-offset-native-unit-conversion",
+    "animation-layer-curves-found-and-shifted-with-base-layer",
+    "injected-mid-batch-write-failure-atomic-undo",
+    "referenced-source-curves-explicit-rejection-with-no-scene-edits",
+    "native-breakdown-ratio-adjustment-and-active-key-selection-retained",
+    "explicit-all-scope-ignores-other-selected-keys",
+    "locked-angle-destination-through-conversion-and-locked-animation-layer"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-standalone"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "real-gui-capsule-native-mesh-endpoints-and-full-uuid-undo-redo",
+    "real-gui-remove-all-environment-history-full-uuid-restoration"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

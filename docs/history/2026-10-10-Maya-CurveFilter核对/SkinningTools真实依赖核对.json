@@ -1,0 +1,67 @@
+{
+  "source_id": "23a4beee929d",
+  "entry_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinningTool.py",
+  "entry_sha256": "354d8f80743b414f00137224723288592acb5b7d8b3d25b677e3f3e4ec8dbf6b",
+  "entry_lines": 2,
+  "entry_fully_read": true,
+  "actual_implementation_fully_read": false,
+  "actual_package": "D:\\3D\\_tools\\_reference\\_maya\\jby-toolbox-4.3.18\\MST5_2022_07_29_11_03_06\\resource\\tools\\MSTools\\MST_DATA\\scripts\\skinningTool",
+  "files": [
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/__init__.py",
+      "sha256": "3cbe6430a638f65118d599d63cfbb15ae28697a25bbc8247d9825f50797a7cb0",
+      "lines": 30,
+      "header_read_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "fully_read": false
+    },
+    {
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/MST_DATA/scripts/skinningTool/SkinningToolsUI.py",
+      "sha256": "446a17a63a0706f71c2760422c134522c24633d0065be029e585197df4d713d3",
+      "lines": 1996,
+      "header_read_ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "fully_read": false
+    }
+  ],
+  "original_plugins": [
+    "plugin/x64/2012x64/SkinCommands.mll",
+    "plugin/x64/2013x64/SkinCommands.mll",
+    "plugin/x64/2014x64/SkinCommands.mll",
+    "plugin/x64/2015x64/SkinCommands.bundle",
+    "plugin/x64/2015x64/SkinCommands.mll",
+    "plugin/x64/2016.5x64/SkinCommands.bundle",
+    "plugin/x64/2016.5x64/SkinCommands.mll",
+    "plugin/x64/2016x64/SkinCommands.bundle",
+    "plugin/x64/2016x64/SkinCommands.mll",
+    "plugin/x64/2017x64/SkinCommands.bundle",
+    "plugin/x64/2017x64/SkinCommands.mll",
+    "plugin/x64/2018x64/SkinCommands.bundle",
+    "plugin/x64/2018x64/SkinCommands.mll",
+    "plugin/x64/2019x64/SkinCommands.bundle",
+    "plugin/x64/2019x64/SkinCommands.mll",
+    "plugin/x64/2020x64/SkinCommands.bundle",
+    "plugin/x64/2020x64/SkinCommands.mll"
+  ],
+  "upstream": {
+    "url": "https://github.com/peerke88/SkinningTools",
+    "commit": "2d712f9dd844112d7457324b85e6c351e60f66b1",
+    "pyside6_file": "UI/qt_util.py",
+    "maya2025_plugins": [
+      "Maya/plugin/smoothBrushRodCpp/lib/maya2025/release/smooth_brush_maya.mll",
+      "Maya/plugin/skinToolWeightsCpp/lib/maya2025/release/smooth_brush_maya.mll",
+      "Maya/plugin/averageWeightPerryCpp/comp/Maya2025/plug-ins/skinCommands.mll"
+    ],
+    "runtime_validated": false
+  },
+  "legacy_executed": false,
+  "license_notes": "Original package headers GPLv3 or later; upstream component licenses still to inspect"
+}

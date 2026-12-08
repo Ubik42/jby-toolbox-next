@@ -1,0 +1,12 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "passed",
+  "passed": [
+    "all-28-forms-and-cubic-editor-defaults",
+    "native-qt-curve-drag-control-mirror-manual-solve-protected-weights-and-undo",
+    "live-updates-share-immutable-input-stop-after-undo-and-no-recurring-timer",
+    "component-selection-change-stops-live-solve",
+    "tool-change-and-close-clear-live-timer-cached-plan-and-owned-undo-callback"
+  ],
+  "plugin_load": "Allowed this reviewed project file once; directory trust unchecked"
+}

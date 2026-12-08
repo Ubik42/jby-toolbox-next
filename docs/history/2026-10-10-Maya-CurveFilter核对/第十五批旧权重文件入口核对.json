@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "resolved_tools": 173,
+  "forms": 173,
+  "new_actions": 1,
+  "extended_actions": 3,
+  "batch_actions": 59,
+  "mapping_rows": 188,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 11,
+  "gui_groups": 5,
+  "batch_scene_groups": 208,
+  "batch_gui_groups": 67,
+  "rerun_scene_groups": 19,
+  "gui_attempt_process_ids": [
+    25472
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "actual_historical_file_received": false,
+  "next_step": "Trace skinMagic spring implementations; add unified workbench shelf; integrate LoD/Gore optional cleanup and plugin rendering-node coverage"
+}

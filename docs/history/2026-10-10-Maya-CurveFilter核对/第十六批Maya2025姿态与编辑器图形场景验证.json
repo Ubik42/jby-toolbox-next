@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-pose-reset-preserves-bind-orientation-and-full-uuid-undo-redo",
+    "native-actual-bone-endpoints-straighten-through-form",
+    "native-bind-pose-restores-actual-skin-vertices-through-form",
+    "native-shared-local-pose-copy-paste-through-existing-entry",
+    "native-shared-bake-writes-frame-samples-through-existing-entry",
+    "native-editor-retains-executer-identity-and-text-through-dock-float-close-reopen",
+    "native-retained-editor-executes-own-python-and-mel-scripts-with-real-scene-results"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI",
+  "undo_name_before": "清零骨骼姿态或拉直骨链 [7b9c47f6]",
+  "undo_status": "Maya 已撤销上一个操作。",
+  "uuid_added_after_undo": {},
+  "uuid_missing_after_undo": [],
+  "rotation_after_undo": 35.0
+}

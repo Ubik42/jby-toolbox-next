@@ -1,0 +1,18 @@
+{
+  "batch": "005-skinning-and-weight-transfer",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "group-transfer-influence-name-order-unbound-bind-numeric-weights-actual-deformation-selection-and-undo",
+    "skip-unbound-target-and-locked-influence-preflight",
+    "smoothstep-falloff-membership-numeric-weights-actual-cluster-motion-and-undo",
+    "mouth-topology-growth-and-undo",
+    "cluster-mirror-both-directions-copy-and-mirror-copy-snapshot-values-and-undo",
+    "nearest-vertex-index-and-invalid-radius-preflight",
+    "partial-component-tag-and-legacy-set-membership-expansion-and-undo"
+  ],
+  "scenes": {
+    "skin-transfer-deformation": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch005-skin-transfer-deformation.ma",
+    "cluster-falloff-deformation": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch005-cluster-falloff-deformation.ma"
+  }
+}

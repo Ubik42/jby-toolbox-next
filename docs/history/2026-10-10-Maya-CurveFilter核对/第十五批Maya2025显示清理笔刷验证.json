@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-active-zero-influence-paint-cache-surviving-target-context-uuid-weight-dq-undo-redo"
+  ],
+  "legacy_executed": false,
+  "paint_before": {
+    "context": "inspectionPaint",
+    "klass": "artAttrSkin",
+    "nodes": "|body|bodyShape |body|bodyShape skinCluster1",
+    "target": [
+      "|bone2"
+    ],
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "paint_after": {
+    "context": "inspectionPaint",
+    "klass": "artAttrSkin",
+    "nodes": "|body|bodyShape |body|bodyShape skinCluster1",
+    "target": [
+      "|inspect:boneA"
+    ],
+    "weights": [
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21
+    ]
+  },
+  "undo_name": "清理模型零权重影响对象 [0f6555d5]",
+  "paint_undo": {
+    "context": "inspectionPaint",
+    "klass": "artAttrSkin",
+    "nodes": "|body|bodyShape |body|bodyShape skinCluster1",
+    "target": [
+      "|bone2"
+    ],
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "undo_influences": [
+    "|inspect:boneA",
+    "|bone1",
+    "|bone2",
+    "|bone3"
+  ],
+  "undo_uuid_diff": [
+    [],
+    []
+  ],
+  "paint_redo": {
+    "context": "inspectionPaint",
+    "klass": "artAttrSkin",
+    "nodes": "|body|bodyShape |body|bodyShape skinCluster1",
+    "target": [
+      "|inspect:boneA"
+    ],
+    "weights": [
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21,
+      0.21
+    ]
+  }
+}

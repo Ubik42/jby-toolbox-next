@@ -1,0 +1,518 @@
+{
+  "stage": "development",
+  "target_maya": "2025",
+  "source_total": 225,
+  "source_logic_read_full": 62,
+  "source_entry_read": 2,
+  "implemented_actions": 197,
+  "verified_actions": 197,
+  "covered_sources": 60,
+  "active_batch": "017-animation-editing",
+  "next_step": "Finish ZV Parent Master fix-snap, destroy/bake, key navigation and timeline; then fully read reParentPro and investigate CurveFilter.",
+  "batches": [
+    {
+      "id": "001-general-utilities",
+      "status": "scene-validated",
+      "actions": 8,
+      "mapped_sources": 8,
+      "checks": 11,
+      "report": "reports/validation/batch001.json"
+    },
+    {
+      "id": "002-rename-and-controller-shapes",
+      "status": "scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 2,
+      "scene_checks": 5,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch002.json",
+      "ui_report": "reports/validation/ui002.json"
+    },
+    {
+      "id": "003-fk-and-joint-tools",
+      "status": "scene-and-gui-validated",
+      "actions": 5,
+      "mapped_sources": 5,
+      "scene_checks": 8,
+      "ui_check_groups": 4,
+      "report": "reports/validation/batch003.json",
+      "ui_report": "reports/validation/ui003.json"
+    },
+    {
+      "id": "004-attachments-and-drawn-joints",
+      "status": "scene-gui-and-native-gesture-validated",
+      "actions": 4,
+      "mapped_sources": 4,
+      "scene_checks": 6,
+      "ui_check_groups": 7,
+      "native_gesture_checks": 1,
+      "report": "reports/validation/batch004.json",
+      "ui_report": "reports/validation/ui004.json",
+      "gesture_report": "reports/validation/gesture004.json"
+    },
+    {
+      "id": "005-skinning-and-weight-transfer",
+      "status": "scene-and-gui-validated",
+      "actions": 6,
+      "mapped_sources": 8,
+      "scene_checks": 7,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch005.json",
+      "ui_report": "reports/validation/ui005.json"
+    },
+    {
+      "id": "006-fk-single-joint-skin-rig",
+      "status": "scene-and-gui-validated",
+      "actions": 1,
+      "mapped_sources": 1,
+      "scene_checks": 6,
+      "ui_check_groups": 3,
+      "report": "reports/validation/batch006.json",
+      "ui_report": "reports/validation/ui006.json"
+    },
+    {
+      "id": "007-bezier-weight-system",
+      "status": "scene-and-gui-validated",
+      "actions": 1,
+      "modes": 7,
+      "mapped_sources": 1,
+      "scene_checks": 12,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch007.json",
+      "ui_report": "reports/validation/ui007.json"
+    },
+    {
+      "id": "008-ik-and-rigging-helpers",
+      "status": "scene-and-gui-validated",
+      "actions": 8,
+      "mapped_sources": 8,
+      "scene_checks": 11,
+      "ui_check_groups": 6,
+      "report": "reports/validation/batch008.json",
+      "ui_report": "reports/validation/ui008.json"
+    },
+    {
+      "id": "009-ik-fk-switch-system",
+      "status": "scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 2,
+      "source_lines": 1276,
+      "numeric_reports": [
+        "reports/validation/batch009-build-probe.json",
+        "reports/validation/batch009-poses.json",
+        "reports/validation/batch009-stretch.json",
+        "reports/validation/batch009-multisegment.json",
+        "reports/validation/batch009-keys.json",
+        "reports/validation/batch009-environment.json",
+        "reports/validation/batch009-external.json",
+        "reports/validation/batch009-reference.json",
+        "reports/validation/batch009-controls.json",
+        "reports/validation/batch009-failure-restore.json"
+      ],
+      "ui_report": "reports/validation/ui009.json",
+      "ui_check_groups": 8,
+      "event_report": "reports/validation/ui009-events.json",
+      "recovery_reports": [
+        "reports/validation/ui009-recovery.json",
+        "reports/validation/ui009-spring-recovery.json"
+      ]
+    },
+    {
+      "id": "010-spline-ik-and-segment-stretch",
+      "status": "scene-and-gui-validated",
+      "actions": 3,
+      "mapped_sources": 3,
+      "source_lines": 2663,
+      "scene_checks": 11,
+      "ui_check_groups": 5,
+      "report": "reports/validation/batch010.json",
+      "environment_report": "reports/validation/batch010-environment.json",
+      "ui_report": "reports/validation/ui010.json",
+      "shared_regression": "reports/validation/batch009-build-probe.json"
+    },
+    {
+      "id": "011-curve-and-deformer-rigs",
+      "status": "scene-and-gui-validated",
+      "actions": 10,
+      "mapped_sources": 5,
+      "fully_read_sources": 5,
+      "source_lines": 1395,
+      "scene_checks": 41,
+      "ui_check_groups": 16,
+      "report": "reports/validation/batch011-spring.json",
+      "ui_report": "reports/validation/ui011-spring.json",
+      "reports": [
+        "reports/validation/batch011-spring.json",
+        "reports/validation/batch011-deformers.json",
+        "reports/validation/batch011-deformers-environment.json",
+        "reports/validation/batch011-spring-deformer-workflow.json",
+        "reports/validation/batch011-softmods.json",
+        "reports/validation/batch011-softmods-environment.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui011-spring.json",
+        "reports/validation/ui011-deformers.json",
+        "reports/validation/ui011-softmods.json"
+      ],
+      "shared_regression": "reports/validation/batch005.json"
+    },
+    {
+      "id": "012-tail-and-ribbon-tools",
+      "status": "scene-and-gui-validated",
+      "actions": 4,
+      "mapped_sources": 2,
+      "fully_read_sources": 2,
+      "source_ids": [
+        "fc248ab6bd43",
+        "28ce93d905a6"
+      ],
+      "source_lines": 1373,
+      "scene_checks": 23,
+      "ui_check_groups": 8,
+      "reports": [
+        "reports/validation/batch012-variable.json",
+        "reports/validation/batch012-variable-environment.json",
+        "reports/validation/batch012-overlap.json",
+        "reports/validation/batch012-overlap-environment.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui012-variable.json",
+        "reports/validation/ui012-overlap.json"
+      ],
+      "reading_report": "reports/source-audit/batch012-reading.json",
+      "logic_record": "docs/batches/012-tail-and-ribbon-tools.md"
+    },
+    {
+      "id": "013-blendshape-and-corrective-targets",
+      "status": "scene-and-gui-validated",
+      "actions": 20,
+      "mapped_sources": 4,
+      "fully_read_sources": 4,
+      "source_ids": [
+        "df7cc0569966",
+        "3d9013aeefa7",
+        "f2b3a349bc73",
+        "d637f4463cae"
+      ],
+      "source_lines": 3496,
+      "scene_checks": 51,
+      "ui_check_groups": 23,
+      "reports": [
+        "reports/validation/batch013-symmetry.json",
+        "reports/validation/batch013-symmetry-environment.json",
+        "reports/validation/batch013-expression.json",
+        "reports/validation/batch013-divider.json",
+        "reports/validation/batch013-divider-environment.json",
+        "reports/validation/batch013-corrective.json",
+        "reports/validation/batch013-corrective-environment.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui013-symmetry.json",
+        "reports/validation/ui013-expression.json",
+        "reports/validation/ui013-divider.json",
+        "reports/validation/ui013-corrective.json"
+      ],
+      "reading_report": "reports/source-audit/batch013-reading.json",
+      "logic_record": "docs/batches/013-blendshape-and-corrective-targets.md",
+      "additional_logic_records": [
+        "docs/batches/013-expression-operations.md",
+        "docs/batches/013-blend-divider.md",
+        "docs/batches/013-skinned-correctives.md"
+      ]
+    },
+    {
+      "id": "014-controller-libraries",
+      "status": "scene-and-gui-validated",
+      "actions": 40,
+      "mapped_sources": 4,
+      "fully_read_sources": 4,
+      "source_ids": [
+        "36640bee7f95",
+        "9ccd0726928f",
+        "b305c24b58c2",
+        "64e2a8805552"
+      ],
+      "logic_record": "docs/batches/014-controller-libraries.md",
+      "mapped_actions": 41,
+      "source_lines": 7442,
+      "scene_checks": 121,
+      "ui_check_groups": 49,
+      "reports": [
+        "reports/validation/batch014-bb.json",
+        "reports/validation/batch014-bb-environment.json",
+        "reports/validation/batch014-jt.json",
+        "reports/validation/batch014-jt-environment.json",
+        "reports/validation/batch014-ribbon.json",
+        "reports/validation/batch014-ribbon-environment.json",
+        "reports/validation/batch014-mirror.json",
+        "reports/validation/batch014-mirror-environment.json",
+        "reports/validation/batch014-kk.json",
+        "reports/validation/batch014-kk-environment.json",
+        "reports/validation/batch014-kk-create.json",
+        "reports/validation/batch014-kk-trace.json",
+        "reports/validation/batch014-kk-source-data.json",
+        "reports/validation/batch014-mz.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui014-bb.json",
+        "reports/validation/ui014-jt.json",
+        "reports/validation/ui014-ribbon.json",
+        "reports/validation/ui014-mirror.json",
+        "reports/validation/ui014-kk.json",
+        "reports/validation/ui014-kk-create.json",
+        "reports/validation/ui014-mz.json"
+      ],
+      "reading_report": "reports/source-audit/batch014-reading.json",
+      "additional_logic_records": [
+        "docs/batches/014-bb-controller-workflows.md",
+        "docs/batches/014-jt-controller-workflows.md",
+        "docs/batches/014-jt-ribbon.md",
+        "docs/batches/014-jt-rig-mirror.md",
+        "docs/batches/014-kk-controller-reading.md",
+        "docs/batches/014-kk-controller-editing.md",
+        "docs/batches/014-kk-controller-creation.md",
+        "docs/batches/014-kk-single-trace.md",
+        "docs/batches/014-kk-source-geometry.md",
+        "docs/batches/014-mz-controller-workflows.md"
+      ],
+      "partially_mapped_sources": 0
+    },
+    {
+      "id": "015-skinning-workflows",
+      "status": "in-progress-partially-scene-and-gui-validated",
+      "actions": 62,
+      "mapped_sources": 1,
+      "fully_read_sources": 1,
+      "source_ids": [
+        "47347b6fa191",
+        "23a4beee929d"
+      ],
+      "reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/batch015-files.json",
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/batch015-smooth.json",
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/batch015-rebind-gui.json",
+        "reports/validation/batch015-color.json",
+        "reports/validation/batch015-color-gui.json",
+        "reports/validation/batch015-lod.json",
+        "reports/validation/batch015-lod-gui.json",
+        "reports/validation/batch015-seams.json",
+        "reports/validation/batch015-seams-gui.json",
+        "reports/validation/batch015-lod-paint-regression.json",
+        "reports/validation/batch015-animation.json",
+        "reports/validation/batch015-animation-gui.json",
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/batch015-preparation-gui.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/batch015-rename-copy-gui.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/batch015-interaction-gui.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui015-weights.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/ui015-mirror.json",
+        "reports/validation/ui015-smooth.json",
+        "reports/validation/ui015-rebind.json",
+        "reports/validation/ui015-color.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/ui015-animation.json",
+        "reports/validation/ui015-preparation.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/ui015-legacy-file.json",
+        "reports/validation/ui015-cleanup.json",
+        "reports/validation/ui015-shelf-render.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/ui015-interaction.json"
+      ],
+      "source_lines": 4438,
+      "entry_only_sources": 1,
+      "scene_checks": 246,
+      "ui_check_groups": 93,
+      "regression_checks": 12,
+      "regression_reports": [
+        "reports/validation/batch007.json"
+      ],
+      "reading_report": "reports/source-audit/skinmagic-structure.json",
+      "logic_record": "docs/batches/015-skinmagic-weight-editing.md",
+      "partially_mapped_sources": 1,
+      "additional_logic_records": [
+        "docs/batches/015-skinmagic-files-and-selection.md",
+        "docs/batches/015-skinmagic-mirror.md",
+        "docs/batches/015-skinmagic-native-smoothing.md",
+        "docs/batches/015-skinmagic-rebinding.md",
+        "docs/batches/015-skinmagic-color-proxy.md",
+        "docs/batches/015-skinmagic-lod.md",
+        "docs/batches/015-skinmagic-seams-and-binding.md",
+        "docs/batches/015-skinmagic-animation-and-pose.md",
+        "docs/batches/015-skinmagic-scene-preparation.md",
+        "docs/batches/015-skinmagic-rename-and-transfer.md",
+        "docs/batches/015-skinmagic-legacy-vertex-files.md",
+        "docs/batches/015-skinmagic-optional-cleanup.md",
+        "docs/batches/015-skinmagic-shelf-and-render-nodes.md",
+        "docs/batches/015-skinmagic-inspection-and-callback-audit.md",
+        "docs/batches/015-skinmagic-live-interaction.md",
+        "docs/batches/015-skinmagic-function-audit.md"
+      ],
+      "rerun_scene_checks": 224,
+      "additional_regression_scene_checks": 2,
+      "uuid_rerun_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/batch015-animation.json"
+      ],
+      "reused_actions": 2,
+      "newly_added_actions": 60,
+      "rename_copy_regression_reports": [
+        "reports/validation/batch002.json",
+        "reports/validation/batch005.json"
+      ],
+      "legacy_file_regression_reports": [
+        "reports/validation/batch015-files.json"
+      ],
+      "cleanup_regression_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/batch015-seams.json",
+        "reports/validation/batch015-cleanup-regression-gui.json",
+        "reports/validation/ui015-cleanup-regression.json"
+      ],
+      "cleanup_gui_regression_scene_checks": 2,
+      "cleanup_gui_regression_ui_checks": 5,
+      "shelf_render_regression_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/batch015-cleanup.json"
+      ],
+      "inspection_regression_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/batch015-lod-paint-regression.json"
+      ],
+      "callback_audit_report": "reports/source-audit/skinmagic-callback-coverage.json",
+      "interaction_regression_scene_checks": 5,
+      "interaction_regression_ui_checks": 9,
+      "all_control_audit_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
+      "interaction_regression_reports": [
+        "reports/validation/batch015-interaction-regression-gui.json",
+        "reports/validation/ui015-interaction-regression.json",
+        "reports/validation/batch015-weights.json",
+        "reports/validation/batch015-color.json",
+        "reports/validation/batch015-lod-paint-regression.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json"
+      ],
+      "function_audit_report": "reports/source-audit/skinmagic-function-coverage.json"
+    },
+    {
+      "id": "016-springmagic",
+      "status": "scene-and-gui-validated",
+      "actions": 16,
+      "newly_added_actions": 12,
+      "reused_actions": 4,
+      "mapped_sources": 1,
+      "fully_read_sources": 1,
+      "source_ids": [
+        "429adebfd36c"
+      ],
+      "source_lines": 1632,
+      "scene_checks": 104,
+      "ui_check_groups": 38,
+      "reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/batch016-environment-gui.json",
+        "reports/validation/batch016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json",
+        "reports/validation/batch016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui016-environment.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/ui016-poses.json"
+      ],
+      "reading_report": "reports/source-audit/springmagic-reading.json",
+      "logic_record": "docs/batches/016-springmagic-environment.md",
+      "partially_mapped_sources": 0,
+      "rerun_scene_checks": 17,
+      "additional_logic_records": [
+        "docs/batches/016-springmagic-bone-solver.md",
+        "docs/batches/016-springmagic-controller-binding.md",
+        "docs/batches/016-springmagic-pose-editor-completion.md"
+      ],
+      "fully_mapped_sources": 1,
+      "function_audit_report": "reports/source-audit/springmagic-function-coverage.json"
+    },
+    {
+      "id": "017-animation-editing",
+      "status": "in-progress-partially-scene-and-gui-validated",
+      "actions": 9,
+      "newly_added_actions": 9,
+      "reused_actions": 0,
+      "mapped_sources": 3,
+      "fully_mapped_sources": 2,
+      "fully_read_sources": 3,
+      "source_ids": [
+        "14e584c4840a",
+        "fb49bea0a26f",
+        "4360df10e52e"
+      ],
+      "source_lines": 2292,
+      "scene_checks": 53,
+      "ui_check_groups": 23,
+      "reports": [
+        "reports/validation/batch017-offsets.json",
+        "reports/validation/batch017-anchor.json",
+        "reports/validation/batch017-space-switch.json"
+      ],
+      "ui_reports": [
+        "reports/validation/ui017-offsets.json",
+        "reports/validation/ui017-anchor.json",
+        "reports/validation/ui017-space-switch.json"
+      ],
+      "reading_report": "reports/source-audit/offset-keys-reading.json",
+      "logic_record": "docs/batches/017-keyframe-offsets.md",
+      "entry_only_sources": 1,
+      "additional_logic_records": [
+        "docs/batches/017-anchor-transform.md",
+        "docs/batches/017-zv-parent-master-reading.md"
+      ],
+      "additional_reading_reports": [
+        "reports/source-audit/anchor-transform-reading.json",
+        "reports/source-audit/zv-parent-master-reading.json"
+      ],
+      "partially_mapped_sources": 1
+    }
+  ],
+  "remaining_unmapped_sources": 163,
+  "ui_integrated_actions": 197,
+  "current_batch_progress": {
+    "id": "017-animation-editing",
+    "status": "space-switch-core-scene-and-gui-validated-remaining-workflows-pending",
+    "source_ids": [
+      "f59bc558d337",
+      "14e584c4840a",
+      "4360df10e52e",
+      "8bee2fc3bc40",
+      "fb49bea0a26f"
+    ],
+    "fully_read_sources": 3,
+    "ready_actions_added": 9,
+    "source_coverage_added": 2,
+    "remaining": [
+      "Finish ZvParentMaster fix-snap, destroy/bake, navigation and target timeline",
+      "reParentPro full source reading and migration",
+      "CurveFilter readable source or independent behavior research"
+    ],
+    "partially_covered_sources_added": 1
+  },
+  "partially_covered_sources": 2,
+  "remaining_not_fully_covered_sources": 165
+}

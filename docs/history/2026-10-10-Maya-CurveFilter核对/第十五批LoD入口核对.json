@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "resolved_tools": 148,
+  "forms": 148,
+  "new_actions": 8,
+  "batch_actions": 32,
+  "mapping_rows": 161,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 15,
+  "gui_scene_groups": 2,
+  "gui_groups": 5,
+  "previous_regression_groups": 67,
+  "previous_regression_reports": {
+    "reports/validation/batch015-weights.json": 18,
+    "reports/validation/batch015-files.json": 19,
+    "reports/validation/batch015-mirror.json": 18,
+    "reports/validation/batch007.json": 12
+  },
+  "batch_scene_groups": 129,
+  "batch_gui_groups": 42,
+  "gui_attempt_process_ids": [
+    20516,
+    44188,
+    24252,
+    24328,
+    37572,
+    38244,
+    11912,
+    38308,
+    38420
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Continue skinMagic gore seam meshes and bindSkinPlus presets; inspect legacy VertexWeight data and SkinningTools actual v4/v5 modules; finish LoD optional scene cleanup"
+}

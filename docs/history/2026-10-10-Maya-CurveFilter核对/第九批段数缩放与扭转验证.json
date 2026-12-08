@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "name": "one-segment-FK",
+      "status": "passed",
+      "matrix_error": 1.7792462780885643e-08
+    },
+    {
+      "name": "ten-segment-spring",
+      "status": "passed",
+      "matrix_error": 2.379311165867648e-07
+    },
+    {
+      "name": "pole-twist",
+      "status": "passed",
+      "matrix_error": 1.5402141007037073e-08
+    },
+    {
+      "name": "changing-master-scale",
+      "status": "passed",
+      "matrix_error": 1.0667622341031802e-09
+    },
+    {
+      "name": "invalid-range-branch-radius-preserve-scene-and-undo",
+      "status": "passed"
+    }
+  ]
+}

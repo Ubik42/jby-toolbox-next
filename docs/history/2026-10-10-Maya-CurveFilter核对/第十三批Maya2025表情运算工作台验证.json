@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-69-forms-and-defaults",
+    "copy-add-subtract-model-loaders-buttons-real-points-and-native-undo",
+    "live-slider-initial-snapshot-overshoot-no-idle-repeat-commit-new-origin-and-undo-stops-live",
+    "external-model-edit-and-component-selection-change-stop-live-without-overwrite",
+    "alternate-reference-configure-reset-moved-check-clear-and-undo-buttons",
+    "side-selection-button-invalid-base-as-source-feedback-and-narrow-form-layout"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "custom-naming-namespaced-host-current-namespace-world-pose-and-renamed-local-driver",
+    "replace-input-full-undo-all-channel-preflight-and-array-target-negative-driver",
+    "position-only-follow-keeps-orientation-nonzero-initial-translation-compensation-and-duplicate-protection",
+    "world-constraint-to-skin-feedback-cycle-complete-rollback-and-injected-controller-creation-failure",
+    "edit-record-duplicate-protection-rename-and-reopen-component-navigation-and-referenced-control-preflight",
+    "already-animated-local-control-compensation-and-selective-point-constraint-retains-rotation-driver-and-scale-lock"
+  ]
+}

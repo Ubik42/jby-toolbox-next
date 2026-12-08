@@ -1,0 +1,118 @@
+{
+  "source_id": "14e584c4840a",
+  "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/动画帧偏移工具.mel",
+  "sha256": "db49bf4fdf664c852da2dad2f4a91cf890217948db00757fe25095f189a9bd2f",
+  "full_text_read": true,
+  "source_lines": 462,
+  "declarations": [
+    {
+      "name": "craOffsetKeys",
+      "start_line": 55,
+      "end_line": 171,
+      "disposition": "mapped-ui",
+      "tools": [
+        "animation.offset_keys",
+        "animation.infinity",
+        "animation.select_time_curves",
+        "workbench.graph_editor"
+      ],
+      "sha256": "86eb7ece3beb579048885de145c7be9267855467fd4d2dd1397093e2a2c88923"
+    },
+    {
+      "name": "craOffsetKeysWrapper",
+      "start_line": 172,
+      "end_line": 186,
+      "disposition": "mapped-ui",
+      "tools": [
+        "animation.offset_keys"
+      ],
+      "sha256": "4fa1acf554312638baa69cd042c72f208db71ead7525995d196bd2f684a472ea"
+    },
+    {
+      "name": "craOffsetKeysProc",
+      "start_line": 187,
+      "end_line": 255,
+      "disposition": "mapped-implementation",
+      "tools": [
+        "animation.offset_keys"
+      ],
+      "sha256": "68ed8203ba96903f20b241eccd59b74366941e8fecdcc18f415a1478682c4520"
+    },
+    {
+      "name": "craOffsetKeysInvertArray",
+      "start_line": 256,
+      "end_line": 265,
+      "disposition": "mapped-implementation",
+      "tools": [
+        "animation.offset_keys"
+      ],
+      "sha256": "5e654bc90542fef6834b4c7ec7b1c67f21575dd398fa8d36796c1237ed94357b"
+    },
+    {
+      "name": "craOffsetKeysRandArray",
+      "start_line": 266,
+      "end_line": 279,
+      "disposition": "mapped-implementation",
+      "tools": [
+        "animation.offset_keys"
+      ],
+      "sha256": "73830cb0893f13a97a1c664c8b0066be19b7a2976168777afe12d07b21e7a5fa"
+    },
+    {
+      "name": "craOffsetKeysGetCBAttrs",
+      "start_line": 280,
+      "end_line": 294,
+      "disposition": "mapped-implementation",
+      "tools": [
+        "animation.offset_keys",
+        "animation.infinity"
+      ],
+      "sha256": "c3359b125c0e047d70352ce42d71fb67a828368508751a1eea4caf9d1c668167"
+    },
+    {
+      "name": "craOffsetKeysCycle",
+      "start_line": 295,
+      "end_line": 405,
+      "disposition": "mapped-implementation",
+      "tools": [
+        "animation.infinity"
+      ],
+      "sha256": "fea7059b1dec83130c1bcf794282069c60310eb23152e968bc6b3479ca9739e3"
+    },
+    {
+      "name": "craOffsetKeysAboutScript",
+      "start_line": 406,
+      "end_line": 441,
+      "disposition": "attribution-preserved-in-provenance",
+      "tools": [],
+      "sha256": "8d80f694574a3f3acfb9728644af9fe338705725311a0449e966c65e8b551a1b"
+    },
+    {
+      "name": "craXPMDataToString",
+      "start_line": 442,
+      "end_line": 452,
+      "disposition": "legacy-icon-export-replaced-by-native-ui",
+      "tools": [],
+      "sha256": "d428d59ea4e549bc9f16e1d8d8e8be62fd97d9f19fcad12e977e760bf14c4ddf"
+    },
+    {
+      "name": "craXPMCreator",
+      "start_line": 453,
+      "end_line": 461,
+      "disposition": "legacy-icon-export-replaced-by-native-ui",
+      "tools": [],
+      "sha256": "ec4a289ae2418440a86e853e4e83cb07aaac51cec4218e40f316ed4f8dceda4a"
+    }
+  ],
+  "legacy_executed": false,
+  "author": "Carlos Rico Adega",
+  "license": "MIT text in source lines 4-28",
+  "source_implementation_complete": true,
+  "scope_decisions": [
+    "Original XPM export and about-window presentation replaced by unified native UI and provenance; no user icon-directory writes.",
+    "Original stagger/random optionVar preference storage replaced by explicit workbench parameters; legacy optionVars are not imported.",
+    "Zero random amount is a no-op. Nonzero random retains original amount-plus-sign sampling and integer time truncation."
+  ],
+  "scene_report": "reports/validation/batch017-offsets.json",
+  "ui_report": "reports/validation/ui017-offsets.json"
+}

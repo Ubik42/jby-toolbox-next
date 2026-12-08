@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "passed": [
+    "all201-registered-forms-help-sources-and-callables",
+    "native-next-and-previous-switch-frame-buttons",
+    "native-select-both-constraint-and-snap",
+    "interval-table-and-proportional-colored-bar-data",
+    "chinese-pyside6-colored-parent-timeline-render",
+    "native-repair-button-removes-retimed-switch-pop"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null,
+  "timeline_geometry": [
+    1325,
+    92,
+    true
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "status": "scene-and-gui-validated",
+  "source_ids": [
+    "36640bee7f95",
+    "9ccd0726928f",
+    "b305c24b58c2",
+    "64e2a8805552"
+  ],
+  "fully_read_sources": 4,
+  "fully_read_lines": 7442,
+  "implemented_sources": [
+    "36640bee7f95",
+    "9ccd0726928f",
+    "b305c24b58c2",
+    "64e2a8805552"
+  ],
+  "read_unimplemented_sources": [],
+  "files": [
+    {
+      "source_id": "36640bee7f95",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/BB控制器创建工具.mel",
+      "sha256": "145d0cf8e239e7391ec6b507c72db6cf2d2687f2ee7668ed0606f055f06d6c6d",
+      "lines": 712,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          712
+        ]
+      ]
+    },
+    {
+      "source_id": "9ccd0726928f",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/JT_Controller_Tools_Ver_2.0.py",
+      "sha256": "241cc9888aee4b3bbf4ab0ae94bf4da2b6d998522049cded56962448dd7324b4",
+      "lines": 1244,
+      "encoding": "utf-8-sig",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          1244
+        ]
+      ]
+    },
+    {
+      "source_id": "b305c24b58c2",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/KK牌控制器创建工具.mel",
+      "sha256": "5977437014cba0d12f5b5dd4b2f40a84864110c210bdc50adfb86ad0e1b77fad",
+      "lines": 2086,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          2086
+        ]
+      ]
+    },
+    {
+      "source_id": "64e2a8805552",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/mz控制器工具.py",
+      "sha256": "58f5f2fbc7aa23dc2dfc3073530767b2a34a00f8efb816452e0cd1bf6b83f974",
+      "lines": 3400,
+      "encoding": "utf-8-sig",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          3400
+        ]
+      ],
+      "structure_audit": "reports/source-audit/mz-controller-structure.json"
+    }
+  ],
+  "partial_sources": [],
+  "remaining_full_read_sources": [],
+  "partially_implemented_sources": []
+}

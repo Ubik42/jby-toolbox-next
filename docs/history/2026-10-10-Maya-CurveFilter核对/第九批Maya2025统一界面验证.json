@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-39-forms-and-default-values",
+    "generation-buttons-RP-with-FK-and-spring-IK-only-with-undo-redo",
+    "matching-configuration-button-undo-restores-node-set-and-redo-restores-guides",
+    "internal-configuration-keyed-match-buttons-and-undo-redo",
+    "start-and-stop-service-buttons",
+    "external-ordered-source-loading-custom-attribute-and-match-buttons",
+    "automatic-service-survives-window-close-and-scene-reopen",
+    "stop-service-keeps-foreign-jobs-and-disables-automatic-match"
+  ]
+}

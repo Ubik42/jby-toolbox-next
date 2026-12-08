@@ -1,0 +1,79 @@
+{
+  "status": "passed-final-attempt",
+  "all_processes_exited": true,
+  "standalone_initial_issue": "Native polyOptions writes did not restore size/visibility on Undo; direct shape attributes fixed this.",
+  "gui_attempts": [
+    {
+      "attempt": 1,
+      "pid": 46596,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 45, in run\n    m,s,k,j=fixture();cmds.select(m);cmds.artAttrSkinPaintCtx('inspectionPaint');cmds.artAttrSkinPaintCtx('inspectionPaint',e=True,paintattrselected='skinCluster.'+k+'.weights',influence=j[2]);cmds.setToolTo('inspectionPaint');cmds.artAttrSkinPaintCtx('inspectionPaint',e=True,opacity=.32,radius=.81);app.processEvents();old=read(k,s);before=ids();cmds.flushUndo();clean_unused_influences(nodes=[m]);assert read(k,s)[0]==j[:2] and cmds.currentCtx()=='inspectionPaint';assert cmds.ls(cmds.listConnections(k+'.paintTrans',s=True,d=False) or [],long=True)==[j[0]];equal(cmds.getAttr(k+'.paintWeights'),[.21]*9);cmds.undo();assert ids()==before and read(k,s)[0]==j;assert cmds.ls(cmds.listConnections(k+'.paintTrans',s=True,d=False) or [],long=True)==[j[2]];equal(read(k,s)[1],old[1]);cmds.redo();assert read(k,s)[0]==j[:2] and cmds.currentCtx()=='inspectionPaint';assert abs(cmds.artAttrSkinPaintCtx('inspectionPaint',q=True,opacity=True)-.32)<1e-6\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "attempt": 2,
+      "pid": 10256,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 49, in run\n    assert report['paint_after']['target']==[j[0]],report['paint_after']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'context': 'inspectionPaint', 'klass': 'artAttr', 'nodes': '|body|bodyShape |body|bodyShape skinCluster1', 'target': [], 'weights': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}\n"
+    },
+    {
+      "attempt": 3,
+      "pid": 33208,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 51, in run\n    cmds.undo();report['paint_undo']=paint_state();assert ids()==before and read(k,s)[0]==j\n                                                                            ^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "attempt": 4,
+      "pid": 46356,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 51, in run\n    cmds.undo();report['paint_undo']=paint_state();report['undo_influences']=read(k,s)[0];report['undo_uuid_diff']=[sorted(ids()-before),sorted(before-ids())];assert ids()==before and read(k,s)[0]==j,(report['undo_influences'],report['undo_uuid_diff'])\n                                                                                                                                                                                        ^^^^^^^^^^^^^^^\nAssertionError: (['|bone0', '|bone1'], [[], []])\n"
+    },
+    {
+      "attempt": 5,
+      "pid": 44476,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 47, in run\n    report['paint_before']=paint_state();clean_unused_influences(nodes=[m]);report['paint_after']=paint_state();report['undo_name']=cmds.undoInfo(q=True,undoName=True)\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\skin_inspection.py\", line 36, in clean_unused_influences\n    cmds.select(selected,replace=True) if selected else cmds.select(clear=True);finish_paint(painting);_highlight_bookend(highlight)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\skin_presets.py\", line 29, in finish_paint\n    _paint_bookend('end',skin,shape,joint if joint in joints else joints[0],context)\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\skin_lod.py\", line 176, in _paint_bookend\n    cmds.ubikLodPaintState(phase,cmds.ls(skin,uuid=True)[0],cmds.ls(shape,uuid=True)[0],context,cmds.ls(joint,uuid=True)[0])\n  File \"<string>\", line 2, in ubikLodPaintState\nRuntimeError: AttributeError: file D:/3D/_tools/_DCC/maya-unified-tools/src/ubik_maya_tools/host/lod_paint_command.py line 28: type object 'OpenMaya.MGlobal' has no attribute 'executeCommand'\n\n"
+    },
+    {
+      "attempt": 6,
+      "pid": 19964,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 51, in run\n    cmds.undo();report['paint_undo']=paint_state();report['undo_influences']=read(k,s)[0];report['undo_uuid_diff']=[sorted(ids()-before),sorted(before-ids())];assert ids()==before and read(k,s)[0]==j,(report['undo_influences'],report['undo_uuid_diff'])\n                                                                                                                                                                                        ^^^^^^^^^^^^^^^\nAssertionError: (['|bone0', '|bone1'], [[], []])\n"
+    },
+    {
+      "attempt": 7,
+      "pid": 13016,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 51, in run\n    cmds.undo();report['paint_undo']=paint_state();report['undo_influences']=read(k,s)[0];report['undo_uuid_diff']=[sorted(ids()-before),sorted(before-ids())];assert ids()==before and read(k,s)[0]==j,(report['undo_influences'],report['undo_uuid_diff'])\n                                                                                                                                                                                        ^^^^^^^^^^^^^^^\nAssertionError: (['|bone0', '|bone1'], [[], []])\n"
+    },
+    {
+      "attempt": 8,
+      "pid": 42168,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 53, in run\n    equal(read(k,s)[1],old[1]);cmds.redo();report['paint_redo']=paint_state();assert read(k,s)[0]==j[:2] and cmds.currentCtx()=='inspectionPaint';assert abs(cmds.artAttrSkinPaintCtx('inspectionPaint',q=True,opacity=True)-.32)<1e-6\n                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "attempt": 9,
+      "pid": 38544,
+      "status": "passed",
+      "error": ""
+    },
+    {
+      "attempt": 10,
+      "pid": 26428,
+      "status": "passed"
+    },
+    {
+      "attempt": 11,
+      "pid": 46292,
+      "status": "failed",
+      "error": "Traceback (most recent call last):\n  File \"D:/3D/_tools/_DCC/maya-unified-tools/validation/gui015-inspection.py\", line 45, in run\n    m,s,k,j=fixture();cmds.rename(j[0],'骨骼甲');j=read(k,s)[0];cmds.select(m);cmds.connectAttr(j[2]+'.message',k+'.paintTrans',force=True);write_weights(k,s,read(k,s)[1]);cmds.artAttrSkinPaintCtx('inspectionPaint',whichTool='skinWeights');cmds.setToolTo('inspectionPaint');cmds.artAttrSkinPaintCtx('inspectionPaint',e=True,paintattrselected='skinCluster.'+k+'.paintWeights',influence=j[2],opacity=.32,radius=.81);app.processEvents();old=read(k,s);before=ids();cmds.flushUndo()\n                      ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: 新名称包含无效字符: 骨骼甲\n\n"
+    },
+    {
+      "attempt": 12,
+      "pid": 26256,
+      "status": "passed",
+      "error": ""
+    }
+  ],
+  "final_scope": "Namespace-qualified surviving influence, active/native paint target, Undo/Redo, and neutral tool preservation"
+}

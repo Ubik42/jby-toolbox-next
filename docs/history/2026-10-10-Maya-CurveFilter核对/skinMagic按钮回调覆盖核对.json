@@ -1,0 +1,931 @@
+{
+  "source_id": "47347b6fa191",
+  "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+  "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+  "legacy_executed": false,
+  "scope": "All 61 XML button callbacks; existing entry reports establish action coverage, not full legacy interaction parity.",
+  "callback_count": 61,
+  "mapped_functional_callbacks": 54,
+  "administrative_scope_decisions": 7,
+  "callbacks": [
+    {
+      "widget": "donatePayPal_button",
+      "callback": "donatePayPal_buttonCmd",
+      "source_line": 583,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Author donation link retained as provenance; no donation UI requested.",
+      "validation_reports": []
+    },
+    {
+      "widget": "w1_button",
+      "callback": "setWeight1Cmd",
+      "source_line": 307,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "copyWeight_button",
+      "callback": "copyWeightCmd",
+      "source_line": 319,
+      "new_tools": [
+        "weight.copy_vertex"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "plusWeight_button",
+      "callback": "plusWeightCmd",
+      "source_line": 313,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "setWeight_button",
+      "callback": "setWeightFromValueCmd",
+      "source_line": 310,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w025_button",
+      "callback": "setWeight025Cmd",
+      "source_line": 295,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "shrink_button",
+      "callback": "shrinkSelectionCmd",
+      "source_line": 271,
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "kind": "mapped-action",
+      "note": "Use mode=shrink",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "grow_button",
+      "callback": "growSelectionCmd",
+      "source_line": 274,
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "kind": "mapped-action",
+      "note": "Use mode=grow",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "pasteWeight_button",
+      "callback": "pasteWeightCmd",
+      "source_line": 322,
+      "new_tools": [
+        "weight.paste_vertex"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "w01_button",
+      "callback": "setWeight01Cmd",
+      "source_line": 292,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w05_button",
+      "callback": "setWeight05Cmd",
+      "source_line": 298,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "ring_button",
+      "callback": "ringSelectionCmd",
+      "source_line": 283,
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "kind": "mapped-action",
+      "note": "Use mode=ring",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "minusWeight_button",
+      "callback": "minusWeightCmd",
+      "source_line": 316,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w09_button",
+      "callback": "setWeight09Cmd",
+      "source_line": 304,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w075_button",
+      "callback": "setWeight075Cmd",
+      "source_line": 301,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "w0_button",
+      "callback": "setWeight0Cmd",
+      "source_line": 289,
+      "new_tools": [
+        "weight.set"
+      ],
+      "kind": "mapped-action",
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "removeBone_button",
+      "callback": "removeBoneCmd",
+      "source_line": 337,
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "kind": "mapped-display-controls",
+      "note": "Original functions only add existing zero-weight influences to the displayed list or hide zero rows; they do not register or remove actual skinCluster influences. Unified filters expose registered zero influences, positive rows, explicit influences and case-insensitive names.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "addBone_button",
+      "callback": "addBoneCmd",
+      "source_line": 334,
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "kind": "mapped-display-controls",
+      "note": "Original functions only add existing zero-weight influences to the displayed list or hide zero rows; they do not register or remove actual skinCluster influences. Unified filters expose registered zero influences, positive rows, explicit influences and case-insensitive names.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "element_button",
+      "callback": "elementSelectionCmd",
+      "source_line": 277,
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "kind": "mapped-action",
+      "note": "Use mode=element",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "wave_button",
+      "callback": "waveSelectionCmd",
+      "source_line": 280,
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "kind": "mapped-action",
+      "note": "Use mode=wave",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "relax_button",
+      "callback": "relaxWeightCmd",
+      "source_line": 325,
+      "new_tools": [
+        "weight.smooth"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-smooth.json",
+        "reports/validation/ui015-smooth.json"
+      ]
+    },
+    {
+      "widget": "reSkinLoadBone_button",
+      "callback": "reSkinPickBoneCmd",
+      "source_line": 553,
+      "new_tools": [
+        "weight.hold_rebind"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "widget": "reSkinApply_button",
+      "callback": "reSkinCmd",
+      "source_line": 556,
+      "new_tools": [
+        "weight.rebind"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "widget": "export_button",
+      "callback": "exportVtxWeightCmd",
+      "source_line": 385,
+      "new_tools": [
+        "weight.export"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "widget": "import_button",
+      "callback": "importVtxWeightCmd",
+      "source_line": 388,
+      "new_tools": [
+        "weight.import"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "widget": "Normalize_button",
+      "callback": "normalizeWeightCmd",
+      "source_line": 382,
+      "new_tools": [
+        "weight.normalize"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "mirrorWeight_button",
+      "callback": "mirrorWeightCmd",
+      "source_line": 349,
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "widget": "swap_button",
+      "callback": "swapWeightCmd",
+      "source_line": 352,
+      "new_tools": [
+        "weight.swap"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "swapLoadBoneA_pushButton",
+      "callback": "swapLoadBoneACmd",
+      "source_line": 355,
+      "new_tools": [
+        "weight.swap"
+      ],
+      "kind": "mapped-parameter-loader",
+      "note": "Workbench source loaders populate influence_a / influence_b.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "swapLoadBoneB_pushButton",
+      "callback": "swapLoadBoneBCmd",
+      "source_line": 358,
+      "new_tools": [
+        "weight.swap"
+      ],
+      "kind": "mapped-parameter-loader",
+      "note": "Workbench source loaders populate influence_a / influence_b.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "pruneWeight_button",
+      "callback": "pruneWeightCmd",
+      "source_line": 346,
+      "new_tools": [
+        "weight.prune"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "source_Vtx_button",
+      "callback": "loadSourceVtxCmd",
+      "source_line": 652,
+      "new_tools": [
+        "weight.hold_sources"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "warp_button",
+      "callback": "copyClosestVtxCmd",
+      "source_line": 667,
+      "new_tools": [
+        "weight.nearest"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "checkInflunce_button",
+      "callback": "checkInfluenceCmd",
+      "source_line": 439,
+      "new_tools": [
+        "weight.check_count"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "widget": "weightBone_button",
+      "callback": "selectWeightedBoneCmd",
+      "source_line": 647,
+      "new_tools": [
+        "weight.select_influences"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "widget": "vertexSize_button",
+      "callback": "vertexSizeCmd",
+      "source_line": 343,
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "widget": "transferWeight_button",
+      "callback": "transferWeightCmd",
+      "source_line": 361,
+      "new_tools": [
+        "skin.copy"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "widget": "renameMake_Button",
+      "callback": "renameMakeCmd",
+      "source_line": 448,
+      "new_tools": [
+        "name.rename"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "lodSource_pushButton",
+      "callback": "lodSourceMeshButtonCmd",
+      "source_line": 391,
+      "new_tools": [
+        "weight.lod_add"
+      ],
+      "kind": "mapped-parameter-loader",
+      "note": "Workbench source loader sets the source model.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodTarget_pushButton",
+      "callback": "lodTargetMeshButtonCmd",
+      "source_line": 394,
+      "new_tools": [
+        "weight.lod_receiver"
+      ],
+      "kind": "mapped-parameter-loader",
+      "note": "Workbench receiver loader records the recipient.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodAdd_pushButton",
+      "callback": "lodAddButtonCmd",
+      "source_line": 397,
+      "new_tools": [
+        "weight.lod_add"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodRemove_pushButton",
+      "callback": "lodRemoveButtonCmd",
+      "source_line": 400,
+      "new_tools": [
+        "weight.lod_remove"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodSave_pushButton",
+      "callback": "lodSaveButtonCmd",
+      "source_line": 409,
+      "new_tools": [
+        "weight.lod_save"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodLoad_pushButton",
+      "callback": "lodLoadButtonCmd",
+      "source_line": 412,
+      "new_tools": [
+        "weight.lod_load"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodClear_pushButton",
+      "callback": "lodClearButtonCmd",
+      "source_line": 406,
+      "new_tools": [
+        "weight.lod_clear"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "widget": "lodRefresh_pushButton",
+      "callback": "lodRefreshButtonCmd",
+      "source_line": 403,
+      "new_tools": [
+        "weight.lod_inspect"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "widget": "lodMake_Button",
+      "callback": "lodMakeButtonCmd",
+      "source_line": 418,
+      "new_tools": [
+        "weight.lod_apply"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton",
+      "callback": "removeUnknowNodeButtonCmd",
+      "source_line": 256,
+      "new_tools": [
+        "scene.remove_unknown"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_3",
+      "callback": "meshCleanUpButtonCmd",
+      "source_line": 259,
+      "new_tools": [
+        "mesh.prepare"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_4",
+      "callback": "bindSkinPlusButtonCmd",
+      "source_line": 262,
+      "new_tools": [
+        "skin.bind_hierarchy",
+        "skin.bind_source"
+      ],
+      "kind": "mapped-action",
+      "note": "Original selection-dependent presets are explicit workbench entries.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json"
+      ]
+    },
+    {
+      "widget": "deformerWeb_button",
+      "callback": "deformerWebCmd",
+      "source_line": 478,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Original third-party deformer documentation link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "deformerOK_button",
+      "callback": "deformerOKCmd",
+      "source_line": 475,
+      "new_tools": [
+        "animation.deformer_sequence"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "widget": "pushButton_5",
+      "callback": "goShelfCmd",
+      "source_line": 540,
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/ui015-shelf-render.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_6",
+      "callback": "cleanAttrButtonCmd",
+      "source_line": 268,
+      "new_tools": [
+        "joint.clear_custom"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "scaleButton",
+      "callback": "scaleJointButtonCmd",
+      "source_line": 265,
+      "new_tools": [
+        "joint.scale_positions"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "widget": "misc_runButton_5",
+      "callback": "meshCleanWeightlessBoneCmd",
+      "source_line": 644,
+      "new_tools": [
+        "weight.clean_unused"
+      ],
+      "kind": "mapped-action",
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "widget": "link_pushButton",
+      "callback": "linkinCmd",
+      "source_line": 442,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Author LinkedIn link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "miscUpdate_pushButton",
+      "callback": "updatePageCmd",
+      "source_line": 605,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Original author download link retained below; unified installation is maintained by this project.",
+      "validation_reports": []
+    },
+    {
+      "widget": "vimeo_pushButton",
+      "callback": "youtubeCmd",
+      "source_line": 567,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Original tutorial link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "bilibili_pushButton",
+      "callback": "bilibiliCmd",
+      "source_line": 559,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Original Chinese tutorial link retained below.",
+      "validation_reports": []
+    },
+    {
+      "widget": "language_button",
+      "callback": "languageCmd",
+      "source_line": 543,
+      "new_tools": [],
+      "kind": "administrative-scope-decision",
+      "note": "Unified UI uses simplified Chinese; original language callback overwrites the legacy UI and re-executes the old script.",
+      "validation_reports": []
+    }
+  ],
+  "validated_workflows": [
+    {
+      "name": "automatic selection and scene-open refresh",
+      "source_lines": [
+        1056,
+        1084,
+        1267,
+        1365,
+        4406,
+        4409,
+        4422,
+        4427
+      ],
+      "status": "scene-and-gui-validated",
+      "reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "influence-list interaction and vertex-selection priority",
+      "source_lines": [
+        1150,
+        1167,
+        1392,
+        1455,
+        1855,
+        1902
+      ],
+      "status": "scene-and-gui-validated",
+      "reports": [
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    }
+  ],
+  "all_control_audit_report": "reports/source-audit/skinmagic-ui-control-coverage.json",
+  "function_audit_report": "reports/source-audit/skinmagic-function-coverage.json",
+  "remaining_workflows": [
+    {
+      "name": "renderer-specific materials",
+      "status": "pending-compatible-plugin",
+      "reason": "Native Maya2025 lookdevKit nodes are verified; compatible Arnold and other renderer plugins are unavailable in this installation."
+    }
+  ],
+  "source_implementation_complete": false,
+  "author_links": {
+    "donation": "https://www.paypal.me/Yanbin",
+    "profile": "https://ca.linkedin.com/in/baiyanbin",
+    "download": "https://animbai.com/category/download/",
+    "tutorial": "https://animbai.com/2017/10/14/skintools-tutorials/",
+    "chinese_tutorial": "https://animbai.com/zh/2017/10/14/skintools-tutorials/",
+    "deformer": "http://www.creativecrash.com/maya/script/deformer-to-blendshape"
+  }
+}

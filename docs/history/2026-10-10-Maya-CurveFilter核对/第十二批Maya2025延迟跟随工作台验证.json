@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-56-forms-and-defaults",
+    "wind-delay-layer-debug-button-real-static-chain-motion-time-restore-full-undo-redo",
+    "cleanup-button-preserves-baked-animation-and-restores-debug-with-undo",
+    "empty-selection-error-and-many-options-narrow-scroll"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

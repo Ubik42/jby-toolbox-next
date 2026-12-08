@@ -1,0 +1,84 @@
+{
+  "final_status": "passed",
+  "attempts": {
+    "batch017-anchor-attempt1.json": {
+      "status": "failed",
+      "passed": [
+        "world-anchor-frame-zero-current-time-selection-and-full-undo-redo",
+        "all-six-rotation-orders-pivots-rotate-axis-joint-orientation-and-live-scale-compensation",
+        "animated-driver-translation-rotation-scale-relative-mode-and-original-multiplication-mode",
+        "offset-parent-matrix-and-inherits-transform-disabled"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 48, in <module>\n    p,n=fixture(joint);expected={p:matrix(p,0),n:matrix(n,0)};apply([n,p])\n                                                              ^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 23, in apply\n    def apply(nodes=None,**kwargs):return tool.anchor_transforms(nodes=nodes,range_mode='manual',start=0,end=4,**kwargs)\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\anchor_transform.py\", line 222, in anchor_transforms\n    raise RuntimeError('固定后的场景矩阵未达到计算结果，本次修改已恢复：'+node)\nRuntimeError: 固定后的场景矩阵未达到计算结果，本次修改已恢复：|parent|foot\n"
+    },
+    "batch017-anchor-attempt2.json": {
+      "status": "failed",
+      "passed": [
+        "world-anchor-frame-zero-current-time-selection-and-full-undo-redo",
+        "all-six-rotation-orders-pivots-rotate-axis-joint-orientation-and-live-scale-compensation",
+        "animated-driver-translation-rotation-scale-relative-mode-and-original-multiplication-mode",
+        "offset-parent-matrix-and-inherits-transform-disabled",
+        "parent-child-batch-topological-compensation-including-selected-joint-parent-scale",
+        "selected-ancestor-through-unselected-intermediate-transform",
+        "locked-channel-full-preflight-and-explicit-partial-anchor",
+        "partially-editable-selected-parent-uses-actual-matrix-for-child",
+        "constraint-input-kept-and-explicit-skip-writes-only-editable-channels",
+        "meter-and-radian-channel-conversion"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 57, in <module>\n    p,n=fixture();cmds.setKeyframe(p,at='sx',time=4,value=-1);rejected(lambda:apply([n]));report['passed'].append('singular-intermediate-scale-preflight')\n                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 16, in rejected\n    raise AssertionError('expected rejection')\nAssertionError: expected rejection\n"
+    },
+    "batch017-anchor-attempt3.json": {
+      "status": "failed",
+      "passed": [
+        "world-anchor-frame-zero-current-time-selection-and-full-undo-redo",
+        "all-six-rotation-orders-pivots-rotate-axis-joint-orientation-and-live-scale-compensation",
+        "animated-driver-translation-rotation-scale-relative-mode-and-original-multiplication-mode",
+        "offset-parent-matrix-and-inherits-transform-disabled",
+        "parent-child-batch-topological-compensation-including-selected-joint-parent-scale",
+        "selected-ancestor-through-unselected-intermediate-transform",
+        "locked-channel-full-preflight-and-explicit-partial-anchor",
+        "partially-editable-selected-parent-uses-actual-matrix-for-child",
+        "constraint-input-kept-and-explicit-skip-writes-only-editable-channels",
+        "meter-and-radian-channel-conversion"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 57, in <module>\n    p,n=fixture();cmds.setKeyframe(p,at='sx',time=2,value=0);rejected(lambda:apply([n]));report['passed'].append('singular-intermediate-scale-preflight')\n                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 16, in rejected\n    raise AssertionError('expected rejection')\nAssertionError: expected rejection\n"
+    },
+    "batch017-anchor-attempt4.json": {
+      "status": "failed",
+      "passed": [
+        "world-anchor-frame-zero-current-time-selection-and-full-undo-redo",
+        "all-six-rotation-orders-pivots-rotate-axis-joint-orientation-and-live-scale-compensation",
+        "animated-driver-translation-rotation-scale-relative-mode-and-original-multiplication-mode",
+        "offset-parent-matrix-and-inherits-transform-disabled",
+        "parent-child-batch-topological-compensation-including-selected-joint-parent-scale",
+        "selected-ancestor-through-unselected-intermediate-transform",
+        "locked-channel-full-preflight-and-explicit-partial-anchor",
+        "partially-editable-selected-parent-uses-actual-matrix-for-child",
+        "constraint-input-kept-and-explicit-skip-writes-only-editable-channels",
+        "meter-and-radian-channel-conversion",
+        "singular-intermediate-scale-preflight",
+        "mirrored-negative-scale-world-matrix",
+        "required-shear-cannot-be-silently-discarded",
+        "driver-descendant-cycle-preflight",
+        "fractional-sampling-removes-stale-interior-subframes-and-preserves-outside-keys",
+        "negative-playback-range-inclusive-end",
+        "mid-write-failure-restores-original-curves-node-identities-and-animation",
+        "referenced-rig-new-local-animation-and-undo"
+      ],
+      "legacy_executed": false,
+      "host": "Maya2025-standalone",
+      "error": "Traceback (most recent call last):\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 78, in <module>\n    before={(t,flag):cmds.keyTangent(n,at='tx',q=True,time=(t,t),**{flag:True}) for t,flags in [(0,['inAngle','inWeight']),(4,['outAngle','outWeight'])] for flag in flags};apply([n])\n                                                                                                                                                                            ^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\validation\\batch017-anchor.py\", line 23, in apply\n    def apply(nodes=None,**kwargs):return tool.anchor_transforms(nodes=nodes,range_mode='manual',start=0,end=4,**kwargs)\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\features\\anchor_transform.py\", line 227, in anchor_transforms\n    cmds.setKeyframe(node,attribute=attr,time=time,value=value,\nRuntimeError: 不能将入切线设置为固定。使用自动、钳制、快速、平坦、线性、高原、慢速、样条线或立即阶跃。\n\n"
+    }
+  },
+  "corrections": [
+    "Read compound inverseScale connections for selected joint parents",
+    "Detect zero scale before Maya matrix clamping",
+    "Apply fixed boundary tangent parameters with keyTangent after key creation"
+  ]
+}

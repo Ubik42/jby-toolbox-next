@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "passed": [
+    "all197-registered-tools-form-help-provenance-callable",
+    "prepare-form-click-native-hierarchy-and-undo",
+    "target-loader-attach-button-world-pose",
+    "inspection-displays-active-target-and-keyframes",
+    "detach-button-shows-free-space",
+    "chinese-pyside6-space-switch-render"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null,
+  "detach_status": "已解除 1 个控制器的附着。",
+  "detach_native": {
+    "control": "|handControl_PH|handControl_SN|handControl",
+    "handle": "|handControl_PH",
+    "snap": "|handControl_PH|handControl_SN",
+    "constraint": "|handControl_PH|ubikSpaceParentConstraint",
+    "active_targets": [],
+    "targets": [
+      {
+        "target": "movingPlatform",
+        "weight": 0.0,
+        "key_times": [
+          1.0,
+          5.0
+        ]
+      }
+    ]
+  },
+  "detach_inspection": [
+    "当前父级：自由状态"
+  ]
+}

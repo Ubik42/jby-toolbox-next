@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "resolved_tools": 124,
+  "forms": 124,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "remaining_unmapped_sources": 167,
+  "mapping_rows": 137,
+  "reading_rows": 59,
+  "scene_groups": 18,
+  "gui_groups": 8,
+  "bezier_regression_groups": 12,
+  "gui_process_id": 46308,
+  "gui_process_exited": true,
+  "source_execution": false,
+  "batch_status": "in-progress-partially-scene-and-gui-validated",
+  "next_step": "Continue skinMagic native brush smoothing, safe weight export/import, partial mirror and closest-vertex workflows; read actual SkinningTools v4 package and fixed v5 upstream, compare reusable Maya2025/PySide6 implementations and licenses before integration",
+  "gui_attempt_process_ids": [
+    20516,
+    20688,
+    34484,
+    41080,
+    46308
+  ],
+  "all_gui_attempt_processes_exited": true
+}

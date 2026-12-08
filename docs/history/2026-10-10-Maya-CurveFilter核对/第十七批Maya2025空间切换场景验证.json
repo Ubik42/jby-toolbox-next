@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "checks": [
+    "prepare preserves animated control and hierarchy",
+    "first attach preserves preceding keys and current world pose",
+    "attached control follows driver",
+    "retarget to second driver keeps pose and records two weights",
+    "detach returns free space and undo redo restore weights",
+    "joint orient rotate axis and driver rotation preserve switch pose",
+    "two namespaced controls switch in one undo group",
+    "driver descendant rejected before scene writes",
+    "injected key failure rolls back hierarchy constraint and keys",
+    "same-frame attach detach overwrites existing step key and undoes",
+    "rotation-only rig locks parent-handle translation axes",
+    "prepared referenced rig accepts local constraint edits and undo"
+  ],
+  "maya_version": "2025",
+  "legacy_executed": false
+}

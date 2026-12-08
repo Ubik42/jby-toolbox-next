@@ -1,0 +1,78 @@
+{
+  "status": "fully-read-and-mapped",
+  "source_ids": [
+    "3d9013aeefa7",
+    "df7cc0569966",
+    "f2b3a349bc73",
+    "d637f4463cae"
+  ],
+  "fully_read_sources": 4,
+  "fully_read_lines": 3496,
+  "implemented_sources": [
+    "3d9013aeefa7",
+    "df7cc0569966",
+    "f2b3a349bc73",
+    "d637f4463cae"
+  ],
+  "read_unimplemented_sources": [],
+  "files": [
+    {
+      "source_id": "3d9013aeefa7",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/混合变形目标模型镜像工具.mel",
+      "sha256": "2a7ffe6b390a8be51a551a5d82e5bb11be0d2fa0128b6cfeb2ec90dcc05150fb",
+      "lines": 744,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          744
+        ]
+      ]
+    },
+    {
+      "source_id": "df7cc0569966",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/表情镜像工具.mel",
+      "sha256": "593bbf763e76f10362e3d4f5467361db0be08b987b9c25538a8d0a82ae1511a8",
+      "lines": 1179,
+      "encoding": "utf-8",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          1179
+        ]
+      ]
+    },
+    {
+      "source_id": "f2b3a349bc73",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/blendDivider_ver_1.0.py",
+      "sha256": "f97907549d31fe2d2235d065eb65f2ea8ede0d6b25f645244e5fd0b70a990cb0",
+      "lines": 692,
+      "encoding": "utf-8",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          692
+        ]
+      ]
+    },
+    {
+      "source_id": "d637f4463cae",
+      "path": "MST5_2022_07_29_11_03_06/resource/tools/animate8/绑定/模型蒙皮修型工具.mel",
+      "sha256": "002e7d639495a2889d4d2afa8b0c609ed5b5b2d9f240f4b3a4a119dfb67c95cb",
+      "lines": 881,
+      "encoding": "gb18030",
+      "fully_read": true,
+      "read_ranges": [
+        [
+          1,
+          881
+        ]
+      ]
+    }
+  ],
+  "partial_sources": [],
+  "unread_sources": []
+}

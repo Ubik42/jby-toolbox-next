@@ -1,0 +1,85 @@
+{
+  "plugin": "lookdevKit",
+  "types": {
+    "channels": [
+      "drawdb/shader/operation/channels:swatch/File:utility/color"
+    ],
+    "floatComposite": [
+      "drawdb/shader/operation/floatComposite:swatch/File:utility/scalar"
+    ],
+    "colorComposite": [
+      "drawdb/shader/operation/colorComposite:swatch/File:utility/color"
+    ],
+    "floatCondition": [
+      "drawdb/shader/operation/floatCondition:swatch/File:utility/scalar"
+    ],
+    "colorCondition": [
+      "drawdb/shader/operation/colorCondition:swatch/File:utility/color"
+    ],
+    "floatConstant": [
+      "drawdb/shader/operation/floatConstant:swatch/File:utility/scalar"
+    ],
+    "colorConstant": [
+      "drawdb/shader/operation/colorConstant:swatch/Texture:utility/color"
+    ],
+    "floatCorrect": [
+      "drawdb/shader/operation/floatCorrect:swatch/File:utility/scalar"
+    ],
+    "colorCorrect": [
+      "drawdb/shader/operation/colorCorrect:swatch/File:utility/color"
+    ],
+    "floatLogic": [
+      "drawdb/shader/operation/floatLogic:swatch/File:utility/color"
+    ],
+    "colorLogic": [
+      "drawdb/shader/operation/colorLogic:swatch/File:utility/scalar"
+    ],
+    "floatMask": [
+      "drawdb/shader/operation/floatMask:swatch/File:utility/scalar"
+    ],
+    "colorMask": [
+      "drawdb/shader/operation/colorMask:swatch/File:utility/color"
+    ],
+    "floatMath": [
+      "drawdb/shader/operation/floatMath:swatch/File:utility/scalar"
+    ],
+    "colorMath": [
+      "drawdb/shader/operation/colorMath:swatch/File:utility/color"
+    ],
+    "unpremultiply": [
+      "drawdb/shader/operation/unpremultiply:swatch/File:utility/color"
+    ],
+    "premultiply": [
+      "drawdb/shader/operation/premultiply:swatch/File:utility/color"
+    ],
+    "simplexNoise": [
+      "drawdb/shader/texture/2d/simplexNoise:texture/2d"
+    ]
+  },
+  "recognized": [
+    "channels",
+    "floatComposite",
+    "colorComposite",
+    "floatCondition",
+    "colorCondition",
+    "floatConstant",
+    "colorConstant",
+    "floatCorrect",
+    "colorCorrect",
+    "floatLogic",
+    "colorLogic",
+    "floatMask",
+    "colorMask",
+    "floatMath",
+    "colorMath",
+    "unpremultiply",
+    "premultiply",
+    "simplexNoise"
+  ],
+  "maya": "2025",
+  "plugin_path": "C:/Program Files/Autodesk/Maya2025/bin/plug-ins/lookdevKit.mll",
+  "arnold_2024_module": "C:/Program Files/Autodesk/Arnold/maya2024/mtoa.mod",
+  "arnold_2025_binary_found": false,
+  "old_binary_loaded": false,
+  "validation_report": "reports/validation/batch015-shelf-render.json"
+}

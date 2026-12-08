@@ -1,0 +1,12 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "passed",
+  "passed": [
+    "all-36-forms-and-default-values",
+    "ik-control-button-both-methods-and-undo",
+    "single-ik-form-real-stretch-node-network-and-undo",
+    "rotation-and-scale-source-fields-buttons-and-undo",
+    "twist-count-rebuild-and-both-undos",
+    "scalar-vector-and-clone-connect-forms-button-values-and-undo"
+  ]
+}

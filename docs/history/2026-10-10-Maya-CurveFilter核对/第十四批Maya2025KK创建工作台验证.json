@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-108-form-registration-defaults-source-help",
+    "28-shape-choice-values-both-upper-group-checkbox-modes-56-real-create-button-and-undo",
+    "source-data-default-and-explicit-procedural-multiple-shape-choice-five-cases-and-undo",
+    "explicit-original-data-path-exact-hand-cvs-missing-data-no-write-geometry-choice-field-enabling-independent-mode",
+    "multiple-target-selection-average-pose-custom-name-size-root-color-channel-fields-and-undo",
+    "created-hand-real-freeze-mirror-combine-buttons-chained-workflow-and-undo",
+    "invalid-name-error-no-write-narrow-layout-two-digit-numeric-text-visible-native-widget-render"
+  ],
+  "source_contour_parity": "exact-data-validated-in-batch014-kk-source-data",
+  "procedural_contour_parity": "optional-independent-variant-differs",
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

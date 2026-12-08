@@ -1,0 +1,19 @@
+{
+  "batch": "007-bezier-weight-system",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "cubic-inverse-known-polynomial-values-and-bounded-endpoints",
+    "spine-numeric-weights-preserved-locked-mass-selection-bulk-undo-and-redo",
+    "belt-numeric-weights-preserved-locked-mass-selection-bulk-undo-and-redo",
+    "brow-numeric-weights-preserved-locked-mass-selection-bulk-undo-and-redo",
+    "cloth-numeric-weights-preserved-locked-mass-selection-bulk-undo-and-redo",
+    "eye-numeric-weights-preserved-locked-mass-selection-bulk-undo-and-redo",
+    "joint-projection-explicit-and-native-painted-target-paint-buffer-one-donor-real-deformation-and-undo",
+    "native-rich-soft-selection-no-geometry-moves-preserved-settings-weights-and-undo",
+    "invalid-radius-and-disconnected-eye-topology-terminate-without-weight-change",
+    "sparse-influence-logical-indices-protected-mass-undo-and-cached-weight-plug-lock-preflight",
+    "same-named-replacement-scene-uuid-preflight-prevents-stale-live-write",
+    "cloth-and-eye-retain-original-support-for-one-editable-influence"
+  ]
+}

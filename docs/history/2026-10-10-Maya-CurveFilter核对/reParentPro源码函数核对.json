@@ -1,0 +1,211 @@
+{
+  "source_id": "8bee2fc3bc40",
+  "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/reParentPro.mel",
+  "sha256": "33c1369f6ae2a00926a84996088c2d7401ff79f0d6140f2bb8bf1a9a802623ba",
+  "source_lines": 1361,
+  "full_text_read": true,
+  "declarations_count": 13,
+  "author": "Dmitrii Kolpakov",
+  "source_version": "1.5.1 (2020)",
+  "source_license": "Header contains copyright but no open-source grant. Do not copy source into production.",
+  "upstream": {
+    "url": "https://dkolpakov.gumroad.com/l/reParentPro",
+    "listed_version": "2.6.7",
+    "license": "paid EULA with separate seat/freelancer options",
+    "listed_maya_versions": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "maya_2025_claim_confirmed": false,
+    "downloaded_or_executed": false
+  },
+  "dependencies": {
+    "source_mel_imports": [],
+    "metadata_file": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/data/reParentPro.inf",
+    "metadata_executed": false
+  },
+  "ui_lines": [
+    1,
+    48
+  ],
+  "procedures": [
+    {
+      "name": "reParentIntro",
+      "start_line": 50,
+      "end_line": 51,
+      "disposition": "作者介绍链接；工作台不需要独立入口"
+    },
+    {
+      "name": "BakeAndDelete_reParent",
+      "start_line": 53,
+      "end_line": 90,
+      "disposition": "按播放范围将代理动画写回控制器并删除会话节点；首版映射 animation.reparent_bake_delete"
+    },
+    {
+      "name": "reParentTutorial",
+      "start_line": 92,
+      "end_line": 93,
+      "disposition": "作者教程链接；仅保存来源记录"
+    },
+    {
+      "name": "reParentStarter",
+      "start_line": 96,
+      "end_line": 136,
+      "disposition": "按互斥勾选框路由普通、固定、相对、手动和三控制器IK模式"
+    },
+    {
+      "name": "reParent",
+      "start_line": 144,
+      "end_line": 326,
+      "disposition": "普通模式：控制器动画转移到定位器，定位器反向驱动控制器；已映射 animation.reparent_create"
+    },
+    {
+      "name": "reParentManualStarter",
+      "start_line": 331,
+      "end_line": 420,
+      "disposition": "手动模式第一步创建可移动定位器；待迁移"
+    },
+    {
+      "name": "manualModeCancel",
+      "start_line": 422,
+      "end_line": 430,
+      "disposition": "手动模式取消并清理最后一批定位器；待迁移"
+    },
+    {
+      "name": "manualModeGo",
+      "start_line": 432,
+      "end_line": 549,
+      "disposition": "手动模式第二步烘焙定位器并驱动控制器；待迁移"
+    },
+    {
+      "name": "reParentRelativeStart",
+      "start_line": 554,
+      "end_line": 561,
+      "disposition": "相对模式校验至少两个选择对象；待迁移"
+    },
+    {
+      "name": "reParentRelative",
+      "start_line": 563,
+      "end_line": 738,
+      "disposition": "最后所选对象驱动代理父组，同时烘焙代理局部动画；待迁移"
+    },
+    {
+      "name": "reParentStayHere",
+      "start_line": 744,
+      "end_line": 925,
+      "disposition": "固定首个控制器并重新烘焙其余控制器；待迁移"
+    },
+    {
+      "name": "IKmode",
+      "start_line": 932,
+      "end_line": 1258,
+      "disposition": "三控制器FK转临时IK骨链、极向量和偏移代理；待迁移"
+    },
+    {
+      "name": "reParentLocatorSize",
+      "start_line": 1261,
+      "end_line": 1361,
+      "disposition": "根据关节长度或形状包围盒设定定位器大小；待迁移"
+    }
+  ],
+  "modes": {
+    "animation": {
+      "input": "one or more selected local controls; playback or explicit sample range",
+      "output": "one world-space editable locator per control; matrix connection to control",
+      "source_lines": [
+        144,
+        326
+      ],
+      "new_entry": "animation.reparent_create"
+    },
+    "pin": {
+      "input": "one or more controls and current frame",
+      "output": "static world-space proxy which cancels animated parent motion",
+      "source_lines": [
+        144,
+        326
+      ],
+      "new_entry": "animation.reparent_create mode pin"
+    },
+    "manual_pivot": {
+      "input": "controls then user-edited locator transforms",
+      "output": "proxy animation with user-chosen pivot",
+      "source_lines": [
+        331,
+        549
+      ],
+      "new_entry": "animation.reparent_manual_prepare; animation.reparent_manual_complete; animation.reparent_manual_cancel"
+    },
+    "relative": {
+      "input": "controls followed by target control",
+      "output": "proxy group following last target, with baked local offset",
+      "source_lines": [
+        554,
+        738
+      ],
+      "new_entry": "animation.reparent_relative"
+    },
+    "freeze_main": {
+      "input": "first master and following controls",
+      "output": "master held still while other controls are rebaked",
+      "source_lines": [
+        744,
+        925
+      ],
+      "new_entry": null
+    },
+    "ik": {
+      "input": "exactly three FK controls and optional local mode",
+      "output": "temporary IK joint chain, pole control, end locator and constraints",
+      "source_lines": [
+        932,
+        1258
+      ],
+      "new_entry": null
+    },
+    "bake_delete": {
+      "input": "owned proxy network and bake range",
+      "output": "sampled world motion back on controls; owned proxy nodes removed",
+      "source_lines": [
+        53,
+        90
+      ],
+      "new_entry": "animation.reparent_bake_delete"
+    }
+  },
+  "observed_risks": [
+    "Global fixed-name sets and TempLocator can collide with unrelated scene nodes",
+    "Wildcard cleanup may delete unrelated similarly named groups",
+    "Only X lock/keyability gates all three translation or rotation axes",
+    "Original script clears source TR curves after range-limited locator bake",
+    "No explicit whole-operation Undo chunk in source",
+    "Existing source anim layers and reference edits require separate handling",
+    "IK mode divides by segment length and pole offset; collinear or zero-length chains are hazardous",
+    "Old UI has Bake on anim layer checkbox but no corresponding read in the inspected source"
+  ],
+  "new_implementation": "src/ubik_maya_tools/features/reparent_proxy.py",
+  "implementation_status": "partial",
+  "legacy_executed": false,
+  "scene_report": "reports/validation/batch017-reparent-proxy.json",
+  "gui_report": "reports/validation/ui017-reparent-proxy.json",
+  "remaining": [
+    "freeze main",
+    "three-control IK",
+    "locator sizing",
+    "source parity for anim-layer option and nonredundant-key filter"
+  ],
+  "scene_reports": [
+    "reports/validation/batch017-reparent-proxy.json",
+    "reports/validation/batch017-reparent-relative-manual.json"
+  ],
+  "gui_reports": [
+    "reports/validation/ui017-reparent-proxy.json",
+    "reports/validation/ui017-reparent-relative-manual.json"
+  ]
+}

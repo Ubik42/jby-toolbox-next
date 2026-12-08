@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "passed": [
+    "all202-registered-forms-help-sources-callables",
+    "native-revert-button-removes-owned-hierarchy",
+    "native-bake-button-writes-world-animation",
+    "chinese-pyside6-destroy-form-render"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "last_error": null,
+  "bake_parameters": {
+    "mode": "bake",
+    "start": null,
+    "end": null,
+    "sample": 1.0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "passed": [
+    "default-outside-parent-map-add-custom-receiver-remove-clear-native-undo-redo",
+    "whole-model-descendant-weight-sum-normalize-zero-influence-removal-settings-blend-and-undo-redo",
+    "nested-root-custom-child-receiver-takes-precedence-avoids-double-transfer",
+    "three-normalize-settings-maintain-maximum-retained-and-optional-zero-influences-retained",
+    "missing-receiver-zero-add-before-transfer-original-influence-list-undo-redo",
+    "posed-joint-current-time-matrices-preserved-real-remapped-deformation-undo-redo",
+    "different-topology-unskinned-target-native-copy-prune-new-skin-source-preserved-undo-redo",
+    "utf8-json-mapping-file-identity-rename-and-scene-record-save-reopen",
+    "legacy-pure-name-dictionary-protocols-zero-through-five-and-executable-pickle-rejected-without-loading",
+    "receiver-in-removed-hierarchy-locked-joint-weight-plug-and-skin-preflight",
+    "after-real-original-weight-commit-failure-atomic-weight-and-influence-rollback",
+    "raw-nonnormalized-source-missing-receiver-maximum-one-zero-add-preserves-original-mass-before-remap",
+    "existing-skinned-target-upstream-blendshape-history-preserved-source-unchanged-and-undo",
+    "after-real-native-influence-removal-failure-atomic-original-weight-blend-and-influence-rollback",
+    "locked-owned-record-existing-file-no-overwrite-and-locked-paint-cache-preflight"
+  ],
+  "legacy_executed": false
+}

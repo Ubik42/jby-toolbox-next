@@ -1,0 +1,1658 @@
+{
+  "source_id": "429adebfd36c",
+  "path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/springMagic.py",
+  "sha256": "79c0b49b69ff7ff89cb8d24ebccd0946512ea3afc48e0cfedb78d27f12db1a59",
+  "legacy_executed": false,
+  "fully_read": true,
+  "source_lines": 1632,
+  "declaration_count": 85,
+  "unique_function_names": 84,
+  "counts": {
+    "administrative-scope-decision": 14,
+    "mapped-implementation": 58,
+    "mapped-ui-helper": 12,
+    "superseded-in-source": 1
+  },
+  "functions": [
+    {
+      "name": "SM_showSpam",
+      "start_line": 178,
+      "end_line": 183,
+      "body_sha256": "0a4f73af760aa5f33019b33b652161a4da35a6364a67971117b60a9e8489343f",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_linkinCmd",
+      "start_line": 184,
+      "end_line": 191,
+      "body_sha256": "99811c6ec5ecbf9cc8d1a7641aabf8e7d30b7168fd554e192b6abac72b4e186d",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "springPasteCmd",
+      "start_line": 192,
+      "end_line": 194,
+      "body_sha256": "f9110ce492be5ccb2e3c79127953f8f69878fb24defbf98d2f6a685fa62315e1",
+      "kind": "superseded-in-source",
+      "new_tools": [],
+      "note": "Empty callback is replaced by the later declaration at line207.",
+      "validation_reports": []
+    },
+    {
+      "name": "springSetCmd",
+      "start_line": 195,
+      "end_line": 197,
+      "body_sha256": "d7005bdf55db239bdcee29fb266e72564eae6826a8d5b904a86f0fb8d2ffdbd0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bind_pose"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springStraightCmd",
+      "start_line": 198,
+      "end_line": 200,
+      "body_sha256": "da406910244774d48b80377e0e03eb2728762f794fe1bbdf204353b0042a6624",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.pose_reset"
+      ],
+      "note": "Explicit legacy mode preserves original rotation/jointOrient/rotateAxis reset; separate rotation-only and geometric modes retain offsets.",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springApplyCmd",
+      "start_line": 201,
+      "end_line": 203,
+      "body_sha256": "af915f764d7926c45aec9542127c3f04051958b80775f6dbc55af941901707d2",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springCopyCmd",
+      "start_line": 204,
+      "end_line": 206,
+      "body_sha256": "9bb1db911e0798cb6c1ee30751b70cffc24cff2e613784489205a57bfd811497",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springPasteCmd",
+      "start_line": 207,
+      "end_line": 209,
+      "body_sha256": "0be22c67a89d8d13cc31e02c42add3d5c4a1f75fb4b1f9a2a74768700accba4d",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.paste"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springWebCmd",
+      "start_line": 210,
+      "end_line": 215,
+      "body_sha256": "419330e100c5b0c5acaa1a682756226820ace292b6ddd75acc535b4f0f8d0b55",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "springTwistChangeCmd",
+      "start_line": 216,
+      "end_line": 218,
+      "body_sha256": "d6bc50afee5a43e2d3b3b186825a4a9307f16023127a9f9bb8f81bcc54cf0749",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springExtendChangeCmd",
+      "start_line": 219,
+      "end_line": 221,
+      "body_sha256": "c847616ef38f3a2fa712890c733207f521cc856000f0a0d7c0bea228f64cb612",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springInertiaChangeCmd",
+      "start_line": 222,
+      "end_line": 224,
+      "body_sha256": "97112105c6e703363329305759114a39289b902b86396f7261ef5404424c20a6",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springChangeCmd",
+      "start_line": 225,
+      "end_line": 227,
+      "body_sha256": "93e429f30f59b8289ae807b0d3c6fc54924b52048943b66b76a6ffd06a1384c3",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springTensionChangeCmd",
+      "start_line": 228,
+      "end_line": 230,
+      "body_sha256": "46ac0e23159d96ffede73726df464a1cb593b17962f5ef8074ad4f71d89f7ad0",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springSubDivChangeCmd",
+      "start_line": 231,
+      "end_line": 234,
+      "body_sha256": "aa185b71b871cf9c2f3d93ccc986f78634ab8bd047f067a005fce6ff04da45a6",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springAddWindCmd",
+      "start_line": 235,
+      "end_line": 237,
+      "body_sha256": "45e675779cdd14346eedb3206ebdf98b2e185cd4d600d7b1c06f56cff921b598",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.wind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springAddBodyCmd",
+      "start_line": 238,
+      "end_line": 240,
+      "body_sha256": "1464aaa35658ad31063d84e47fe747f8e079f407d5a7098631d29960ffdadeae",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "sm_createColPlaneCmd",
+      "start_line": 241,
+      "end_line": 243,
+      "body_sha256": "a267d4da09465a1d5073c30df36c011547192372a86187ca54956074fc8c8794",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.plane"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springRemoveBodyCmd",
+      "start_line": 244,
+      "end_line": 246,
+      "body_sha256": "b5b6cb6a96260c067139a93528f4b85aa8c20c955e786312cade66498ea8b142",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springClearBodyCmd",
+      "start_line": 247,
+      "end_line": 249,
+      "body_sha256": "f8e0c2f145b14d7bf1f275c432c4b559770cac97537c18c93191df14d30c2698",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springBindControllerCmd",
+      "start_line": 250,
+      "end_line": 252,
+      "body_sha256": "dcaeb70536d5f3348085deea35e93285d1ad684e1aaaf0ed53d3a516895173d9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_bind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
+    },
+    {
+      "name": "springClearBindCmd",
+      "start_line": 253,
+      "end_line": 255,
+      "body_sha256": "3f6d487041b6a1bd23e8987ed9c0852734743dec9663ea305fd9b165d8f9eb78",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
+    },
+    {
+      "name": "SM_goShelfCmd",
+      "start_line": 256,
+      "end_line": 258,
+      "body_sha256": "b00695844ff387ba101088c60e1aed0b3041ffcf367b8913052920f1fed47051",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/ui015-shelf-render.json"
+      ]
+    },
+    {
+      "name": "SM_languageCmd",
+      "start_line": 259,
+      "end_line": 264,
+      "body_sha256": "6afa27da9a6e395e09398df01c4636ccc1983e2a29049a8c1237148706e700d8",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_languageSelectedCmd",
+      "start_line": 265,
+      "end_line": 269,
+      "body_sha256": "198ff9a63f2a1f84676b851f5cfded57c0d3f4a2ca0094cb5bf04c291e0f1f59",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_bilibiliCmd",
+      "start_line": 270,
+      "end_line": 277,
+      "body_sha256": "0bdd37111c990f27e9c6573b9c80c0d591aacffad3486dc60c4208d1b2b7b064",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_youtubeCmd",
+      "start_line": 278,
+      "end_line": 284,
+      "body_sha256": "07fc9d0bf9eebab6a9b16b5ca5bf0579a6d8247f2f0fd6aac364a4caa2d84e5d",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_vimeoCmd",
+      "start_line": 285,
+      "end_line": 293,
+      "body_sha256": "08c52b25f947a9c6692ecac6ee02dfbd333ed9068f76a58dc0032974b4cfb03d",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_donatePayPal_buttonCmd",
+      "start_line": 294,
+      "end_line": 301,
+      "body_sha256": "300ac2f8172d344909ae0ffd4640ac25c8dca8b8c6b5c5da4ea924174e9760dd",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_dockScriptEditorCmd",
+      "start_line": 302,
+      "end_line": 315,
+      "body_sha256": "487d5947fab89f9c7a7f7917bccd54d4d8d6417a76897a3cd4cb3823129307e1",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.script_editor"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "SM_updatePageCmd",
+      "start_line": 316,
+      "end_line": 325,
+      "body_sha256": "b4589da1780937cc4e9e255a90205607192348a3a871631da14fd2b2a6d42cda",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_applyLanguage",
+      "start_line": 326,
+      "end_line": 339,
+      "body_sha256": "135701f395184ed1f417ff4befc398d8644bff9778b5ce332b256e589e4398ec",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_detectMayaLanguage",
+      "start_line": 340,
+      "end_line": 370,
+      "body_sha256": "dd3407ac5df28fa92eb7624f533a7892698f8072fd93edd941a23328266c2637",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_printTextEdit",
+      "start_line": 371,
+      "end_line": 382,
+      "body_sha256": "ac76c27fae854cfd8c9215aa9cd5f187597d276b228b62856da1961e919ffb30",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Native form/result/status/log lifecycle replaces source global UI controls.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "SM_printTextLable",
+      "start_line": 383,
+      "end_line": 389,
+      "body_sha256": "249d3379650f15e71da09c9aa40698803c5da9815631af975804d86c25805d80",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Native form/result/status/log lifecycle replaces source global UI controls.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "SM_runProgressBar",
+      "start_line": 392,
+      "end_line": 401,
+      "body_sha256": "4413498223d83c6fe0083803630e8c84d26a979eda8325040b58a9769d10bd1f",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Native form/result/status/log lifecycle replaces source global UI controls.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "SM_setProgressBar",
+      "start_line": 402,
+      "end_line": 421,
+      "body_sha256": "96eab1410523188e32c7662070b7d42fdd715ad5c68a7095b478ce8f62eeeb9a",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Native form/result/status/log lifecycle replaces source global UI controls.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "SM_resetUI",
+      "start_line": 487,
+      "end_line": 506,
+      "body_sha256": "c9008e953af8f7f7451c6800669b48d4562a5b1ef443cb1ee027644eee18c202",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Native form/result/status/log lifecycle replaces source global UI controls.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "SM_find_between",
+      "start_line": 507,
+      "end_line": 514,
+      "body_sha256": "7b1932179376801770edbc7d11e44a294a20c042341247f9c2cdee1ff10a7c66",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_checkUpdate",
+      "start_line": 515,
+      "end_line": 554,
+      "body_sha256": "5b8bcdb06b603fddfa706074b5d180a34f0fa01051491c538b1d64048427cb97",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution.",
+      "validation_reports": []
+    },
+    {
+      "name": "SM_goShelf",
+      "start_line": 568,
+      "end_line": 576,
+      "body_sha256": "dd98fdaedd39cdb0f29112d631e176f9903941624606e55fab20b875e7f854a9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/ui015-shelf-render.json"
+      ]
+    },
+    {
+      "name": "sigmoid",
+      "start_line": 582,
+      "end_line": 584,
+      "body_sha256": "1cfa086b08534a20f98e44511d29d1870ca0ccb092c2fe9dc9a475cab750232f",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "distance",
+      "start_line": 585,
+      "end_line": 587,
+      "body_sha256": "2878a3b85b330bf6d0e0fa9071a8ba40248c7f0c739ec4d35d6f0283ee6ea701",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "lerp_vec",
+      "start_line": 588,
+      "end_line": 590,
+      "body_sha256": "acf7a0510a05f2835a0527d0594b6e062626509163259ca5b1e6c7402a016430",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "dist_to_plane",
+      "start_line": 591,
+      "end_line": 593,
+      "body_sha256": "81eef23c0cafaf68530e6b093c29912bb25215e597b0025ca09ce407d7a815ac",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "dist_to_line",
+      "start_line": 594,
+      "end_line": 599,
+      "body_sha256": "00b694a41659659f79dd71fd4e793f83468c69fd886dc963493244aede5fd943",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "is_same_side_of_plane",
+      "start_line": 600,
+      "end_line": 606,
+      "body_sha256": "895f078ecf6e6cea64310505f93dd4c100fea70945fe1447b60224f9d2ff30e5",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "proj_pt_to_plane",
+      "start_line": 607,
+      "end_line": 610,
+      "body_sha256": "2aa4cfc2823eae0fabe8fc4fa46c6a5af28ec0a0f57650d93e59ca565b269a46",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "pt_in_sphere",
+      "start_line": 611,
+      "end_line": 613,
+      "body_sha256": "e4a0ca26b4cacb0f03b07f3013887e6422757385047cb8449dc75e6b818ae3d8",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "pt_in_cylinder",
+      "start_line": 614,
+      "end_line": 629,
+      "body_sha256": "eab1c6be8c5fb252beccf426c678ca11ed40edcbfdcb7944f607444f9e9a3333",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "segment_sphere_isect",
+      "start_line": 630,
+      "end_line": 655,
+      "body_sha256": "f521019cda38e671e5f11db0d142e790c2680b5fd7724b818fa6664062c7be2a",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "segment_cylinder_isect",
+      "start_line": 656,
+      "end_line": 712,
+      "body_sha256": "ca378ff1dd1bd459caa0c795a0c10d385775e4a90fc83a79cc72ff5fb1095394",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "pt_in_capsule",
+      "start_line": 713,
+      "end_line": 715,
+      "body_sha256": "2b6953f92841cf54ebd3483d1b1b0aff2f573253588b24e93b6c535ce09f5546",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "segment_capsule_isect",
+      "start_line": 716,
+      "end_line": 767,
+      "body_sha256": "0e8905d33a19650e413fade132142141096555001891e45b5269f4f1af8d6311",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "offsetPosByDirection",
+      "start_line": 768,
+      "end_line": 773,
+      "body_sha256": "d52d8e7a247fd7f17e0591b962032543dbbd47d6c2e6f6cf45ee85683d4f3d5e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "get_matrix",
+      "start_line": 774,
+      "end_line": 776,
+      "body_sha256": "653d4b0035c6a10facee233c0c5522bdecd9bec3a31e1d8544d8701be6d8f469",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springAddWindObj",
+      "start_line": 777,
+      "end_line": 796,
+      "body_sha256": "1cc76a531c4db1257373ed1325a57dcd2862bc401dd52f06b3ae65e5e42807ba",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.wind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springBindController",
+      "start_line": 797,
+      "end_line": 833,
+      "body_sha256": "74bf3f4a3691b83b8b93026f6713615f6f972ed571639cd6c78f955e2fe0b112",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_bind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
+    },
+    {
+      "name": "springClearBind",
+      "start_line": 834,
+      "end_line": 854,
+      "body_sha256": "9f66bba91c869dad7aacfe429afb6bd5b395854b276203303cba843eb9301e0d",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
+    },
+    {
+      "name": "getCapsule",
+      "start_line": 855,
+      "end_line": 873,
+      "body_sha256": "b833da64934c11bff9fb079321d4fdeac0cf64aee32c759169f2ac9c801ae247",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment",
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json",
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json"
+      ]
+    },
+    {
+      "name": "preCheckCollision",
+      "start_line": 874,
+      "end_line": 889,
+      "body_sha256": "9db451669dd9c2b9e5f04c2f652f8a4c72d034b9f097c2c2ffeef86cbcbdfa8c",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "checkCollision",
+      "start_line": 890,
+      "end_line": 932,
+      "body_sha256": "8fc922c40b192799a9eaea2aa88c2ab8363bbaf73563cb7a98385d4b2861cc02",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "ckeckPointInTri",
+      "start_line": 933,
+      "end_line": 943,
+      "body_sha256": "68e9477f736c2b64eb2a64975db66bcaca6820fc55e9c5018991a597386ae465",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "getVertexPositions",
+      "start_line": 944,
+      "end_line": 949,
+      "body_sha256": "3424ec001e4c3fc5d8181a6306ae4f12bcdbae72e161c1eb11666a7d6bd83b17",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment",
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json",
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json"
+      ]
+    },
+    {
+      "name": "checkPlaneCollision",
+      "start_line": 950,
+      "end_line": 977,
+      "body_sha256": "23304534affacc0abfc4973e06687649121141a095ea00b4d9890d2c1d3aea5c",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "sm_repeatMoveToPlane",
+      "start_line": 978,
+      "end_line": 990,
+      "body_sha256": "0acfbce7536ea82fa649c5661041ddba3b44e5de29f47c48ba1088c7c55fcd8c",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "setWireShading",
+      "start_line": 991,
+      "end_line": 996,
+      "body_sha256": "979289166567944130a8ea105c4dd6bea0ffbd86cce9104cecf050ed000f97f3",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules",
+        "spring.plane",
+        "spring.wind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "addCapsuleSphereConstraint",
+      "start_line": 997,
+      "end_line": 1007,
+      "body_sha256": "1cdcdb88af41903cf8b4173f1b8aca5f87ce37f46024375ddc4ea35ec3273409",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "createCapsuleGeometry",
+      "start_line": 1008,
+      "end_line": 1049,
+      "body_sha256": "bfdb016f0a697dc08e118390b4bd2361fe6e34ec8d5ddac742cb4032e0620250",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springAddBody",
+      "start_line": 1050,
+      "end_line": 1081,
+      "body_sha256": "aa6ed814a22af1731e016c86a2da3b65705cc946c9f05c3914b1fcfc0c48e671",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "sm_createColPlane",
+      "start_line": 1082,
+      "end_line": 1099,
+      "body_sha256": "9572069ff7a01f9a4e13891b888ec566e5d2d3c56c71d19d8f5a21ea513c4b86",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.plane"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springRemoveBody",
+      "start_line": 1100,
+      "end_line": 1108,
+      "body_sha256": "fa5f1de322f44641620fb533ffda950246822cf9cdaf0890af14fae82c0d4eb4",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springBindPose",
+      "start_line": 1109,
+      "end_line": 1111,
+      "body_sha256": "f182a81d39dfd522e2b0b42dc2bea775a3dbf28bc60ae673a186808fefdef682",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bind_pose"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springStraightBonePose",
+      "start_line": 1112,
+      "end_line": 1117,
+      "body_sha256": "2aa1906b41270ecc288dc7d92b09b7b7ac83b7432b2306fee1e684115ba29b86",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.pose_reset"
+      ],
+      "note": "Explicit legacy mode preserves original rotation/jointOrient/rotateAxis reset; separate rotation-only and geometric modes retain offsets.",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springMutipleChain",
+      "start_line": 1118,
+      "end_line": 1142,
+      "body_sha256": "5af5bfb9522e9f64a37767fdca1cdd1f8a6b72a3a1dcc285801d405aaeb863d0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "get_trans",
+      "start_line": 1143,
+      "end_line": 1145,
+      "body_sha256": "483c85e7a19cba1c67affddf45d9b451aeebc599cfafef0d34c65ec845bc48f3",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "get_rot",
+      "start_line": 1146,
+      "end_line": 1148,
+      "body_sha256": "21a27aca84d5ce8123946950cd7d00c9dd93eaccb67ed25a74d4f5d56d192feb",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "get_node",
+      "start_line": 1149,
+      "end_line": 1154,
+      "body_sha256": "99494a5c3ce95943dc264dafefec4ba06d12fef8a3fb55395ea61d2f85740214",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Independent sampled solver, finite capsule and finite plane math replaces source helpers and the commented plane-follow experiment.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "aim_by_ratio",
+      "start_line": 1155,
+      "end_line": 1194,
+      "body_sha256": "5d06ff9b43d9a00c7b941dde445615cd6582e653a935feb0c7d89ad71303d540",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springPrepare",
+      "start_line": 1195,
+      "end_line": 1284,
+      "body_sha256": "877172a082888a793befead5df83ab610f252db2dc613d246211e6a59bdae40b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "SpringMagicMaya",
+      "start_line": 1285,
+      "end_line": 1581,
+      "body_sha256": "652a3e6033303867aaf166437ce73b4274c240d542d8510be1a481fcccdb6c95",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "bakeAnim",
+      "start_line": 1582,
+      "end_line": 1596,
+      "body_sha256": "ccfd2a9b8568d966af518d9ae6d20372499e9aa444c7cd2e5f5c6dc93498cd0b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "animation.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "SM_limitTextEditValue",
+      "start_line": 1597,
+      "end_line": 1610,
+      "body_sha256": "3695d98dd4bd2be9c7315595c7cb7445cd478c4d6738e0d5cb37c89433563a52",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "copyBonePose",
+      "start_line": 1612,
+      "end_line": 1616,
+      "body_sha256": "fffe02e5011d5d2fe4080310b007ceb30d6bd0438db7e659b324cc686d8f864c",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "pasteBonePose",
+      "start_line": 1617,
+      "end_line": 1629,
+      "body_sha256": "fee186eba80562e80a17dafeff6194eb9f0a9adc3522e73fa114ffaeacd23162",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.paste"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    }
+  ],
+  "xml_callback_count": 27,
+  "xml_callbacks": [
+    {
+      "widget": "donatePayPal_button",
+      "property": "+command",
+      "callback": "SM_donatePayPal_buttonCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    },
+    {
+      "widget": "springSpring_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback."
+    },
+    {
+      "widget": "springXspring_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springTwistChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback."
+    },
+    {
+      "widget": "springBindPose_button",
+      "property": "+command",
+      "callback": "springSetCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bind_pose"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springStraight_button",
+      "property": "+command",
+      "callback": "springStraightCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.pose_reset"
+      ],
+      "note": "Explicit legacy mode preserves original rotation/jointOrient/rotateAxis reset; separate rotation-only and geometric modes retain offsets."
+    },
+    {
+      "widget": "springCopy_button",
+      "property": "+command",
+      "callback": "springCopyCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.copy"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springPaste_button",
+      "property": "+command",
+      "callback": "springPasteCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.paste"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springApply_Button",
+      "property": "+command",
+      "callback": "springApplyCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springFloor_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springTwistChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Source floor field invokes twist validation and has no active solver read. New finite plane object provides an explicit movable collision height."
+    },
+    {
+      "widget": "springAddBody_Button",
+      "property": "+command",
+      "callback": "springAddBodyCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springRemoveBody_Button",
+      "property": "+command",
+      "callback": "springRemoveBodyCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springClearBody_Button",
+      "property": "+command",
+      "callback": "springClearBodyCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springAddPlane_Button",
+      "property": "+command",
+      "callback": "sm_createColPlaneCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.plane"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springTension_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springTensionChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback."
+    },
+    {
+      "widget": "springSubDiv_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springSubDivChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback."
+    },
+    {
+      "widget": "shelf_button",
+      "property": "+command",
+      "callback": "SM_goShelfCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springExtend_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springExtendChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback."
+    },
+    {
+      "widget": "springBind_Button",
+      "property": "+command",
+      "callback": "springBindControllerCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_bind"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springBake_Button",
+      "property": "+command",
+      "callback": "springClearBindCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_clear"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springWind_Button",
+      "property": "+command",
+      "callback": "springAddWindCmd",
+      "defined": true,
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.wind"
+      ],
+      "note": ""
+    },
+    {
+      "widget": "springInertia_lineEdit",
+      "property": "+changeCommand",
+      "callback": "springInertiaChangeCmd",
+      "defined": true,
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed bounded fields replace string parsing and the empty subdivision callback."
+    },
+    {
+      "widget": "link_pushButton",
+      "property": "+command",
+      "callback": "SM_linkinCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    },
+    {
+      "widget": "miscUpdate_pushButton",
+      "property": "+command",
+      "callback": "SM_updatePageCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    },
+    {
+      "widget": "vimeo_pushButton",
+      "property": "+command",
+      "callback": "SM_youtubeCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    },
+    {
+      "widget": "bilibili_pushButton",
+      "property": "+command",
+      "callback": "SM_bilibiliCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    },
+    {
+      "widget": "language_button",
+      "property": "+command",
+      "callback": "SM_languageCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    },
+    {
+      "widget": "spring_language_list",
+      "property": "+selectCommand",
+      "callback": "SM_languageSelectedCmd",
+      "defined": true,
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and version retained in provenance. Native Chinese UI and delivery replace remote banners, update scraping, donation controls and legacy UI/script re-execution."
+    }
+  ],
+  "source_implementation_complete": true,
+  "remaining_workflows": [],
+  "author": "Yanbin Bai",
+  "license_status": "no-explicit-open-source-license-in-header",
+  "top_level_scope_decisions": [
+    {
+      "lines": [
+        1,
+        177
+      ],
+      "replacement": "project configuration, source provenance and native host imports"
+    },
+    {
+      "lines": [
+        326,
+        369,
+        411,
+        483
+      ],
+      "replacement": "unified Chinese PySide6 forms replace language UI copying, loadUI and global controls"
+    },
+    {
+      "lines": [
+        507,
+        566
+      ],
+      "replacement": "project delivery and source research replace automatic remote update/banner execution"
+    },
+    {
+      "lines": [
+        1625,
+        1632
+      ],
+      "replacement": "explicit registry entry replaces import-time legacy UI reset"
+    }
+  ]
+}

@@ -1,0 +1,3648 @@
+{
+  "source_id": "47347b6fa191",
+  "source_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/绑定/skinMagic.py",
+  "source_sha256": "a8e7b98dabd4a49a5d3a6523a8f5a75161834fcc62d792fe9fb7724de3bc31e9",
+  "source_lines": 4438,
+  "legacy_executed": false,
+  "declaration_count": 214,
+  "unique_function_names": 213,
+  "declaration_counts_by_kind": {
+    "administrative-scope-decision": 15,
+    "mapped-action": 48,
+    "mapped-display-controls": 7,
+    "mapped-implementation": 103,
+    "mapped-parameter-loader": 4,
+    "mapped-ui-control": 13,
+    "mapped-ui-helper": 21,
+    "source-incomplete-unused-entry": 1,
+    "superseded-in-source": 2
+  },
+  "functions": [
+    {
+      "name": "showSpam",
+      "start_line": 252,
+      "end_line": 255,
+      "body_sha256": "3c8c6113a1a4e384b7b58afb5baab07269d72ec2ca770fc3cbe55872c9671078",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "removeUnknowNodeButtonCmd",
+      "start_line": 256,
+      "end_line": 258,
+      "body_sha256": "9d628045a7d6eace464a0fdb2e0a641e356b6fec75d9a4500f9749e7637007b1",
+      "kind": "mapped-action",
+      "new_tools": [
+        "scene.remove_unknown"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "meshCleanUpButtonCmd",
+      "start_line": 259,
+      "end_line": 261,
+      "body_sha256": "e92d2e61452f689293bb5ecfbf75f7846a3a75c6334ea7e38117d7939fcece13",
+      "kind": "mapped-action",
+      "new_tools": [
+        "mesh.prepare"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "bindSkinPlusButtonCmd",
+      "start_line": 262,
+      "end_line": 264,
+      "body_sha256": "f44bcd0c96f5f3132033293955e56a442f204a72b81588b52800a7392e36bbed",
+      "kind": "mapped-action",
+      "new_tools": [
+        "skin.bind_hierarchy",
+        "skin.bind_source"
+      ],
+      "note": "Original selection-dependent presets are explicit workbench entries.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json"
+      ]
+    },
+    {
+      "name": "scaleJointButtonCmd",
+      "start_line": 265,
+      "end_line": 267,
+      "body_sha256": "83bc703dd461888da58f6dab6b08dd856e49c2f686a93ff57d3529b1e4140022",
+      "kind": "mapped-action",
+      "new_tools": [
+        "joint.scale_positions"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "cleanAttrButtonCmd",
+      "start_line": 268,
+      "end_line": 270,
+      "body_sha256": "65ac9884a3e3945c4fa0d75af5fae9ed0d5cecdad20028bb049b13c64600a8ed",
+      "kind": "mapped-action",
+      "new_tools": [
+        "joint.clear_custom"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "shrinkSelectionCmd",
+      "start_line": 271,
+      "end_line": 273,
+      "body_sha256": "f5e12e0d3f998f869598d400d1d4ffceda5c92c39c84a1cfc3b89886029d1b93",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=shrink",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "growSelectionCmd",
+      "start_line": 274,
+      "end_line": 276,
+      "body_sha256": "2985e5c344d51ad37bfc11dec79fa19f443b2668196d6090af00fda6285ba8e0",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=grow",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "elementSelectionCmd",
+      "start_line": 277,
+      "end_line": 279,
+      "body_sha256": "abde21392e88dbb37fc7ec96f4c84899c45aa146abbd760f75c0dea5f7047f93",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=element",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "waveSelectionCmd",
+      "start_line": 280,
+      "end_line": 282,
+      "body_sha256": "86c2d2fa81d89a3a5dbfede04208ee8d7bdb5a454fadb0d1ac098b97e3d7498a",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=wave",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "ringSelectionCmd",
+      "start_line": 283,
+      "end_line": 285,
+      "body_sha256": "d531681fb5b8d4588a315987818e5064c5ca88a219f93ba2c40017afa9d6dfde",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "Use mode=ring",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "loopSelectionCmd",
+      "start_line": 286,
+      "end_line": 288,
+      "body_sha256": "123f3a1eff32b34f11b2b48417480b2586066aa727447fd1e3cfbb90e1572c68",
+      "kind": "source-incomplete-unused-entry",
+      "new_tools": [],
+      "note": "The wrapper calls loopSelection, which is neither defined nor imported in this file; XML has no matching control. The five working native selection modes are mapped separately.",
+      "validation_reports": []
+    },
+    {
+      "name": "setWeight0Cmd",
+      "start_line": 289,
+      "end_line": 291,
+      "body_sha256": "bfbfcd434fa4d5b0d1b0b3111ad678cb5570a2b12b296b5a4e58983b81e0854a",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeight01Cmd",
+      "start_line": 292,
+      "end_line": 294,
+      "body_sha256": "7b3112cd37880a59d96ebc8d1895505db00864076750f42eb02e6bc62b414601",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeight025Cmd",
+      "start_line": 295,
+      "end_line": 297,
+      "body_sha256": "5025be928f21405dcb43a1120a12c52c10aba65ee08c5de3100cc25e65b3a21a",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeight05Cmd",
+      "start_line": 298,
+      "end_line": 300,
+      "body_sha256": "dbe8aadf5ab180e84899808bb77be0e6c45bb36423281b51837f8cc4de6ed02f",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeight075Cmd",
+      "start_line": 301,
+      "end_line": 303,
+      "body_sha256": "e616439be59b1561485d550047ca112637dc9d3205286043a399e310fba04314",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeight09Cmd",
+      "start_line": 304,
+      "end_line": 306,
+      "body_sha256": "4472ceae69c3d6f9dd8f06848ca14df5810a13c8b91454c83f2dbb4ecb0fd689",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeight1Cmd",
+      "start_line": 307,
+      "end_line": 309,
+      "body_sha256": "3dd3778898d5a1f8bb684a8704a86d063235ccfa8896dfe074bd14aacc0bdce1",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setWeightFromValueCmd",
+      "start_line": 310,
+      "end_line": 312,
+      "body_sha256": "2fbf8835b2c6f31392232443579ef4c2fc14352902461f00afb827397859cdbd",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "plusWeightCmd",
+      "start_line": 313,
+      "end_line": 315,
+      "body_sha256": "883a2a5c0ebaa6e0d75ec8191fa75f386ca6873a023760efb8e1ce7bd1f28406",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "minusWeightCmd",
+      "start_line": 316,
+      "end_line": 318,
+      "body_sha256": "c7c52e0fc1f7f8087fea8ddbd563f5a45697aa5a9eb2a7ae3ccda6a77d2dfdbd",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "The unified value and mode fields replace preset buttons; original preset values are 0, .1, .25, .5, .75, .9, 1.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "copyWeightCmd",
+      "start_line": 319,
+      "end_line": 321,
+      "body_sha256": "b729b1d501dce7854ef5ed57574daabee54215995be421043a35738c8635d105",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.copy_vertex"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "pasteWeightCmd",
+      "start_line": 322,
+      "end_line": 324,
+      "body_sha256": "a6294344284d189dcaff72e8efa02401150ac9354024432922a28fdef1a28098",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.paste_vertex"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "relaxWeightCmd",
+      "start_line": 325,
+      "end_line": 327,
+      "body_sha256": "0b062103dbe98ec35da45fcca7a8c9df9018ef0d698629df7e302a2f4177f7b1",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.smooth"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-smooth.json",
+        "reports/validation/ui015-smooth.json"
+      ]
+    },
+    {
+      "name": "weightToolOnCmd",
+      "start_line": 328,
+      "end_line": 330,
+      "body_sha256": "333eefe5d48bfedbeeb6bcefa0b36ca41dcaedfd5cf567094043927dbf85e317",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Enable live read-only inspection. Legacy callback calls weightToolOn, whose implementation is commented out at 2211-2220; original SelectionChanged registration remains active at 4424.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "weightToolOffCmd",
+      "start_line": 331,
+      "end_line": 333,
+      "body_sha256": "84879796ed99b8a42e1fb6d05ead04e574b87ff62a345d8046aeb6d3ad9f83a0",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Disable live inspection; manual refresh and explicit edits remain available.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "addBoneCmd",
+      "start_line": 334,
+      "end_line": 336,
+      "body_sha256": "82c514ce2ed5fd34742887e2d9e3d3659b421f427c0b417394923615d2ac1afa",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Original functions only add existing zero-weight influences to the displayed list or hide zero rows; they do not register or remove actual skinCluster influences. Unified filters expose registered zero influences, positive rows, explicit influences and case-insensitive names.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "removeBoneCmd",
+      "start_line": 337,
+      "end_line": 339,
+      "body_sha256": "b83afb1711cadd9505bb083a2d5708f57dc7024d10c4823c72258411228263a5",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Original functions only add existing zero-weight influences to the displayed list or hide zero rows; they do not register or remove actual skinCluster influences. Unified filters expose registered zero influences, positive rows, explicit influences and case-insensitive names.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "boneListSelectedCmd",
+      "start_line": 340,
+      "end_line": 342,
+      "body_sha256": "2f19de4eeb38cc2ec37009080dbf05f4b2a5f91bfc91852614d73c5ff886447a",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Original +selectCommand calls the weight-page boneListSelectedCmd. New LoD result rows keep source and receiver together; they never invoke weight-page actions.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "vertexSizeCmd",
+      "start_line": 343,
+      "end_line": 345,
+      "body_sha256": "c06c1e8401010cf6ae356743e2b32f1a2bc0b67e522a28d67759af758d32a84c",
+      "kind": "mapped-action",
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "pruneWeightCmd",
+      "start_line": 346,
+      "end_line": 348,
+      "body_sha256": "eeeeea47eb0947972d43e5ac3982ec459040640614088b17649d6d95419dfe60",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.prune"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "mirrorWeightCmd",
+      "start_line": 349,
+      "end_line": 351,
+      "body_sha256": "83b23609c8193e70834b3925d7ccfb2bd07bdc3123157a215da72cb18eb275ae",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "swapWeightCmd",
+      "start_line": 352,
+      "end_line": 354,
+      "body_sha256": "5d3b027002b510724a0f8bb57ea7c94a704fda923f562f0b18c5641d2b0cdaaf",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "swapLoadBoneACmd",
+      "start_line": 355,
+      "end_line": 357,
+      "body_sha256": "7ae745ffd2537de83de50eb13b9a0cdadb362580e5044084181c2577040c2f2f",
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "Workbench source loaders populate influence_a / influence_b.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "swapLoadBoneBCmd",
+      "start_line": 358,
+      "end_line": 360,
+      "body_sha256": "c90632052550f88abeb447d05ba85c3ea95dd030ace5575702c7f576b5a1f1f8",
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "Workbench source loaders populate influence_a / influence_b.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "transferWeightCmd",
+      "start_line": 361,
+      "end_line": 363,
+      "body_sha256": "ea0b5d45f63c9c8fe8573337c5152dc4754ae0dd0e5a882444cdc09151249838",
+      "kind": "mapped-action",
+      "new_tools": [
+        "skin.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "mirrorXSelectedCmd",
+      "start_line": 364,
+      "end_line": 366,
+      "body_sha256": "c8de6e51012689376a00444dd83832e4796ded54b21c9959f4c67fa502dc8118",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "Plane and direction are explicit native workbench parameters.",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "mirrorYSelectedCmd",
+      "start_line": 367,
+      "end_line": 369,
+      "body_sha256": "9940256467042a60080d7aa625e139934b071a67ad00b8a6595346c313f98c12",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "Plane and direction are explicit native workbench parameters.",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "mirrorZSelectedCmd",
+      "start_line": 370,
+      "end_line": 372,
+      "body_sha256": "9af2eab5ba7b3326f3754cac669501535ae556abb537e7eaecb251e72c20771d",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "Plane and direction are explicit native workbench parameters.",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "paintVertexOnCmd",
+      "start_line": 373,
+      "end_line": 375,
+      "body_sha256": "fb9689835ebd6ff39514cacf1e98bf2492d44cf4100dc2e8669cd77a33ba39a9",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect",
+        "weight.color_create"
+      ],
+      "note": "Weight-page color toggle creates an owned live proxy.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-color.json",
+        "reports/validation/ui015-color.json"
+      ]
+    },
+    {
+      "name": "paintVertexOffCmd",
+      "start_line": 376,
+      "end_line": 378,
+      "body_sha256": "18e849b6da89d3a0ebe3d28c604583a885fa83fe6398afcf373a0d495ba0b9e2",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.inspect",
+        "weight.color_clear"
+      ],
+      "note": "Weight-page toggle clears only newly owned overlays; preexisting proxies remain.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-color.json",
+        "reports/validation/ui015-color.json"
+      ]
+    },
+    {
+      "name": "setVertexSizeCmd",
+      "start_line": 379,
+      "end_line": 381,
+      "body_sha256": "c6b16147b8c6447d7a06e8313267b16ef0caf9cdc3621708b602df59fc1628c5",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "note": "Native vertex size is an explicit size field with Undo support.",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "normalizeWeightCmd",
+      "start_line": 382,
+      "end_line": 384,
+      "body_sha256": "62b12af33d08c9a76db2fe061bc9ee9d5ea7bbf15467d7a070bd88a83e0442f4",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "exportVtxWeightCmd",
+      "start_line": 385,
+      "end_line": 387,
+      "body_sha256": "0a52a1e14775cd7c02b085cc929c0943efe3f898fc6034fa553726ea6ec66640",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.export"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "name": "importVtxWeightCmd",
+      "start_line": 388,
+      "end_line": 390,
+      "body_sha256": "36345b9f5585ac28f309e617be1d4b04bcededf9c34bf01834ec926c109a410d",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.import"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "name": "lodSourceMeshButtonCmd",
+      "start_line": 391,
+      "end_line": 393,
+      "body_sha256": "792c884ce36c09750ec26909d0777e846a04b1bd856b08b3e647d7d2f1d25406",
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.lod_add"
+      ],
+      "note": "Workbench source loader sets the source model.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodTargetMeshButtonCmd",
+      "start_line": 394,
+      "end_line": 396,
+      "body_sha256": "32d6cfe5b4ff38fae1d70e08fd51320c002945fcc515a79123836cd6c9f2f7e0",
+      "kind": "mapped-parameter-loader",
+      "new_tools": [
+        "weight.lod_receiver"
+      ],
+      "note": "Workbench receiver loader records the recipient.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodAddButtonCmd",
+      "start_line": 397,
+      "end_line": 399,
+      "body_sha256": "7a4286424ccd9a0ec12161d53efb7dd3bab0b7a4abfbb654b960fc56f54626ab",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_add"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodRemoveButtonCmd",
+      "start_line": 400,
+      "end_line": 402,
+      "body_sha256": "30e848f7717479ce6f153f2e21847d430255922b622d5be399c8cae4e62cffe0",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodRefreshButtonCmd",
+      "start_line": 403,
+      "end_line": 405,
+      "body_sha256": "c525ecd718081a907fc888cb5fbf61234324c94d373f012a57311ad538ea17da",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodClearButtonCmd",
+      "start_line": 406,
+      "end_line": 408,
+      "body_sha256": "3266e92abe7767292882f9bbca366a343f32575765be4bbe60b2028e87e2b5d3",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodSaveButtonCmd",
+      "start_line": 409,
+      "end_line": 411,
+      "body_sha256": "b6473ae3f2437f9951168c71fb6450591a6530768dff27b330c4b235929c784b",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_save"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodLoadButtonCmd",
+      "start_line": 412,
+      "end_line": 414,
+      "body_sha256": "83514c2921d8d29eace8990d5e41ecc8292bdefa1c78410fb4792a0b683d0eb5",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_load"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodResetButtonCmd",
+      "start_line": 415,
+      "end_line": 417,
+      "body_sha256": "322434412f995b319cc235f878cf08c6336203a642802ac43cb4a5e724ed4621",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_clear"
+      ],
+      "note": "The unified clear action also clears the source, replacing both legacy clear/reset variants.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodMakeButtonCmd",
+      "start_line": 418,
+      "end_line": 420,
+      "body_sha256": "b8ac0e2f9cbab1abae61b818db3859323dd906ee221138093ad418341cdb6fec",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.lod_apply"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "lodBoneListSelectedCmd",
+      "start_line": 421,
+      "end_line": 423,
+      "body_sha256": "81b2a3a3039a3fa885b454ae8cef34325d3d8dd7f96453789b5f7a55afe40691",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "weight.lod_inspect",
+        "weight.lod_receiver"
+      ],
+      "note": "Source and receiver appear in one selectable row, replacing synchronization between two independent lists.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "goreGetBaseMeshButtonCmd",
+      "start_line": 424,
+      "end_line": 426,
+      "body_sha256": "d3703cdef9a951d4ce9902474b3b6c6f3bd836ee8d1c70e7f374c8f832ea5297",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreAddButtonCmd",
+      "start_line": 427,
+      "end_line": 429,
+      "body_sha256": "844c72baf71b6efd00d12daabe6f7a608c1ad1b1694cab3a9371972f5b470c21",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreRemoveButtonCmd",
+      "start_line": 430,
+      "end_line": 432,
+      "body_sha256": "0eeeebb49fc65c6631ef0fdcd95afe83a03c9394cf1f28d55491e4800fa781b4",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreClearButtonCmd",
+      "start_line": 433,
+      "end_line": 435,
+      "body_sha256": "312d0a26f8d7501947d530763551af7eebbad371decf0267c21ecaa7e032cb7f",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreMakeButtonCmd",
+      "start_line": 436,
+      "end_line": 438,
+      "body_sha256": "162601071f246dda80c8eda392d380217121c7d368f601735f5974e65f5d950e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "checkInfluenceCmd",
+      "start_line": 439,
+      "end_line": 441,
+      "body_sha256": "d0844efcf092af7d1a09d9c39777ba607e9ffb7eeaefacf4fca746fdd48d627c",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.check_count"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "linkinCmd",
+      "start_line": 442,
+      "end_line": 447,
+      "body_sha256": "9d2e462d476a752ceecb33a4b2a1054bf62389583b7223d8969260b1b6937cb1",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author LinkedIn link retained below.",
+      "validation_reports": []
+    },
+    {
+      "name": "renameMakeCmd",
+      "start_line": 448,
+      "end_line": 450,
+      "body_sha256": "4e70f9b60963c608752e9547d2933f735c7bec8f5470d4358de0ca083129a0a2",
+      "kind": "mapped-action",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "renameStartChangeCmd",
+      "start_line": 451,
+      "end_line": 470,
+      "body_sha256": "a19ca878a055f2c38bd6f2715cb21f963fb92689cbed47b9b3c4e47d0a58e46c",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "An integer start field validates the input and refreshes the preview; English ordinal labels are replaced by Chinese field labels.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "renameUpdatePreviewCmd",
+      "start_line": 471,
+      "end_line": 474,
+      "body_sha256": "d3916ee7900bebae5baf345fefd3641356cd60a420beefa5cd763abebda2770e",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Automatically refresh on parameter or selection changes; manual preview remains available.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "deformerOKCmd",
+      "start_line": 475,
+      "end_line": 477,
+      "body_sha256": "4c7c1d3def770331cc518339eed94aaadd61ab7133b7769facafa2334eff5cca",
+      "kind": "mapped-action",
+      "new_tools": [
+        "animation.deformer_sequence"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "deformerWebCmd",
+      "start_line": 478,
+      "end_line": 484,
+      "body_sha256": "45dc5eb3813f16ffb758b5a984b73d1f4ad118dd6144aedcd0d7925702389ebc",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original third-party deformer documentation link retained below.",
+      "validation_reports": []
+    },
+    {
+      "name": "springPasteCmd",
+      "start_line": 485,
+      "end_line": 487,
+      "body_sha256": "f9110ce492be5ccb2e3c79127953f8f69878fb24defbf98d2f6a685fa62315e1",
+      "kind": "superseded-in-source",
+      "new_tools": [],
+      "note": "This pass stub is replaced by the later declaration at line 500.",
+      "validation_reports": []
+    },
+    {
+      "name": "springSetCmd",
+      "start_line": 488,
+      "end_line": 490,
+      "body_sha256": "d7005bdf55db239bdcee29fb266e72564eae6826a8d5b904a86f0fb8d2ffdbd0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bind_pose"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springStraightCmd",
+      "start_line": 491,
+      "end_line": 493,
+      "body_sha256": "da406910244774d48b80377e0e03eb2728762f794fe1bbdf204353b0042a6624",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.pose_reset"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "springApplyCmd",
+      "start_line": 494,
+      "end_line": 496,
+      "body_sha256": "af915f764d7926c45aec9542127c3f04051958b80775f6dbc55af941901707d2",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springCopyCmd",
+      "start_line": 497,
+      "end_line": 499,
+      "body_sha256": "9bb1db911e0798cb6c1ee30751b70cffc24cff2e613784489205a57bfd811497",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "springPasteCmd",
+      "start_line": 500,
+      "end_line": 502,
+      "body_sha256": "0be22c67a89d8d13cc31e02c42add3d5c4a1f75fb4b1f9a2a74768700accba4d",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.paste"
+      ],
+      "note": "Later springPasteCmd declaration replaces earlier pass stub; pose functions already have real scene validation.",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "springWebCmd",
+      "start_line": 503,
+      "end_line": 508,
+      "body_sha256": "419330e100c5b0c5acaa1a682756226820ace292b6ddd75acc535b4f0f8d0b55",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "springTwistChangeCmd",
+      "start_line": 509,
+      "end_line": 511,
+      "body_sha256": "99e07f4545573818a15245ec53d857fa480f57582e792fbd5eac95f24bb54037",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springChangeCmd",
+      "start_line": 512,
+      "end_line": 514,
+      "body_sha256": "8ebf8d89267c22374c034aaa22a12eee1189ad90c962a3811be986116d156c93",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springTensionChangeCmd",
+      "start_line": 515,
+      "end_line": 517,
+      "body_sha256": "2936d8031f6bf6343fa975167ee2d8aeb7e6905a6256ca660a26edff9455f606",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springSubDivChangeCmd",
+      "start_line": 518,
+      "end_line": 521,
+      "body_sha256": "a4ecef0d407b2231934f5b94e338147a45cb6db287e5462efcff39a36cfd7741",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "spring.bake"
+      ],
+      "note": "Typed/ranged native fields replace source parsing and empty subdivision callback.",
+      "validation_reports": [
+        "reports/validation/batch016-solver.json",
+        "reports/validation/ui016-solver.json",
+        "reports/validation/batch016-solver-gui.json",
+        "reports/validation/batch016-environment.json"
+      ]
+    },
+    {
+      "name": "springAddWindCmd",
+      "start_line": 522,
+      "end_line": 524,
+      "body_sha256": "45e675779cdd14346eedb3206ebdf98b2e185cd4d600d7b1c06f56cff921b598",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.wind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springAddBodyCmd",
+      "start_line": 525,
+      "end_line": 527,
+      "body_sha256": "1464aaa35658ad31063d84e47fe747f8e079f407d5a7098631d29960ffdadeae",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.capsules"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springRemoveBodyCmd",
+      "start_line": 528,
+      "end_line": 530,
+      "body_sha256": "b5b6cb6a96260c067139a93528f4b85aa8c20c955e786312cade66498ea8b142",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springClearBodyCmd",
+      "start_line": 531,
+      "end_line": 533,
+      "body_sha256": "f8e0c2f145b14d7bf1f275c432c4b559770cac97537c18c93191df14d30c2698",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.environment_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-environment.json",
+        "reports/validation/ui016-environment.json",
+        "reports/validation/batch016-environment-gui.json"
+      ]
+    },
+    {
+      "name": "springBindControllerCmd",
+      "start_line": 534,
+      "end_line": 536,
+      "body_sha256": "dcaeb70536d5f3348085deea35e93285d1ad684e1aaaf0ed53d3a516895173d9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_bind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
+    },
+    {
+      "name": "springClearBindCmd",
+      "start_line": 537,
+      "end_line": 539,
+      "body_sha256": "3f6d487041b6a1bd23e8987ed9c0852734743dec9663ea305fd9b165d8f9eb78",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "spring.controller_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch016-controllers.json",
+        "reports/validation/ui016-controllers.json",
+        "reports/validation/batch016-controllers-gui.json"
+      ]
+    },
+    {
+      "name": "goShelfCmd",
+      "start_line": 540,
+      "end_line": 542,
+      "body_sha256": "bca500d69d7d20fc48762337fcc3bff2bdbd8aa11827817d9ca78c2517f75ec5",
+      "kind": "mapped-action",
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/ui015-shelf-render.json"
+      ]
+    },
+    {
+      "name": "languageCmd",
+      "start_line": 543,
+      "end_line": 548,
+      "body_sha256": "cf98113fb981bec99453e414067d00b7110f6d000575b4276f79d6568da42fb3",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Unified UI uses simplified Chinese; original language callback overwrites the legacy UI and re-executes the old script.",
+      "validation_reports": []
+    },
+    {
+      "name": "languageSelectedCmd",
+      "start_line": 549,
+      "end_line": 552,
+      "body_sha256": "08b8d4b58397f2b8a6fb8dae190c464d6a553b861b4975130370b15759d19170",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Unified UI uses simplified Chinese; legacy callback copies a UI file and re-executes the old script.",
+      "validation_reports": []
+    },
+    {
+      "name": "reSkinPickBoneCmd",
+      "start_line": 553,
+      "end_line": 555,
+      "body_sha256": "d1bccf9efe3fd9e2bb4646bb0c48773ee23b2b05b00674a41c4aefd70ba42b44",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.hold_rebind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "name": "reSkinCmd",
+      "start_line": 556,
+      "end_line": 558,
+      "body_sha256": "d57f6f0b76229cf13ce72b5bc1f628d59f659268fe80783dca2ab0db82860c50",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.rebind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "name": "bilibiliCmd",
+      "start_line": 559,
+      "end_line": 566,
+      "body_sha256": "3cfbca8e7e7f753c0a4b7575d3212cdad23aa93d7c642e0ae8bb7e6a215d4fad",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original Chinese tutorial link retained below.",
+      "validation_reports": []
+    },
+    {
+      "name": "youtubeCmd",
+      "start_line": 567,
+      "end_line": 573,
+      "body_sha256": "3b1881a6ad5b1eff9d780ec16e6934b4cc6f3a59572b0059f0f340926c30c3ce",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original tutorial link retained below.",
+      "validation_reports": []
+    },
+    {
+      "name": "vimeoCmd",
+      "start_line": 574,
+      "end_line": 582,
+      "body_sha256": "b55e88ac00586f9e4b2c655b8ced8e419e59132e1fff2652c39005ab5e83cf01",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "donatePayPal_buttonCmd",
+      "start_line": 583,
+      "end_line": 590,
+      "body_sha256": "f9297b600dd97f8d5cc969eed622964454c7f4a26ab62f029a12d7006d991e16",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author donation link retained as provenance; no donation UI requested.",
+      "validation_reports": []
+    },
+    {
+      "name": "dockScriptEditorCmd",
+      "start_line": 591,
+      "end_line": 604,
+      "body_sha256": "761c97a6f4e0d3867584b28cd3ea324760ebb3e410a8caca6a20b26772850318",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.script_editor"
+      ],
+      "note": "Native editor widgets are retained across workspace docking and floating; source window deletion is removed.",
+      "validation_reports": [
+        "reports/validation/batch016-poses.json",
+        "reports/validation/ui016-poses.json",
+        "reports/validation/batch016-poses-gui.json"
+      ]
+    },
+    {
+      "name": "updatePageCmd",
+      "start_line": 605,
+      "end_line": 614,
+      "body_sha256": "bdcf535728886f53bbd1454d5f313ed1a4dd346df1d42f6dd2457d763fe6df8e",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Original author download link retained below; unified installation is maintained by this project.",
+      "validation_reports": []
+    },
+    {
+      "name": "applyLanguage",
+      "start_line": 615,
+      "end_line": 628,
+      "body_sha256": "30a3f15c8e079ad1b203df849afd834ff89000a84bea6d1f4735382f809af0c6",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "detectMayaLanguage",
+      "start_line": 629,
+      "end_line": 643,
+      "body_sha256": "4caaa74484fddabbbbeb0f7f9bf9d45a15012ddca37f10c2568cf3e4af1adcff",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "meshCleanWeightlessBoneCmd",
+      "start_line": 644,
+      "end_line": 646,
+      "body_sha256": "c940a95f85944394b0803c6215a6a1a417cd6ce4e5dbcee3fe8c04f41d1b7883",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "selectWeightedBoneCmd",
+      "start_line": 647,
+      "end_line": 649,
+      "body_sha256": "c38f5dd267729afae0cc118b4ec5d5962d879f2c9a2bb03a174850529a6f1c67",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.select_influences"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "loadSourceVtxCmd",
+      "start_line": 652,
+      "end_line": 666,
+      "body_sha256": "af284cd80da9fd5c26f24ade4b57830a6c53663c6b982be7655fc238242e61c3",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.hold_sources"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "copyClosestVtxCmd",
+      "start_line": 667,
+      "end_line": 681,
+      "body_sha256": "0c74188ce862162ef23b5c7df2e96d748de1b25b51e13e1725930ba29f3b30d2",
+      "kind": "mapped-action",
+      "new_tools": [
+        "weight.nearest"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "renameUpdatePreview",
+      "start_line": 682,
+      "end_line": 721,
+      "body_sha256": "6b96bf797b2f61748fcd8580fa0d07a67d652631ec84121358c32d4b5886339d",
+      "kind": "mapped-ui-control",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Template mode participates in automatic preview without scene mutation.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "renameBuildString",
+      "start_line": 722,
+      "end_line": 749,
+      "body_sha256": "fdfe228f85cbf88aa5cc2a632996ec80656b14e16865dee6a3611b5897756358",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Full preview/apply workflow covers replacement, insertion and numbered/letter templates.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "replaceString",
+      "start_line": 750,
+      "end_line": 756,
+      "body_sha256": "2ea5ada6befe4cbca36369d426c486378e1e88c5f45e03918fdfa48250559d56",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Full preview/apply workflow covers replacement, insertion and numbered/letter templates.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "addString",
+      "start_line": 757,
+      "end_line": 765,
+      "body_sha256": "2d1ee0b275b01f2504ad56c263959aadb14f95f2424cbe638160654ee1666469",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Full preview/apply workflow covers replacement, insertion and numbered/letter templates.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "templateString",
+      "start_line": 766,
+      "end_line": 788,
+      "body_sha256": "9aacdad84e9016b95792a780f96689d4f84142a9e12e76716c23a9ead7b750ad",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Full preview/apply workflow covers replacement, insertion and numbered/letter templates.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "renameSetOrderLetter",
+      "start_line": 789,
+      "end_line": 797,
+      "body_sha256": "e5121e52d8d1e3ec40319b1146d13b1ad8e5a6b26ce853478d0b3f1c72ae2709",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Full preview/apply workflow covers replacement, insertion and numbered/letter templates.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "renameMake",
+      "start_line": 798,
+      "end_line": 829,
+      "body_sha256": "f8228d9e7510b864efbfdce12e9b7a9266ad91f96edc285fdcbd1d2321ba22e8",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Full preview/apply workflow covers replacement, insertion and numbered/letter templates.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "renameResetUI",
+      "start_line": 830,
+      "end_line": 861,
+      "body_sha256": "2f13a3bf596f16cc110f3d6fe135f7d32b111479f73ac1ab75971efead7e3f93",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "name.rename"
+      ],
+      "note": "Form initialization resets native preview controls.",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "printTextEdit",
+      "start_line": 862,
+      "end_line": 873,
+      "body_sha256": "48338c0a7e09fc9b61c923ee991f2af6b15f547ed8ccea5b462f4fb7d4c57162",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Workbench status/result/log feedback replaces legacy label/progress/timing helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "printTextLable",
+      "start_line": 874,
+      "end_line": 880,
+      "body_sha256": "bf27d2483bd3e9c31c15c93b1c96efce3ade02c6ee4afa52376c3e176512dca1",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Workbench status/result/log feedback replaces legacy label/progress/timing helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "runProgressBar",
+      "start_line": 883,
+      "end_line": 892,
+      "body_sha256": "950d1aa6bacb6c4ca0b2a4237056598427c5fad000c1b40af2deee0dc1819e45",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Workbench status/result/log feedback replaces legacy label/progress/timing helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setProgressBar",
+      "start_line": 893,
+      "end_line": 912,
+      "body_sha256": "e57e82ac26cad05745eaa67bebedeb4788c539c4660e90fea763bdffc44f6c34",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Workbench status/result/log feedback replaces legacy label/progress/timing helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "resetUI",
+      "start_line": 1056,
+      "end_line": 1070,
+      "body_sha256": "5cf8d70e7b7cb51ba26bcd1a60e331e9b778fbb79c65495297bf52407acd6925",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "closeUI",
+      "start_line": 1071,
+      "end_line": 1091,
+      "body_sha256": "c3c548865c103e9d35dfa751dc271c1b1e89acd9271e3be6de987ea62a250d29",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "find_between",
+      "start_line": 1092,
+      "end_line": 1099,
+      "body_sha256": "cfb4df406d3d2db1cd51104a44af6e559fb1edd26d8e7789f107d1ca6ae644bb",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "checkUpdate",
+      "start_line": 1100,
+      "end_line": 1139,
+      "body_sha256": "23941ca5ceb7273c46b8484aec392e548f52203f921503f8615cf236925f0a8d",
+      "kind": "administrative-scope-decision",
+      "new_tools": [],
+      "note": "Author links and versions remain provenance; native Chinese UI and project delivery replace old UI-file copying, network banner and script re-execution. vimeoCmd is an unused pass stub.",
+      "validation_reports": []
+    },
+    {
+      "name": "changeVertPriority",
+      "start_line": 1150,
+      "end_line": 1171,
+      "body_sha256": "7fdef9c0815edc4776441d5d0acb75ee8e90ca0b9a92a893c86f30198355e9ae",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "reSkinPickBone",
+      "start_line": 1188,
+      "end_line": 1193,
+      "body_sha256": "0a1f0946f2ca6ce2f9058cc0fe57f41b0b5dc447a76fec5a093e642f9ba859e9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.hold_rebind",
+        "weight.rebind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "name": "reSkin",
+      "start_line": 1194,
+      "end_line": 1263,
+      "body_sha256": "c5b12b71cba0fa696097283da0f968e747f52182284895621b0add5a124eb9e2",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.hold_rebind",
+        "weight.rebind"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rebind.json",
+        "reports/validation/ui015-rebind.json"
+      ]
+    },
+    {
+      "name": "vertexSize",
+      "start_line": 1264,
+      "end_line": 1266,
+      "body_sha256": "c49b2a3e8e296a24a32ba06ccdb82d9d8a12d51804bf640946d766e2cd101628",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "updateWeightUI",
+      "start_line": 1267,
+      "end_line": 1371,
+      "body_sha256": "5b15c6fef590211e946e51a4653d687b8f24e22cfd7b19cb4675ed65d0f05b44",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "getRelativedJoint",
+      "start_line": 1372,
+      "end_line": 1391,
+      "body_sha256": "a4a9f5d8da142ed7667901ea6fa53bf46ae269dbd219e66cba25abc882589f51",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Canonical mesh components and API influence/weight reads replace PyMEL lookup helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "updateBoneListUI",
+      "start_line": 1392,
+      "end_line": 1425,
+      "body_sha256": "86d7240d9943f155e085e3339b5c9a3bae5e094919b74c8aa3fb3d1445755a36",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "updateValueListUI",
+      "start_line": 1426,
+      "end_line": 1430,
+      "body_sha256": "0357bd2eae6d9abca7b799f512c2e9e991f8f01cc7ce17a55a98c6bb2a0547c7",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "boneListSelected",
+      "start_line": 1431,
+      "end_line": 1456,
+      "body_sha256": "226f0ca1604187d6862d7d3590954d3a5ce25299f9e9436c477e26892c977607",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "updateVertexColor",
+      "start_line": 1457,
+      "end_line": 1475,
+      "body_sha256": "b11155593cbb9522a244110e3c0da6232a64e65d44040bf8ab7afc5d5d6ade8b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.color_create",
+        "weight.color_update",
+        "weight.color_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-color.json",
+        "reports/validation/ui015-color.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "paintVertexOn",
+      "start_line": 1476,
+      "end_line": 1557,
+      "body_sha256": "425b54e13b3b401fe6bb83901fa7c0f7f5fc2c152f9bf86e89e8a9d3fb71cdca",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.color_create",
+        "weight.color_update",
+        "weight.color_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-color.json",
+        "reports/validation/ui015-color.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "paintVertexOff",
+      "start_line": 1558,
+      "end_line": 1594,
+      "body_sha256": "01923a08f457d8880ef6af390def871b114836b1edf85e7460c71876b7fd6671",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.color_create",
+        "weight.color_update",
+        "weight.color_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-color.json",
+        "reports/validation/ui015-color.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "paintWeightedVertex",
+      "start_line": 1595,
+      "end_line": 1714,
+      "body_sha256": "25aa7ddb5328866e52f14a4c025b936607f10a49d9c14dbf1f4d47f23fd6a6d1",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.color_create",
+        "weight.color_update",
+        "weight.color_clear"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-color.json",
+        "reports/validation/ui015-color.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "shrinkSelection",
+      "start_line": 1715,
+      "end_line": 1720,
+      "body_sha256": "37b71d0061a1a19d079c44346052f312a57c5d28ce882fcf7af9773d2a815173",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "growSelection",
+      "start_line": 1721,
+      "end_line": 1727,
+      "body_sha256": "06ca003cfd25c6c9d476c0da20ab784b59e38442ce76a2b229bbf8281db06a5e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "elementSelection",
+      "start_line": 1728,
+      "end_line": 1737,
+      "body_sha256": "88aab88a11701ee2364541762a2b9c669c0905866b10860350f2b0a31d8ea81b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "ringSelection",
+      "start_line": 1738,
+      "end_line": 1745,
+      "body_sha256": "ebad15d8d8a04ec0031a3e1912a76694b0d2515752a7aea87a5b9dc81bfa23f4",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "waveSelection",
+      "start_line": 1746,
+      "end_line": 1753,
+      "body_sha256": "79d2fbd7ea961a631cd47ed2a9f6be67f76d41c07680f82dfa94867de1ae55f7",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.select_vertices"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "setWeightFromBotton",
+      "start_line": 1754,
+      "end_line": 1756,
+      "body_sha256": "23a3084eea78af34e8a65a6f08d5667aa50c772023718cdaf6c25cb7b6a052fe",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.set",
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "checkInfluence",
+      "start_line": 1757,
+      "end_line": 1780,
+      "body_sha256": "95fe99b846777eb36bbf705c6a920a0f2da404c53a31e7c2fee74fd7418f1ecd",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.check_count"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "setWeightFromValue",
+      "start_line": 1781,
+      "end_line": 1804,
+      "body_sha256": "6ad898bd986bfcc0b3f3a29734fceeb98c8381f497cf3047fbce92ec85f75f55",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.set",
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "setVertexWeight",
+      "start_line": 1805,
+      "end_line": 2007,
+      "body_sha256": "4c56e9fad6e7dae55d3f9910aa4f6c07c3e5f4b4d7f0dd29413bed24668d99a2",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.set",
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "plusWeight",
+      "start_line": 2008,
+      "end_line": 2018,
+      "body_sha256": "e950ef2fbcc21774d775869476f2b2a6323f25bb4731741dcf6b071c012ce54e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.set",
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "minusWeight",
+      "start_line": 2019,
+      "end_line": 2031,
+      "body_sha256": "9b9301c0c3552ccf3fcd866cb0d1b4a2a16807d97cc83cda50c0c3bafb3b008e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.set",
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "copyWeight",
+      "start_line": 2032,
+      "end_line": 2065,
+      "body_sha256": "f806ae5ea1ccf0be13354e5b65276ff385b7644878506a98753b6c99146f3f58",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.copy_vertex"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "getSelectedVertexInfo",
+      "start_line": 2066,
+      "end_line": 2110,
+      "body_sha256": "a7341a13b314c6b7a64823f7a931062c3377658f90df94b866740f757f3f6dd7",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Canonical mesh components and API influence/weight reads replace PyMEL lookup helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "pasteWeight",
+      "start_line": 2111,
+      "end_line": 2191,
+      "body_sha256": "c113a40049706ee34f1d00362fc60b71c30eaa4533da828f3840976656764d22",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.paste_vertex"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "setVertexSize",
+      "start_line": 2192,
+      "end_line": 2196,
+      "body_sha256": "cd9bf0b75dc5adffb240957913e0fd4f57a2c3497be250bc8d2748dbadffe5f9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "mesh.vertex_display"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "normalizeWeight",
+      "start_line": 2197,
+      "end_line": 2221,
+      "body_sha256": "27557450a13000df711defc0d85a0aafb540e4000c3394c96397f22c8d2468b2",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.normalize"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "weightToolOff",
+      "start_line": 2222,
+      "end_line": 2236,
+      "body_sha256": "f202d02308244a100f701c74341ffe4039e7fc59b71cdf7a3859f74f48db1f3a",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Live toggle disables automatic reading while retaining manual refresh.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "resetWeightUI",
+      "start_line": 2237,
+      "end_line": 2244,
+      "body_sha256": "5c6ee63f67bc0be8ddda329cf85b8130ea4ac81ffb76a43305edb4805cea0a10",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "addBone",
+      "start_line": 2245,
+      "end_line": 2278,
+      "body_sha256": "be93c7aff91bc30b8387d2ff083ddd64cb4c5bbedddf974d8020514ed3534813",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Display list changes do not add/remove actual skinCluster influences; native registered/positive/name filters replace the popup.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "addBoneGetSelectBone",
+      "start_line": 2279,
+      "end_line": 2286,
+      "body_sha256": "9c309c218d09c4eff1158f36bffec919a180b1f96c88ad1833685b74d037d718",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Display list changes do not add/remove actual skinCluster influences; native registered/positive/name filters replace the popup.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "addBoneUpdateJointList",
+      "start_line": 2287,
+      "end_line": 2310,
+      "body_sha256": "f733e7ea5b392dc47f375fb287f8ab2219b447e4cc334e417aa51b88d99c8e41",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Display list changes do not add/remove actual skinCluster influences; native registered/positive/name filters replace the popup.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "addBoneUI",
+      "start_line": 2311,
+      "end_line": 2371,
+      "body_sha256": "e599d8dc9f57ba4c13e8b872edbb16f48189d38cce7db4cc56937946ddc1eb58",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Display list changes do not add/remove actual skinCluster influences; native registered/positive/name filters replace the popup.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "removeBone",
+      "start_line": 2372,
+      "end_line": 2384,
+      "body_sha256": "8873b518863dd8edf43c6177ea4777ba41dda67a42c71b618b7582311db337e4",
+      "kind": "mapped-display-controls",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Display list changes do not add/remove actual skinCluster influences; native registered/positive/name filters replace the popup.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "pruneWeight",
+      "start_line": 2385,
+      "end_line": 2452,
+      "body_sha256": "671313d5a0f5782b6767337ca11a08cf720a5c30e3999ddd9eee47236d31da4b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.prune"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "mirrorXSelected",
+      "start_line": 2453,
+      "end_line": 2455,
+      "body_sha256": "7dba1c0312a11310394f955bf874a0868dac2506197f2d8b83b9167cc01e302c",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "mirrorYSelected",
+      "start_line": 2456,
+      "end_line": 2458,
+      "body_sha256": "87949c7c27447579c120e5431a6f4236ec3c02928c3852e70d3aca821230379e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "mirrorZSelected",
+      "start_line": 2459,
+      "end_line": 2462,
+      "body_sha256": "6e9229b275c620dbc217b5de9256b4e7fc1a1d54da3260233f39c6063ca9cd29",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "mirrorWeight",
+      "start_line": 2463,
+      "end_line": 2465,
+      "body_sha256": "b694dad37e314c0b3ae19daafcdd75f1ee3f4c921d3f9a7a543c03765dda35e8",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.mirror"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-mirror.json",
+        "reports/validation/ui015-mirror.json"
+      ]
+    },
+    {
+      "name": "transferWeight",
+      "start_line": 2466,
+      "end_line": 2562,
+      "body_sha256": "956c245df85745342170ca21f1e0f53a13939e6985bc28720930b6deb5d74a72",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "exchangeSkinWeight",
+      "start_line": 2563,
+      "end_line": 2606,
+      "body_sha256": "3bca279f6eaca4aa56043a93764076c853c7216c3a3ffe70a07803483cc02fa9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "swapWeight",
+      "start_line": 2607,
+      "end_line": 2614,
+      "body_sha256": "920f339b9825dfa4ab3a8fc372de86fc2a8833e56a89d58e7ffe5886e5333052",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "swapLoadBoneA",
+      "start_line": 2615,
+      "end_line": 2624,
+      "body_sha256": "d3e05e8caf38b434fbdf2f3aa9811019c77654b19ef34ee266902d9e880ca799",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "swapLoadBoneB",
+      "start_line": 2625,
+      "end_line": 2633,
+      "body_sha256": "5b53070d072b73d90d825f3fcd05f38e9cb70bbf628859ec7dabab477f93fbc5",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.swap"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json"
+      ]
+    },
+    {
+      "name": "exportVtxWeight",
+      "start_line": 2634,
+      "end_line": 2675,
+      "body_sha256": "9d7acd1f02527c4429e2f50d88c70c90d8cff4c6e00a956683ad85d70858474e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.export",
+        "weight.import",
+        "weight.file_info",
+        "weight.convert_file"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "name": "prepareExprotVertexData",
+      "start_line": 2676,
+      "end_line": 2719,
+      "body_sha256": "3a7fc7c3423f5301e0cc7d253d34887bd1bea72a2a61025cb27e826758df9eee",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.export",
+        "weight.import",
+        "weight.file_info",
+        "weight.convert_file"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "name": "importVtxWeight",
+      "start_line": 2720,
+      "end_line": 2756,
+      "body_sha256": "6866024d5636fe709c2690818af6a0076e92d5b87ea4ed292e9e83c334f7d870",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.export",
+        "weight.import",
+        "weight.file_info",
+        "weight.convert_file"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "name": "applyVertexData",
+      "start_line": 2757,
+      "end_line": 2807,
+      "body_sha256": "2ce9a9828b6b1aad0cf83baacc97f4cfe7421029b1da57821c63f7b957eeda05",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.export",
+        "weight.import",
+        "weight.file_info",
+        "weight.convert_file"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json",
+        "reports/validation/batch015-legacy-file.json",
+        "reports/validation/ui015-legacy-file.json"
+      ]
+    },
+    {
+      "name": "relaxWeight",
+      "start_line": 2808,
+      "end_line": 2893,
+      "body_sha256": "e8e2dbbd2f462fed7d579dca69d7eab273727c33a5ae345183ebd3c4499f8b6f",
+      "kind": "superseded-in-source",
+      "new_tools": [
+        "weight.smooth"
+      ],
+      "note": "Older unused averaging implementation is replaced by the actual relaxWeight_2 button workflow.",
+      "validation_reports": [
+        "reports/validation/batch015-smooth.json",
+        "reports/validation/ui015-smooth.json"
+      ]
+    },
+    {
+      "name": "relaxWeight_2",
+      "start_line": 2894,
+      "end_line": 2984,
+      "body_sha256": "cd9c4ccde1a7932131d990313ab03ef23f7d6e743264036897e0d087f12ea6c9",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.smooth"
+      ],
+      "note": "The actual relax button calls this native smooth-paint implementation.",
+      "validation_reports": [
+        "reports/validation/batch015-smooth.json",
+        "reports/validation/ui015-smooth.json"
+      ]
+    },
+    {
+      "name": "lodGetMesh",
+      "start_line": 2996,
+      "end_line": 3049,
+      "body_sha256": "523ce5aff0da9a0948dca9aeef842bdb08db82d5117aaa537cf85927ddb8db23",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodAdd",
+      "start_line": 3050,
+      "end_line": 3075,
+      "body_sha256": "8f63f81113a7fa8ea69caef8ec8453abe6057f916aab7d7c03194e4013250ed0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "makeBoneDict",
+      "start_line": 3076,
+      "end_line": 3131,
+      "body_sha256": "d35d68d2e5fbd919ab0a1d21e7f62be4640ece346df13f82d9224d62c4fc69dd",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "getWeightReceiver",
+      "start_line": 3132,
+      "end_line": 3139,
+      "body_sha256": "e4690ddd31d5acad0ca7f0c1b7f69db04f358fae0f7c5fec0fc25c2fc0ba6cd0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodUpdateBoneListUI",
+      "start_line": 3140,
+      "end_line": 3174,
+      "body_sha256": "eb4c9ffd73bddb350213c628d39c1eef7101dae1bf1c8e8e8cb267e5d41270bf",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodGetSelectBones",
+      "start_line": 3175,
+      "end_line": 3202,
+      "body_sha256": "7c48072142979fd7b2da7543c572ab5bbc2090d6fb6f10f51c11c3c1384d7633",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodRemove",
+      "start_line": 3203,
+      "end_line": 3226,
+      "body_sha256": "6421eb1cee38326ba7502ed80fbad8f8ba87826bda6419a68593a939a058d40a",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_remove"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodUpdateReceiver",
+      "start_line": 3227,
+      "end_line": 3268,
+      "body_sha256": "0c3dd4155c5c925ebd9331037120a7b76195522ddc620193c1e5e67a981dd439",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodClear",
+      "start_line": 3269,
+      "end_line": 3275,
+      "body_sha256": "3d1866d109884b16db8162299e4be77c6311d45a29b578ecc717d0b308a94195",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_clear"
+      ],
+      "note": "The unified clear action also clears the source, replacing both legacy clear/reset variants.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodSave",
+      "start_line": 3276,
+      "end_line": 3307,
+      "body_sha256": "b8005f34e10eb8663653551ad3cd56cb77f6f1c4bbef969fc1ced3b606682f6b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_save"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "toJoint",
+      "start_line": 3308,
+      "end_line": 3313,
+      "body_sha256": "33253c1dbff6130a3b07501e5331f04890f555f13f31208f5637806d764d5ea3",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_load"
+      ],
+      "note": "Safe static legacy BoneList parsing and JSON identity/name resolution replace pickle.load.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodLoad",
+      "start_line": 3314,
+      "end_line": 3350,
+      "body_sha256": "2b2bf048ff491f01a30be089b363ceb3b439d51521143e243c655edb710683d8",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_load"
+      ],
+      "note": "Safe static legacy BoneList parsing and JSON identity/name resolution replace pickle.load.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodReset",
+      "start_line": 3351,
+      "end_line": 3372,
+      "body_sha256": "29fd91c2fc7e7076e6bce00b199490a675b963bf173ad8f76edf762fae1261b7",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_clear"
+      ],
+      "note": "The unified clear action also clears the source, replacing both legacy clear/reset variants.",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json"
+      ]
+    },
+    {
+      "name": "lodVerifyReceiveBoneList",
+      "start_line": 3373,
+      "end_line": 3394,
+      "body_sha256": "a1f1b67ccd716dab605190cc1b0e019211ee9bde33a6289a561dca41820e780d",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "lodMake",
+      "start_line": 3395,
+      "end_line": 3637,
+      "body_sha256": "87e1f914e3038c3deb6094bea5a8ea48bb6790aa536e236dbdf091e9845bf6f6",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_apply",
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "updateSkinClusterCache",
+      "start_line": 3638,
+      "end_line": 3643,
+      "body_sha256": "a5a94fa96511cd87ab41341fcdbe6caeacfdbb0881cd9b832883989d9f759e68",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_apply",
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "findChildrenBone",
+      "start_line": 3644,
+      "end_line": 3651,
+      "body_sha256": "6c4bcefc5a86d50094699fb98e440f460b6d66f70a5c20c0d0ff3c2613dd8c64",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_apply",
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "mergeSkinWeight",
+      "start_line": 3652,
+      "end_line": 3733,
+      "body_sha256": "e672f1eca7e86edfd7d042fe33bac5b3321bb4c9246b5d54454cfeaebb19a8b2",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_apply",
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "lodBoneListSelected",
+      "start_line": 3734,
+      "end_line": 3759,
+      "body_sha256": "60c26460759e58343e694cc3c80fac3416e0b7ab2a4e11ac4a6c985fd0df6cf5",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.lod_add",
+        "weight.lod_receiver",
+        "weight.lod_inspect"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-lod.json",
+        "reports/validation/ui015-lod.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "goreGetBaseMesh",
+      "start_line": 3765,
+      "end_line": 3795,
+      "body_sha256": "8d99526b9e2579447f9aa7f2f55609ca57ec3f6e09985900bf6254e373550af8",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreAdd",
+      "start_line": 3796,
+      "end_line": 3812,
+      "body_sha256": "82e57daa9c5d959d81c2ace7dc3e68eabdea668bcb32fd308a13ee682f6a4ff4",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreRemove",
+      "start_line": 3813,
+      "end_line": 3844,
+      "body_sha256": "11d26f61be471b2b08fe8bf5981ad7f423e8c70d351a05a5727f2f67099eb04e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreClear",
+      "start_line": 3845,
+      "end_line": 3853,
+      "body_sha256": "c2fbe1be2d28bd77e796118ab86832c63fbf9040c8a7e3af60d13b377c4438e0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goreMake",
+      "start_line": 3854,
+      "end_line": 3902,
+      "body_sha256": "aeaa754f853c9348d27f5697374e3db28a83161871b638681a60acbf9f53e8f8",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "forceDeleteHistory",
+      "start_line": 3903,
+      "end_line": 3933,
+      "body_sha256": "317e37620e1ffce432efe61b93c06d6140d59da6b6c7f21ae3fc046121939ebc",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.seam_source",
+        "skin.seam_add",
+        "skin.seam_remove",
+        "skin.seam_clear",
+        "skin.seam_make"
+      ],
+      "note": "Dormant Gore UI variables remain commented in source; actual skin-transfer functions are independently implemented with persistent records and explicit optional cleanup.",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json",
+        "reports/validation/batch015-cleanup.json",
+        "reports/validation/batch015-cleanup-gui.json",
+        "reports/validation/ui015-cleanup.json"
+      ]
+    },
+    {
+      "name": "goShelf",
+      "start_line": 3934,
+      "end_line": 3941,
+      "body_sha256": "3292fa0d74ea0ab981a01f118561b42e0c9ee589f355cc216bed21f750cd5608",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "workbench.shelf"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-shelf-render.json",
+        "reports/validation/ui015-shelf-render.json"
+      ]
+    },
+    {
+      "name": "scaleJoint",
+      "start_line": 3942,
+      "end_line": 3952,
+      "body_sha256": "ecb31cc1676603430fc02189e6207d4007e26ddb0ea9eba304be24eac9536e85",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "joint.scale_positions"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "cleanAttr",
+      "start_line": 3953,
+      "end_line": 3965,
+      "body_sha256": "b8e7c89e11b3726a19b4fe85f659a1513656cd756b32985cc06a4f589b27b373",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "joint.clear_custom"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "removeUnknowNode",
+      "start_line": 3966,
+      "end_line": 3978,
+      "body_sha256": "997e3f15cec57bf59b9aa9af73801ed86b14893627f4f3cc4f9a201ed8645ea3",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "scene.remove_unknown"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "meshCleanUp",
+      "start_line": 3979,
+      "end_line": 4027,
+      "body_sha256": "0b2fdd5942565098aca4f62a52703d3189976df686d72a9b1faa7d104dd6efea",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "mesh.prepare"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-preparation.json",
+        "reports/validation/ui015-preparation.json"
+      ]
+    },
+    {
+      "name": "bindSkinPlus",
+      "start_line": 4028,
+      "end_line": 4197,
+      "body_sha256": "d94f8ca24595ca6480100b92a6734c32a774649f4fd829ae19b18cb45d538704",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "skin.bind_hierarchy",
+        "skin.bind_source"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-seams.json",
+        "reports/validation/ui015-seams.json"
+      ]
+    },
+    {
+      "name": "deformerOK",
+      "start_line": 4198,
+      "end_line": 4272,
+      "body_sha256": "7e759f3a997c605e4a70b928fbbf51a63e6474abbd5b385cf7d5024bd720c466",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "animation.deformer_sequence"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "meshCleanWeightlessBone",
+      "start_line": 4273,
+      "end_line": 4275,
+      "body_sha256": "0a21b2ddd96bfa7b60be65564763b692a5b0f28d15d26717d314b6d71ad291dd",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.clean_unused"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json"
+      ]
+    },
+    {
+      "name": "selectWeightBone",
+      "start_line": 4276,
+      "end_line": 4292,
+      "body_sha256": "d06a011221d8c96040787807df41634369da91ed60848e13388fef99911e0ba0",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.select_influences"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "copyVertexWeight",
+      "start_line": 4293,
+      "end_line": 4298,
+      "body_sha256": "d8bf587e5df8623b3e4bef957432574cb2cb61b1aba93f8f35216a2d8690d76e",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.hold_sources",
+        "weight.nearest"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "m_getClosestVtx",
+      "start_line": 4299,
+      "end_line": 4314,
+      "body_sha256": "af8cf6f4e54898a68f5840881b4011771d3abe376f947cdb6eccf18a5fa87a1a",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.hold_sources",
+        "weight.nearest"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "copyClosestVtx",
+      "start_line": 4315,
+      "end_line": 4356,
+      "body_sha256": "c10a00b260881a823e71a56ec48030b8a0255f508b8385d65ad7c14c2ed62060",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "weight.hold_sources",
+        "weight.nearest"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-files.json",
+        "reports/validation/ui015-files.json"
+      ]
+    },
+    {
+      "name": "bakeAnim",
+      "start_line": 4357,
+      "end_line": 4371,
+      "body_sha256": "ccfd2a9b8568d966af518d9ae6d20372499e9aa444c7cd2e5f5c6dc93498cd0b",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "animation.bake"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "limitTextEditValue",
+      "start_line": 4372,
+      "end_line": 4385,
+      "body_sha256": "6569fb27364b2e338d74051e494d91e94933e0534e484cc07b7eb52cb246f973",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.set"
+      ],
+      "note": "Native typed/ranged fields replace string-to-number clamping.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    },
+    {
+      "name": "copyBonePose",
+      "start_line": 4387,
+      "end_line": 4391,
+      "body_sha256": "18fdb9d36d45c8b167f4d9820248712cfa7f759db16778e50b7acd8dcab65879",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.copy"
+      ],
+      "note": "",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "pasteBonePose",
+      "start_line": 4392,
+      "end_line": 4403,
+      "body_sha256": "e87950f9b9820b971fd6f0cd9c76fb3e540257d767687f6ed691f3e8c87d8129",
+      "kind": "mapped-implementation",
+      "new_tools": [
+        "pose.paste"
+      ],
+      "note": "Later springPasteCmd declaration replaces earlier pass stub; pose functions already have real scene validation.",
+      "validation_reports": [
+        "reports/validation/batch015-animation.json",
+        "reports/validation/ui015-animation.json"
+      ]
+    },
+    {
+      "name": "selectionChanged",
+      "start_line": 4406,
+      "end_line": 4410,
+      "body_sha256": "1c78350369daea7bcc3fdc4e98522268478a94977c7bf1a6a177344d16d31cbf",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect",
+        "name.rename"
+      ],
+      "note": "Window-owned events, scene reset, influence rows and leased vertex priority.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json",
+        "reports/validation/batch015-rename-copy.json",
+        "reports/validation/ui015-rename-copy.json"
+      ]
+    },
+    {
+      "name": "printPerformanceTime",
+      "start_line": 4411,
+      "end_line": 4421,
+      "body_sha256": "7575349db546d06c4b4336df30134c468186e228ff80f52837c2361c72bfb9ea",
+      "kind": "mapped-ui-helper",
+      "new_tools": [
+        "weight.inspect"
+      ],
+      "note": "Workbench status/result/log feedback replaces legacy label/progress/timing helpers.",
+      "validation_reports": [
+        "reports/validation/batch015-weights.json",
+        "reports/validation/ui015-weights.json",
+        "reports/validation/batch015-inspection.json",
+        "reports/validation/batch015-inspection-gui.json",
+        "reports/validation/ui015-inspection.json",
+        "reports/validation/batch015-interaction-gui.json",
+        "reports/validation/ui015-interaction.json"
+      ]
+    }
+  ],
+  "xml_callback_audit": "reports/source-audit/skinmagic-ui-control-coverage.json",
+  "top_level_operations": [
+    {
+      "lines": [
+        1,
+        251
+      ],
+      "behavior": "imports, constants, source paths and startup configuration",
+      "replacement": "project config, registry and native host adapter"
+    },
+    {
+      "lines": [
+        904,
+        1054
+      ],
+      "behavior": "native loadUI and globally owned control initialization",
+      "replacement": "ui/window.py and typed forms"
+    },
+    {
+      "lines": [
+        1140,
+        1140
+      ],
+      "behavior": "automatic remote update/banner read",
+      "replacement": "administrative scope decision; author references retained"
+    },
+    {
+      "lines": [
+        4420,
+        4438
+      ],
+      "behavior": "global UI/selection/scene script jobs and startup priority",
+      "replacement": "window-owned API callbacks and priority leases"
+    }
+  ],
+  "remaining": [
+    "renderer-specific validation with compatible plugins"
+  ],
+  "source_implementation_complete": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed-first-attempt",
+  "all_processes_exited": true,
+  "attempts": [
+    {
+      "pid": 15896,
+      "status": "passed",
+      "scene_groups": 2,
+      "ui_groups": 5,
+      "cleanup": "cmds.quit(force=True); process exit verified"
+    }
+  ]
+}

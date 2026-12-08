@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all172-native-form-parameter-help-source-registration",
+    "native-template-start-step-relevant-field-visibility-preview-apply-and-undo",
+    "native-letter-start-case-insert-search-before-add-controls-preview-and-undo",
+    "native-regex-preview-error-feedback-and-source-copy-legacy-association-original-dq-undo",
+    "native-relevant-form-layout-template-preview-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "passed": [
+    "primitive-schema-protocols-zero-through-five",
+    "PyMEL-symbolic-reduce-protocol-zero-memo-and-two",
+    "renamed-target-number-match-reversed-influences-selected-only-dq-and-uuid-undo-redo",
+    "scene-independent-json-conversion-overwrite-source-protection-and-import",
+    "multiple-mesh-records-zero-remaining-influences-and-empty-zero-row",
+    "invalid-values-duplicate-records-truncation-tail-globals-extension-and-build-rejected",
+    "locked-ambiguous-and-missing-influence-preflight-retains-all-weight",
+    "rounded-source-sum-retention-and-explicit-normalization",
+    "second-target-write-failure-restores-weight-dq-and-full-node-identity",
+    "source-native-skinPercent-zero-remaining-influence-parity",
+    "bounded-file-operations-cycles-memo-unicode-length-and-wildcard-name-rejection"
+  ],
+  "legacy_executed": false,
+  "fixture_origin": "source-schema-plus-PyMEL-1.0.9rc1-reduction"
+}

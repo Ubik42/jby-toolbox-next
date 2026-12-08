@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": [
+    "three-world-planes-live-copied-input-graph-side-names-source-pose-complete-undo-redo",
+    "parented-source-with-nonuniform-scale-offset-preserves-local-channels-world-reflection",
+    "copied-animation-time-evaluation-and-independent-key-edit",
+    "whole-jt-ribbon-copied-native-skin-follicles-independent-control-real-bind-motion",
+    "whole-jt-ribbon-parent-skeleton-matrix-driven-bind-joints-and-independent-control",
+    "whole-ribbon-bind-joint-skinned-mesh-three-plane-full-vertex-reflection-at-rest-and-control-motion",
+    "copied-parent-and-scale-constraint-real-world-target-motion-source-unchanged",
+    "copied-native-ik-handle-effector-and-solver-independent-mirrored-endpoint",
+    "three-plane-and-reverse-direction-influence-addition-actual-weight-mirror-source-preserved-real-mesh-deform-full-undo"
+  ]
+}

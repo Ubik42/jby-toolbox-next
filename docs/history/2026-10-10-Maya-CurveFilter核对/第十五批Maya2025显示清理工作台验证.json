@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "all176-native-form-parameter-help-source-registration",
+    "native-registered-zero-influence-positive-explicit-name-filter-controls-and-weight-tree",
+    "native-whole-mesh-zero-cleanup-button-complete-undo-redo",
+    "native-vertex-display-size-visibility-controls-undo-redo-and-form-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

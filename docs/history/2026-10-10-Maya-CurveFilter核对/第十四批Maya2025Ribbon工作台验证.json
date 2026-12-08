@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-99-forms-default-parameters-source-help-and-ribbon-registration",
+    "empty-mode-custom-count-length-create-button-complete-undo-redo",
+    "curve-source-loader-sphere-control-create-button-real-follicle-skin-motion",
+    "surface-and-parent-joint-loaders-no-controls-no-centerline-parent-motion-full-undo",
+    "missing-surface-user-error-no-scene-write-narrow-scroll-layout-native-widget-render"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

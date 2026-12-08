@@ -1,0 +1,19 @@
+{
+  "batch": "003-fk-and-joint-tools",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "hierarchical-fk-zero-pose-control-motion-master-rotation-visibility-no-cycles-and-undo",
+    "independent-fk-namespace-joint-orient-and-connected-input-preflight",
+    "branched-fk-end-controls-scaled-rotated-parent-zero-pose-and-undo",
+    "adjacent-bone-subdivision-child-world-transform-selection-undo-and-branch-preflight",
+    "all-mirror-planes-behavior-orient-overlapping-root-selection-and-undo",
+    "curve-cv-parameter-world-arc-spacing-orientation-source-preservation-and-undo",
+    "linear-and-cubic-rebuild-cv-chains-endpoints-and-full-undo",
+    "failed-write-rolls-back-only-own-undo-chunk"
+  ],
+  "scene": {
+    "fk": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch003-fk.ma",
+    "rebuilt-curve-joints": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\work\\validation\\batch003-rebuilt-curve-joints.ma"
+  }
+}

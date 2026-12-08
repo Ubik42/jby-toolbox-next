@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-42-forms-and-defaults",
+    "segment-button-selective-stretch-undo-and-invalid-number-feedback",
+    "simple-two-and-five-and-independent-four-buttons-deformation-undo-redo",
+    "master-source-load-button-IK-only-option-and-scale-compensation",
+    "narrow-workbench-parameter-scroll-and-available-execute-button"
+  ]
+}

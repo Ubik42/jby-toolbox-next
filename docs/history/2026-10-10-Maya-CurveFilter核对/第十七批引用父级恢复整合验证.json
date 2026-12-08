@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "tools": 203,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 234,
+  "scene_groups_added": 11,
+  "ui_groups_added": 3,
+  "batch_scene_groups": 113,
+  "batch_ui_groups": 48,
+  "source_workflows_remaining": [
+    "rigid-body active/passive state and bake behavior",
+    "referenced control bake with independent override animation"
+  ],
+  "mirror_hashes_verified": {
+    "docs/batches/017-zv-parent-master-reading.md": "7aa1eb816d9e01dcbce17d8aaac92e0b499bebe84e8e4406f6092be902971fea",
+    "reports/validation/batch017-space-reference-destroy.json": "50d1d7943cfa1f10e5472079813e9eee64e5a0dd530585641273c5dd20be5637",
+    "reports/validation/ui017-space-reference-destroy.json": "358e9fec8f40cd205ec93899f87ddad59e307755685ea5e07606b2af689b0f1e",
+    "reports/images/workbench-space-reference-destroy.png": "d1d80a0c2ac47da0867aed775d5fb352a6b395a5887ceb20a6b239f5480a4f55",
+    "reports/source-audit/zv-parent-master-reading.json": "302893b1379619faa8196238db31936d1565279c0e22f7f0beb57e36fdffcfc5",
+    "reports/migration-coverage.csv": "1923584b82129ada4f9d30c6db6d501eb97e89659752838b35fb2afe1233fea5",
+    "config/development-state.json": "002084e7ddaba108fc73dcf456ea4639fe9d9caddf220d5a0c07609c4d174322"
+  },
+  "legacy_executed": false
+}

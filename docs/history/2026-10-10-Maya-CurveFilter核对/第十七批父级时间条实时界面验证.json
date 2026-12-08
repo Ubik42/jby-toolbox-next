@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "passed": [
+    "initial-intervals-and-owned-refresh-timer",
+    "current-time-marker-follows-native-time",
+    "native-key-retime-refreshes-colored-bar-and-table",
+    "undo-refreshes-parent-intervals",
+    "range-field-refreshes-parent-intervals",
+    "colored-interval-context-menu-selects-driver",
+    "refresh-timer-stops-after-tool-switch"
+  ],
+  "host": "Maya2025-GUI",
+  "legacy_executed": false,
+  "display_mode": "secondary-lower-half-nonactivating",
+  "popup_actions": [
+    "选择驱动物体",
+    "选择控制器",
+    "修复播放范围内切换跳变"
+  ],
+  "popup_triggered": "选择驱动物体",
+  "context_selection": [
+    "|platformA"
+  ]
+}

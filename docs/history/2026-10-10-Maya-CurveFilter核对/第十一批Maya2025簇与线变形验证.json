@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "cluster-creation-rest-pose-smooth-weights-no-cycle-selection-and-undo-redo",
+    "actual-cluster-translation-rotation-scale-and-countertranslated-surface-control",
+    "radius-refresh-per-controller-and-model-wide-bind-pose-reset-with-undo",
+    "transformed-mesh-upstream-transform-pivot-follow-and-scene-reopen",
+    "per-CV-controls-only-move-owned-point-creation-and-channel-undo",
+    "wire-real-model-deformation-distance-falloff-hidden-curves-creation-undo-redo",
+    "wire-scene-reopen-controller-edit-and-undo"
+  ],
+  "measurements": {}
+}

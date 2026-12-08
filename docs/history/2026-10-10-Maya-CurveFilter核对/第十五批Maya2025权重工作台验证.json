@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "passed": [
+    "all124-native-forms-parameters-help-and-source-registration",
+    "native-inspect-button-numeric-influence-tree-total-and-full-precision",
+    "native-set-add-subtract-mode-choices-and-undo-button",
+    "normalize-prune-swap-three-native-buttons-numeric-results-and-undo",
+    "copy-paste-native-buttons-scene-clipboard-normalize-option-and-undo",
+    "native-influence-limit-button-result-count-selection-set-and-undo",
+    "multi-source-copy-and-missing-influence-native-ui-errors-no-weight-write",
+    "locked-influence-label-multiple-vertex-tree-narrow-layout-and-native-widget-render"
+  ],
+  "source_executed": false,
+  "trusted_plugin_location": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\src\\ubik_maya_tools\\host",
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

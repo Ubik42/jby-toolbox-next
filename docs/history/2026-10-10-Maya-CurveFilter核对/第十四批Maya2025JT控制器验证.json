@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "passed": [
+    "circle-and-actual-nurbs-sphere-parent-rigs-joint-orient-target-pose-uuid-complete-undo-redo",
+    "point-orient-parent-constraint-modes-with-scale-original-parent-and-real-target-motion",
+    "local-channel-create-preserves-nonzero-initial-values-world-control-pose-joint-orient-and-parent-scale",
+    "locator-only-grouping-visible-locator-original-world-pose",
+    "independent-local-channel-joint-initial-pose-and-real-translation-connection",
+    "multi-target-selected-axis-and-visibility-direct-connections-idempotence-and-cycle-rollback",
+    "positive-negative-factor-before-clamp-threshold-and-directional-real-output",
+    "native-angle-unit-conversion-angle-to-angle-and-current-unit-at-connection-degrees-or-radians",
+    "arc-length-motion-path-joints-dynamic-curve-edit-midpoint-one-joint-and-full-undo-redo",
+    "real-local-channel-skinned-mesh-follow-cancels-double-translation-without-cycle-native-animation-and-full-undo-redo",
+    "transformed-world-uv-sampling-nonzero-control-local-translation-parent-pose-and-oriented-surface-follow",
+    "curve-and-surface-color-scene-persistent-component-edit-start-next-previous-finish-and-record-undo",
+    "descendant-skin-cycle-lock-self-connection-invalid-curve-and-count-preflight-without-writes"
+  ]
+}

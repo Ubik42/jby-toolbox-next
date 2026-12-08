@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "passed": [
+    "partial-native-auto-bind-and-destination-skinpercent-parity-unselected-blend-settings-pose-undo-redo",
+    "scene-owned-joint-record-create-undo-redo-default-hold-and-clear-undo",
+    "source-clear-record-option-and-weight-write-single-undo-redo",
+    "three-destination-normalize-modes-and-maintain-maximum-influences-native-parity",
+    "whole-model-reversed-joint-order-four-maximum-influence-presets-native-parity",
+    "missing-influence-zero-add-old-row-restoration-and-original-influence-list-undo-redo",
+    "held-joint-uuid-rename-and-scene-save-reopen-reuse",
+    "animated-controller-joint-orient-nonuniform-scale-moved-mesh-current-pose-native-parity-real-deformation-undo-redo",
+    "active-upstream-blendshape-current-geometry-binding-native-parity-morph-value-retained",
+    "zero-add-under-maintain-maximum-preserves-preexisting-unselected-overlimit-weight-rows",
+    "sparse-logical-index-hole-readded-joint-physical-order-mapping-undo-redo",
+    "changed-locked-influence-and-selected-plug-reject-unselected-locked-row-allowed",
+    "missing-joint-existing-lock-and-disabled-add-preflight-no-global-lock-change",
+    "deleted-recorded-joint-malformed-json-and-path-substituted-for-uuid-reject",
+    "locked-record-and-duplicate-owned-record-preflight-no-weight-write",
+    "caller-namespace-and-owned-computation-namespace-cleanup",
+    "native-compute-failure-cleanup-unchanged-scene-modified-flag-and-original-undo-history",
+    "after-real-original-commit-failure-rolls-back-added-influences-weights-and-held-record",
+    "record-clear-after-weight-write-failure-atomic-original-weight-rollback",
+    "instance-locked-cluster-and-locked-paint-cache-preflight",
+    "referenced-model-skin-preflight-no-reference-edit-or-owned-workspace"
+  ],
+  "legacy_executed": false
+}

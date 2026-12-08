@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "passed": [
+    "movable-center-rest-creation-undo-deformation-independent-center-and-radius-product",
+    "movable-world-space-normal-rotated-scaled-model-and-center-move-without-deformation",
+    "surface-rest-mode-deformation-control-follow-projected-center-visibility-and-undo",
+    "reference-master-moves-projection-without-model-deformation-and-reuses-snapshot",
+    "surface-reference-scene-reopen-and-live-controller-undo"
+  ]
+}

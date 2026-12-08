@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-gui-seam-source-bind-copy-prune-unused-parity-and-undo-redo",
+    "existing-user-paint-target-context-and-component-highlight-retained-for-history-preserve-and-skin-replacement-undo-redo"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI",
+  "paint_before": {
+    "paintNodeArray": "|seam|seamShape |seam|seamShape skinCluster2",
+    "influence": "|root"
+  }
+}

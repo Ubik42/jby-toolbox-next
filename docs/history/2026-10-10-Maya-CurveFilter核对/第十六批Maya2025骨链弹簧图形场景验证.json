@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "passed": [
+    "native-live-bone-animation-original-time-selection-and-full-uuid-undo-redo",
+    "native-meter-scene-finite-plane-dimensions-and-final-bone-endpoint-contact"
+  ],
+  "legacy_executed": false,
+  "host": "Maya2025-GUI"
+}

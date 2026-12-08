@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "passed": [
+    "revert-removes-owned-hierarchy",
+    "revert-undo-restores-constraint-and-hierarchy",
+    "revert-redo-removes-owned-hierarchy",
+    "revert-restores-original-local-animation",
+    "bake-removes-owned-hierarchy",
+    "bake-restores-current-time",
+    "bake-undo-restores-constraint-and-hierarchy",
+    "bake-redo-restores-baked-hierarchy",
+    "bake-preserves-world-samples",
+    "extra-child-rejected-without-scene-writes",
+    "locked-channel-rejected-before-bake",
+    "invalid-bake-range-rejected-before-writes",
+    "multi-control-failure-rolls-back-all-hierarchies"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

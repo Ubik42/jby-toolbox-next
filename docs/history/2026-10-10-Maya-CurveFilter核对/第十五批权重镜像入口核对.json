@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "resolved_tools": 133,
+  "forms": 133,
+  "new_actions": 1,
+  "batch_actions": 17,
+  "mapping_rows": 146,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 18,
+  "gui_groups": 5,
+  "regression_groups": 49,
+  "regression_reports": {
+    "reports/validation/batch015-weights.json": 18,
+    "reports/validation/batch015-files.json": 19,
+    "reports/validation/batch007.json": 12
+  },
+  "batch_scene_groups": 55,
+  "batch_gui_groups": 22,
+  "gui_attempt_process_ids": [
+    20788,
+    10260,
+    16280
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Continue skinMagic native paint-context smoothing, then reSkin, color proxy and LoD workflows; inspect safe legacy VertexWeight data compatibility and SkinningTools actual v4/v5 modules without executing old code"
+}

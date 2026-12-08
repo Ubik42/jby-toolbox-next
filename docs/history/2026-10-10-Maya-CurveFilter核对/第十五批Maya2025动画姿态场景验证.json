@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "passed": [
+    "negative-start-world-transform-and-blendshape-native-geometry-integer-subframe-parity-undo-redo",
+    "playback-range-negative-start-repeat-period-and-visible-source",
+    "single-zero-frame-constant-sequence",
+    "parent-transform-scale-rotation-offset-parent-matrix-world-shape",
+    "multiple-mesh-single-undo-complete-node-restoration",
+    "range-fractional-frame-and-locked-source-visibility-preflight",
+    "topology-change-after-real-target-creation-full-rollback",
+    "real-animated-poly-smooth-topology-change-full-node-and-visibility-rollback",
+    "second-mesh-failure-restores-first-mesh-hidden-state-and-entire-batch",
+    "native-animation-bake-half-frame-sampling-outside-keys-and-undo-redo",
+    "constraint-driven-animation-simulation-bake-native-values",
+    "joint-orient-rotate-axis-rotate-order-local-pose-merge-rename-undo-redo",
+    "replace-inspect-clear-record-undo",
+    "json-and-scene-save-reopen-unit-independent-local-pose",
+    "cross-scene-full-path-match-keyed-pose-and-connected-locked-channel-preflight",
+    "malformed-pose-and-invalid-bake-inputs-retain-scene"
+  ],
+  "legacy_executed": false
+}

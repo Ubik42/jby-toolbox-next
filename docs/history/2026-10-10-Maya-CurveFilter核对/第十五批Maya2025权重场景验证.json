@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "passed": [
+    "read-full-precision-selected-vertices-whole-mesh-and-range-expansion",
+    "raw-set-add-subtract-clamp-zero-start-untouched-vertices-undo-redo",
+    "locked-influence-retention-proportional-normalize-locked-set-reject-undo",
+    "prune-below-threshold-exact-threshold-preserved-normalized-result-allzero-reject",
+    "two-influence-swap-normalization-undo-same-influence-reject",
+    "scene-json-clipboard-full-precision-multiple-targets-raw-normalized-paste-undo-redo",
+    "cross-mesh-different-influence-order-renamed-uuid-matching-missing-nonzero-reject",
+    "clipboard-creation-replacement-native-undo-redo-single-source-validation",
+    "exact-positive-influence-count-own-selection-set-and-undo",
+    "unselected-locked-weight-row-allowed-selected-locked-plug-preflight-reject",
+    "sparse-logical-influence-indices-physical-api-order-write-and-undo",
+    "partial-component-full-paint-cache-retention-native-undo",
+    "two-mesh-second-write-failure-atomic-scene-and-weight-rollback",
+    "post-normalize-max-influence-settings-preserved-invalid-value-edge-and-instance-reject",
+    "actual-skinned-mesh-deformation-selected-vertex-only-and-native-undo-redo",
+    "connected-weight-input-and-locked-skin-node-preflight-no-change",
+    "locked-clipboard-locked-target-reject-json-clipboard-scene-save-and-reopen",
+    "referenced-skinned-mesh-reject-before-write"
+  ],
+  "source_executed": false
+}

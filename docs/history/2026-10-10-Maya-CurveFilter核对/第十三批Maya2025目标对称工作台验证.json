@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "all-63-forms-defaults-and-registered-parameters",
+    "load-base-create-scene-record-button-native-undo-redo",
+    "mirror-and-flip-buttons-real-target-points-and-whole-operation-undo",
+    "mirrored-selection-moved-selection-partial-full-reset-and-asymmetry-check-buttons-undo",
+    "empty-base-error-feedback-and-narrow-layout"
+  ],
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

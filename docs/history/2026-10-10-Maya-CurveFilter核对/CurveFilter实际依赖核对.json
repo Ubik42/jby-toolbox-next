@@ -1,0 +1,42 @@
+{
+  "source_id": "f59bc558d337",
+  "entry_path": "MST5_2022_07_29_11_03_06/resource/tools/MSTools/动画/CurveFilter.py",
+  "entry_sha256": "878ac397b4eb2cf69a840c28f046b4b929f8e221abe31b16985dd98a72b92d46",
+  "entry_lines": 5,
+  "entry_read": true,
+  "full_logic_read": false,
+  "legacy_executed": false,
+  "dependency": "Filter.CurveFilter; adjacent CurveFilterFunctions.pyc call relationship is not yet confirmed",
+  "available_files": [
+    {
+      "name": "__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "CurveFilter.pyc",
+      "bytes": 8310,
+      "sha256": "178678b3c230664f034b6f0124cf9f74d0eebd36987237ec792ea5e1497efcaa"
+    },
+    {
+      "name": "CurveFilterFunctions.pyc",
+      "bytes": 10543,
+      "sha256": "b18709019d2df61a807049873a2efb753ddf776cf918266da2542071bb7fdc5f"
+    },
+    {
+      "name": "Filter_UI2.ui",
+      "bytes": 3582,
+      "sha256": "cb85f2e381399929895c8a7bef54fbda5a4f7f730a01fa5eafd4361c24010fe3"
+    },
+    {
+      "name": "使用必看链接.txt",
+      "bytes": 81,
+      "sha256": "e9f96211c45191034421ff550b18ce07ca17cd447d6527c2fa7cf5704e6e579a"
+    }
+  ],
+  "missing_sources": [
+    "Filter/CurveFilter.py",
+    "Filter/CurveFilterFunctions.py"
+  ],
+  "next_action": "Read author public article and search readable upstream; no source or implementation coverage claimed."
+}

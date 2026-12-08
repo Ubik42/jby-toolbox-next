@@ -1,0 +1,11 @@
+{
+  "mode": "Maya 2025 GUI",
+  "status": "passed",
+  "maya_version": "2025",
+  "passed": [
+    "all-16-form-defaults-and-labels",
+    "fk-hierarchy-button-result-and-undo",
+    "insert-and-mirror-buttons-and-undo",
+    "curve-generation-and-rebuild-buttons-and-undo"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "tools": 201,
+  "full_sources": 62,
+  "fully_covered_sources": 60,
+  "partially_covered_sources": 2,
+  "unmapped_sources": 163,
+  "mapping_rows": 232,
+  "source_workflows_remaining": [
+    "destroy by revert or bake including joint orientation",
+    "rigid-body active/passive state and bake behavior",
+    "recognize legacy _PH/_SN/_PC hierarchies and validate safe scene conversion",
+    "refresh colored parent timeline when scene keys or time change"
+  ],
+  "scene_groups_added": 15,
+  "ui_groups_added": 6,
+  "batch_scene_groups": 68,
+  "batch_ui_groups": 29,
+  "mirror_hashes_verified": {
+    "docs/batches/017-zv-parent-master-reading.md": "55502faf1efe32fc3800ea902f4a33f14ec43bd0c412431ba5af4a5cb2e35c7b",
+    "reports/validation/batch017-space-events.json": "c88686ce75d51e902dc6eddb2ccee731bc7a66a9efb832b89e2471f62698922d",
+    "reports/validation/ui017-space-events.json": "06b9ac8f0e0dc40148e7ebe44aee54145406839b2ed0b7fcef39bf55ad0ceba2",
+    "reports/images/workbench-space-intervals.png": "ddf1b12d57a0bc59fb813aa5a846770403e9f40b5e95b098dcc9fd526a27bbea",
+    "reports/source-audit/zv-parent-master-reading.json": "754db2fd6668fb91fa57533ad6e9c3528fd5b86ffbc680b38984e6cb6cff66ab",
+    "reports/migration-coverage.csv": "0ebdf8caaad8c2eea931cbc9161a6260be730bd155b1483266fed388409a2ebb",
+    "config/development-state.json": "5d2a4d3f7063815ca52af8277a1d918b77d90237ab07b240fff7b0a0e2d8fa60"
+  },
+  "legacy_executed": false
+}

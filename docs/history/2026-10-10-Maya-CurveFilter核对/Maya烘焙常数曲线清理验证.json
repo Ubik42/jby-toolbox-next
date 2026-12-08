@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": [
+    "curve-cleanup-restores-current-time",
+    "constant-bake-curves-pruned",
+    "constant-channels-have-one-key",
+    "moving-channel-keeps-samples",
+    "curve-cleanup-undo-restores-constraint",
+    "curve-cleanup-redo-restores-pruned-curves",
+    "curve-cleanup-preserves-world-samples",
+    "curve-cleanup-survives-save-reopen"
+  ],
+  "host": "Maya2025-standalone",
+  "legacy_executed": false
+}

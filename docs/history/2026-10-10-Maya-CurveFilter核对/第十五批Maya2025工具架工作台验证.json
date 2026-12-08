@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "passed": [
+    "all174-native-form-parameter-help-source-registration",
+    "current-shelf-install-repeat-update-deduplicate-owned-only-scene-selection-undo-retention",
+    "explicit-shelf-inspection-native-preference-save-and-current-project-command",
+    "stored-shelf-python-command-launches-real-workbench-and-repeated-open-without-scene-changes",
+    "owned-removal-persisted-to-preferences-foreign-button-retained-and-repeat-remove",
+    "invalid-mode-and-missing-shelf-preflight-with-no-scene-or-foreign-ui-mutation",
+    "native-workbench-shelf-install-inspect-remove-error-feedback-and-form-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor",
+  "startup_owned_entry": false,
+  "preference_file": "D:\\3D\\_tools\\_DCC\\maya-unified-tools\\local\\maya2025-gui-validation\\2025\\zh_CN\\prefs\\shelves\\shelf_ubikValidationShelf.mel",
+  "command_test": "stored command executed directly; no manual shelf mouse click"
+}

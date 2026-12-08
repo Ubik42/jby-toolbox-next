@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": [
+    "all140-native-form-parameter-help-source-registration",
+    "native-create-button-influence-loader-selected-model-undo-redo",
+    "native-update-button-bone-and-offset-controls-undo-redo",
+    "selected-and-all-proxy-clear-buttons-original-display-and-undo",
+    "missing-bone-duplicate-proxy-feedback-narrow-layout-and-hidden-native-render"
+  ],
+  "legacy_executed": false,
+  "display_mode": "hidden-widget-rendering-no-secondary-monitor"
+}

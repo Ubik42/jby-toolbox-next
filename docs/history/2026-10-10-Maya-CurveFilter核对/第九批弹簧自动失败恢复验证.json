@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "passed": [
+    "failed-auto-match-restores-pose-controls-and-enum",
+    "failed-auto-match-preserves-prior-independent-undo",
+    "prior-edit-and-failed-input-redo-retain-pose",
+    "scene-reopen-rebuilds-owned-enum-job",
+    "reopened-scene-callback-restores-failed-match"
+  ],
+  "fixture": "bind-root-rotation-overridden-by-foreign-driver",
+  "history_before_input": {
+    "name": "__main__.previous_edit",
+    "state": true
+  },
+  "history_after_input": {
+    "name": "__main__.previous_edit",
+    "state": true
+  },
+  "failure_undo_name": "__main__.trigger_failure",
+  "undo_steps": [
+    2.0,
+    0.0
+  ],
+  "history_preserved": true,
+  "after_failure_undo": {
+    "blend": 0.0,
+    "enum": 1,
+    "next_undo": ""
+  }
+}

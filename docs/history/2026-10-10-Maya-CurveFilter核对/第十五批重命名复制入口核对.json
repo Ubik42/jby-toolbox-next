@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "resolved_tools": 172,
+  "forms": 172,
+  "new_actions": 0,
+  "extended_actions": 2,
+  "batch_actions": 58,
+  "mapping_rows": 187,
+  "source_total": 225,
+  "fully_read_sources": 58,
+  "entry_only_sources": 1,
+  "fully_covered_sources": 57,
+  "partially_covered_sources": 1,
+  "remaining_not_fully_covered_sources": 168,
+  "scene_groups": 17,
+  "gui_scene_groups": 2,
+  "gui_groups": 5,
+  "batch_scene_groups": 197,
+  "batch_gui_groups": 62,
+  "rerun_scene_groups": 12,
+  "rerun_reports": {
+    "reports/validation/batch002.json": 5,
+    "reports/validation/batch005.json": 7
+  },
+  "gui_attempt_process_ids": [
+    44112,
+    43456
+  ],
+  "all_gui_attempt_processes_exited": true,
+  "legacy_execution": false,
+  "next_step": "Complete legacy VertexWeight safe compatibility and trace spring implementations; add unified workbench shelf; integrate LoD/Gore optional cleanup and plugin rendering-node coverage"
+}
