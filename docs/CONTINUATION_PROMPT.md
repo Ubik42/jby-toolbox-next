@@ -1,6 +1,6 @@
 # Maya 2025 统一工具长期开发目标
 
-请持续开发 D:/3D/_tools/_DCC/maya-unified-tools，把劲爆羊工具盒 4.3.18 的绑定与通用工具逻辑迁移为统一 Python 工具。主要支持和验收版本为本机 Maya 2025。工程使用 Maya 自带的 Python 3.11、PySide6 和 shiboken6。未来版本保留扩展空间；Maya 2024 的适配任务已撤销。
+请持续开发 D:/3D/_tools/_DCC/jby-toolbox-next，把劲爆羊工具盒 4.3.18 的绑定与通用工具逻辑迁移为统一 Python 工具。主要支持和验收版本为本机 Maya 2025。工程使用 Maya 自带的 Python 3.11、PySide6 和 shiboken6。未来版本保留扩展空间；Maya 2024 的适配任务已撤销。
 
 请先读取 AGENTS.md、README、config/project.json、docs/MIGRATION_PLAN.md、docs/COMMUNITY_RESEARCH.md 和最新的 config/development-state.json。请复用已展开的原包、来源指纹与 225 项工具清单。请从保存的批次继续，并保留已有代码和验证证据。
 

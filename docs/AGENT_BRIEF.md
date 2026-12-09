@@ -1,6 +1,6 @@
 # 批次开发说明（给并行开发者）
 
-工程：`D:/3D/_tools/_DCC/maya-unified-tools`。目标宿主 Maya 2025（mayapy 3.11，PySide6）。先读 `AGENTS.md`。
+工程：`D:/3D/_tools/_DCC/jby-toolbox-next`。目标宿主 Maya 2025（mayapy 3.11，PySide6）。先读 `AGENTS.md`。
 
 ## 你要交付的文件（只新建，不改其他文件）
 

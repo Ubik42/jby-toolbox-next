@@ -3,7 +3,7 @@
 工程主要支持 Maya 2025，采用宿主 Python 3.11 与 PySide6。工程的用户界面使用简体中文。
 
 ```text
-maya-unified-tools/
+jby-toolbox-next/
   src/ubik_maya_tools/
     core/       工具声明、注册、输入与结果数据
     host/       Maya、Qt 与运行环境接口
