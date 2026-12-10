@@ -91,4 +91,4 @@ pwsh scripts/mayapy.ps1 validation/undo-redo-all.py
 
 - 旧工具盒的脚本、插件和二进制不随本工程发布，也不会被执行。没有开放许可的来源都按行为独立实现，不复制代码，不加载原插件，不复制原包中的模型资产。
 - 复用了开放许可代码的部分，其许可文本在 [docs/licenses/](docs/licenses/)（MIT、GPL-3.0 等）。各工具的来源作者与许可也显示在工作台“来源”栏和 [docs/TOOLS.md](docs/TOOLS.md) 中。
-- 本工程目前没有统一的开源许可证。
+- 本工程以 [GPL-3.0](LICENSE) 发布，因为其中包含 GPL-3.0 来源 rjAnchorTransform 的移植代码；MIT 来源的原许可文本保留在 `docs/licenses/`。
